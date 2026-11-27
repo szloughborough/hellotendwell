@@ -155,12 +155,13 @@
     "offer_snapshot": {
       "provider": "PartnerBoost",
       "price_usd": 1399.99,
-      "source_updated_at": "2026-11-05",
-      "checked_at": "2026-11-11",
+      "source_updated_at": "2026-11-19",
+      "checked_at": "2026-11-27",
       "discount_reported": "0%",
-      "coupon_reported": "$20",
+      "coupon_reported": null,
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": false
   },
   {
     "asin": "B0DM5J52GC",
@@ -241,12 +242,13 @@
     "offer_snapshot": {
       "provider": "PartnerBoost",
       "price_usd": 589.99,
-      "source_updated_at": "2026-11-10",
-      "checked_at": "2026-11-11",
+      "source_updated_at": "2026-11-25",
+      "checked_at": "2026-11-27",
       "discount_reported": "0%",
-      "coupon_reported": "$30",
+      "coupon_reported": null,
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": false
   },
   {
     "asin": "B0F3J6FR1H",
@@ -294,13 +296,14 @@
     "evidence": [],
     "offer_snapshot": {
       "provider": "PartnerBoost",
-      "price_usd": 303.96,
-      "source_updated_at": "2026-11-10",
-      "checked_at": "2026-11-11",
-      "discount_reported": "24%",
-      "coupon_reported": "$30",
+      "price_usd": 299.99,
+      "source_updated_at": "2026-11-25",
+      "checked_at": "2026-11-27",
+      "discount_reported": "25%",
+      "coupon_reported": null,
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0F9PHS282",
@@ -318,13 +321,14 @@
     "evidence": [],
     "offer_snapshot": {
       "provider": "PartnerBoost",
-      "price_usd": 799.99,
-      "source_updated_at": "2026-11-10",
-      "checked_at": "2026-11-11",
-      "discount_reported": "20%",
-      "coupon_reported": "$20",
+      "price_usd": 599.99,
+      "source_updated_at": "2026-11-25",
+      "checked_at": "2026-11-27",
+      "discount_reported": "40%",
+      "coupon_reported": "10%",
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0DR8NJMCJ",
@@ -342,13 +346,14 @@
     "evidence": [],
     "offer_snapshot": {
       "provider": "PartnerBoost",
-      "price_usd": 615.99,
-      "source_updated_at": "2026-11-11",
-      "checked_at": "2026-11-11",
-      "discount_reported": "44%",
-      "coupon_reported": "$8",
+      "price_usd": 699.99,
+      "source_updated_at": "2026-11-19",
+      "checked_at": "2026-11-27",
+      "discount_reported": "36%",
+      "coupon_reported": null,
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0DZXFNVQ2",
@@ -363,7 +368,17 @@
     "evidence_status": "catalog_identity; independent performance not tested",
     "buy_url": "https://www.amazon.com/dp/B0DZXFNVQ2?maas=maas_adg_api_584728141102113920_static_9_129&ref_=aa_maas&tag=maas&aa_campaignid=lv_CDIX2IDzKQN5JK3cMg&aa_adgroupid=lv_S5WoXocOreUZHVmvsR&aa_creativeid=lv_au3TCPpmKqRtdNNMFz",
     "link_status": "verified",
-    "evidence": []
+    "evidence": [],
+    "offer_snapshot": {
+      "provider": "PartnerBoost",
+      "price_usd": 799.99,
+      "source_updated_at": "2026-11-24",
+      "checked_at": "2026-11-27",
+      "discount_reported": "0%",
+      "coupon_reported": "$131",
+      "verification": "platform_snapshot_only_amazon_confirmation_pending"
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0DSB92P1N",
@@ -381,13 +396,14 @@
     "evidence": [],
     "offer_snapshot": {
       "provider": "PartnerBoost",
-      "price_usd": 399.99,
-      "source_updated_at": "2026-11-11",
-      "checked_at": "2026-11-11",
-      "discount_reported": "0%",
-      "coupon_reported": "$154",
+      "price_usd": 299.0,
+      "source_updated_at": "2026-11-24",
+      "checked_at": "2026-11-27",
+      "discount_reported": "25%",
+      "coupon_reported": "$57",
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0G4RK6QZX",
@@ -405,13 +421,14 @@
     "evidence": [],
     "offer_snapshot": {
       "provider": "PartnerBoost",
-      "price_usd": 599.99,
-      "source_updated_at": "2026-11-09",
-      "checked_at": "2026-11-11",
-      "discount_reported": "0%",
-      "coupon_reported": "5%",
+      "price_usd": 399.99,
+      "source_updated_at": "2026-11-25",
+      "checked_at": "2026-11-27",
+      "discount_reported": "42%",
+      "coupon_reported": "10%",
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0F138D56C",
@@ -429,13 +446,14 @@
     "evidence": [],
     "offer_snapshot": {
       "provider": "PartnerBoost",
-      "price_usd": 522.48,
-      "source_updated_at": "2026-11-10",
-      "checked_at": "2026-11-11",
-      "discount_reported": "19%",
-      "coupon_reported": "$30",
+      "price_usd": 499.99,
+      "source_updated_at": "2026-11-25",
+      "checked_at": "2026-11-27",
+      "discount_reported": "23%",
+      "coupon_reported": null,
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0CXD5YDTF",
@@ -480,7 +498,17 @@
     "evidence_status": "catalog_identity; independent performance not tested",
     "buy_url": "https://www.amazon.com/dp/B0DK4QTRF5?maas=maas_adg_api_585625124253623110_static_12_201&ref_=aa_maas&tag=maas&aa_campaignid=PB1cdf710570bb6c7fd45bd7cdd390dc24_122f8185b7b5&aa_adgroupid=faeaCAy8N4z8Dt05gSraAmhpDQ15p7AZFoPeunTysTLpAIKNGeaj2h7fyfomXlcgdNOZdfpH_bC6wdNM7FaCiOOIluiIWTd8bqQqrzyhutKkI&aa_creativeid=ea76o8aMhN_bYBUSFRI1S2eRWuQfQ45llsft4yQFs6z4Jrik_c",
     "link_status": "verified",
-    "evidence": []
+    "evidence": [],
+    "offer_snapshot": {
+      "provider": "PartnerBoost",
+      "price_usd": 313.49,
+      "source_updated_at": "2026-11-25",
+      "checked_at": "2026-11-27",
+      "discount_reported": "37%",
+      "coupon_reported": null,
+      "verification": "platform_snapshot_only_amazon_confirmation_pending"
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0FHHRXJ56",
@@ -498,13 +526,14 @@
     "evidence": [],
     "offer_snapshot": {
       "provider": "PartnerBoost",
-      "price_usd": 699.99,
-      "source_updated_at": "2026-11-09",
-      "checked_at": "2026-11-11",
-      "discount_reported": "12%",
-      "coupon_reported": "$20",
+      "price_usd": 399.99,
+      "source_updated_at": "2026-11-25",
+      "checked_at": "2026-11-27",
+      "discount_reported": "50%",
+      "coupon_reported": null,
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0DHTW17RR",
@@ -522,13 +551,14 @@
     "evidence": [],
     "offer_snapshot": {
       "provider": "PartnerBoost",
-      "price_usd": 249.99,
-      "source_updated_at": "2026-11-09",
-      "checked_at": "2026-11-11",
-      "discount_reported": "54%",
-      "coupon_reported": "$20",
+      "price_usd": 234.99,
+      "source_updated_at": "2026-11-25",
+      "checked_at": "2026-11-27",
+      "discount_reported": "57%",
+      "coupon_reported": null,
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0BJ73MYQY",
@@ -663,13 +693,14 @@
     "evidence": [],
     "offer_snapshot": {
       "provider": "PartnerBoost",
-      "price_usd": 999.0,
-      "source_updated_at": "2026-11-09",
-      "checked_at": "2026-11-11",
+      "price_usd": 949.0,
+      "source_updated_at": "2026-11-25",
+      "checked_at": "2026-11-27",
       "discount_reported": "0%",
       "coupon_reported": null,
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": false
   },
   {
     "asin": "B0C7CJ8WJM",
@@ -765,13 +796,14 @@
     "evidence": [],
     "offer_snapshot": {
       "provider": "PartnerBoost",
-      "price_usd": 899.0,
-      "source_updated_at": "2026-10-23",
-      "checked_at": "2026-11-11",
+      "price_usd": 764.15,
+      "source_updated_at": "2026-11-22",
+      "checked_at": "2026-11-27",
       "discount_reported": "0%",
       "coupon_reported": null,
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": false
   },
   {
     "asin": "B0GJDQ59J1",
@@ -832,7 +864,17 @@
         "match_status": "family_name_match_asin_not_officially_confirmed",
         "checked_at": "2026-10-26"
       }
-    ]
+    ],
+    "offer_snapshot": {
+      "provider": "PartnerBoost",
+      "price_usd": 399.99,
+      "source_updated_at": "2026-11-21",
+      "checked_at": "2026-11-27",
+      "discount_reported": "33%",
+      "coupon_reported": null,
+      "verification": "platform_snapshot_only_amazon_confirmation_pending"
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0DR8Y4VF9",
@@ -884,13 +926,14 @@
     ],
     "offer_snapshot": {
       "provider": "PartnerBoost",
-      "price_usd": 2399.99,
-      "source_updated_at": "2026-11-10",
-      "checked_at": "2026-11-11",
-      "discount_reported": "7%",
+      "price_usd": 1889.99,
+      "source_updated_at": "2026-11-23",
+      "checked_at": "2026-11-27",
+      "discount_reported": "21%",
       "coupon_reported": "10%",
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0GTM1CG6X",
@@ -956,13 +999,14 @@
     "evidence": [],
     "offer_snapshot": {
       "provider": "PartnerBoost",
-      "price_usd": 1424.99,
-      "source_updated_at": "2026-11-11",
-      "checked_at": "2026-11-11",
-      "discount_reported": "5%",
-      "coupon_reported": "$154",
+      "price_usd": 1499.99,
+      "source_updated_at": "2026-11-24",
+      "checked_at": "2026-11-27",
+      "discount_reported": "0%",
+      "coupon_reported": "$57",
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0DRG2HMD2",
@@ -999,13 +1043,14 @@
     ],
     "offer_snapshot": {
       "provider": "PartnerBoost",
-      "price_usd": 999.99,
-      "source_updated_at": "2026-11-08",
-      "checked_at": "2026-11-11",
-      "discount_reported": "0%",
-      "coupon_reported": "$183",
+      "price_usd": 597.6,
+      "source_updated_at": "2026-11-21",
+      "checked_at": "2026-11-27",
+      "discount_reported": "40%",
+      "coupon_reported": "$98",
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0GGZQTY2N",
@@ -1023,13 +1068,14 @@
     "evidence": [],
     "offer_snapshot": {
       "provider": "PartnerBoost",
-      "price_usd": 1999.99,
-      "source_updated_at": "2026-11-11",
-      "checked_at": "2026-11-11",
-      "discount_reported": "0%",
-      "coupon_reported": "$140",
+      "price_usd": 1329.0,
+      "source_updated_at": "2026-11-24",
+      "checked_at": "2026-11-27",
+      "discount_reported": "33%",
+      "coupon_reported": null,
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0GGYYQLXL",
@@ -1047,13 +1093,14 @@
     "evidence": [],
     "offer_snapshot": {
       "provider": "PartnerBoost",
-      "price_usd": 2499.99,
-      "source_updated_at": "2026-11-11",
-      "checked_at": "2026-11-11",
-      "discount_reported": "0%",
-      "coupon_reported": "$154",
+      "price_usd": 1799.0,
+      "source_updated_at": "2026-11-24",
+      "checked_at": "2026-11-27",
+      "discount_reported": "28%",
+      "coupon_reported": "$100",
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0DRY1KR8Z",
@@ -1095,13 +1142,14 @@
     "evidence": [],
     "offer_snapshot": {
       "provider": "PartnerBoost",
-      "price_usd": 448.99,
-      "source_updated_at": "2026-11-07",
-      "checked_at": "2026-11-11",
-      "discount_reported": "35%",
-      "coupon_reported": "$300",
+      "price_usd": 426.0,
+      "source_updated_at": "2026-11-25",
+      "checked_at": "2026-11-27",
+      "discount_reported": "39%",
+      "coupon_reported": null,
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0GS65PVHY",
@@ -1119,13 +1167,14 @@
     "evidence": [],
     "offer_snapshot": {
       "provider": "PartnerBoost",
-      "price_usd": 699.0,
-      "source_updated_at": "2026-11-07",
-      "checked_at": "2026-11-11",
-      "discount_reported": "30%",
-      "coupon_reported": "$300",
+      "price_usd": 649.0,
+      "source_updated_at": "2026-11-25",
+      "checked_at": "2026-11-27",
+      "discount_reported": "35%",
+      "coupon_reported": null,
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0DPMDQ2RD",
@@ -1185,13 +1234,14 @@
     "evidence": [],
     "offer_snapshot": {
       "provider": "PartnerBoost",
-      "price_usd": 359.0,
-      "source_updated_at": "2026-11-09",
-      "checked_at": "2026-11-11",
-      "discount_reported": "16%",
+      "price_usd": 319.0,
+      "source_updated_at": "2026-11-26",
+      "checked_at": "2026-11-27",
+      "discount_reported": "25%",
       "coupon_reported": null,
       "verification": "platform_snapshot_only_amazon_confirmation_pending"
-    }
+    },
+    "seasonal_offer": true
   },
   {
     "asin": "B0DPHGPLGM",

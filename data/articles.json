@@ -257,6 +257,24 @@
             "label": "Dreame X50 Ultra specifications and US offer"
           }
         ]
+      },
+      {
+        "heading": "Use a return-window trial instead of trusting a pet-hair label",
+        "paragraphs": [
+          "Before buying, write down three jobs the robot must complete: collect fur from the pet’s main resting spot, reach that spot without being carried, and finish a run without leaving you a brush-cleaning task you cannot maintain. Use the same rooms and schedule during your return window. Keep the packaging and check the seller’s return conditions before starting.",
+          "Separate the results by surface. Record visible hair left on each rug, any blocked routes, manual rescues and minutes spent maintaining the robot and dock. This is a household acceptance checklist, not a laboratory pickup score. If one essential room repeatedly needs manual help, reconsider the fit before paying for additional dock features."
+        ],
+        "bullets": [
+          "Pass: your essential rooms are reached and the remaining fur is acceptable to you.",
+          "Reconsider: daily rescues or maintenance cancel the time you hoped to save.",
+          "Compare next: a carpet-focused option if embedded rug hair remains the main problem."
+        ],
+        "internal_links": [
+          {
+            "label": "Compare carpet-specific buying checks",
+            "url": "/blog/best-robot-vacuum-for-carpet/"
+          }
+        ]
       }
     ],
     "sources": [
@@ -273,38 +291,34 @@
       "B0DHCJ571Z",
       "B0DM5J52GC"
     ],
-    "method": "Official-document research and editorial decision guidance; no hands-on testing.",
+    "method": "Manufacturer-document research and original household decision guidance; no hands-on testing.",
     "verified_at": "2026-10-26",
     "status": "research_draft",
     "url": "/blog/best-robot-vacuum-for-pet-hair/",
-    "updated_at": "November 11, 2026",
+    "updated_at": "November 16, 2026",
     "decision_rows": [
       [
-        "Mostly hardwood",
-        "Check flooring care restrictions before wet mopping.",
-        "Review the model’s mop settings and approved solution."
+        "Loose fur on hard floors",
+        "Judge pickup separately from mopping.",
+        "Check the places your pet rests, plus edges and chair legs."
       ],
       [
-        "Carpet and rugs",
-        "Check pile restrictions and mop handling.",
-        "Distinguish mop lifting, removal and rug avoidance."
+        "Hair worked into carpet",
+        "Look for a test of embedded hair on a comparable textile.",
+        "A general carpet score or anti-tangle claim is not the same result."
       ],
       [
-        "Long-haired pets",
-        "Plan brush inspection and hair removal.",
-        "Check roller access and replacement availability."
+        "Accident-prone pets",
+        "Keep floor inspection part of the routine.",
+        "Do not treat object recognition as a guarantee against pet waste."
       ],
       [
-        "Self-emptying dock",
-        "Consider bag changes and emptying noise.",
-        "Choose a dock location and schedule that suit pets and people."
-      ],
-      [
-        "Vacuum-only needs",
-        "Decide whether wet cleaning is useful.",
-        "Compare dock footprint and water-care work before paying for mopping."
+        "Heavy shedding",
+        "Record interventions as well as visible pickup.",
+        "Use the return-window checklist below."
       ]
-    ]
+    ],
+    "decision_title": "A pet-hair shortlist starts with the surface"
   },
   {
     "page_id": "p04",
@@ -406,6 +420,20 @@
             "label": "Dreame X50 Ultra specifications and US offer"
           }
         ]
+      },
+      {
+        "heading": "Why a carpet winner may not be your pet-hair winner",
+        "paragraphs": [
+          "Define what you want removed before reading a ranking. Surface crumbs, fine grit and hair embedded in a rug are different tasks. A headline carpet recommendation does not answer all three. Look at the test material, surface and method behind the recommendation; do not average scores from different reviewers into a new score.",
+          "For your own shortlist, write the main debris type beside each room. Use that row to decide which evidence matters, then check access and textile restrictions. If the evidence covers a different job, leave the result unknown rather than treating a premium price as proof."
+        ],
+        "bullets": [],
+        "internal_links": [
+          {
+            "label": "Pet-hair decision checklist",
+            "url": "/blog/best-robot-vacuum-for-pet-hair/"
+          }
+        ]
       }
     ],
     "sources": [
@@ -422,11 +450,34 @@
       "B0DHCJ571Z",
       "B0DM5J52GC"
     ],
-    "method": "Official-document research and editorial decision guidance; no hands-on testing.",
+    "method": "Manufacturer-document research and original household decision guidance; no hands-on testing.",
     "verified_at": "2026-10-26",
     "status": "research_draft",
     "url": "/blog/best-robot-vacuum-for-carpet/",
-    "updated_at": "November 11, 2026"
+    "updated_at": "November 16, 2026",
+    "decision_title": "Match the carpet problem to the evidence",
+    "decision_rows": [
+      [
+        "Crumbs on a firm rug",
+        "Surface debris pickup",
+        "Do not substitute a pet-hair result for this task."
+      ],
+      [
+        "Embedded fur",
+        "Hair pickup on comparable carpet",
+        "Check residual hair and brush-cleaning work separately."
+      ],
+      [
+        "Grit near an entry",
+        "Fine debris in fibers",
+        "Retain a suitable manual cleaning method for missed dirt."
+      ],
+      [
+        "Rugs between washable rooms",
+        "Mop isolation and route",
+        "Confirm the exact settings and textile restrictions."
+      ]
+    ]
   },
   {
     "page_id": "p05",
@@ -592,6 +643,20 @@
             "label": "Dreame X50 Ultra specifications and US offer"
           }
         ]
+      },
+      {
+        "heading": "Build a two-year supplies worksheet",
+        "paragraphs": [
+          "Use one ownership period for every candidate. Your estimate is purchase price plus compatible bags, filters, brushes, pads and any required solution you expect to buy. Cost per bag equals pack price divided by bags per pack. Multiply by your own low and high bag-use assumptions; mark both as estimates rather than documented replacement intervals.",
+          "Keep electricity, repairs and any supplies you cannot price in a separate unknown column. This worksheet compares the costs you can identify; it is not a complete lifetime-cost prediction. Compare delivered prices for the same condition and bundle, and do not count the same included accessories twice."
+        ],
+        "bullets": [],
+        "internal_links": [
+          {
+            "label": "Compare exact Roborock and Dreame models",
+            "url": "/blog/roborock-vs-dreame/"
+          }
+        ]
       }
     ],
     "sources": [
@@ -608,11 +673,34 @@
       "B0DHCJ571Z",
       "B0DM5J52GC"
     ],
-    "method": "Official-document research and editorial decision guidance; no hands-on testing.",
+    "method": "Manufacturer-document research and original household decision guidance; no hands-on testing.",
     "verified_at": "2026-10-26",
     "status": "research_draft",
     "url": "/blog/robot-vacuum-self-emptying/",
-    "updated_at": "November 11, 2026"
+    "updated_at": "November 16, 2026",
+    "decision_title": "Which dock work are you paying to remove?",
+    "decision_rows": [
+      [
+        "Mostly carpet",
+        "Dry debris handling",
+        "Compare a vacuum-only option before paying for water automation."
+      ],
+      [
+        "Hard floors you want mopped",
+        "Dust, pads and water are separate jobs",
+        "List the tasks the selected dock actually performs."
+      ],
+      [
+        "Dock beneath shelving",
+        "Service access",
+        "Measure lid opening and component removal, not just footprint."
+      ],
+      [
+        "Bedroom or work-call area",
+        "Emptying schedule",
+        "Check controls for the exact model before choosing its location."
+      ]
+    ]
   },
   {
     "page_id": "p07",
@@ -782,6 +870,28 @@
             "label": "Dreame X50 Ultra specifications and US offer"
           }
         ]
+      },
+      {
+        "heading": "Compare the same jobs, then decide whether the price difference pays off",
+        "paragraphs": [
+          "Build a two-column shortlist for the exact US models and bundles you can buy. First mark each non-negotiable as confirmed, not supported or unknown: access beneath your furniture, the route over your doorway transitions, carpet handling and a dock location you can actually service. An unknown essential requirement is a reason to investigate, not a tie-breaker in favor of the cheaper robot.",
+          "Then compare the delivered price and the supplies each option requires over the same period. Use your own bag, pad and filter replacement assumptions, label those assumptions and keep optional accessories separate. Divide the extra cost by the number of weeks you plan to own the robot only as a budgeting aid; it does not predict reliability or prove that either brand saves more time."
+        ],
+        "bullets": [
+          "Choose by the home requirement one model can demonstrably satisfy.",
+          "If both pass, compare maintenance access, seller return terms and the exact included accessories.",
+          "If neither passes, consider another model rather than declaring a brand winner."
+        ],
+        "internal_links": [
+          {
+            "label": "Check Saros 10R fit and dock planning",
+            "url": "/blog/roborock-saros-10r-robot-vacuum/"
+          },
+          {
+            "label": "Read the Dreame X50 Ultra buying guide",
+            "url": "/blog/dreame-x50-ultra-robot-vacuum/"
+          }
+        ]
       }
     ],
     "sources": [
@@ -798,11 +908,34 @@
       "B0DHCJ571Z",
       "B0DM5J52GC"
     ],
-    "method": "Official-document research and editorial decision guidance; no hands-on testing.",
+    "method": "Manufacturer-document research and original household decision guidance; no hands-on testing.",
     "verified_at": "2026-10-26",
     "status": "research_draft",
     "url": "/blog/roborock-vs-dreame/",
-    "updated_at": "November 11, 2026"
+    "updated_at": "November 16, 2026",
+    "decision_title": "Choose the model that clears your binding constraint",
+    "decision_rows": [
+      [
+        "Low furniture is essential",
+        "Compare height in the relevant operating state",
+        "Measure the whole route; check Saros 10R and X50 documentation separately."
+      ],
+      [
+        "Raised doorway blocks a room",
+        "Compare transition geometry and conditions",
+        "A maximum crossing figure alone is not proof of access."
+      ],
+      [
+        "Embedded pet hair matters most",
+        "Use hair-specific comparative evidence",
+        "Keep navigation and hair pickup as separate decisions."
+      ],
+      [
+        "Both models fit",
+        "Compare the remaining household work",
+        "Use equal ownership periods and the exact US packages."
+      ]
+    ]
   },
   {
     "page_id": "p09",
@@ -971,6 +1104,24 @@
             "label": "Roborock Saros 10R specifications and US offer"
           }
         ]
+      },
+      {
+        "heading": "Decide what would justify replacing your current robot",
+        "paragraphs": [
+          "Write one sentence describing the failure you want to fix: a missed room, inaccessible space, an inconvenient dock routine or unacceptable residual dirt. Then identify what evidence would show that Saros 10R addresses that failure. Features that solve another household problem should not drive this purchase.",
+          "Keep the current robot as a baseline during any permitted return-window evaluation. Compare the same ordinary rooms and count manual interventions. A newer model is worth considering when it improves the job you actually need, not simply because its specification list is longer."
+        ],
+        "bullets": [],
+        "internal_links": [
+          {
+            "label": "Saros 10R product details and available offer",
+            "url": "/products/roborock-saros-10r/"
+          },
+          {
+            "label": "Compare with Dreame X50 Ultra",
+            "url": "/blog/roborock-vs-dreame/"
+          }
+        ]
       }
     ],
     "sources": [
@@ -982,11 +1133,34 @@
     "product_asins": [
       "B0DHCJ571Z"
     ],
-    "method": "Official-document research and editorial decision guidance; no hands-on testing.",
+    "method": "Manufacturer-document research and original household decision guidance; no hands-on testing.",
     "verified_at": "2026-10-26",
     "status": "research_draft",
     "url": "/blog/roborock-saros-10r-robot-vacuum/",
-    "updated_at": "November 11, 2026"
+    "updated_at": "November 16, 2026",
+    "decision_title": "Saros 10R: reasons to shortlist or reconsider",
+    "decision_rows": [
+      [
+        "Furniture access motivates the purchase",
+        "Confirm the narrowest opening on the route",
+        "Use the documented height, plus your own practical clearance."
+      ],
+      [
+        "Your main problem is embedded fur",
+        "Require hair-specific evidence",
+        "Do not infer performance from the body height or navigation system."
+      ],
+      [
+        "Dock will be concealed",
+        "Check service access first",
+        "Do not place an order based only on a station footprint."
+      ],
+      [
+        "Replacing a working robot",
+        "Name the job it currently cannot do",
+        "If no essential task improves, keep the existing machine on the shortlist."
+      ]
+    ]
   },
   {
     "page_id": "p11",
@@ -1038,6 +1212,24 @@
           "Write down the standard and Complete package contents from the exact offers available to you. Separate the robot and dock from replacement supplies. Compare the additional bundle price with the current cost of the compatible supplies you would reasonably use, without assuming every included item creates a saving. Also check storage: spare components need somewhere dry and accessible. If the offers differ in seller, condition or return terms, keep those differences visible instead of treating the accessory count as the only reason to choose one listing."
         ],
         "bullets": []
+      },
+      {
+        "heading": "Use three separate checks for a carpet-heavy home",
+        "paragraphs": [
+          "First check access: can the robot reach the room and cross the rug edge within its documented limits? Next check the cleaning job: do you need crumbs, grit or embedded hair removed? Finally check mop handling for the route between rooms. Passing one check does not establish the other two.",
+          "This guide does not award X50 Ultra a pet-hair or carpet performance rank. If embedded fur is your main complaint, use a hair-specific test and your own return-window observations rather than relying on a general carpet recommendation. Keep an alternative on your shortlist if the relevant evidence is missing."
+        ],
+        "bullets": [],
+        "internal_links": [
+          {
+            "label": "Carpet-specific buying checks",
+            "url": "/blog/best-robot-vacuum-for-carpet/"
+          },
+          {
+            "label": "X50 Ultra exact product page",
+            "url": "/products/dreame-x50-ultra/"
+          }
+        ]
       }
     ],
     "sources": [
@@ -1049,10 +1241,34 @@
     "product_asins": [
       "B0DM5J52GC"
     ],
-    "method": "Official-document research and editorial decision guidance; no hands-on testing.",
+    "method": "Manufacturer-document research and original household decision guidance; no hands-on testing.",
     "verified_at": "2026-10-26",
     "status": "research_draft",
-    "url": "/blog/dreame-x50-ultra-robot-vacuum/"
+    "url": "/blog/dreame-x50-ultra-robot-vacuum/",
+    "decision_title": "X50 Ultra: check the reason for upgrading",
+    "decision_rows": [
+      [
+        "A doorway stops your current robot",
+        "Measure the transition and approach",
+        "Confirm the manufacturer conditions; do not treat a maximum as a guarantee."
+      ],
+      [
+        "Low furniture matters",
+        "Check lowered-state requirements",
+        "Measure hidden obstructions and the exit route too."
+      ],
+      [
+        "Carpet and shedding pets",
+        "Separate debris pickup from embedded-hair pickup",
+        "Seek evidence matching your dominant job."
+      ],
+      [
+        "Complete bundle costs more",
+        "Price the supplies you would use",
+        "Keep seller, condition and return terms equal where possible."
+      ]
+    ],
+    "updated_at": "November 16, 2026"
   },
   {
     "page_id": "p12",
@@ -1579,6 +1795,33 @@
           "This site has not tested these cleaners and does not name an overall winner from specifications. Compare model-specific evidence, then current seller terms and replacement parts. Keep chemical treatment and the pool's normal circulation routine separate from the robot purchase. A cleaner's purchase price should be justified by the work it can reasonably take over in your particular pool."
         ],
         "bullets": []
+      },
+      {
+        "heading": "Compare a complete week, not only one runtime figure",
+        "paragraphs": [
+          "Write out your intended cleaning sessions and every task around them: placement, retrieval, draining, filter rinsing, charging or cable handling, and storage. Follow the exact manual for removal, charging and whether the cleaner may remain in the water. A long advertised runtime does not tell you how much work this sequence creates.",
+          "For a US backyard pool, use the debris you actually see after your normal maintenance interval. Leaves, fine dust and floating material call for different questions about coverage and filtration. Treat climate as context, not proof that a particular model works in your pool. Confirm the pool finish, dimensions and unusual steps before choosing a cleaner."
+        ],
+        "bullets": [],
+        "internal_links": [
+          {
+            "label": "Compare robotic and suction cleaners",
+            "url": "/blog/pool-robot-vs-suction-cleaner/"
+          },
+          {
+            "label": "Beatbot AquaSense 2 product details",
+            "url": "/products/beatbot-aquasense-2/"
+          }
+        ]
+      },
+      {
+        "heading": "Keep AquaSense 2 and AquaSense 2 Ultra separate",
+        "paragraphs": [
+          "Our linked product is AquaSense 2. The AquaSense 2 Ultra source linked below describes a different model and is useful for understanding why exact model names matter; its feature list must not be transferred to AquaSense 2. Check the selected product page and manual for each coverage or filter requirement.",
+          "Do not pay for an assumed surface-skimming capability because another member of a product family has it. Match the exact model, package and purchase destination before deciding that it covers the job on your checklist."
+        ],
+        "bullets": [],
+        "internal_links": []
       }
     ],
     "sources": [
@@ -1598,7 +1841,37 @@
     "product_asins": [
       "B0DPMDQ2RD"
     ],
-    "url": "/blog/best-robotic-pool-cleaner/"
+    "url": "/blog/best-robotic-pool-cleaner/",
+    "decision_title": "Match the pool job before choosing a cleaner",
+    "decision_rows": [
+      [
+        "Leaves floating on top",
+        "Surface collection is a separate requirement",
+        "Verify surface-skimming support on the exact model."
+      ],
+      [
+        "Debris on the floor",
+        "Pool type, finish and filter suitability",
+        "Check documented limits and compatible filter options."
+      ],
+      [
+        "Steps, benches or ledges",
+        "Coverage of that exact geometry",
+        "Do not assume wall-climbing includes these features."
+      ],
+      [
+        "Retrieval is difficult",
+        "End-of-cycle location and handling",
+        "Plan removal, draining and carrying using the manual."
+      ],
+      [
+        "Considering cordless",
+        "Charging and retrieval routine",
+        "Compare against a corded option with the same required coverage."
+      ]
+    ],
+    "updated_at": "November 16, 2026",
+    "method": "Manufacturer-document research and original household decision guidance; no hands-on testing."
   },
   {
     "page_id": "p22",
@@ -2881,6 +3154,33 @@
           "ECOVACS lists W3 OMNI, W2S variants and MINI models separately. Their names should not be treated as interchangeable bundles of features. Match the exact retailer model to the official page and confirm included accessories and support. Manufacturer descriptions help establish intended functions; they do not prove streak-free results on your glass. Assess a normal cleaning session within the return conditions and judge both the finish and total setup effort. This documentation-based guide does not claim hands-on testing or a universal cleaning winner."
         ],
         "bullets": []
+      },
+      {
+        "heading": "Count placements, not just square feet of glass",
+        "paragraphs": [
+          "Make a pane-by-pane list for your home. For each pane, record whether you can place and retrieve the robot safely, fit the required safety equipment, and follow the model’s instructions. Then count the separate setups. A sliding patio door with large panes presents a different workload from a group of small divided windows, even if the total glass area is similar.",
+          "Estimate hands-on time for preparation, moving the machine between panes, cloth changes and finishing edges. Keep this separate from the robot’s travel time. Use your own observations, not an advertised runtime, to decide whether the routine removes enough work. A robot is not a reason to attempt access or placement that the manual does not support."
+        ],
+        "bullets": [],
+        "internal_links": [
+          {
+            "label": "WINBOT W3 OMNI exact model details",
+            "url": "/products/ecovacs-winbot-w3-omni/"
+          },
+          {
+            "label": "WINBOT W2S OMNI exact model details",
+            "url": "/products/ecovacs-winbot-w2s-omni/"
+          }
+        ]
+      },
+      {
+        "heading": "Do not transfer specifications between WINBOT generations",
+        "paragraphs": [
+          "W2 PRO OMNI, W2S OMNI and W3 OMNI are separate listings on this site. Compare the exact robot and station package rather than treating OMNI as a shared specification. Confirm power arrangements, supported glass, safety setup and what is included in the selected US offer.",
+          "Compact dimensions can help form a shortlist, but they do not establish the minimum compatible pane size or clearance around handles. Check those conditions in the exact manual. If a comparison table mixes robot dimensions with station dimensions, return to the manufacturer documentation before ordering."
+        ],
+        "bullets": [],
+        "internal_links": []
       }
     ],
     "sources": [
@@ -2901,8 +3201,41 @@
         "url": "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot/winbot-mini"
       }
     ],
-    "product_asins": [],
-    "url": "/blog/best-window-cleaning-robot/"
+    "product_asins": [
+      "B0GJDQ59J1",
+      "B0G5XYX1VH"
+    ],
+    "url": "/blog/best-window-cleaning-robot/",
+    "decision_title": "Check every pane before buying a window robot",
+    "decision_rows": [
+      [
+        "Large uninterrupted glass",
+        "A potentially useful repetitive wiping task",
+        "Check exact surface limits, placement and retrieval."
+      ],
+      [
+        "Many divided panes",
+        "Count separate placements",
+        "Estimate setup work per pane before judging time savings."
+      ],
+      [
+        "Handles, bars or narrow gaps",
+        "Measure usable glass and obstruction clearance",
+        "Body size alone does not prove compatibility."
+      ],
+      [
+        "Exterior glass is inaccessible",
+        "Safe placement and retrieval are prerequisites",
+        "Choose another method if the required setup cannot be followed."
+      ],
+      [
+        "Station-based model",
+        "Check what the station automates",
+        "Confirm cloth care, power and safety setup for the exact generation."
+      ]
+    ],
+    "updated_at": "November 16, 2026",
+    "method": "Manufacturer-document research and original household decision guidance; no hands-on testing."
   },
   {
     "page_id": "p45",

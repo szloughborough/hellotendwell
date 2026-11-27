@@ -23,4 +23,6 @@ for url in sorted(set(urls)):ET.SubElement(ET.SubElement(root,'url'),'loc').text
 ET.ElementTree(root).write(R/'dist/sitemap.xml',encoding='utf-8',xml_declaration=True)
 (R/'dist/robots.txt').write_text('User-agent: *\n'+('Allow: /\nSitemap: '+base+'/sitemap.xml\n' if public else 'Disallow: /\n'),encoding='utf8')
 (R/'dist/_headers').write_text('/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n'+('' if public else '  X-Robots-Tag: noindex, nofollow\n'),encoding='utf8')
+from seo_enrich import enrich
+enrich(R,base)
 print('Release candidate:',len(set(urls)),'canonical URLs; public indexing:',public)

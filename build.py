@@ -35,6 +35,11 @@ def card(p):
 def guidecard(a):
  cat=category(a);return f'<article class="guide-card" data-cat="{cat}" data-search="{E((a["title"]+" "+a.get("dek","")).lower())}"><a class="guide-card-image" href="{aurl(a)}" aria-label="Read {E(a['title'])}"><img src="/assets/guide-{E(a['page_id'])}.svg" alt="{E(a['title'])} — topic illustration" width="900" height="360" loading="lazy"></a><p class="eyebrow">{E(C[cat][0])} <span> / Guide</span></p><h3><a href="{aurl(a)}">{E(a["title"])}</a></h3><p>{E(a.get("dek",""))}</p><a class="read-link" href="{aurl(a)}">Read the guide <span>↗</span></a></article>'
 def grids(items,kind='product'):return '<div class="'+('product-grid' if kind=='product' else 'guide-grid')+'">'+''.join(card(x) if kind=='product' else guidecard(x) for x in items)+'</div>'
+def holiday_offers(items):
+ eligible=[p for p in items if p.get('seasonal_offer') and p.get('offer_snapshot',{}).get('checked_at')=='2026-11-27']
+ if not eligible:return ''
+ return '<section class="wrap offer-context"><p class="eyebrow">Black Friday / Cyber Monday shopping checks</p><h2>Compare the fit before the promotion</h2><p>PartnerBoost catalog snapshots checked November 27, 2026. Retailer prices, coupon eligibility and campaign end dates are unconfirmed. Reported coupons may already be included; do not assume they stack. These are dated references, not guaranteed live deals.</p><ul>'+''.join('<li><a href="'+purl(p)+'">'+E(p['name'])+'</a> — catalog reported $'+format(p['offer_snapshot']['price_usd'],',.2f')+'; source updated '+E(p['offer_snapshot']['source_updated_at'])+'. Check the exact product profile and Amazon terms.</li>' for p in eligible[:6])+'</ul></section>'
+
 def disclosure():return '<p class="inline-disclosure">This page may contain affiliate links. We may earn a commission if you buy. <a href="/disclosure/">How this works</a>.</p>'
 def home():
  hero=BY['B0DHCJ571Z']
@@ -55,6 +60,7 @@ def filters(kind,selected=''):
 def directories():
  body=heading('The product directory','Choose your kind of help.','Explore 50 home-care products selected from US catalogs at $300 and up. Compare the fit before checking the current offer.')
  body+='<section class="wrap directory">'+filters('products')+'<p class="small-note">Budget ranges reflect catalog snapshots from October 24–26, 2026, not current prices. Check the retailer for the exact variant and final total.</p>'+grids(P)+'</section>'
+ body+=holiday_offers(P)
  write('/products/','Explore home-care products',body,active='Explore products')
  body=heading('The reading room','A little research goes a long way.','Practical buying guides, model comparisons and the questions worth asking before a major home purchase.')+'<section class="wrap directory">'+filters('guides')+grids(A,'guide')+'</section>'
  write('/guides/','Home-care buying guides',body,active='Buying guides')
@@ -81,7 +87,7 @@ def products():
   body=f'<div class="wrap breadcrumbs"><a href="/products/">Products</a> / <a href="/categories/{p["category"]}/">{c[0]}</a></div><section class="wrap product-detail" id="product-hero"><div class="detail-art">{image(p,lazy=False)}<p class="small-note">Product image. Confirm the selected variant on Amazon.</p></div><div class="detail-summary"><p class="eyebrow">{E(p["brand"])} / {c[0]}</p><h1>{E(p["name"])}</h1><dl class="product-metrics"><dt>Rating</dt><dd>Not independently verified</dd><dt>Review count</dt><dd>See current Amazon listing</dd><dt>Current price</dt><dd>Check Amazon for the live price</dd></dl><p class="small-note">Historical catalog range: {band(p)} · {E(p["price_date"])}. This is not a live offer.</p>{disclosure()}<div class="actions">{buy("product_summary")}<button class="compare-btn button secondary" data-asin="{p["asin"]}" aria-pressed="false">+ Compare</button></div></div></section>'
   snapshot=p.get('offer_snapshot')
   if snapshot:
-   body+='<section class="wrap offer-context" aria-label="Dated price reference"><p class="eyebrow">Price context · checked November 11, 2026</p><h2>A dated reference for your budget</h2><p>The affiliate catalog reported <strong>$'+format(snapshot['price_usd'],',.2f')+'</strong> for this ASIN, with a source update dated '+E(snapshot['source_updated_at'])+'. This is a historical catalog snapshot, not a live Amazon price or a guaranteed offer.</p>'
+   body+='<section class="wrap offer-context" aria-label="Dated price reference"><p class="eyebrow">Price context · checked '+E(snapshot.get('checked_at','2026-11-11'))+'</p><h2>A dated reference for your budget</h2><p>The affiliate catalog reported <strong>$'+format(snapshot['price_usd'],',.2f')+'</strong> for this ASIN, with a source update dated '+E(snapshot['source_updated_at'])+'. This is a historical catalog snapshot, not a live Amazon price or a guaranteed offer.</p>'
    if snapshot.get('coupon_reported') or snapshot.get('discount_reported') not in [None,'0%']:
     body+='<p>Promotional pricing was reported in the catalog. Check whether any coupon requires selection, applies to this exact variation, or is already included in the displayed price. We have not confirmed coupon stacking or eligibility.</p>'
    body+='<p>Confirm the selected model, seller, final price and return terms on Amazon before buying.</p>'+buy('price_context')+'</section>'
@@ -139,7 +145,8 @@ def articles():
   exact=[BY[x] for x in a.get('product_asins',[]) if x in BY];ps=exact[:3]
   body=f'<div class="wrap breadcrumbs"><a href="/guides/">Guides</a><span>/</span><a href="/categories/{k}/">{c[0]}</a></div><section class="article-head wrap"><p class="eyebrow">The buying guide / {E(c[0])}</p><h1>{E(a["title"])}</h1><p class="lead">{E(a.get("dek",""))}</p><div class="article-meta">Research-based guide <span>·</span> Updated {E(a.get("updated_at","October 26, 2026"))} <span>·</span> No hands-on testing</div>{disclosure()}</section><div class="article-layout wrap"><aside class="toc"><p class="eyebrow">In this guide</p>'+''.join(f'<a href="#section-{i}">{E(s["heading"])}</a>' for i,s in enumerate(secs))+'</aside><article class="prose article-copy">'
   body+=article_visual(a,k)
-  if a.get("decision_rows"):body+='<section><h2>Choose for your pet-care routine</h2>'+decision_table(a["decision_rows"])+'</section>'
+  body+=holiday_offers(ps)
+  if a.get("decision_rows"):body+='<section><h2>'+E(a.get('decision_title','Choose for your home'))+'</h2>'+decision_table(a["decision_rows"])+'</section>'
   body+='<section class="quick-answer" aria-label="Quick answer"><h2>The short answer</h2><p>'+E(a.get('dek',''))+'</p><ul>'+''.join('<li><a href="#section-'+str(i)+'">'+E(sec['heading'])+'</a></li>' for i,sec in enumerate(secs[:3]))+'</ul></section>'
   region,context,source,source_label=REGIONAL_CONTEXT[k]
   body+='<section class="regional-context"><p class="eyebrow">US household scenario</p><h2>'+E(region)+'</h2><p>'+E(context)+'</p><p class="small-note">An illustrative household scenario, not a local product test. Conditions vary by home and season.</p>'
