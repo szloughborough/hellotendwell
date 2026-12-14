@@ -1,0 +1,17 @@
+const task=await taskSpace(8),p=task.page('p1'),fs=await import('node:fs/promises'),results=[];
+await p.cdp('Network.enable');await p.cdp('Network.setCacheDisabled',{cacheDisabled:true});
+const record=async(name,extra={})=>results.push({name,...extra,...await p.evaluate(()=>{const a=document.activeElement,r=a.getBoundingClientRect();return{focus:a.id||a.className||a.tagName,text:a.textContent.trim().slice(0,70),outline:getComputedStyle(a).outline,visible:!!r.width&&!!r.height&&!a.closest('[hidden]')};})});
+await p.cdp('Emulation.setDeviceMetricsOverride',{width:390,height:900,deviceScaleFactor:1,mobile:false});
+await p.goto('http://127.0.0.1:8765/guides/');await p.focus('.skip');await p.keyboard.press('Enter');await record('skip to main');
+await p.focus('#search');await p.keyboard.type('zz-no-guide');await record('guide empty state',{empty:await p.evaluate(()=>!document.querySelector('#empty-state').hidden)});
+await p.focus('button[type="reset"]');await p.keyboard.press('Enter');await p.waitForFunction(()=>document.querySelector('#result-count').textContent.startsWith('50'));await p.keyboard.press('Tab');await record('guide reset then Tab');
+await p.goto('http://127.0.0.1:8765/products/');
+if(await p.evaluate(()=>!document.querySelector('#compare-tray').hidden)){await p.focus('#clear-compare');await p.keyboard.press('Enter');}
+for(let i=0;i<2;i++){await p.focus('.compare-btn >> nth='+i);await p.keyboard.press('Space');await record('compare toggle '+i,{pressed:await p.evaluate(i=>document.querySelectorAll('.compare-btn')[i].getAttribute('aria-pressed'),i)});}
+await p.goto('http://127.0.0.1:8765/compare/');await p.waitForSelector('[data-remove]');await p.focus('[data-remove] >> nth=0');await p.keyboard.press('Enter');await record('remove comparison item',{models:await p.evaluate(()=>document.querySelectorAll('.compare-model').length)});await p.keyboard.press('Tab');await record('Tab after remove');
+await p.focus('#reset-comparison');await p.keyboard.press('Enter');await record('clear comparison');await p.keyboard.press('Tab');await record('Tab after clear');
+await p.goto('http://127.0.0.1:8765/products/dreame-x50-ultra/');await p.focus('.fit-checks input >> nth=0');await p.keyboard.press('Space');await record('checklist keyboard',{progress:await p.evaluate(()=>document.querySelector('.fit-checks progress').value)});await p.focus('.reset-checks');await p.keyboard.press('Enter');await record('reset checklist',{progress:await p.evaluate(()=>document.querySelector('.fit-checks progress').value)});
+await p.focus('#faq details summary >> nth=0');await p.keyboard.press('Enter');await record('FAQ keyboard',{open:await p.evaluate(()=>document.querySelector('#faq details').open)});
+await p.focus('button[onclick]');await p.keyboard.press('Enter');await p.focus('[data-choice="no"]');await p.keyboard.press('Enter');await record('reject analytics');await p.keyboard.press('Tab');await record('Tab after reject');
+await p.goto('http://127.0.0.1:8765/');await p.focus('[data-chore="robots"]');await p.keyboard.press('Space');await p.keyboard.press('Tab');await record('finder keyboard Tab');await p.focus('[data-situation="robots-0"]');await p.keyboard.press('Space');await record('finder choice',{result:await p.evaluate(()=>!document.querySelector('#route-robots-0').hidden)});
+await fs.writeFile('H:/codex/hellotendwell/.design-review/phase2/keyboard-next.json',JSON.stringify(results,null,2));console.log(results);

@@ -1,0 +1,2 @@
+const task=await taskSpace(8),p=task.page('p1'),fs=await import('node:fs/promises');console.log(await p.evaluate(()=>({path:location.pathname,focus:document.activeElement.id,ready:document.readyState})));
+await p.focus('#main');const shot=await p.cdp('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});await fs.writeFile('H:/codex/hellotendwell/screenshots/after/verification/keyboard-main-390.png',Buffer.from(shot.data,'base64'));console.log({captured:true});

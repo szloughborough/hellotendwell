@@ -1,0 +1,122 @@
+[
+  {
+    "name": "skip to main",
+    "focus": "main",
+    "text": "A little research goes a long way.Practical buying guides, model compa",
+    "outline": "rgb(37, 93, 162) solid 3px",
+    "visible": true
+  },
+  {
+    "name": "guide empty state",
+    "empty": true,
+    "focus": "search",
+    "text": "",
+    "outline": "rgb(37, 93, 162) solid 3px",
+    "visible": true
+  },
+  {
+    "name": "guide reset then Tab",
+    "focus": "A",
+    "text": "Robot Vacuum Buying Guide: Choose for Your Home",
+    "outline": "rgb(37, 93, 162) solid 3px",
+    "visible": true
+  },
+  {
+    "name": "compare toggle 0",
+    "pressed": "true",
+    "focus": "compare-btn",
+    "text": "Added · remove",
+    "outline": "rgb(37, 93, 162) solid 3px",
+    "visible": true
+  },
+  {
+    "name": "compare toggle 1",
+    "pressed": "true",
+    "focus": "compare-btn",
+    "text": "Added · remove",
+    "outline": "rgb(37, 93, 162) solid 3px",
+    "visible": true
+  },
+  {
+    "name": "remove comparison item",
+    "models": 1,
+    "focus": "BUTTON",
+    "text": "Remove",
+    "outline": "rgb(37, 93, 162) solid 3px",
+    "visible": true
+  },
+  {
+    "name": "Tab after remove",
+    "focus": "button",
+    "text": "Explore products →",
+    "outline": "rgb(37, 93, 162) solid 3px",
+    "visible": true
+  },
+  {
+    "name": "clear comparison",
+    "focus": "main",
+    "text": "Compare the fit.Add up to three products from the directory. Compare c",
+    "outline": "rgb(37, 93, 162) solid 3px",
+    "visible": true
+  },
+  {
+    "name": "Tab after clear",
+    "focus": "button",
+    "text": "Explore products →",
+    "outline": "rgb(37, 93, 162) solid 3px",
+    "visible": true
+  },
+  {
+    "name": "checklist keyboard",
+    "progress": 1,
+    "focus": "INPUT",
+    "text": "",
+    "outline": "rgb(37, 93, 162) solid 3px",
+    "visible": true
+  },
+  {
+    "name": "reset checklist",
+    "progress": 0,
+    "focus": "reset-checks",
+    "text": "Reset checks",
+    "outline": "rgb(37, 93, 162) solid 3px",
+    "visible": true
+  },
+  {
+    "name": "FAQ keyboard",
+    "open": true,
+    "focus": "SUMMARY",
+    "text": "Is this a hands-on review?",
+    "outline": "rgb(37, 93, 162) solid 3px",
+    "visible": true
+  },
+  {
+    "name": "reject analytics",
+    "focus": "BUTTON",
+    "text": "Analytics preferences",
+    "outline": "rgb(37, 93, 162) solid 3px",
+    "visible": true
+  },
+  {
+    "name": "Tab after reject",
+    "focus": "A",
+    "text": "Learn more",
+    "outline": "rgb(37, 93, 162) solid 3px",
+    "visible": true
+  },
+  {
+    "name": "finder keyboard Tab",
+    "focus": "BUTTON",
+    "text": "Floor care↗",
+    "outline": "rgb(37, 93, 162) solid 3px",
+    "visible": true
+  },
+  {
+    "name": "finder choice",
+    "result": true,
+    "focus": "BUTTON",
+    "text": "Pet hair",
+    "outline": "rgb(37, 93, 162) solid 3px",
+    "visible": true
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "url": "https://hellotendwell.com/",
+    "status": 200,
+    "location": null,
+    "content_type": "text/html; charset=utf-8",
+    "x_robots_tag": null,
+    "body_excerpt": null,
+    "noindex_in_body": false
+  },
+  {
+    "url": "https://www.hellotendwell.com/",
+    "status": 301,
+    "location": "https://hellotendwell.com/",
+    "content_type": "text/html; charset=UTF-8",
+    "x_robots_tag": null,
+    "body_excerpt": null,
+    "noindex_in_body": false
+  },
+  {
+    "url": "http://hellotendwell.com/",
+    "status": 301,
+    "location": "https://hellotendwell.com/",
+    "content_type": "text/html; charset=UTF-8",
+    "x_robots_tag": null,
+    "body_excerpt": null,
+    "noindex_in_body": false
+  },
+  {
+    "url": "https://hellotendwell.com/robots.txt",
+    "status": 200,
+    "location": null,
+    "content_type": "text/plain; charset=utf-8",
+    "x_robots_tag": null,
+    "body_excerpt": "User-agent: *\r\nAllow: /\r\nSitemap: https://hellotendwell.com/sitemap.xml\r\n",
+    "noindex_in_body": false
+  },
+  {
+    "url": "https://hellotendwell.com/sitemap.xml",
+    "status": 200,
+    "location": null,
+    "content_type": "application/xml",
+    "x_robots_tag": null,
+    "body_excerpt": "<?xml version='1.0' encoding='utf-8'?>\r\n<ns0:urlset xmlns:ns0=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><ns0:url><ns0:loc>https://hellotendwell.com/</ns0:loc></ns0:url><ns0:url><ns0:loc>https://hellotendwell.com/blog/beatbot-vs-aiper/</ns0:loc></ns0:url><ns0:url><ns0:loc>https://hellotendwell.com/blog/beatbot-vs-dolphin/</ns0:loc></ns0:url><ns0:url><ns0:loc>https://hellotendwell.com/blog/best-carpet-cleaner-for-pets/</ns0:loc></ns0:url><ns0:url><ns0:loc>https://hellotendwell.com/blog/best-carpet-cleaner-machine/</ns0:loc></ns0:url><ns0:url><ns0:loc>https://hellotendwell.com/blog/best-robot-lawn-mower-for-1-acre/</ns0:loc></ns0:url><ns0:url><ns0:loc>https://hellotendwell.com/blog/best-robot-lawn-mower-for-hills/</ns0:loc></ns0:url><ns0:url><ns0:loc>https://hellotendwell.com/blog/best-robot-lawn-mower-without-perimeter-wire/</ns0:loc></ns0:url><ns0:url><ns0:loc>https://hellotendwell.co",
+    "noindex_in_body": false
+  },
+  {
+    "url": "https://hellotendwell.com/__tendwell_qa_missing_page_20261214/",
+    "status": 404,
+    "location": null,
+    "content_type": "text/html; charset=utf-8",
+    "x_robots_tag": null,
+    "body_excerpt": null,
+    "noindex_in_body": true
+  },
+  {
+    "url": "https://hellotendwell.com/404/",
+    "status": 200,
+    "location": null,
+    "content_type": "text/html; charset=utf-8",
+    "x_robots_tag": null,
+    "body_excerpt": null,
+    "noindex_in_body": true
+  },
+  {
+    "url": "https://hellotendwell.com/blog/best-robot-vacuum-for-pet-hair/",
+    "status": 200,
+    "location": null,
+    "content_type": "text/html; charset=utf-8",
+    "x_robots_tag": null,
+    "body_excerpt": null,
+    "noindex_in_body": false
+  }
+]

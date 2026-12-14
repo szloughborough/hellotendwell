@@ -24,6 +24,8 @@
 
 ## 仍开放的门槛
 
+**后续状态更新**：规定首屏工具、多页面overlay、合成触控滚动与生产HTTP检查现已补做，新增焦点缺陷已修复；以[NEXT-VALIDATION.md](NEXT-VALIDATION.md)为最新记录。下面为本轮补齐前的历史状态。
+
 规定 first-viewport 工具连接失败，未完成3–5页live overlay；失败原文与替代浏览器证据均保留。原生200%浏览器缩放、NVDA/VoiceOver、真机滚动及Safari/Android兼容、生产HTTP404/重定向和真实用户CWV尚未验证。不能将本次结果标为完整WCAG认证或生产发布通过。
 
 前轮45张全页图保留作为改造后历史快照；本次标题触达区/控件边线与焦点修正后截图在 [screenshots/after/verification](screenshots/after/verification/README.md)。不新增检查清单持久化，不改产品数据或商家目标。

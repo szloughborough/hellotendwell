@@ -1,0 +1,30 @@
+{
+  "accept": {
+    "focus": "Analytics preferences",
+    "ga": true,
+    "clarity": true
+  },
+  "affiliate": [
+    [
+      "event",
+      "affiliate_click",
+      {
+        "product_id": "B0DM5J52GC",
+        "page_path": "/products/dreame-x50-ultra/",
+        "placement": "product_summary",
+        "destination": "amazon",
+        "transport_type": "beacon"
+      }
+    ]
+  ],
+  "withdraw": {
+    "off": true,
+    "choice": "no"
+  },
+  "touch": {
+    "method": "CDP dispatchTouchEvent start/move/end",
+    "scrollY": 435,
+    "width": 390,
+    "client": 390
+  }
+}
