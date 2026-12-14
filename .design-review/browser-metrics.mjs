@@ -19,7 +19,7 @@ for(const width of [1440,768,390]) {
    if(exists){await page.click('button[data-choice="no"]');}
   }
   await page.evaluate(async()=>{await document.fonts.ready;await Promise.all([...document.images].map(im=>{im.loading='eager';return im.decode().catch(()=>{});}));});
-  
+
   const m=await page.evaluate(()=>({title:document.title,width:innerWidth,scrollWidth:document.documentElement.scrollWidth,height:document.documentElement.scrollHeight,h1:document.querySelector('h1')?.innerText,quickAnswerY:document.querySelector('.quick-answer')?.getBoundingClientRect().top,articleSectionY:document.querySelector('#section-0')?.getBoundingClientRect().top,smallTargets:[...document.querySelectorAll('a,button,summary')].filter(e=>{const r=e.getBoundingClientRect();return r.width&&r.height&&r.height<24}).length,bodyFont:getComputedStyle(document.body).font,articleFont:document.querySelector('.article-copy')?getComputedStyle(document.querySelector('.article-copy')).font:null,imagesBroken:[...document.images].filter(i=>!i.naturalWidth).length,resources:performance.getEntriesByType('resource').map(e=>({name:e.name,transferSize:e.transferSize,duration:e.duration}))}));
   metrics.push({name,path,...m});console.log({name,width,height:m.height,overflow:m.scrollWidth-width,quickAnswerY:m.quickAnswerY});
  }
