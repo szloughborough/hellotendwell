@@ -49,6 +49,9 @@ def enrich(root,base):
    graph.append({'@type':'Product','name':p['name'],'url':base+path,'image':image,'brand':{'@type':'Brand','name':p['brand']},'description':desc})
   if page['@type']=='CollectionPage':
    links=list(dict.fromkeys(re.findall(r'href="((?:/products/|/blog/)[^"#?]+/)"',s)))
+   # Preserve the published item order independently of visual section order.
+   order={u:i for i,u in enumerate(list(pp)+list(aa))}
+   links.sort(key=lambda u:order.get(u,len(order)))
    if links:graph.append({'@type':'ItemList','itemListElement':[{'@type':'ListItem','position':i+1,'url':base+u} for i,u in enumerate(links)]})
   extra=''.join('<meta property="og:'+k+'" content="'+html.escape(v,quote=True)+'">' for k,v in {'title':title,'description':desc,'url':base+path,'image':image,'type':'article' if a else 'website','site_name':'Tendwell'}.items())
   extra+=''.join('<meta name="twitter:'+k+'" content="'+html.escape(v,quote=True)+'">' for k,v in {'card':'summary_large_image','title':title,'description':desc,'image':image}.items())

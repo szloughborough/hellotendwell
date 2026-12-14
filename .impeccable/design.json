@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T00:00:00+08:00",
+  "title": "Design System: Tendwell — Evidence Atlas",
+  "extensions": {
+    "status": "User-approved A; corrective local documentation pass 2026-12-14; not deployed or certified",
+    "colorMeta": {
+      "surface": {
+        "role": "surface",
+        "displayName": "surface",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#424242",
+          "#616161",
+          "#808080",
+          "#9e9e9e",
+          "#bdbdbd",
+          "#dbdbdb",
+          "#f2f2f2"
+        ]
+      },
+      "surface-subtle": {
+        "role": "surface-subtle",
+        "displayName": "surface-subtle",
+        "canonical": "#f3f6f7",
+        "tonalRamp": [
+          "#242829",
+          "#39474c",
+          "#4e6b74",
+          "#668c99",
+          "#8ba8b1",
+          "#afc3ca",
+          "#d6dee0",
+          "#f1f3f3"
+        ]
+      },
+      "surface-evidence": {
+        "role": "surface-evidence",
+        "displayName": "surface-evidence",
+        "canonical": "#e8eff2",
+        "tonalRamp": [
+          "#23282a",
+          "#35474f",
+          "#466c7c",
+          "#5c8ea3",
+          "#83a9b9",
+          "#aac4cf",
+          "#d4dee2",
+          "#f1f3f3"
+        ]
+      },
+      "ink": {
+        "role": "ink",
+        "displayName": "ink",
+        "canonical": "#202d33",
+        "tonalRamp": [
+          "#232729",
+          "#38464d",
+          "#4b6977",
+          "#628a9d",
+          "#88a6b4",
+          "#aec2cc",
+          "#d6dde1",
+          "#f1f3f3"
+        ]
+      },
+      "navy": {
+        "role": "navy",
+        "displayName": "navy",
+        "canonical": "#17384a",
+        "tonalRamp": [
+          "#1f282d",
+          "#2a495b",
+          "#2e7094",
+          "#3c93c3",
+          "#6badd1",
+          "#9ac7e0",
+          "#cedfe8",
+          "#f0f3f5"
+        ]
+      },
+      "muted": {
+        "role": "muted",
+        "displayName": "muted",
+        "canonical": "#50616b",
+        "tonalRamp": [
+          "#242728",
+          "#3c4449",
+          "#53656f",
+          "#6d8492",
+          "#90a2ac",
+          "#b3bfc6",
+          "#d8dcdf",
+          "#f2f2f3"
+        ]
+      },
+      "line": {
+        "role": "line",
+        "displayName": "line",
+        "canonical": "#cbd6dc",
+        "tonalRamp": [
+          "#242729",
+          "#39454b",
+          "#4e6674",
+          "#678798",
+          "#8ba4b1",
+          "#b0c1ca",
+          "#d6dde0",
+          "#f1f3f3"
+        ]
+      },
+      "action": {
+        "role": "action",
+        "displayName": "action",
+        "canonical": "#17384a",
+        "tonalRamp": [
+          "#1f282d",
+          "#2a495b",
+          "#2e7094",
+          "#3c93c3",
+          "#6badd1",
+          "#9ac7e0",
+          "#cedfe8",
+          "#f0f3f5"
+        ]
+      },
+      "action-hover": {
+        "role": "action-hover",
+        "displayName": "action-hover",
+        "canonical": "#28566b",
+        "tonalRamp": [
+          "#20292c",
+          "#2d4a57",
+          "#35718d",
+          "#4595ba",
+          "#72afca",
+          "#9ec8db",
+          "#d0e0e7",
+          "#f0f3f4"
+        ]
+      },
+      "focus": {
+        "role": "focus",
+        "displayName": "focus",
+        "canonical": "#255da2",
+        "tonalRamp": [
+          "#1e252f",
+          "#253f5f",
+          "#245b9e",
+          "#2f77d0",
+          "#6198db",
+          "#93b8e6",
+          "#ccdaeb",
+          "#eff2f5"
+        ]
+      },
+      "pending": {
+        "role": "pending",
+        "displayName": "pending",
+        "canonical": "#ebc85b",
+        "tonalRamp": [
+          "#312c1c",
+          "#67551e",
+          "#ad8815",
+          "#e3b31c",
+          "#eac552",
+          "#f1d789",
+          "#efe5c8",
+          "#f6f4ef"
+        ]
+      },
+      "pending-ink": {
+        "role": "pending-ink",
+        "displayName": "pending-ink",
+        "canonical": "#4a3909",
+        "tonalRamp": [
+          "#312b1c",
+          "#67541e",
+          "#ad8515",
+          "#e3af1c",
+          "#eac252",
+          "#f1d589",
+          "#efe5c8",
+          "#f6f4ef"
+        ]
+      },
+      "pending-surface": {
+        "role": "pending-surface",
+        "displayName": "pending-surface",
+        "canonical": "#f9f1d5"
+      },
+      "control-line": {
+        "role": "control-line",
+        "displayName": "control-line",
+        "canonical": "#7a8f9b"
+      },
+      "control-line-inverse": {
+        "role": "control-line-inverse",
+        "displayName": "control-line-inverse",
+        "canonical": "#90a7b2"
+      }
+    },
+    "typographyMeta": {
+      "body": {
+        "displayName": "body",
+        "purpose": "Navigation and general body copy."
+      },
+      "reading": {
+        "displayName": "reading",
+        "purpose": "Article text, 68ch measure."
+      },
+      "heading": {
+        "displayName": "heading",
+        "purpose": "Publication and section headings."
+      },
+      "note": {
+        "displayName": "note",
+        "purpose": "Implemented 14px role; DESIGN.md frontmatter is normative."
+      },
+      "label": {
+        "displayName": "label",
+        "purpose": "Implemented 15px role; DESIGN.md frontmatter is normative."
+      },
+      "control": {
+        "displayName": "control",
+        "purpose": "Implemented 16px role; DESIGN.md frontmatter is normative."
+      },
+      "directory-copy": {
+        "displayName": "directory-copy",
+        "purpose": "Implemented 17px role; DESIGN.md frontmatter is normative."
+      },
+      "quick-answer": {
+        "displayName": "quick-answer",
+        "purpose": "Implemented 19px role; DESIGN.md frontmatter is normative."
+      },
+      "lead": {
+        "displayName": "lead",
+        "purpose": "Implemented 20px role; DESIGN.md frontmatter is normative."
+      },
+      "subheading": {
+        "displayName": "subheading",
+        "purpose": "Implemented 22px role; DESIGN.md frontmatter is normative."
+      },
+      "directory-title": {
+        "displayName": "directory-title",
+        "purpose": "Implemented 23px role; DESIGN.md frontmatter is normative."
+      },
+      "hero-index": {
+        "displayName": "hero-index",
+        "purpose": "Implemented 25px role; DESIGN.md frontmatter is normative."
+      },
+      "guide-title": {
+        "displayName": "guide-title",
+        "purpose": "Implemented 26px role; DESIGN.md frontmatter is normative."
+      },
+      "mobile-detail-heading": {
+        "displayName": "mobile-detail-heading",
+        "purpose": "Implemented 27px role; DESIGN.md frontmatter is normative."
+      },
+      "mobile-section-heading": {
+        "displayName": "mobile-section-heading",
+        "purpose": "Implemented 28px role; DESIGN.md frontmatter is normative."
+      },
+      "group-heading": {
+        "displayName": "group-heading",
+        "purpose": "Implemented 30px role; DESIGN.md frontmatter is normative."
+      },
+      "article-section-heading": {
+        "displayName": "article-section-heading",
+        "purpose": "Implemented 32px role; DESIGN.md frontmatter is normative."
+      },
+      "mobile-article-title": {
+        "displayName": "mobile-article-title",
+        "purpose": "Implemented 33px role; DESIGN.md frontmatter is normative."
+      },
+      "section-heading": {
+        "displayName": "section-heading",
+        "purpose": "Implemented 34px role; DESIGN.md frontmatter is normative."
+      },
+      "mobile-product-title": {
+        "displayName": "mobile-product-title",
+        "purpose": "Implemented 36px role; DESIGN.md frontmatter is normative."
+      },
+      "mobile-home-title": {
+        "displayName": "mobile-home-title",
+        "purpose": "Implemented 44px role; DESIGN.md frontmatter is normative."
+      },
+      "article-title": {
+        "displayName": "article-title",
+        "purpose": "Implemented 46px role; DESIGN.md frontmatter is normative."
+      },
+      "page-title": {
+        "displayName": "page-title",
+        "purpose": "Implemented 48px role; DESIGN.md frontmatter is normative."
+      },
+      "home-title": {
+        "displayName": "home-title",
+        "purpose": "Implemented 64px role; DESIGN.md frontmatter is normative."
+      },
+      "compact-meta": {
+        "displayName": "compact-meta",
+        "purpose": "Implemented 13px responsive/component role; DESIGN.md frontmatter is normative."
+      },
+      "compact-heading": {
+        "displayName": "compact-heading",
+        "purpose": "Implemented 21px responsive/component role; DESIGN.md frontmatter is normative."
+      },
+      "intermediate-heading": {
+        "displayName": "intermediate-heading",
+        "purpose": "Implemented 24px responsive/component role; DESIGN.md frontmatter is normative."
+      },
+      "narrow-title": {
+        "displayName": "narrow-title",
+        "purpose": "Implemented 35px responsive/component role; DESIGN.md frontmatter is normative."
+      },
+      "intermediate-title": {
+        "displayName": "intermediate-title",
+        "purpose": "Implemented 39px responsive/component role; DESIGN.md frontmatter is normative."
+      },
+      "tablet-product-title": {
+        "displayName": "tablet-product-title",
+        "purpose": "Implemented 42px responsive/component role; DESIGN.md frontmatter is normative."
+      },
+      "tablet-home-title": {
+        "displayName": "tablet-home-title",
+        "purpose": "Implemented 54px responsive/component role; DESIGN.md frontmatter is normative."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "anchor-scroll",
+        "value": "smooth",
+        "purpose": "Native anchors; auto with prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1050px"
+      },
+      {
+        "name": "reading-collapse",
+        "value": "900px"
+      },
+      {
+        "name": "mobile",
+        "value": "700px"
+      },
+      {
+        "name": "narrow",
+        "value": "360px"
+      }
+    ],
+    "previewNotes": "Tonal ramps are synthesized display metadata, not implemented tokens. Snippets demonstrate actual static anatomy; no behavior or certification implied.",
+    "implementationNotes": {
+      "articleSummary": "The dek remains the SEO data source; its sole visible summary is in quick-answer, without duplication under the title.",
+      "productDirectory": "Seven native details category groups; first opens by default; matching groups open during filtering; all 50 static records retained.",
+      "commercialContext": "Historical offer-context and price_context actions are inside Price, rating & listing status; all placements retained; adjacent duplicate bottom price-card CTAs removed.",
+      "comparison": "At three selected products the toolbar replaces its add entry with the limit explanation; shared category checks are declared before the board.",
+      "productArt": "Block container and object-fit:contain constrain product images.",
+      "contract": "Retrospectively recorded 2026-12-14 in surfaces/build-py.md; no claim of pre-build compliance."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "description": "Primary button — current Evidence Atlas component anatomy.",
+      "html": "<a class=\"ds-primary\" href=\"#guide\">Read the guide</a>",
+      "css": ".ds-primary{font-family:'Source Sans 3',Arial,Helvetica,sans-serif;color:#202d33;font-size:18px;line-height:1.6;display:inline-flex;align-items:center;min-height:48px;padding:12px 20px;background:#17384a;color:white;border:1px solid #17384a;border-radius:4px;text-decoration:none;font-size:16px;font-weight:600;box-sizing:border-box}.ds-primary:hover{background:#28566b}.ds-primary:focus-visible{outline:3px solid #255da2;outline-offset:4px}.ds-primary:active{background:#28566b}",
+      "refersTo": "button-primary"
+    },
+    {
+      "name": "Secondary button",
+      "kind": "button",
+      "description": "Secondary button — current Evidence Atlas component anatomy.",
+      "html": "<a class=\"ds-secondary\" href=\"#fit\">Check home fit</a>",
+      "css": ".ds-secondary{font-family:'Source Sans 3',Arial,Helvetica,sans-serif;color:#202d33;font-size:18px;line-height:1.6;display:inline-flex;align-items:center;min-height:48px;padding:12px 20px;background:white;border:1px solid #17384a;color:#17384a;border-radius:4px;text-decoration:none;font-size:16px;font-weight:600;box-sizing:border-box}.ds-secondary:hover,.ds-secondary:active{background:#e8eff2}.ds-secondary:focus-visible{outline:3px solid #255da2;outline-offset:4px}",
+      "refersTo": "button-secondary"
+    },
+    {
+      "name": "Compare selection",
+      "kind": "button",
+      "description": "Compare selection — current Evidence Atlas component anatomy.",
+      "html": "<button class=\"ds-compare\" aria-pressed=\"true\">Added to comparison</button>",
+      "css": ".ds-compare{font-family:'Source Sans 3',Arial,Helvetica,sans-serif;color:#202d33;font-size:18px;line-height:1.6;font-size:16px;min-height:44px;padding:10px 12px;border:1px solid #17384a;background:#e8eff2;border-radius:4px;font-weight:600;cursor:pointer}.ds-compare:hover,.ds-compare:active{background:#e8eff2}.ds-compare:focus-visible{outline:3px solid #255da2;outline-offset:4px}",
+      "refersTo": "compare-button"
+    },
+    {
+      "name": "Main navigation",
+      "kind": "nav",
+      "description": "Main navigation — current Evidence Atlas component anatomy.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main\"><a href=\"#guides\" aria-current=\"page\">Buying guides</a><a href=\"#products\">Explore products</a><a href=\"#compare\">Compare</a></nav>",
+      "css": ".ds-nav{font-family:'Source Sans 3',Arial,Helvetica,sans-serif;color:#202d33;font-size:18px;line-height:1.6;display:flex;flex-wrap:wrap;gap:28px;border-bottom:1px solid #cbd6dc}.ds-nav a{display:flex;align-items:center;min-height:48px;font-size:16px;color:#17384a;text-decoration:none;border-bottom:2px solid transparent}.ds-nav a:hover,.ds-nav a[aria-current],.ds-nav a:active{border-color:#17384a}.ds-nav a:focus-visible{outline:3px solid #255da2;outline-offset:4px}"
+    },
+    {
+      "name": "Labeled filter input",
+      "kind": "input",
+      "description": "Labeled filter input — current Evidence Atlas component anatomy.",
+      "html": "<label class=\"ds-filter\">Search products<input type=\"search\" placeholder=\"Search models\"></label>",
+      "css": ".ds-filter{font-family:'Source Sans 3',Arial,Helvetica,sans-serif;color:#202d33;font-size:18px;line-height:1.6;display:flex;flex-direction:column;gap:8px;font-size:15px}.ds-filter input{font:17px Arial,sans-serif;color:#202d33;min-height:48px;padding:10px 12px;border:1px solid #7a8f9b;background:white;border-radius:4px;box-sizing:border-box}.ds-filter input:hover,.ds-filter input:active{border-color:#17384a}.ds-filter input:focus-visible{outline:3px solid #255da2;outline-offset:4px}"
+    },
+    {
+      "name": "Guide directory entry",
+      "kind": "card",
+      "description": "Guide directory entry — current Evidence Atlas component anatomy.",
+      "html": "<article class=\"ds-guide\"><h3><a href=\"#guide\">Check the fit before choosing a robot vacuum</a></h3><p>Understand clearance, dock space and the upkeep still required.</p><a class=\"ds-read\" href=\"#guide\">Read the guide</a></article>",
+      "css": ".ds-guide{font-family:'Source Sans 3',Arial,Helvetica,sans-serif;color:#202d33;font-size:18px;line-height:1.6;display:grid;gap:16px;padding:24px 0;border-bottom:1px solid #cbd6dc}.ds-guide h3{margin:0;font:500 23px/1.25 Georgia,serif;color:#17384a}.ds-guide p{margin:0;font-size:17px;color:#50616b}.ds-guide a{color:inherit;text-underline-offset:4px}.ds-guide h3 a{text-decoration:none}.ds-guide a:hover,.ds-guide a:active{text-decoration:underline}.ds-read{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:600}.ds-guide a:focus-visible{outline:3px solid #255da2;outline-offset:4px}"
+    },
+    {
+      "name": "Quick answer",
+      "kind": "custom",
+      "description": "Quick answer — current Evidence Atlas component anatomy.",
+      "html": "<section class=\"ds-answer\"><h2>Check the fit first</h2><p>Measure the route and dock service space. Confirm the exact US variant before ordering.</p><a href=\"#sources\">Check sources &amp; scope</a></section>",
+      "css": ".ds-answer{font-family:'Source Sans 3',Arial,Helvetica,sans-serif;color:#202d33;font-size:18px;line-height:1.6;padding:24px 28px;background:#e8eff2;border:1px solid #cbd6dc;border-radius:4px}.ds-answer h2{margin:0 0 16px;font-size:22px;line-height:1.3;color:#17384a}.ds-answer p{font-size:19px;margin:0 0 16px}.ds-answer a{font-size:16px;color:#17384a;text-underline-offset:4px}.ds-answer a:hover,.ds-answer a:active{text-decoration-thickness:2px}.ds-answer a:focus-visible{outline:3px solid #255da2;outline-offset:4px}"
+    },
+    {
+      "name": "Evidence scope tag",
+      "kind": "chip",
+      "description": "Evidence scope tag — current Evidence Atlas component anatomy.",
+      "html": "<span class=\"ds-tag\">Catalog identity · specifications still to confirm</span>",
+      "css": ".ds-tag{font-family:'Source Sans 3',Arial,Helvetica,sans-serif;color:#202d33;font-size:18px;line-height:1.6;display:inline-flex;padding:6px 10px;background:#f9f1d5;color:#4a3909;font-size:14px}"
+    },
+    {
+      "name": "Consent choice",
+      "kind": "custom",
+      "description": "Consent choice — current Evidence Atlas component anatomy.",
+      "html": "<section class=\"ds-consent\"><strong>Help us improve Tendwell?</strong><p>Optional analytics stays off until you accept.</p><div><button>Accept analytics</button><button>Reject analytics</button></div></section>",
+      "css": ".ds-consent{font-family:'Source Sans 3',Arial,Helvetica,sans-serif;color:#202d33;font-size:18px;line-height:1.6;padding:24px;background:#e8eff2;border-top:1px solid #cbd6dc;font-size:16px}.ds-consent p{font-size:15px}.ds-consent div{display:flex;gap:12px;flex-wrap:wrap}.ds-consent button{font:16px Arial,sans-serif;min-height:48px;padding:10px 16px;border:1px solid #17384a;background:white;color:#202d33;border-radius:4px;cursor:pointer}.ds-consent button:hover,.ds-consent button:active{border-color:#17384a}.ds-consent button:focus-visible{outline:3px solid #255da2;outline-offset:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Evidence Atlas（证据图谱）",
+    "overview": "Evidence Atlas（证据图谱）是用户已选择的 Phase 2 视觉方向：把 Tendwell 做成可查询的家庭设备参考出版物。冷静、明确，愿意把未知写出来；识别点来自条件、事实与尚待确认的分层。\n\n本规范记录 2026-12-12 当前分支实际实现，依据 src/style.css 最终 cascade、build.py、src/app.js 与 src/analytics.js；不是线上发布或认证。Phase 1 暖纸深绿基线已归档至 .design-review/phase2/phase1-DESIGN.md 和 phase1-PRODUCT.md，不再作为当前规范。",
+    "keyCharacteristics": [
+      "白底、深海蓝框架、细线与低圆角。",
+      "先回答搜索问题，再提供目录、来源和可选购买路径。",
+      "精确型号、历史快照与证据范围始终可辨。"
+    ],
+    "rules": [],
+    "dos": [
+      "Do 使用 18px/1.75、68ch 的文章阅读规格，手机保持 18px/1.7。",
+      "Do 在产品资料与比较中保留型号、来源范围、历史日期和未知字段。",
+      "Do 将主导航与主题导航、指南品类分组和文章目录作为真实链接提供。"
+    ],
+    "donts": [
+      "Don't 将来源链接或目录快照包装为亲测、评分或性能核验。",
+      "Don't 恢复圆顶商品 hero、重复装饰缩略图或覆盖正文的比较浮条。",
+      "Don't 将本地实现记录表述为 WCAG 认证、线上性能结果或 SEO 效果证明。"
+    ]
+  }
+}

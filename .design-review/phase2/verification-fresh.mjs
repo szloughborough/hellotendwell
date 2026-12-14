@@ -1,0 +1,3 @@
+const fs=await import('node:fs/promises');const task=await taskSpace(2);const p=task.page('p1');await p.cdp('Network.enable');await p.cdp('Network.setCacheDisabled',{cacheDisabled:true});await p.goto('http://127.0.0.1:8765/');await p.cdp('Emulation.setDeviceMetricsOverride',{width:390,height:900,deviceScaleFactor:1,mobile:false});
+await p.focus('.menu-toggle');await p.keyboard.press('Enter');await p.keyboard.press('Tab');await p.keyboard.press('Escape');console.log(await p.evaluate(()=>({focus:document.activeElement.outerHTML,expanded:document.querySelector('.menu-toggle').getAttribute('aria-expanded'),script:document.querySelector('script[src*=app]').src})));
+console.log((await p.fetch('/assets/app.js')).body.includes('returnFocus'));

@@ -1,0 +1,86 @@
+[
+  {
+    "name": "catalog retains 50 static profiles",
+    "pass": true
+  },
+  {
+    "name": "catalog default opens one topic",
+    "pass": true
+  },
+  {
+    "name": "product empty state",
+    "pass": true
+  },
+  {
+    "name": "category expands matching topic",
+    "pass": true
+  },
+  {
+    "name": "three-product limit",
+    "pass": true
+  },
+  {
+    "name": "aligned comparison and no overlay",
+    "pass": true
+  },
+  {
+    "name": "full shortlist shows limit rather than add link",
+    "pass": true
+  },
+  {
+    "name": "comparison persists after reload",
+    "pass": true
+  },
+  {
+    "name": "clear comparison returns to empty state",
+    "pass": true
+  },
+  {
+    "name": "comparison network error has retry",
+    "pass": true
+  },
+  {
+    "name": "retry restores saved comparison",
+    "pass": true
+  },
+  {
+    "name": "finder returns pet-hair reading route",
+    "pass": true
+  },
+  {
+    "name": "checklist updates progress",
+    "pass": true
+  },
+  {
+    "name": "checklist reset",
+    "pass": true
+  },
+  {
+    "name": "FAQ native disclosure",
+    "pass": true
+  },
+  {
+    "name": "no optional analytics before acceptance",
+    "pass": true
+  },
+  {
+    "name": "accept initializes original analytics identifiers",
+    "pass": true
+  },
+  {
+    "name": "affiliate event preserves product and placement",
+    "pass": true
+  },
+  {
+    "name": "withdrawal disables optional analytics",
+    "pass": true
+  },
+  {
+    "name": "mobile menu opens",
+    "pass": true
+  },
+  {
+    "name": "Escape closes menu",
+    "pass": true
+  }
+]

@@ -1,0 +1,596 @@
+[p3 "Robot Vacuum Reviews & Recommendations - RTINGS.com" | space "Tendwell Phase 1 design review"(18): 2 managed, 0 untracked — p1 "Compare your home-care shortlist | Tendwell", p3* "Robot Vacuum Reviews & Recommendations - RTINGS.com"]
+root
+  container
+    anchor "Home Page" [ref=198, url=https://www.rtings.com/]
+      text ""
+    container
+      anchor [ref=199, loc=href:/robot-vacuum, url=https://www.rtings.com/robot-vacuum]
+        container "Robot Vacuum"
+          text ""
+        text ""
+      anchor [ref=200, loc=href:/product-categories, url=https://www.rtings.com/product-categories]
+        text "Products"
+        text ""
+      anchor [ref=201, loc=href:/research, url=https://www.rtings.com/research]
+        text "In The Lab"
+        text ""
+      anchor [ref=202, loc=href:/community, url=https://www.rtings.com/community]
+        text "Community"
+        container "New"
+      anchor [ref=203, loc=href:/deals, url=https://www.rtings.com/deals]
+        text "Deals"
+        container "New"
+    container
+      container [ref=204]
+        text ""
+      container [ref=205]
+        text ""
+      button [ref=206, loc=role:button[name="LOGIN"]]
+        text "LOGIN"
+      anchor [ref=207, loc=role:link[name="JOIN NOW $2.65/mo"], url=https://www.rtings.com/join]
+        text "JOIN NOW"
+        text "$2.65/mo"
+  container
+    container
+      anchor [ref=208, loc=role:link[name="BEST"], url=https://www.rtings.com/robot-vacuum/reviews/best]
+        text "BEST"
+      container
+        anchor [ref=209, loc=role:link[name="Robot"], url=https://www.rtings.com/robot-vacuum/reviews/best/robot]
+          text "Robot"
+        anchor [ref=210, loc=role:link[name="Budget Robot"], url=https://www.rtings.com/robot-vacuum/reviews/best/budget]
+          text "Budget Robot"
+        anchor [ref=211, loc=role:link[name="iRobot"], url=https://www.rtings.com/robot-vacuum/reviews/irobot]
+          text "iRobot"
+        anchor [ref=212, loc=role:link[name="Hardwood Floors"], url=https://www.rtings.com/robot-vacuum/reviews/best/hardwood-floors]
+          text "Hardwood Floors"
+        anchor [ref=213, loc=role:link[name="Robot Vacuums For Carpet"], url=https://www.rtings.com/robot-vacuum/reviews/best/carpet]
+          text "Robot Vacuums For Carpet"
+        anchor [ref=214, loc=href:/robot-vacuum/reviews/best/pet-hair, url=https://www.rtings.com/robot-vacuum/reviews/best/pet-hair]
+          text "Pet Hair"
+    container
+      anchor [ref=215, loc=href:/robot-vacuum/tools, url=https://www.rtings.com/robot-vacuum/tools]
+        text "TOOLS"
+      container
+        anchor [ref=216, loc=role:link[name="Compare"], url=https://www.rtings.com/robot-vacuum/tools/compare]
+          text "Compare"
+        anchor [ref=217, loc=role:link[name="Results Table Tool"], url=https://www.rtings.com/robot-vacuum/tools/table]
+          text "Results Table Tool"
+        anchor [ref=218, loc=role:link[name="Review List"], url=https://www.rtings.com/robot-vacuum/reviews]
+          text "Review List"
+        anchor [ref=219, loc=role:link[name="Review Index"], url=https://www.rtings.com/robot-vacuum/index]
+          text "Review Index"
+        anchor [ref=220, loc=role:link[name="Review Pipeline"], url=https://www.rtings.com/review-pipeline/robot-vacuum]
+          text "Review Pipeline"
+        anchor [ref=221, loc=role:link[name="Vote"], url=https://www.rtings.com/vote/robot-vacuum]
+          text "Vote"
+        anchor [ref=222, loc=role:link[name="Custom Ratings"], url=https://www.rtings.com/user/ratings/robot-vacuum/new]
+          text "Custom Ratings"
+    container
+      container [ref=223]
+        anchor [ref=224, loc=role:link[name="POPULAR"], url=https://www.rtings.com/robot-vacuum/reviews]
+          text "POPULAR"
+        container
+          anchor [ref=225, loc=role:link[name="MOVA P50 Pro Ultra"], url=https://www.rtings.com/robot-vacuum/reviews/mova/p50-pro-ultra-robot-vacuum]
+            text "MOVA P50 Pro Ultra"
+          anchor [ref=226, loc=role:link[name="Roborock Saros 20"], url=https://www.rtings.com/robot-vacuum/reviews/roborock/saros-20]
+            text "Roborock Saros 20"
+          anchor [ref=227, loc=href:/robot-vacuum/reviews/roborock/saros-10r, url=https://www.rtings.com/robot-vacuum/reviews/roborock/saros-10r]
+            text "Roborock Saros 10R"
+          anchor [ref=228, loc=href:/robot-vacuum/reviews/dreame/x50-ultra, url=https://www.rtings.com/robot-vacuum/reviews/dreame/x50-ultra]
+            text "Dreame X50 Ultra"
+          anchor [ref=229, loc=role:link[name="Roborock Q7 M5"], url=https://www.rtings.com/robot-vacuum/reviews/roborock/q7-m5]
+            text "Roborock Q7 M5"
+          anchor [ref=230, loc=role:link[name="MOVA P10 Pro Ultra"], url=https://www.rtings.com/robot-vacuum/reviews/mova/p10-pro-ultra]
+            text "MOVA P10 Pro Ultra"
+          anchor [ref=231, loc=role:link[name="Roborock Qrevo Curv 2 Flow"], url=https://www.rtings.com/robot-vacuum/reviews/roborock/qrevo-curv-2-flow]
+            text "Roborock Qrevo Curv 2 Flow"
+          anchor [ref=232, loc=href:/robot-vacuum/reviews/dreame/x60-max-ultra-complete, url=https://www.rtings.com/robot-vacuum/reviews/dreame/x60-max-ultra-complete]
+            text "Dreame X60 Max Ultra Complete"
+          anchor [ref=233, loc=href:/robot-vacuum/reviews/mova/v50-ultra-complete, url=https://www.rtings.com/robot-vacuum/reviews/mova/v50-ultra-complete]
+            text "MOVA V50 Ultra Complete"
+          anchor [ref=234, loc=role:link[name="Roborock Saros 20 Sonic"], url=https://www.rtings.com/robot-vacuum/reviews/roborock/saros-20-sonic]
+            text "Roborock Saros 20 Sonic"
+          anchor [ref=235, loc=href:/robot-vacuum/reviews/ecovacs/deebot-x8-pro-omni, url=https://www.rtings.com/robot-vacuum/reviews/ecovacs/deebot-x8-pro-omni]
+            text "Ecovacs DEEBOT X8 PRO OMNI"
+          anchor [ref=236, loc=href:/robot-vacuum/reviews/dyson/spot-plus-scrub-ai, url=https://www.rtings.com/robot-vacuum/reviews/dyson/spot-plus-scrub-ai]
+            text "Dyson Spot+Scrub Ai"
+          anchor [ref=237, loc=href:/robot-vacuum/reviews/dreame/aqua10-ultra-roller, url=https://www.rtings.com/robot-vacuum/reviews/dreame/aqua10-ultra-roller]
+            text "Dreame Aqua10 Ultra Roller"
+          anchor [ref=238, loc=href:/robot-vacuum/reviews/roborock/saros-z70, url=https://www.rtings.com/robot-vacuum/reviews/roborock/saros-z70]
+            text "Roborock Saros Z70"
+          anchor [ref=239, loc=href:/robot-vacuum/reviews/roborock/qrevo-pro, url=https://www.rtings.com/robot-vacuum/reviews/roborock/qrevo-pro]
+            text "Roborock Qrevo Pro"
+          anchor [ref=240, loc=href:/robot-vacuum/reviews/roborock/qrevo-curv, url=https://www.rtings.com/robot-vacuum/reviews/roborock/qrevo-curv]
+            text "Roborock Qrevo Curv"
+          anchor [ref=241, loc=href:/robot-vacuum/reviews/narwal/flow-2, url=https://www.rtings.com/robot-vacuum/reviews/narwal/flow-2]
+            text "Narwal Flow 2"
+          anchor [ref=242, loc=href:/robot-vacuum/reviews/roborock/qrevo, url=https://www.rtings.com/robot-vacuum/reviews/roborock/qrevo]
+            text "Roborock Qrevo"
+          anchor [ref=243, loc=href:/robot-vacuum/reviews/dreame/l40-ultra, url=https://www.rtings.com/robot-vacuum/reviews/dreame/l40-ultra]
+            text "Dreame L40 Ultra"
+          anchor [ref=244, loc=href:/robot-vacuum/reviews/dreame/l50-ultra, url=https://www.rtings.com/robot-vacuum/reviews/dreame/l50-ultra]
+            text "Dreame L50 Ultra"
+      text ""
+  container
+    container
+      container
+        heading
+          text "Find The Best"
+          text "Robot Vacuum"
+          text "For Your Needs"
+        container
+          container
+            heading
+              text "105"
+              text " Bought and Tested"
+            container
+              heading
+                text "11"
+                text "  In Progress"
+              heading
+                text "4"
+                text " Recently Reviewed"
+            container
+              anchor [ref=245, loc=role:link[name="See all Robot Vacuum products in pipeline "], url=https://www.rtings.com/review-pipeline/robot-vacuum]
+                text "See all Robot Vacuum products in pipeline"
+                text ""
+              anchor [ref=246, loc=role:link[name="Vote for the next Robot Vacuum we review "], url=https://www.rtings.com/vote/robot-vacuum]
+                text "Vote for the next Robot Vacuum we review"
+                text ""
+          container
+            heading
+              text "v1.1"
+              text " Test Methodology"
+            anchor [ref=247, loc=href:/robot-vacuum/tests/changelogs, url=https://www.rtings.com/robot-vacuum/tests/changelogs]
+              text "See latest Robot Vacuum testing changes"
+              text ""
+      container
+        text ""
+        text "FOLLOW"
+    container
+      paragraph
+        text ""
+        text "Support our independence and get unlimited access to our test results, tools to compare products, and website features."
+      container
+        anchor [ref=248, url=https://www.rtings.com/join]
+          text "JOIN NOW"
+        container
+          text "$2.65/month"
+          text ", billed yearly"
+    container
+      container
+        container
+          text ""
+          container
+            text "Our scores answer to no brand."
+            container
+              text "Keep it that way"
+              text " for $2.65/month"
+          container
+            anchor [ref=249, loc=href:/company/revamping-our-membership-program, url=https://www.rtings.com/company/revamping-our-membership-program]
+              text "Why membership?"
+            anchor [ref=250, url=https://www.rtings.com/join]
+              text "JOIN NOW"
+        text ""
+      container
+        container
+          container
+            container
+              heading
+                text "Top Robot Vacuum Picks"
+              anchor [ref=251, url=https://www.rtings.com/robot-vacuum/reviews/best]
+                text "View all "
+                text ""
+            container
+              anchor [ref=252, url=https://www.rtings.com/robot-vacuum/reviews/best/robot]
+                image
+                container
+                  text "RECOMMENDATION"
+                  text "Best Robot Vacuums"
+                  container
+                    paragraph
+                      text "If you don't have time to sweep or vacuum regularly, robot vacuums are an easy way to keep your home clean without doing all the work yourself. The best models deliver excellent cleaning performance across bare floors and carpets, feature multifunction docking stations, on-board mopping systems, and sophisticated hazard avoidance and mapping sensor suites. Lower-priced options have become increasingly feature-packed, with many offering features only found on high-end models from years past, like self-emptying docking stations and LiDAR-based mapping. That said, these cheaper models often lack mopping systems and tend to feature less powerful suction motors than pricier options. Check out our"
+                      anchor [ref=253, loc=href:/robot-vacuum#conclusion, url=https://www.rtings.com/robot-vacuum#conclusion]
+                        text "FAQ"
+                      text "below to learn more about the intricacies of robot vacuums."
+                    paragraph
+                      text "We've tested over 100 robot vacuums, and below are our recommendations for the best robot vacuums you can buy. These picks are selected based on performance, feature set, design, and price. For more recommendations, look at our list of the"
+                      anchor [ref=254, loc=role:link[name="best robot vacuums for hardwood floors"], url=https://www.rtings.com/robot-vacuum/reviews/best/hardwood-floors]
+                        text "best robot vacuums for hardwood floors"
+                      text "if your home is mostly hardwood, the"
+                      anchor [ref=255, loc=role:link[name="best robot vacuums for carpet"], url=https://www.rtings.com/robot-vacuum/reviews/best/carpet]
+                        text "best robot vacuums for carpet"
+                      text "if you have a lot of carpeting, and the"
+                      anchor [ref=256, loc=role:link[name="best budget robot vacuums"], url=https://www.rtings.com/robot-vacuum/reviews/best/budget]
+                        text "best budget robot vacuums"
+                      text "if you're looking to spend as little as possible."
+              anchor [ref=257, url=https://www.rtings.com/robot-vacuum/reviews/best/budget]
+                image
+                text "RECOMMENDATION"
+                text "Best Budget Robot Vacuums"
+              anchor [ref=258, url=https://www.rtings.com/robot-vacuum/reviews/irobot]
+                image
+                text "ARTICLE"
+                text "Best Roombas And iRobot Vacuums"
+              anchor [ref=259, url=https://www.rtings.com/robot-vacuum/reviews/best/hardwood-floors]
+                image
+                text "RECOMMENDATION"
+                text "Best Robot Vacuums For Hardwood Floors"
+              anchor [ref=260, url=https://www.rtings.com/robot-vacuum/reviews/best/carpet]
+                image
+                text "RECOMMENDATION"
+                text "Best Robot Vacuums For Carpet"
+          heading
+            text "Popular Robot Vacuum Comparisons"
+          anchor [ref=261, url=https://www.rtings.com/robot-vacuum/tools/compare]
+            text "View all "
+            text ""
+          anchor [ref=262, loc=href:/robot-vacuum/tools/compare/eufy-s1-pro-vs-eufy-e20/56147/91242, url=https://www.rtings.com/robot-vacuum/tools/compare/eufy-s1-pro-vs-eufy-e20/56147/91242]
+            image
+            image
+            svg_root
+            svg_root
+            text "eufy S1 Pro vs. eufy E20"
+          anchor [ref=263, loc=href:/robot-vacuum/tools/compare/roborock-saros-10r-vs-roborock-saros-20/88296/127216, url=https://www.rtings.com/robot-vacuum/tools/compare/roborock-saros-10r-vs-roborock-saros-20/88296/127216]
+            image
+            image
+            svg_root
+            svg_root
+            text "Roborock Saros 10R vs. Roborock Saros 20"
+          anchor [ref=264, loc=role:link[name="Roborock Saros 20 vs. Dreame X60 Max Ultra Complete"], url=https://www.rtings.com/robot-vacuum/tools/compare/roborock-saros-20-vs-dreame-x60-max-ultra-complete/127216/130127]
+            image
+            image
+            svg_root
+            svg_root
+            text "Roborock Saros 20 vs. Dreame X60 Max Ultra Complete"
+          anchor [ref=265, loc=role:link[name="Roborock Saros 20 vs. Roborock Saros 20 Sonic"], url=https://www.rtings.com/robot-vacuum/tools/compare/roborock-saros-20-vs-roborock-saros-20-sonic/127216/127217]
+            image
+            image
+            svg_root
+            svg_root
+            text "Roborock Saros 20 vs. Roborock Saros 20 Sonic"
+          anchor [ref=266, loc=href:/robot-vacuum/tools/compare/roborock-saros-20-vs-narwal-flow-2/127216/139063, url=https://www.rtings.com/robot-vacuum/tools/compare/roborock-saros-20-vs-narwal-flow-2/127216/139063]
+            image
+            image
+            svg_root
+            svg_root
+            text "Roborock Saros 20 vs. Narwal Flow 2"
+          heading
+            text "Popular Robot Vacuum Reviews"
+          anchor [ref=267, loc=href:/robot-vacuum/reviews?sort=tested_date, url=https://www.rtings.com/robot-vacuum/reviews?sort=tested_date]
+            text "View Latest "
+            text ""
+          anchor [ref=268, url=https://www.rtings.com/robot-vacuum/reviews]
+            text "View all "
+            text ""
+          anchor [ref=269, url=https://www.rtings.com/robot-vacuum/reviews/mova/p50-pro-ultra-robot-vacuum]
+            image
+            container [ref=270]
+              text ""
+            text "REVIEW"
+            text "MOVA P50 Pro Ultra"
+            text "The MOVA P50 Pro Ultra is the 2025 flagship robot vacuum/mop combo from MOVA, a Dreame sub-brand. This model builds on the MOVA P10 Pro Ultra, with the most nota..."
+          anchor [ref=271, url=https://www.rtings.com/robot-vacuum/reviews/roborock/saros-20]
+            image
+            container [ref=272]
+              text ""
+            text "REVIEW"
+            text "Roborock Saros 20"
+          anchor [ref=273, url=https://www.rtings.com/robot-vacuum/reviews/roborock/q7-m5]
+            image
+            container [ref=274]
+              text ""
+            text "REVIEW"
+            text "Roborock Q7 M5"
+          anchor [ref=275, url=https://www.rtings.com/robot-vacuum/reviews/mova/p10-pro-ultra]
+            image
+            container [ref=276]
+              text ""
+            text "REVIEW"
+            text "MOVA P10 Pro Ultra"
+          anchor [ref=277, url=https://www.rtings.com/robot-vacuum/reviews/roborock/qrevo-curv-2-flow]
+            image
+            container [ref=278]
+              text ""
+            text "REVIEW"
+            text "Roborock Qrevo Curv 2 Flow"
+          heading
+            text "Newsletter"
+          heading
+            text "Real tests. Better buying decisions."
+          text "Subscribe to get top-tested picks, key verdicts, and buying advice from RTINGS."
+          anchor [ref=279, loc=role:link[name="See an example"], url=https://rtings.img-us3.com/_screenshot_/695fc36f-4483-4dd7-9354-a2d6931e4e09.jpeg]
+            text "See an example"
+          textbox [ref=280, loc=css:input[placeholder="Enter your email"]]
+            text "Enter your email"
+          button [ref=281, loc=role:button[name="GET RECOMMENDATIONS"]]
+            text "GET RECOMMENDATIONS"
+          text "Free newsletter. No spam. Unsubscribe anytime."
+        container
+          heading
+            text "Useful Tools"
+          anchor [ref=282, url=https://www.rtings.com/robot-vacuum/tools/compare]
+            text ""
+            text "Compare Robot Vacuums"
+            text "Having trouble deciding between two robot vacuums? This tool will clearly show you the differences"
+          anchor [ref=283, url=https://www.rtings.com/robot-vacuum/tools/table]
+            text ""
+            text "Results Table Tool"
+            text "Use our results table to filter, sort, and compare robot vacuums across the metrics that matter most to you"
+          anchor [ref=284, loc=role:link[name=" Robot Vacuum Review List Full dynamic list of all robot vacuum reviews"], url=https://www.rtings.com/robot-vacuum/reviews]
+            text ""
+            text "Robot Vacuum Review List"
+            text "Full dynamic list of all robot vacuum reviews"
+          anchor [ref=285, loc=role:link[name=" Review Index Alphabetical index of all robot vacuum reviews"], url=https://www.rtings.com/robot-vacuum/index]
+            text ""
+            text "Review Index"
+            text "Alphabetical index of all robot vacuum reviews"
+          anchor [ref=286, url=https://www.rtings.com/review-pipeline/robot-vacuum]
+            text ""
+            text "Robot Vacuums Review Pipeline"
+            text "Want to see what's coming up? Check out which robot vacuums are curently in testing and will be reviewed."
+          anchor [ref=287, url=https://www.rtings.com/vote/robot-vacuum]
+            text ""
+            text "Vote For Robot Vacuums"
+            text "Help us decide which robot vacuums we will buy next. Vote for the products you'd like for us to review."
+          anchor [ref=288, url=https://www.rtings.com/user/ratings/robot-vacuum/new]
+            text ""
+            text "Custom Robot Vacuum Ratings"
+            text "Create or edit custom robot vacuum ratings, your custom ratings will be present on the table tool and other pages"
+      heading
+        text "Latest Activity"
+      anchor [ref=289, loc=href:/robot-vacuum/latest, url=https://www.rtings.com/robot-vacuum/latest]
+        text "View all "
+        text ""
+      anchor [ref=290, url=https://www.rtings.com/robot-vacuum/reviews/mova/z70-ultra-roller-complete]
+        image
+        container [ref=291]
+          text ""
+        text "REVIEW"
+        text "MOVA Z70 Ultra Roller Complete Review"
+        anchor [ref=292, url=https://www.rtings.com/robot-vacuum/reviews/mova/z70-ultra-roller-complete#page-comments]
+          text "0 "
+          text ""
+        text "8 DAYS AGO"
+      anchor [ref=293, url=https://www.rtings.com/robot-vacuum/reviews/mova/z70-ultra-roller-complete]
+        image
+        container [ref=294]
+          text ""
+        text "REVIEW"
+        text "MOVA Z70 Ultra Roller Complete Test Results"
+        anchor [ref=295, url=https://www.rtings.com/robot-vacuum/reviews/mova/z70-ultra-roller-complete#page-comments]
+          text "0 "
+          text ""
+        text "12 DAYS AGO"
+      anchor [ref=296, url=https://www.rtings.com/robot-vacuum/reviews/roborock/saros-20-sonic]
+        image
+        container [ref=297]
+          text ""
+        text "REVIEW"
+        text "Roborock Saros 20 Sonic Review"
+        anchor [ref=298, url=https://www.rtings.com/robot-vacuum/reviews/roborock/saros-20-sonic#page-comments]
+          text "7 "
+          text ""
+        text "25 DAYS AGO"
+      anchor [ref=299, url=https://www.rtings.com/robot-vacuum/reviews/ecovacs/deebot-x12-omnicyclone]
+        image
+        container [ref=300]
+          text ""
+        text "REVIEW"
+        text "Ecovacs DEEBOT X12 OmniCyclone Review"
+        anchor [ref=301, url=https://www.rtings.com/robot-vacuum/reviews/ecovacs/deebot-x12-omnicyclone#page-comments]
+          text "0 "
+          text ""
+        text "1 MONTH AGO"
+      anchor [ref=302, url=https://www.rtings.com/robot-vacuum/reviews/roborock/saros-20-sonic]
+        image
+        container [ref=303]
+          text ""
+        text "REVIEW"
+        text "Roborock Saros 20 Sonic Test Results"
+        anchor [ref=304, url=https://www.rtings.com/robot-vacuum/reviews/roborock/saros-20-sonic#page-comments]
+          text "7 "
+          text ""
+        text "1 MONTH AGO"
+      anchor [ref=305, url=https://www.rtings.com/robot-vacuum/reviews/ecovacs/deebot-x12-omnicyclone]
+        image
+        container [ref=306]
+          text ""
+        text "REVIEW"
+        text "Ecovacs DEEBOT X12 OmniCyclone Test Results"
+        anchor [ref=307, url=https://www.rtings.com/robot-vacuum/reviews/ecovacs/deebot-x12-omnicyclone#page-comments]
+          text "0 "
+          text ""
+        text "1 MONTH AGO"
+    heading
+      text "What's New in Home"
+    anchor [ref=308, loc=href:/home, url=https://www.rtings.com/home]
+      text "View all "
+      text ""
+    anchor [ref=309, url=https://www.rtings.com/vacuum/reviews/bosch/unlimited-10]
+      image
+      container [ref=310]
+        text ""
+      text "REVIEW"
+      text "Bosch Unlimited 10 Review"
+      text "The Bosch Unlimited 10 is a premium cordless stick vacuum. Its wand bends 90 degrees, so you can reach under low furniture without crouching. The vacuum runs on ..."
+      anchor [ref=311, url=https://www.rtings.com/vacuum/reviews/bosch/unlimited-10#page-comments]
+        text "0 "
+        text ""
+      text "3 DAYS AGO"
+    anchor [ref=312, loc=href:https://youtu.be/oJW-6GbYcAU, url=https://youtu.be/oJW-6GbYcAU]
+      image
+      text "VIDEO"
+      text "RESEARCH"
+      text "Video: Why Your Mattress Will Never Qualify For Warranty"
+      text "5 DAYS AGO"
+    anchor [ref=313, url=https://www.rtings.com/robot-vacuum/reviews/mova/z70-ultra-roller-complete]
+      image
+      container [ref=314]
+        text ""
+      text "REVIEW"
+      text "MOVA Z70 Ultra Roller Complete Review"
+      text "8 DAYS AGO"
+      anchor [ref=315, url=https://www.rtings.com/robot-vacuum/reviews/mova/z70-ultra-roller-complete#page-comments]
+        text "0 "
+        text ""
+    anchor [ref=316, url=https://www.rtings.com/vacuum/reviews/bosch/unlimited-10]
+      image
+      container [ref=317]
+        text ""
+      text "REVIEW"
+      text "Bosch Unlimited 10 Test Results"
+      text "9 DAYS AGO"
+      anchor [ref=318, url=https://www.rtings.com/vacuum/reviews/bosch/unlimited-10#page-comments]
+        text "0 "
+        text ""
+    anchor [ref=319, loc=href:/vacuum/reviews/miele/triflex-hx3, url=https://www.rtings.com/vacuum/reviews/miele/triflex-hx3]
+      image
+      container [ref=320]
+        text ""
+      text "REVIEW"
+      text "Miele Triflex HX3 Review"
+      text "11 DAYS AGO"
+      anchor [ref=321, loc=href:/vacuum/reviews/miele/triflex-hx3#page-comments, url=https://www.rtings.com/vacuum/reviews/miele/triflex-hx3#page-comments]
+        text "0 "
+        text ""
+    heading
+      text "Popular Articles"
+    anchor [ref=322, loc=href:/robot-vacuum/articles, url=https://www.rtings.com/robot-vacuum/articles]
+      text "View all "
+      text ""
+    anchor [ref=323, loc=href:/robot-vacuum/tests/obstacle-avoidance, url=https://www.rtings.com/robot-vacuum/tests/obstacle-avoidance]
+      image
+      text "ARTICLE"
+      text "UPDATE"
+      text "Our Robot Vacuum Tests: Obstacle Avoidance"
+      text "In our robot vacuum Test Bench 1.0 update, we added an Obstacle Avoidance test. Robot vacuums are getting better and better at detecting, recognizing, and avoiding obstacles."
+      anchor [ref=324, loc=href:/robot-vacuum/tests/obstacle-avoidance#page-comments, url=https://www.rtings.com/robot-vacuum/tests/obstacle-avoidance#page-comments]
+        text "0 "
+        text ""
+      text "8 MONTHS AGO"
+    anchor [ref=325, loc=href:/robot-vacuum/learn/irobot-vs-shark, url=https://www.rtings.com/robot-vacuum/learn/irobot-vs-shark]
+      image
+      text "ARTICLE"
+      text "RESEARCH"
+      text "iRobot vs Shark Vacuums: Bought, Tested, and Compared"
+      text "8 MONTHS AGO"
+      anchor [ref=326, loc=href:/robot-vacuum/learn/irobot-vs-shark#page-comments, url=https://www.rtings.com/robot-vacuum/learn/irobot-vs-shark#page-comments]
+        text "0 "
+        text ""
+    anchor [ref=327, loc=href:/robot-vacuum/learn/how-we-test, url=https://www.rtings.com/robot-vacuum/learn/how-we-test]
+      image
+      text "ARTICLE"
+      text "RESEARCH"
+      text "How We Test Robot Vacuums: Transforming Data Into Objective Reviews"
+      text "8 MONTHS AGO"
+      anchor [ref=328, loc=href:/robot-vacuum/learn/how-we-test#page-comments, url=https://www.rtings.com/robot-vacuum/learn/how-we-test#page-comments]
+        text "0 "
+        text ""
+    anchor [ref=329, loc=href:/robot-vacuum/tests/household-adaptability, url=https://www.rtings.com/robot-vacuum/tests/household-adaptability]
+      image
+      text "ARTICLE"
+      text "UPDATE"
+      text "Our Robot Vacuum Tests: Household Adaptability"
+      text "8 MONTHS AGO"
+      anchor [ref=330, loc=href:/robot-vacuum/tests/household-adaptability#page-comments, url=https://www.rtings.com/robot-vacuum/tests/household-adaptability#page-comments]
+        text "0 "
+        text ""
+    text ""
+    heading
+      text "Now It's Your Turn to Rate Us: Slide to Rate How We Are Doing!"
+    text "How satisfied are you with the overall design and layout of this page?"
+    spinbutton [ref=331]
+    text "0.0"
+    text "How likely are you to come back to this page every week?"
+    spinbutton [ref=332]
+    text "0.0"
+    textbox [ref=333, loc=css:textarea[placeholder="Any additional thoughts?"]]
+      text "Any additional thoughts?"
+    text "300/300"
+    button [ref=334, loc=role:button[name="SUBMIT FEEDBACK"]]
+      text "SUBMIT FEEDBACK"
+  anchor "Home Page" [ref=335, url=https://www.rtings.com/]
+    text ""
+  text "We make money directly from you via"
+  anchor [ref=336, url=https://www.rtings.com/join]
+    text "Membership"
+  text "(which gives you access to extra features), when you buy"
+  anchor [ref=337, loc=href:https://shop.rtings.com/, url=https://shop.rtings.com/]
+    text "RTINGS.com Merch"
+  text ", and when you buy a product after clicking a link to a retailer."
+  anchor [ref=338, loc=role:link[name="Learn more about how we work"], url=https://www.rtings.com/company/about-us]
+    text "Learn more about how we work"
+  text "."
+  text "We buy our own products, just like you, mostly from the United States. When a product is discontinued or no longer popular, we sell the review units locally. See what"
+  anchor [ref=339, loc=role:link[name="products we currently have for sale"], url=https://www.laboratoirertings.com/revente-de-produits]
+    text "products we currently have for sale"
+  text "."
+  unordered_list
+    list_item
+      anchor [ref=340, loc=role:link[name="About us"], url=https://www.rtings.com/company/about-us]
+        text "About us"
+    list_item
+      anchor [ref=341, loc=href:/company/how-we-make-money, url=https://www.rtings.com/company/how-we-make-money]
+        text "How We Make Money"
+    list_item
+      anchor [ref=342, url=https://www.rtings.com/join]
+        text "Membership"
+    list_item
+      anchor [ref=343, loc=href:https://www.laboratoirertings.com/carrieres, url=https://www.laboratoirertings.com/carrieres]
+        text "Careers"
+    list_item
+      anchor [ref=344, loc=role:link[name="Review Unit Resale"], url=https://www.laboratoirertings.com/revente-de-produits]
+        text "Review Unit Resale"
+    list_item
+      anchor [ref=345, loc=href:/company/out-of-spec-policy, url=https://www.rtings.com/company/out-of-spec-policy]
+        text "Out of Spec"
+    list_item
+      anchor [ref=346, loc=href:/company/forum-guidelines, url=https://www.rtings.com/company/forum-guidelines]
+        text "Forum Guidelines"
+    list_item
+      anchor [ref=347, loc=href:/company/contact-us, url=https://www.rtings.com/company/contact-us]
+        text "Contact us"
+    list_item
+      anchor [ref=348, loc=href:/company/privacy-policy, url=https://www.rtings.com/company/privacy-policy]
+        text "Privacy Policy"
+    list_item
+      anchor [ref=349, loc=href:/company/terms-of-use, url=https://www.rtings.com/company/terms-of-use]
+        text "Terms of Use"
+    list_item
+      anchor [ref=350, loc=href:https://www.laboratoirertings.com/, url=https://www.laboratoirertings.com/]
+        text "Corporate Site"
+  unordered_list
+    list_item
+      anchor [ref=351, loc=href:/newsletters, url=https://www.rtings.com/newsletters]
+        text ""
+        text "  Newsletters"
+    list_item
+      anchor [ref=352, loc=href:https://www.youtube.com/user/RtingsTV, url=https://www.youtube.com/user/RtingsTV]
+        text ""
+        text "  YouTube"
+    list_item
+      anchor [ref=353, loc=href:https://www.youtube.com/@RTINGSRD, url=https://www.youtube.com/@RTINGSRD]
+        text ""
+        text "  R&D on YouTube"
+    list_item
+      anchor [ref=354, loc=href:/rss-feeds, url=https://www.rtings.com/rss-feeds]
+        text ""
+        text "  RSS"
+    list_item
+      anchor [ref=355, loc=href:https://discord.gg/GFv6FyUcm7, url=https://discord.gg/GFv6FyUcm7]
+        text ""
+        text "  Discord"
+    list_item
+      anchor [ref=356, loc=href:https://www.facebook.com/rtingsdotcom, url=https://www.facebook.com/rtingsdotcom]
+        text ""
+        text "  Facebook"
+    list_item
+      anchor [ref=357, loc=href:https://x.com/rtingsdotcom, url=https://x.com/rtingsdotcom]
+        text ""
+        text "  X"
+    list_item
+      anchor [ref=358, loc=href:https://www.instagram.com/rtingsdotcom/, url=https://www.instagram.com/rtingsdotcom/]
+        text ""
+        text "  Instagram"
+  text "© 2026 9298-5266 Quebec Inc. All Rights Reserved."

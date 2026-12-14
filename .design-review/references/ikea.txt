@@ -1,0 +1,757 @@
+[p3 "Living Room Furniture & Décor - IKEA" | space "Tendwell Phase 1 design review"(18): 2 managed, 0 untracked — p1 "Compare your home-care shortlist | Tendwell", p3* "Living Room Furniture & Décor - IKEA"]
+root
+  container
+    anchor [ref=1, loc=href:/us/en/rooms/living-room/#hnf-content, url=https://www.ikea.com/us/en/rooms/living-room/#hnf-content]
+      text "Skip to main content"
+    container "Accessibility"
+      anchor [ref=2, url=https://www.ikea.com/us/en/customer-service/accessibility/]
+        text "Accessibility"
+    container
+      container
+        button "EN US English, Change language or country/region, current language is English" [ref=3]
+          svg_root
+          text "US"
+          text "English"
+        region "Quick updates on offers, promotions and more from IKEA."
+          container [ref=4]
+            anchor [ref=5, loc=href:/us/en/rooms/living-room/#hnf--carousel__hnf-vp-carousel-desktop-skip-btn, url=https://www.ikea.com/us/en/rooms/living-room/#hnf--carousel__hnf-vp-carousel-desktop-skip-btn]
+              text "Skip updates"
+            container
+              button "See previous items" [ref=6]
+                svg_root
+              list [ref=7]
+                listitem
+                  anchor [ref=8, loc=href:/us/en/offers/family-offers/, url=https://www.ikea.com/us/en/offers/family-offers/]
+                    svg_root
+                    text "Holiday deals! Up to 30% off select furniture & decor*"
+                listitem
+                  anchor [ref=9, loc=role:link[name="Standard delivery starting at $19 for IKEA Family members*"], url=https://www.ikea.com/us/en/customer-service/services/delivery/#18fc4069-0a57-11ec-912c-d5190c7baa2c]
+                    svg_root
+                    text "Standard delivery starting at $19 for IKEA Family members*"
+                anchor [ref=10, loc=role:link[name="Join IKEA Family today for free!"], url=https://www.ikea.com/us/en/profile/signup/family/?itm_campaign=Spend_and_get&itm_element=SkinnyBanner-Banner&itm_content=Join-Ikea-family]
+                  svg_root
+                  text "Join IKEA Family today for free!"
+              button "See next items" [ref=11]
+                svg_root
+            container [ref=12]
+        container
+          button "Enter ZIP code" [ref=13, loc=css:button[aria-label="Enter ZIP code"]]
+            svg_root
+            text "Enter ZIP code"
+          button "Select store" [ref=14, loc=css:button[aria-label="Select store"]]
+            svg_root
+            text "Select store"
+      container
+        anchor "IKEA Home" [ref=15, loc=css:a[aria-label="IKEA Home"], url=https://www.ikea.com/us/en/]
+          image
+        container "Open the navigation menu"
+          button [ref=16, loc=href:/us/en/cat/products-products/, url=https://www.ikea.com/us/en/cat/products-products/]
+            text "Products"
+          button [ref=17, loc=role:button[name="Rooms"], url=https://www.ikea.com/us/en/rooms/]
+            text "Rooms"
+          button [ref=18, loc=href:/us/en/offers/, url=https://www.ikea.com/us/en/offers/]
+            text "Deals"
+          button [ref=19, loc=href:/us/en/ideas/, url=https://www.ikea.com/us/en/ideas/]
+            text "Design & ideas"
+          button [ref=20, loc=role:button[name="Services"], url=https://www.ikea.com/us/en/customer-service/services/]
+            text "Services"
+        search
+          svg_root
+          comboboxgrouping "Search by product" [ref=21, loc=css:input[name="q"]]
+            text "What are you looking for?"
+          button [ref=22]
+            svg_root
+            text "Clear the search input field"
+          button [ref=23]
+            svg_root
+            text "Search"
+        container "Shopping links"
+          unordered_list
+            list_item
+              anchor [ref=24, loc=href:/us/en/profile/login/, url=https://www.ikea.com/us/en/profile/login/]
+                svg_root
+                text "Hej!"
+                text "Log in or sign up"
+            list_item
+              anchor [ref=25, loc=href:/us/en/favorites/, url=https://www.ikea.com/us/en/favorites/]
+                svg_root
+                text "Favorites"
+            list_item
+              anchor [ref=26, loc=href:/us/en/shoppingcart/, url=https://www.ikea.com/us/en/shoppingcart/]
+                svg_root
+                text "Shopping bag"
+    container "Floating action buttons"
+    container [ref=27]
+  container
+    container "Breadcrumbs"
+      ordered_list
+        list_item
+          anchor [ref=28, url=https://www.ikea.com/us/en/rooms/]
+            text "Rooms"
+          text "›"
+        list_item
+          text "Living room"
+    heading
+      text "Living room"
+    container [ref=29]
+      anchor [ref=30, loc=href:/us/en/rooms/living-room/#hnf--carousel__hnf-inpage-nav-skip-btn, url=https://www.ikea.com/us/en/rooms/living-room/#hnf--carousel__hnf-inpage-nav-skip-btn]
+        text "Skip product categories list"
+      list [ref=31]
+        listitem
+          anchor "Rooms" [ref=32, loc=css:a[aria-label="Rooms"], url=https://www.ikea.com/us/en/rooms/]
+            svg_root
+            text "Rooms"
+        listitem
+          anchor [ref=33, loc=role:link[name="Sofas & sectionals"], url=https://www.ikea.com/us/en/cat/sofas-sectionals-fu003/]
+            image
+            text "Sofas & sectionals"
+        listitem
+          anchor [ref=34, loc=href:/us/en/cat/armchairs-chaises-fu006/, url=https://www.ikea.com/us/en/cat/armchairs-chaises-fu006/]
+            image
+            text "Armchairs & accent chairs"
+        listitem
+          anchor [ref=35, loc=href:/us/en/cat/tv-media-furniture-10475/, url=https://www.ikea.com/us/en/cat/tv-media-furniture-10475/]
+            image
+            text "TV & media furniture"
+        listitem
+          anchor [ref=36, loc=href:/us/en/cat/bookcases-shelving-units-st002/, url=https://www.ikea.com/us/en/cat/bookcases-shelving-units-st002/]
+            image
+            text "Shelving furniture"
+        listitem
+          anchor [ref=37, loc=href:/us/en/cat/accent-tables-10705/, url=https://www.ikea.com/us/en/cat/accent-tables-10705/]
+            image
+            text "Accent tables"
+        listitem
+          anchor [ref=38, loc=role:link[name="Rugs & home textiles"], url=https://www.ikea.com/us/en/cat/home-textiles-tl001/]
+            image
+            text "Rugs & home textiles"
+        listitem
+          anchor [ref=39, loc=href:/us/en/cat/sideboards-buffets-sofa-tables-30454/, url=https://www.ikea.com/us/en/cat/sideboards-buffets-sofa-tables-30454/]
+            image
+            text "Living room & entryway tables"
+        listitem
+          anchor [ref=40, loc=href:/us/en/cat/window-treatments-tl002/, url=https://www.ikea.com/us/en/cat/window-treatments-tl002/]
+            image
+            text "Window treatments & coverings"
+        anchor [ref=41, loc=href:/us/en/cat/lighting-li001/, url=https://www.ikea.com/us/en/cat/lighting-li001/]
+          image
+          text "Lighting"
+        anchor [ref=42, loc=href:/us/en/cat/display-storage-cabinets-st003/, url=https://www.ikea.com/us/en/cat/display-storage-cabinets-st003/]
+          image
+          text "Display & storage cabinets"
+        anchor [ref=43, loc=href:/us/en/cat/home-decor-de001/, url=https://www.ikea.com/us/en/cat/home-decor-de001/]
+          image
+          text "Home decor & accessories"
+        anchor [ref=44, loc=href:/us/en/cat/ceiling-fans-700600/, url=https://www.ikea.com/us/en/cat/ceiling-fans-700600/]
+          image
+          text "Ceiling fans"
+      container [ref=45]
+    container
+      container
+        anchor [ref=46, loc=role:link[name="An open-plan living room where the family is together"], url=https://www.ikea.com/us/en/rooms/living-room/gallery/an-open-plan-living-room-for-quality-family-time-pxm2IFFL3G9bI37xFSAPHouPa/]
+          heading
+            text "An open-plan living room where the family is together"
+          svg_root
+        image
+      container
+        anchor [ref=47, loc=role:link[name="Multipurpose living room for play, sleep and hobbies"], url=https://www.ikea.com/us/en/rooms/living-room/gallery/a-multipurpose-living-room-for-play-sleep-and-doing-hobbies-too-pxm7oWpECrDFTz1hj0oHxzs1t/]
+          container
+            heading
+              text "Multipurpose living room for play, sleep and hobbies"
+            svg_root
+        image
+      container
+        anchor [ref=48, loc=role:link[name="Cozy, flexible living room"], url=https://www.ikea.com/us/en/rooms/living-room/gallery/a-cozy-flexible-living-room-your-whole-family-can-enjoy-pxm5eGy7BByHcg4kBHuFnmfRp/]
+          heading
+            text "Cozy, flexible living room"
+          svg_root
+        image
+    container
+      anchor [ref=49, url=https://www.ikea.com/us/en/rooms/living-room/#hri-carousel__skip-btn-hri-sales-shelf-6ICBx7KKdg58OU236D9eBa]
+        text "Skip listing"
+      unordered_list [ref=50]
+        list_item
+          anchor [ref=51, loc=role:link[name="Small living room decorating ideas"], url=https://www.ikea.com/us/en/rooms/living-room/how-to/small-living-room-decorating-ideas-pxm39njI1NVM3DAc0vurRqHRP/]
+            text "Small living room decorating ideas"
+            svg_root
+          image
+        list_item
+          anchor [ref=52, loc=role:link[name="Designing a living room for you and what you love"], url=https://www.ikea.com/us/en/rooms/living-room/gallery/designing-a-living-room-heres-one-for-you-your-friends-and-your-pet-pxmJwID1XSztP3rNjKXS9BvH/]
+            text "Designing a living room for you and what you love"
+            svg_root
+          image
+        list_item
+          anchor [ref=53, loc=role:link[name="Inspiring lighting ideas for living room ceilings"], url=https://www.ikea.com/us/en/rooms/living-room/how-to/lighting-ideas-for-your-living-room-ceiling-pxm2Kgsm95tpYn3qFmP8hxHJ3/]
+            text "Inspiring lighting ideas for living room ceilings"
+            svg_root
+          image
+        list_item
+          anchor [ref=54, loc=role:link[name="What colors and more go with a brown leather sofa?"], url=https://www.ikea.com/us/en/rooms/living-room/how-to/what-colors-go-with-a-brown-leather-sofa-pxm11r7nGNqHcy8JZMZQG6CWL/]
+            text "What colors and more go with a brown leather sofa?"
+            svg_root
+          image
+        list_item
+          anchor [ref=55, loc=role:link[name="How to arrange an L-shaped sofa in your living room"], url=https://www.ikea.com/us/en/product-guides/how-to-arrange-an-l-shaped-sofa-in-the-living-room-pxm7947efe01c2511efbdda279e5db0e64f/]
+            text "How to arrange an L-shaped sofa in your living room"
+            svg_root
+          image
+        list_item
+          anchor [ref=56, loc=role:link[name="Easy tips for a Scandinavian living-room look"], url=https://www.ikea.com/us/en/rooms/living-room/how-to/how-to-create-a-scandi-style-living-room-pxm3PLt85sQrcSelXTnO3u61Q/]
+            text "Easy tips for a Scandinavian living-room look"
+            svg_root
+          image
+      container [ref=57]
+    container
+      heading
+        text "Unwrap special savings for IKEA Family members"
+      container "Unwrap special savings for IKEA Family members"
+        anchor [ref=58, url=https://www.ikea.com/us/en/rooms/living-room/#hri-carousel__skip-btn-hri-sales-shelf-7bO51Rd02LQY9wmRD68b1W]
+          text "Skip listing"
+        unordered_list [ref=59]
+          list_item
+            anchor [ref=60, loc=href:/us/en/offers/family-offers/?filters=f-subcategories%3A10663#product-list-skip, url=https://www.ikea.com/us/en/offers/family-offers/?filters=f-subcategories%3A10663#product-list-skip]
+              text "10% off all sleeper sofas and sofa beds thru 12/21"
+              svg_root
+            image
+            text "IKEA Family price"
+          list_item
+            anchor [ref=61, loc=href:/us/en/offers/family-offers/?filters=f-subcategories%3A10731#product-list-skip, url=https://www.ikea.com/us/en/offers/family-offers/?filters=f-subcategories%3A10731#product-list-skip]
+              text "20% off select floor lamps thru 12/21"
+              svg_root
+            image
+            text "IKEA Family price"
+          list_item
+            anchor [ref=62, loc=href:/us/en/offers/family-offers/?filters=f-subcategories%3A20528#product-list-skip, url=https://www.ikea.com/us/en/offers/family-offers/?filters=f-subcategories%3A20528#product-list-skip]
+              text "20% off select throws thru 12/21"
+              svg_root
+            image
+            text "IKEA Family price"
+          list_item
+            anchor [ref=63, loc=role:link[name="Save $14 on BILLY bookcase, 31½×11×79½\", white thru 1/10*"], url=https://www.ikea.com/us/en/offers/family-offers/?filters=f-series%3A58288&sort=MOST_POPULAR#product-list-skip]
+              text "Save $14 on BILLY bookcase, 31½×11×79½", white thru 1/10*"
+              svg_root
+            image
+            text "IKEA Family price"
+        container [ref=64]
+      button [ref=65]
+        text "See full Terms and Conditions."
+        text "Discount applied at checkout. While supplies last."
+    container
+      anchor [ref=66, url=https://www.ikea.com/us/en/rooms/living-room/#hri-carousel__skip-btn-hri-sales-shelf-6vAX6O06NMTUo8aZpPdi1p]
+        text "Skip listing"
+      unordered_list [ref=67]
+        list_item
+          anchor [ref=68, loc=role:link[name="Lounge more comfortably with 0% interest"], url=https://www.ikea.com/us/en/customer-service/services/finance-options/ikea-credit-cards-pub9b4272b0/#b8859910-3c0d-11f0-a197-9556b4640faf]
+            heading
+              text "Lounge more comfortably with 0% interest"
+          paragraph
+            text "Complete your space with a STOCKHOLM 2025 loveseat (starting at $1,199). With the IKEA Projekt Credit Card, getting cozy is easier than ever. Pay as low as $100/month for 12 months with the IKEA Projekt Card*"
+          paragraph
+            text "Once approved, get 0% interest for 6, 12 or 24 months. After that, purchase APR of 21.99% on purchases of $500 or more for 6 months, $1,000 or more for 12 months or $2,500 or more for 24 months made with your IKEA Projekt Credit Card.^"
+          button [ref=69]
+            svg_root
+          image
+      container [ref=70]
+    container
+      heading
+        text "Living room furniture collections that feel like home"
+      container "Living room furniture collections that feel like home"
+        anchor [ref=71, url=https://www.ikea.com/us/en/rooms/living-room/#hri-carousel__skip-btn-hri-explore-shelf-2ur7fOKBK9RPzerZPQ6Tol]
+          text "Skip listing"
+        unordered_list [ref=72]
+          list_item
+            anchor [ref=73, loc=href:/us/en/cat/kivik-series-18329/, url=https://www.ikea.com/us/en/cat/kivik-series-18329/]
+              text "KIVIK series"
+              svg_root
+            image
+          list_item
+            anchor [ref=74, loc=href:/us/en/cat/billy-series-28102/, url=https://www.ikea.com/us/en/cat/billy-series-28102/]
+              text "BILLY series"
+              svg_root
+            image
+          list_item
+            anchor [ref=75, loc=href:/us/en/cat/uppland-series-48968/, url=https://www.ikea.com/us/en/cat/uppland-series-48968/]
+              text "UPPLAND series"
+              svg_root
+            image
+          list_item
+            anchor [ref=76, loc=href:/us/en/cat/besta-storage-system-46053/, url=https://www.ikea.com/us/en/cat/besta-storage-system-46053/]
+              text "BESTÅ series"
+              svg_root
+            image
+          list_item
+            anchor [ref=77, loc=href:/us/en/cat/saltsjoebaden-series-700702/, url=https://www.ikea.com/us/en/cat/saltsjoebaden-series-700702/]
+              text "SALTSJÖBADEN series"
+              svg_root
+            image
+          list_item
+            anchor [ref=78, loc=href:/us/en/cat/hemnes-living-room-series-58617/, url=https://www.ikea.com/us/en/cat/hemnes-living-room-series-58617/]
+              text "HEMNES series"
+              svg_root
+            image
+          list_item
+            anchor [ref=79, loc=href:/us/en/cat/morabo-series-47154/, url=https://www.ikea.com/us/en/cat/morabo-series-47154/]
+              text "MORABO series"
+              svg_root
+            image
+          list_item
+            anchor [ref=80, loc=href:/us/en/cat/havsta-series-41942/, url=https://www.ikea.com/us/en/cat/havsta-series-41942/]
+              text "HAVSTA series"
+              svg_root
+            image
+          list_item
+            anchor [ref=81, loc=href:/us/en/cat/friheten-series-54980/, url=https://www.ikea.com/us/en/cat/friheten-series-54980/]
+              text "FRIHETEN series"
+              svg_root
+            image
+        container [ref=82]
+    container
+      anchor [ref=83, url=https://www.ikea.com/us/en/rooms/living-room/#hri-carousel__skip-btn-hri-sales-shelf-3nM3JfwCYEGLAmslzlyxBm]
+        text "Skip listing"
+      unordered_list [ref=84]
+        list_item
+          anchor [ref=85, loc=href:/us/en/cat/sleeper-sofas-10663/, url=https://www.ikea.com/us/en/cat/sleeper-sofas-10663/]
+            heading
+              text "Hosting overnight guests this holiday season?"
+          paragraph
+            text "Find sofa beds that offer comfortable seating by day and a cozy place to sleep by night."
+          button [ref=86]
+            svg_root
+          image
+      container [ref=87]
+    container
+      heading
+        text "A new season of comfort"
+      paragraph
+        text "Settle into the season with seating that feels as good as it looks. Explore new sofas and armchairs crafted to bring warmth, comfort and effortless style to your living space."
+      anchor "Explore Sofas & sectionals" [ref=88, loc=role:link[name="Explore Sofas & sectionals"], url=https://www.ikea.com/us/en/cat/sofas-sectionals-fu003/]
+        svg_root
+        text "Sofas & sectionals"
+      container [ref=89]
+        anchor [ref=90, url=https://www.ikea.com/us/en/rooms/living-room/#pxm-fragments-production-carousel__carousel-visualMessage-3KugQWK0tOLP1edNxyKMqj-skip-btn]
+          text "Skip listing"
+        list [ref=91]
+          container
+            button "Hide price tags on image 1" [ref=92]
+              image
+            unordered_list "Products shown on image"
+          image
+          container
+            button "Hide price tags on image 3" [ref=93]
+              image
+            unordered_list "Products shown on image"
+          container
+            button "Hide price tags on image 4" [ref=94]
+              image
+            unordered_list "Products shown on image"
+          container
+            button "Hide price tags on image 5" [ref=95]
+              image
+            unordered_list "Products shown on image"
+        container [ref=96]
+    container
+      heading
+        text "Unlock your living room"
+      paragraph
+        text "YXSTABY makes room for gaming everywhere. The TV stand on casters is easy to move to the perfect spot when the game is on. The same goes for the lounge chair and the thumbstick stool – and all other items in the collection. And since they seamlessly blend gaming functionality with sleek, Scandinavian design."
+      anchor "Explore YXSTABY collection" [ref=97, loc=role:link[name="Explore YXSTABY collection"], url=https://www.ikea.com/us/en/cat/yxstaby-collection-700883/]
+        svg_root
+        text "YXSTABY collection"
+      container [ref=98]
+        anchor [ref=99, url=https://www.ikea.com/us/en/rooms/living-room/#pxm-fragments-production-carousel__carousel-visualMessage-5XzbC5k66oPHhTXHYx3VoL-skip-btn]
+          text "Skip listing"
+        list [ref=100]
+          container
+            button "Hide price tags on image 1" [ref=101]
+              image
+            unordered_list "Products shown on image"
+          image
+          container
+            button "Hide price tags on image 3" [ref=102]
+              image
+            unordered_list "Products shown on image"
+          container
+            button "Hide price tags on image 4" [ref=103]
+              image
+            unordered_list "Products shown on image"
+          container
+            button "Hide price tags on image 5" [ref=104]
+              image
+            unordered_list "Products shown on image"
+        container [ref=105]
+    container
+      video
+      button "Pause video" [ref=106, loc=css:button[aria-label="Pause video"]]
+      button [ref=107, loc=role:button[name="View transcript"]]
+        svg_root
+        text "View transcript"
+      heading
+        text "Bring your living room to life with textiles"
+      anchor "Explore Rugs & home textiles" [ref=108, loc=role:link[name="Explore Rugs & home textiles"], url=https://www.ikea.com/us/en/cat/home-textiles-tl001/]
+        svg_root
+        text "Rugs & home textiles"
+    container
+      anchor [ref=109, loc=role:link[name="Business owner? Join IKEA Business Network today"], url=https://www.ikea.com/us/en/business-profile/register-network]
+        heading
+          text "Business owner? Join IKEA Business Network today"
+      paragraph
+        text "Join now to get access to our Interior Design Service, employee perks, online trainings, discounts & much more. Yes, it’s free to join!"
+      button [ref=110]
+        svg_root
+    container
+      anchor [ref=111, url=https://www.ikea.com/us/en/rooms/living-room/#hri-carousel__skip-btn-hri-sales-shelf-26JPenNEnJzZPGnnxNe2Ue]
+        text "Skip listing"
+      unordered_list [ref=112]
+        list_item
+          anchor [ref=113, loc=role:link[name="Design your own multi-use living room with IKEA Kreativ!"], url=https://www.ikea.com/us/en/home-design/?roomType=living_room&furnishingType=FULLY_FURNISHED#value-prop]
+            heading
+              text "Design your own multi-use living room with IKEA Kreativ!"
+          paragraph
+            text "Mix and match furniture and decor in a virtual room like this or scan your own space. Create unique product combinations that suit your style, and make your table the place everyone wants to gather!"
+          button [ref=114]
+            svg_root
+          image
+      container [ref=115]
+    container
+      anchor [ref=116, loc=href:/us/en/customer-service/creating-safer-homes-together-pub8fa27050/, url=https://www.ikea.com/us/en/customer-service/creating-safer-homes-together-pub8fa27050/]
+        heading
+          text "Remember to anchor furniture to the wall"
+      paragraph
+        text "We all want our homes to be a safe place. Make sure you properly fasten all large and tall furniture with the included wall-attachment devices. This is to prevent it from tipping over. We can all use a little less to worry about."
+      button [ref=117]
+        svg_root
+    container
+      anchor [ref=118, url=https://www.ikea.com/us/en/rooms/living-room/#hri-carousel__skip-btn-hri-selling-points-shelf-78zwCCxpaLsKUH59tKtmsw-carousel]
+        text "Skip listing"
+      unordered_list [ref=119]
+        list_item
+          anchor [ref=120, loc=role:link[name="Delivery"], url=https://www.ikea.com/us/en/customer-service/services/delivery/]
+            heading
+              text "Delivery"
+          paragraph
+            text "Shop from home and get it delivered to your front door."
+          button [ref=121]
+            svg_root
+        list_item
+          anchor [ref=122, loc=href:/us/en/planners, url=https://www.ikea.com/us/en/planners]
+            heading
+              text "Planning tools"
+          paragraph
+            text "Design a room that works for you with our planning tools."
+          button [ref=123]
+            svg_root
+        list_item
+          anchor [ref=124, loc=href:/us/en/customer-service/services/product-reservation/, url=https://www.ikea.com/us/en/customer-service/services/product-reservation/]
+            heading
+              text "Click & collect"
+          paragraph
+            text "Buy online, pick-up in-store and we will bring it to you."
+          button [ref=125]
+            svg_root
+      container [ref=126]
+    container
+      heading
+        text "Tips and ideas for a more sustainable home"
+      container "Tips and ideas for a more sustainable home"
+        anchor [ref=127, url=https://www.ikea.com/us/en/rooms/living-room/#hri-carousel__skip-btn-hri-sales-shelf-17ocHC1Cp46P1bZ8F5SYmO]
+          text "Skip listing"
+        unordered_list [ref=128]
+          list_item
+            anchor [ref=129, loc=href:/us/en/ideas/tips-for-more-sustainable-living/, url=https://www.ikea.com/us/en/ideas/tips-for-more-sustainable-living/]
+              heading
+                text "See all sustainability ideas"
+            button [ref=130]
+              svg_root
+          list_item
+            anchor [ref=131, loc=role:link[name="Smart solutions to save water at home"], url=https://www.ikea.com/us/en/ideas/tips-for-more-sustainable-living/smart-solutions-to-save-water-at-home-pub59724200/]
+              text "Smart solutions to save water at home"
+              svg_root
+            image
+          list_item
+            anchor [ref=132, loc=role:link[name="Quick tricks to save energy at home​"], url=https://www.ikea.com/us/en/ideas/tips-for-more-sustainable-living/quick-tricks-to-save-energy-at-home-pubd7c144e0/]
+              text "Quick tricks to save energy at home​"
+              svg_root
+            image
+          list_item
+            anchor [ref=133, loc=role:link[name="Easy wins to eat more sustainably​"], url=https://www.ikea.com/us/en/ideas/tips-for-more-sustainable-living/easy-wins-to-eat-more-sustainably-pub20a94030/]
+              text "Easy wins to eat more sustainably​"
+              svg_root
+            image
+          list_item
+            anchor [ref=134, loc=role:link[name="Simple ways to reduce waste at home"], url=https://www.ikea.com/us/en/ideas/tips-for-more-sustainable-living/simple-ways-to-reduce-waste-at-home-pub73552660/]
+              text "Simple ways to reduce waste at home"
+              svg_root
+            image
+          list_item
+            anchor [ref=135, loc=role:link[name="Small steps to give your furniture a longer life"], url=https://www.ikea.com/us/en/ideas/tips-for-more-sustainable-living/small-steps-to-give-your-furniture-a-longer-life-pubb27b8820/]
+              text "Small steps to give your furniture a longer life"
+              svg_root
+            image
+        container [ref=136]
+    container
+      heading
+        text "As seen on Instagram"
+      text "Get inspired by other IKEA shoppers, based on your recently viewed products! Find out how to get featured"
+      anchor "Find out how to get featured here." [ref=137, loc=css:a[aria-label="Find out how to get featured here."], url=https://www.ikea.com/us/en/ugc/getting-featured/]
+        text "here."
+      container "As seen on Instagram"
+        anchor [ref=138, loc=href:/us/en/rooms/living-room/#hri-carousel__skip-btn-compact-feed-vugc, url=https://www.ikea.com/us/en/rooms/living-room/#hri-carousel__skip-btn-compact-feed-vugc]
+          text "Skip listing"
+        unordered_list [ref=139]
+          list_item
+          list_item
+          list_item
+          list_item
+          list_item
+          list_item
+          list_item
+          list_item
+          list_item
+          list_item
+          list_item
+          list_item
+        container [ref=140]
+    container
+      heading
+        text "Discover how convenient shopping at IKEA can be!"
+      container "Discover how convenient shopping at IKEA can be!"
+        anchor [ref=141, url=https://www.ikea.com/us/en/rooms/living-room/#hri-carousel__skip-btn-hri-editorial-shelf-1qELP1msd7uBGyCpjNbHGN]
+          text "Skip listing"
+        unordered_list [ref=142]
+          list_item
+            anchor [ref=143, loc=href:/us/en/customer-service/services/pickup-locations-pub71efcf80/, url=https://www.ikea.com/us/en/customer-service/services/pickup-locations-pub71efcf80/]
+              heading
+                text "Need it fast? Try Click & collect!"
+            paragraph
+              text "Order online and pick up at your local store. Just select pick up at checkout, choose a time that’s most convenient and we’ll even bring it to your car!"
+            button [ref=144]
+              svg_root
+            image
+          list_item
+            anchor [ref=145, loc=role:link[name="Standard delivery starts at $19 for IKEA Family members!"], url=https://www.ikea.com/us/en/customer-service/services/delivery/]
+              heading
+                text "Standard delivery starts at $19 for IKEA Family members!"
+            paragraph
+              text "With affordable delivery, shopping is easier than ever. Select Scheduled doorstep or In-home delivery for even more convenience. Some restrictions apply."
+            button [ref=146]
+              svg_root
+            image
+          list_item
+            anchor [ref=147, loc=href:/us/en/circular/buy-back/, url=https://www.ikea.com/us/en/circular/buy-back/]
+              heading
+                text "Buyback & Resell"
+            paragraph
+              text "Have IKEA furniture that needs a new home? IKEA Family members can sell select gently used IKEA furniture in exchange for in-store credit!"
+            button [ref=148]
+              svg_root
+            image
+        container [ref=149]
+    container
+      paragraph
+        text "Your living room has never been more important. It's where you work, your family spends time together, and your friends come together. Explore our premium selections sure to impress, no matter the occasion."
+      paragraph
+        text "Our expansive collection of living room furniture and décor will get you from start to finish all in one place. Stylize your current living room set-up, discover our textiles, lighting, rugs, or general décor."
+      paragraph
+        text "With IKEA, you can trust that your living room furniture is not only modern but functional, with our wide array of space-saving tech we include many products to declutter and create space where it’s needed most. You can count on your furniture lasting with our 10-year limited warranty on sofas and armchairs."
+  container
+    heading
+      text "Footer"
+    heading
+      text "Join IKEA Family"
+    paragraph
+      text "Bring your ideas to life with special discounts, inspiration, and lots of good things in store. It's all free."
+    paragraph
+      anchor [ref=150, url=https://www.ikea.com/us/en/ikea-family/]
+        text "See more"
+    anchor [ref=151, loc=href:/us/en/profile/login, url=https://www.ikea.com/us/en/profile/login]
+      text "Join or log in"
+    heading
+      text "Join IKEA Business Network"
+    paragraph
+      text "Enjoy a number of unique benefits to create a better life at work."
+    paragraph
+      anchor [ref=152, loc=href:/us/en/ikea-business/network/, url=https://www.ikea.com/us/en/ikea-business/network/]
+        text "See more"
+    anchor [ref=153, url=https://www.ikea.com/us/en/business-profile/register-network]
+      text "Join or log in"
+    unordered_list
+      list_item
+        heading
+          text "Help"
+        unordered_list "HelpCustomer serviceFAQMy ordersContact UsProduct RecallsReturn PolicyWarrantiesFeedback"
+          list_item
+            anchor [ref=154, loc=role:link[name="Customer service"], url=https://www.ikea.com/us/en/customer-service/]
+              text "Customer service"
+          list_item
+            anchor [ref=155, loc=href:/us/en/customer-service/faq/, url=https://www.ikea.com/us/en/customer-service/faq/]
+              text "FAQ"
+          list_item
+            anchor [ref=156, loc=href:/us/en/customer-service/track-manage-order/, url=https://www.ikea.com/us/en/customer-service/track-manage-order/]
+              text "My orders"
+          list_item
+            anchor [ref=157, loc=href:/us/en/customer-service/support/, url=https://www.ikea.com/us/en/customer-service/support/]
+              text "Contact Us"
+          list_item
+            anchor [ref=158, loc=href:/us/en/customer-service/product-support/recalls/, url=https://www.ikea.com/us/en/customer-service/product-support/recalls/]
+              text "Product Recalls"
+          list_item
+            anchor [ref=159, loc=href:/us/en/customer-service/returns-claims/, url=https://www.ikea.com/us/en/customer-service/returns-claims/]
+              text "Return Policy"
+          list_item
+            anchor [ref=160, loc=href:/us/en/customer-service/returns-claims/guarantee/, url=https://www.ikea.com/us/en/customer-service/returns-claims/guarantee/]
+              text "Warranties"
+          list_item
+            anchor [ref=161, loc=role:link[name="Feedback"], url=https://www.ikea.com/us/en/customer-service/]
+              text "Feedback"
+      list_item
+        heading
+          text "Shop & Learn"
+        unordered_list "Shop & LearnFind a LocationIKEA ServicesIKEA FamilyIKEA for BusinessIKEA Planning ToolsIKEA BrochuresBuying guidesPayment optionsGift CardsIKEA Credit Card ManagementIKEA Credit CardsCash App Afterpay..."
+          list_item
+            anchor [ref=162, loc=href:/us/en/stores/, url=https://www.ikea.com/us/en/stores/]
+              text "Find a Location"
+          list_item
+            anchor [ref=163, loc=role:link[name="IKEA Services"], url=https://www.ikea.com/us/en/customer-service/services/]
+              text "IKEA Services"
+          list_item
+            anchor [ref=164, loc=role:link[name="IKEA Family"], url=https://www.ikea.com/us/en/ikea-family/]
+              text "IKEA Family"
+          list_item
+            anchor [ref=165, loc=href:/us/en/ikea-business/, url=https://www.ikea.com/us/en/ikea-business/]
+              text "IKEA for Business"
+          list_item
+            anchor [ref=166, loc=href:/us/en/planners/, url=https://www.ikea.com/us/en/planners/]
+              text "IKEA Planning Tools"
+          list_item
+            anchor [ref=167, loc=href:/us/en/customer-service/catalogues/, url=https://www.ikea.com/us/en/customer-service/catalogues/]
+              text "IKEA Brochures"
+          list_item
+            anchor [ref=168, loc=href:/us/en/customer-service/product-support/buying-guides/, url=https://www.ikea.com/us/en/customer-service/product-support/buying-guides/]
+              text "Buying guides"
+          list_item
+            anchor [ref=169, loc=href:/us/en/customer-service/payment-options/, url=https://www.ikea.com/us/en/customer-service/payment-options/]
+              text "Payment options"
+          list_item
+            anchor [ref=170, loc=href:/us/en/customer-service/gift-cards-pub3d1efe50/, url=https://www.ikea.com/us/en/customer-service/gift-cards-pub3d1efe50/]
+              text "Gift Cards"
+          list_item
+            anchor [ref=171, loc=href:https://d.comenity.net/ikea/, url=https://d.comenity.net/ikea/]
+              text "IKEA Credit Card Management"
+          list_item
+            anchor [ref=172, loc=href:/us/en/customer-service/services/finance-options/ikea-credit-cards-pub9b4272b0/, url=https://www.ikea.com/us/en/customer-service/services/finance-options/ikea-credit-cards-pub9b4272b0/]
+              text "IKEA Credit Cards"
+          list_item
+            anchor [ref=173, loc=role:link[name="Cash App Afterpay"], url=https://www.ikea.com/us/en/customer-service/services/finance-options/introducing-afterpay-pub5503e420/]
+              text "Cash App Afterpay"
+          list_item
+            anchor [ref=174, loc=href:/us/en/customer-service/mobile-apps/, url=https://www.ikea.com/us/en/customer-service/mobile-apps/]
+              text "Explore the New IKEA App"
+      list_item
+        heading
+          text "About IKEA"
+        unordered_list "About IKEAThis is IKEACareersNewsroomLife at HomeIKEA FoundationSafety at Home"
+          list_item
+            anchor [ref=175, loc=href:/us/en/this-is-ikea/, url=https://www.ikea.com/us/en/this-is-ikea/]
+              text "This is IKEA"
+          list_item
+            anchor [ref=176, loc=href:https://seeacareerwithus.com/, url=https://seeacareerwithus.com/]
+              text "Careers"
+          list_item
+            anchor [ref=177, loc=href:/us/en/newsroom/, url=https://www.ikea.com/us/en/newsroom/]
+              text "Newsroom"
+          list_item
+            anchor [ref=178, loc=href:/us/en/life-at-home/, url=https://www.ikea.com/us/en/life-at-home/]
+              text "Life at Home"
+          list_item
+            anchor [ref=179, loc=href:https://ikeafoundation.org/, url=https://ikeafoundation.org/]
+              text "IKEA Foundation"
+          list_item
+            anchor [ref=180, loc=href:/us/en/safety-at-home/, url=https://www.ikea.com/us/en/safety-at-home/]
+              text "Safety at Home"
+      list_item
+        heading
+          text "Legal"
+        unordered_list "LegalPrivacy & SecurityPrivacy policyTerms and conditionsIKEA Children’s Product RegistrationAccessibilityIKEA SMÅLAND Privacy notice"
+          list_item
+            anchor [ref=181, loc=href:/us/en/customer-service/privacy-and-security-pub8a9dd8e1/, url=https://www.ikea.com/us/en/customer-service/privacy-and-security-pub8a9dd8e1/]
+              text "Privacy & Security"
+          list_item
+            anchor [ref=182, url=https://www.ikea.com/us/en/customer-service/privacy-policy/]
+              text "Privacy policy"
+          list_item
+            anchor [ref=183, loc=href:/us/en/customer-service/terms-conditions/, url=https://www.ikea.com/us/en/customer-service/terms-conditions/]
+              text "Terms and conditions"
+          list_item
+            anchor [ref=184, loc=href:https://info.ikea-usa.com/registration/, url=https://info.ikea-usa.com/registration/]
+              text "IKEA Children’s Product Registration"
+          list_item
+            anchor [ref=185, url=https://www.ikea.com/us/en/customer-service/accessibility/]
+              text "Accessibility"
+          list_item
+            anchor [ref=186, loc=href:/us/en/customer-service/privacy-policy/ikea-smaland-privacy-notice-pubf7ed5e70/, url=https://www.ikea.com/us/en/customer-service/privacy-policy/ikea-smaland-privacy-notice-pubf7ed5e70/]
+              text "IKEA SMÅLAND Privacy notice"
+    unordered_list
+      list_item
+        anchor "Follow IKEA on Facebook" [ref=187, loc=css:a[aria-label="Follow IKEA on Facebook"], url=https://www.facebook.com/IKEAUSA]
+          svg_root
+      list_item
+        anchor "Follow IKEA on Instagram" [ref=188, loc=css:a[aria-label="Follow IKEA on Instagram"], url=https://www.instagram.com/IKEAUSA/]
+          svg_root
+      list_item
+        anchor "Follow IKEA on Pinterest" [ref=189, loc=css:a[aria-label="Follow IKEA on Pinterest"], url=https://www.pinterest.com/IKEAUSA/]
+          svg_root
+      list_item
+        anchor "Follow IKEA on X" [ref=190, loc=css:a[aria-label="Follow IKEA on X"], url=https://x.com/IKEAUSA]
+          svg_root
+      list_item
+        anchor "Follow IKEA on Youtube" [ref=191, loc=css:a[aria-label="Follow IKEA on Youtube"], url=https://www.youtube.com/user/IKEAUSA]
+          svg_root
+    unordered_list
+      list_item
+        image
+      list_item
+        image
+      list_item
+        image
+      list_item
+        image
+      list_item
+        image
+      list_item
+        image
+      list_item
+        image
+      list_item
+        image
+      list_item
+        image
+      list_item
+        image
+      list_item
+        image
+      list_item
+        image
+      list_item
+        image
+    button [ref=192, loc=role:button[name="Cookie settings"]]
+      svg_root
+      text "Cookie settings"
+    button "EN US English, Change language or country/region, current language is English" [ref=193]
+      svg_root
+      text "US"
+      text "English"
+    paragraph
+      text "© Inter IKEA Systems B.V. 1999-2026"
+    unordered_list
+      list_item
+        anchor [ref=194, loc=href:/us/en/customer-service/cookie-policy/, url=https://www.ikea.com/us/en/customer-service/cookie-policy/]
+          text "Cookie policy"
+      list_item
+        anchor [ref=195, url=https://www.ikea.com/us/en/customer-service/privacy-policy/]
+          text "Privacy policy"
+      list_item
+        anchor [ref=196, loc=href:/us/en/customer-service/privacy-policy/#0bab4520-16a6-11ee-8ddc-edd1c826c198, url=https://www.ikea.com/us/en/customer-service/privacy-policy/#0bab4520-16a6-11ee-8ddc-edd1c826c198]
+          text "California Notice at Collection"
+  button [ref=197]
+    svg_root
+    text "Close"

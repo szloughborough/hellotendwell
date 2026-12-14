@@ -1,0 +1,184 @@
+[
+  {
+    "path": "/guides/",
+    "visible": "visible",
+    "cardLabels": [],
+    "headings": [
+      "H1: A little research goes a long way.",
+      "H3: Robot Vacuum Buying Guide: Choose for Your Home",
+      "H3: Robot Vacuum and Mop Combos: What to Compare",
+      "H3: Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep",
+      "H3: Robot Vacuums for Carpet: Mop Handling, Rugs and Room Access",
+      "H3: Robot Vacuums for Hardwood Floors: Water and Brush Choices",
+      "H3: Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do",
+      "H3: Robot Vacuum Obstacle Avoidance: What Claims Really Mean"
+    ],
+    "css": [
+      "http://127.0.0.1:8765/assets/style.css"
+    ],
+    "imgs": [
+      {
+        "src": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "complete": true,
+        "natural": 300,
+        "loading": "lazy"
+      },
+      {
+        "src": "http://127.0.0.1:8765/assets/guide-p02.svg",
+        "complete": true,
+        "natural": 300,
+        "loading": "lazy"
+      },
+      {
+        "src": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "complete": true,
+        "natural": 300,
+        "loading": "lazy"
+      },
+      {
+        "src": "http://127.0.0.1:8765/assets/guide-p04.svg",
+        "complete": true,
+        "natural": 300,
+        "loading": "lazy"
+      },
+      {
+        "src": "http://127.0.0.1:8765/assets/guide-p05.svg",
+        "complete": true,
+        "natural": 300,
+        "loading": "lazy"
+      }
+    ]
+  },
+  {
+    "path": "/blog/best-robot-vacuum-for-pet-hair/",
+    "visible": "visible",
+    "cardLabels": [
+      {
+        "text": "Robot vacuums",
+        "color": "rgb(120, 131, 113)",
+        "bg": "rgb(255, 254, 251)",
+        "font": "8px"
+      },
+      {
+        "text": "Robot vacuums",
+        "color": "rgb(120, 131, 113)",
+        "bg": "rgb(255, 254, 251)",
+        "font": "8px"
+      }
+    ],
+    "headings": [
+      "H1: Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep",
+      "H2: A pet-hair shortlist starts with the surface",
+      "H2: The short answer",
+      "H2: Southwest: dry grit at the entryway",
+      "H2: Describe the hair problem",
+      "H2: Inspect the parts you will clean",
+      "H2: Keep accident handling separate",
+      "H2: Evaluate a normal week"
+    ],
+    "css": [
+      "http://127.0.0.1:8765/assets/style.css"
+    ],
+    "imgs": [
+      {
+        "src": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "complete": true,
+        "natural": 300,
+        "loading": "auto"
+      },
+      {
+        "src": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "complete": true,
+        "natural": 500,
+        "loading": "lazy"
+      },
+      {
+        "src": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "complete": false,
+        "natural": 500,
+        "loading": "lazy"
+      },
+      {
+        "src": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "complete": false,
+        "natural": 0,
+        "loading": "lazy"
+      },
+      {
+        "src": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "complete": true,
+        "natural": 300,
+        "loading": "lazy"
+      }
+    ]
+  },
+  {
+    "path": "/products/dreame-x50-ultra/",
+    "visible": "visible",
+    "cardLabels": [
+      {
+        "text": "Robot vacuums",
+        "color": "rgb(120, 131, 113)",
+        "bg": "rgb(255, 254, 251)",
+        "font": "8px"
+      },
+      {
+        "text": "Robot vacuums",
+        "color": "rgb(120, 131, 113)",
+        "bg": "rgb(255, 254, 251)",
+        "font": "8px"
+      },
+      {
+        "text": "Robot vacuums",
+        "color": "rgb(120, 131, 113)",
+        "bg": "rgb(255, 254, 251)",
+        "font": "8px"
+      }
+    ],
+    "headings": [
+      "H1: Dreame X50 Ultra",
+      "H2: A dated reference for your budget",
+      "H2: Match this model to your home",
+      "H2: Key benefits to evaluate",
+      "H2: Key specifications",
+      "H2: Product features",
+      "H2: Application & usage scenarios",
+      "H2: Product details & version checks"
+    ],
+    "css": [
+      "http://127.0.0.1:8765/assets/style.css"
+    ],
+    "imgs": [
+      {
+        "src": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "complete": true,
+        "natural": 500,
+        "loading": "eager"
+      },
+      {
+        "src": "http://127.0.0.1:8765/assets/products/B0F3J6FR1H.jpg",
+        "complete": false,
+        "natural": 0,
+        "loading": "lazy"
+      },
+      {
+        "src": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "complete": true,
+        "natural": 500,
+        "loading": "lazy"
+      },
+      {
+        "src": "http://127.0.0.1:8765/assets/products/B0DLH247PS.jpg",
+        "complete": false,
+        "natural": 0,
+        "loading": "lazy"
+      },
+      {
+        "src": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "complete": true,
+        "natural": 300,
+        "loading": "lazy"
+      }
+    ]
+  }
+]

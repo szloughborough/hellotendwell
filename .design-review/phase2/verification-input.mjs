@@ -1,0 +1,19 @@
+const fs=await import('node:fs/promises');const task=await taskSpace(2);const p=task.page('p1');const result={keyboard:[],zoom:[],touch:[]};
+await p.goto('http://127.0.0.1:8765/');await p.cdp('Emulation.setDeviceMetricsOverride',{width:390,height:900,deviceScaleFactor:1,mobile:false});
+await p.focus('.menu-toggle');await p.keyboard.press('Enter');await p.keyboard.press('Tab');result.keyboard.push(await p.evaluate(()=>({action:'Enter menu then Tab',expanded:document.querySelector('.menu-toggle').getAttribute('aria-expanded'),focus:document.activeElement.textContent.trim(),visible:!!document.activeElement.getClientRects().length,outline:getComputedStyle(document.activeElement).outline})));
+await p.keyboard.press('Escape');result.keyboard.push(await p.evaluate(()=>({action:'Escape inside menu',expanded:document.querySelector('.menu-toggle').getAttribute('aria-expanded'),focus:document.activeElement.className,visible:!!document.activeElement.getClientRects().length,outline:getComputedStyle(document.activeElement).outline})));
+await p.focus('.skip');await p.keyboard.press('Enter');result.keyboard.push(await p.evaluate(()=>({action:'Skip link Enter',hash:location.hash,active:document.activeElement.id,mainTop:document.querySelector('main').getBoundingClientRect().top})));
+for(const path of ['/guides/','/products/','/blog/best-robot-vacuum-for-pet-hair/','/products/dreame-x50-ultra/','/compare/']){
+ await p.goto('http://127.0.0.1:8765'+path);await p.cdp('Emulation.setDeviceMetricsOverride',{width:1280,height:900,deviceScaleFactor:1,mobile:false});
+ await p.keyboard.press('Control+0');await p.keyboard.press('Control++');await p.keyboard.press('Control++');await p.keyboard.press('Control++');await p.keyboard.press('Control++');
+ result.zoom.push(await p.evaluate(()=>({url:location.pathname,innerWidth,devicePixelRatio,visualScale:visualViewport.scale,client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth,bodyFont:getComputedStyle(document.body).fontSize})));
+ await p.keyboard.press('Control+0');
+}
+await p.cdp('Emulation.setDeviceMetricsOverride',{width:390,height:900,deviceScaleFactor:1,mobile:true});await p.cdp('Emulation.setTouchEmulationEnabled',{enabled:true,maxTouchPoints:1});await p.goto('http://127.0.0.1:8765/');
+const tap=async selector=>{const b=await p.evaluate(s=>{const r=document.querySelector(s).getBoundingClientRect();return{x:r.x+r.width/2,y:r.y+r.height/2}},selector);await p.cdp('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{...b,radiusX:4,radiusY:4,force:1}]});await p.cdp('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]})};
+await tap('.menu-toggle');result.touch.push(await p.evaluate(()=>({action:'synthetic tap menu',expanded:document.querySelector('.menu-toggle').getAttribute('aria-expanded')})));await tap('.menu-toggle');
+await p.cdp('Input.synthesizeScrollGesture',{x:200,y:700,yDistance:-500,speed:600,gestureSourceType:'touch'});result.touch.push(await p.evaluate(()=>({action:'synthetic vertical touch scroll',scrollY})));
+await p.goto('http://127.0.0.1:8765/guides/');await p.screenshot({path:'H:/codex/hellotendwell/screenshots/after/verification/guides-390.png'});
+await p.goto('http://127.0.0.1:8765/products/');await p.screenshot({path:'H:/codex/hellotendwell/screenshots/after/verification/products-390.png'});
+await p.cdp('Emulation.setTouchEmulationEnabled',{enabled:false});await p.cdp('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});await p.goto('http://127.0.0.1:8765/guides/');await p.screenshot({path:'H:/codex/hellotendwell/screenshots/after/verification/guides-1440.png'});
+await fs.writeFile('H:/codex/hellotendwell/.design-review/phase2/verification-input.json',JSON.stringify(result,null,2));console.log(result);console.log(await p.events());

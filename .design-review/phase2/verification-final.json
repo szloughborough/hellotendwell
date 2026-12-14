@@ -1,0 +1,1305 @@
+{
+  "keyboard": [
+    {
+      "action": "Enter then Tab",
+      "focus": "Buying guides",
+      "outline": "rgb(37, 93, 162) solid 3px"
+    },
+    {
+      "action": "Escape",
+      "focus": "menu-toggle",
+      "expanded": "false",
+      "outline": "rgb(37, 93, 162) solid 3px"
+    }
+  ],
+  "resize": [
+    {
+      "url": "/guides/",
+      "method": "CSS zoom 2 (browser keyboard zoom unavailable)",
+      "zoom": "2",
+      "client": 1265,
+      "scroll": 1265,
+      "bodyFont": "18px"
+    },
+    {
+      "url": "/products/",
+      "method": "CSS zoom 2 (browser keyboard zoom unavailable)",
+      "zoom": "2",
+      "client": 1265,
+      "scroll": 1265,
+      "bodyFont": "18px"
+    },
+    {
+      "url": "/blog/best-robot-vacuum-for-pet-hair/",
+      "method": "CSS zoom 2 (browser keyboard zoom unavailable)",
+      "zoom": "2",
+      "client": 1265,
+      "scroll": 1265,
+      "bodyFont": "18px"
+    },
+    {
+      "url": "/products/dreame-x50-ultra/",
+      "method": "CSS zoom 2 (browser keyboard zoom unavailable)",
+      "zoom": "2",
+      "client": 1265,
+      "scroll": 1265,
+      "bodyFont": "18px"
+    },
+    {
+      "url": "/compare/",
+      "method": "CSS zoom 2 (browser keyboard zoom unavailable)",
+      "zoom": "2",
+      "client": 1265,
+      "scroll": 1265,
+      "bodyFont": "18px"
+    }
+  ],
+  "touch": [
+    {
+      "action": "synthetic tap",
+      "expanded": "true"
+    },
+    {
+      "action": "synthetic touch scroll",
+      "scrollY": 0
+    }
+  ],
+  "titles": [
+    {
+      "path": "/guides/",
+      "width": 1440,
+      "targets": [
+        {
+          "h": 44,
+          "text": "Robot Vacuum Buying Guide: Choose for Your Home"
+        },
+        {
+          "h": 44,
+          "text": "Robot Vacuum and Mop Combos: What to Compare"
+        },
+        {
+          "h": 57.5,
+          "text": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+        },
+        {
+          "h": 57.5,
+          "text": "Robot Vacuums for Carpet: Mop Handling, Rugs and Room Access"
+        },
+        {
+          "h": 57.5,
+          "text": "Robot Vacuums for Hardwood Floors: Water and Brush Choices"
+        },
+        {
+          "h": 57.5,
+          "text": "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do"
+        },
+        {
+          "h": 57.5,
+          "text": "Robot Vacuum Obstacle Avoidance: What Claims Really Mean"
+        },
+        {
+          "h": 57.5,
+          "text": "Roborock vs Dreame: Compare the Models That Fit Your Home"
+        },
+        {
+          "h": 57.5,
+          "text": "Roborock vs ECOVACS: Which Features Fit Your Home"
+        },
+        {
+          "h": 57.5,
+          "text": "Will the Roborock Saros 10R Fit? Furniture and Dock Planning"
+        },
+        {
+          "h": 44,
+          "text": "Dreame X50 Ultra: A Research Based Buying Guide"
+        },
+        {
+          "h": 57.5,
+          "text": "Robot Vacuum Not Charging: Checks Before Replacement"
+        },
+        {
+          "h": 57.5,
+          "text": "Vacuum Mop Combos for Hard Floors: A Buying Guide"
+        },
+        {
+          "h": 57.5,
+          "text": "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs"
+        },
+        {
+          "h": 57.5,
+          "text": "Steam Vacuum Cleaners: What the Product Actually Does"
+        },
+        {
+          "h": 57.5,
+          "text": "Carpet Cleaning Machines: Choose for Your Household"
+        },
+        {
+          "h": 44,
+          "text": "Carpet Cleaners for Pet Messes: Limits and Upkeep"
+        },
+        {
+          "h": 57.5,
+          "text": "Tineco Vacuum Mops: Compare Models and Maintenance"
+        },
+        {
+          "h": 57.5,
+          "text": "Wet Dry Vacuum vs Steam Mop: Which Job Needs Which"
+        },
+        {
+          "h": 44,
+          "text": "All in One Washer Dryer Buying Guide"
+        },
+        {
+          "h": 57.5,
+          "text": "Ventless Washer Dryer Combos: Installation and Drying"
+        },
+        {
+          "h": 44,
+          "text": "Heat Pump Dryers: Space, Cycles and Maintenance"
+        },
+        {
+          "h": 57.5,
+          "text": "Compact Washer and Dryer Sets: Measure Before Buying"
+        },
+        {
+          "h": 57.5,
+          "text": "Washer Dryer Combos for Apartments: A Fit Checklist"
+        },
+        {
+          "h": 44,
+          "text": "Washer Dryer Combo vs Separate Machines"
+        },
+        {
+          "h": 57.5,
+          "text": "Heat Pump vs Vented Dryers: Installation and Tradeoffs"
+        },
+        {
+          "h": 57.5,
+          "text": "Midea Washer Dryer Combo: Models and Buying Checks"
+        },
+        {
+          "h": 44,
+          "text": "Robot Lawn Mower Buying Guide by Yard Layout"
+        },
+        {
+          "h": 57.5,
+          "text": "Robot Mowers for One Acre: Capacity Beyond the Headline"
+        },
+        {
+          "h": 57.5,
+          "text": "Robot Mowers for Small Yards: Narrow Spaces and Setup"
+        },
+        {
+          "h": 57.5,
+          "text": "Robot Mowers for Hills: Slope Ratings and Yard Limits"
+        },
+        {
+          "h": 44,
+          "text": "Wire Free Robot Mowers: LiDAR, RTK and Vision"
+        },
+        {
+          "h": 57.5,
+          "text": "ECOVACS GOAT O1000 RTK: Model and Garage Bundle Guide"
+        },
+        {
+          "h": 44,
+          "text": "Dreame A3 AWD Pro: Compare Capacity Versions"
+        },
+        {
+          "h": 57.5,
+          "text": "Mammotion LUBA 3 AWD: Household Fit and Alternatives"
+        },
+        {
+          "h": 44,
+          "text": "Robotic Pool Cleaner Buying Guide"
+        },
+        {
+          "h": 44,
+          "text": "Cordless Pool Robots: Battery and Retrieval Tradeoffs"
+        },
+        {
+          "h": 44,
+          "text": "Robotic Cleaners for Inground Pools"
+        },
+        {
+          "h": 44,
+          "text": "Robotic Cleaners for Above Ground Pools"
+        },
+        {
+          "h": 57.5,
+          "text": "Robotic Pool Skimmers: Surface Debris and Daily Upkeep"
+        },
+        {
+          "h": 44,
+          "text": "Beatbot vs Aiper: Compare by Pool Cleaning Task"
+        },
+        {
+          "h": 44,
+          "text": "Beatbot vs Dolphin: Cordless and Corded Tradeoffs"
+        },
+        {
+          "h": 57.5,
+          "text": "Robotic vs Suction Pool Cleaners: Setup and Ownership"
+        },
+        {
+          "h": 57.5,
+          "text": "Window Cleaning Robots: Glass Layout and Setup Guide"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS WINBOT W3 OMNI: Fit, Setup and Upkeep"
+        },
+        {
+          "h": 57.5,
+          "text": "ECOVACS WINBOT W2S: Model and Station Differences"
+        },
+        {
+          "h": 44,
+          "text": "Portable Dishwashers: Space, Hookups and Capacity"
+        },
+        {
+          "h": 44,
+          "text": "Countertop Dishwashers: Tank and Faucet Options"
+        },
+        {
+          "h": 44,
+          "text": "Drawer Dishwashers: Installation and Daily Use"
+        },
+        {
+          "h": 44,
+          "text": "Built In Dishwasher Buying Checklist"
+        }
+      ]
+    },
+    {
+      "path": "/guides/",
+      "width": 768,
+      "targets": [
+        {
+          "h": 57.5,
+          "text": "Robot Vacuum Buying Guide: Choose for Your Home"
+        },
+        {
+          "h": 57.5,
+          "text": "Robot Vacuum and Mop Combos: What to Compare"
+        },
+        {
+          "h": 86.25,
+          "text": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+        },
+        {
+          "h": 86.25,
+          "text": "Robot Vacuums for Carpet: Mop Handling, Rugs and Room Access"
+        },
+        {
+          "h": 86.25,
+          "text": "Robot Vacuums for Hardwood Floors: Water and Brush Choices"
+        },
+        {
+          "h": 86.25,
+          "text": "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do"
+        },
+        {
+          "h": 86.25,
+          "text": "Robot Vacuum Obstacle Avoidance: What Claims Really Mean"
+        },
+        {
+          "h": 86.25,
+          "text": "Roborock vs Dreame: Compare the Models That Fit Your Home"
+        },
+        {
+          "h": 57.5,
+          "text": "Roborock vs ECOVACS: Which Features Fit Your Home"
+        },
+        {
+          "h": 86.25,
+          "text": "Will the Roborock Saros 10R Fit? Furniture and Dock Planning"
+        },
+        {
+          "h": 57.5,
+          "text": "Dreame X50 Ultra: A Research Based Buying Guide"
+        },
+        {
+          "h": 57.5,
+          "text": "Robot Vacuum Not Charging: Checks Before Replacement"
+        },
+        {
+          "h": 57.5,
+          "text": "Vacuum Mop Combos for Hard Floors: A Buying Guide"
+        },
+        {
+          "h": 57.5,
+          "text": "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs"
+        },
+        {
+          "h": 57.5,
+          "text": "Steam Vacuum Cleaners: What the Product Actually Does"
+        },
+        {
+          "h": 57.5,
+          "text": "Carpet Cleaning Machines: Choose for Your Household"
+        },
+        {
+          "h": 57.5,
+          "text": "Carpet Cleaners for Pet Messes: Limits and Upkeep"
+        },
+        {
+          "h": 86.25,
+          "text": "Tineco Vacuum Mops: Compare Models and Maintenance"
+        },
+        {
+          "h": 57.5,
+          "text": "Wet Dry Vacuum vs Steam Mop: Which Job Needs Which"
+        },
+        {
+          "h": 57.5,
+          "text": "All in One Washer Dryer Buying Guide"
+        },
+        {
+          "h": 86.25,
+          "text": "Ventless Washer Dryer Combos: Installation and Drying"
+        },
+        {
+          "h": 57.5,
+          "text": "Heat Pump Dryers: Space, Cycles and Maintenance"
+        },
+        {
+          "h": 57.5,
+          "text": "Compact Washer and Dryer Sets: Measure Before Buying"
+        },
+        {
+          "h": 57.5,
+          "text": "Washer Dryer Combos for Apartments: A Fit Checklist"
+        },
+        {
+          "h": 57.5,
+          "text": "Washer Dryer Combo vs Separate Machines"
+        },
+        {
+          "h": 57.5,
+          "text": "Heat Pump vs Vented Dryers: Installation and Tradeoffs"
+        },
+        {
+          "h": 57.5,
+          "text": "Midea Washer Dryer Combo: Models and Buying Checks"
+        },
+        {
+          "h": 57.5,
+          "text": "Robot Lawn Mower Buying Guide by Yard Layout"
+        },
+        {
+          "h": 57.5,
+          "text": "Robot Mowers for One Acre: Capacity Beyond the Headline"
+        },
+        {
+          "h": 86.25,
+          "text": "Robot Mowers for Small Yards: Narrow Spaces and Setup"
+        },
+        {
+          "h": 57.5,
+          "text": "Robot Mowers for Hills: Slope Ratings and Yard Limits"
+        },
+        {
+          "h": 57.5,
+          "text": "Wire Free Robot Mowers: LiDAR, RTK and Vision"
+        },
+        {
+          "h": 86.25,
+          "text": "ECOVACS GOAT O1000 RTK: Model and Garage Bundle Guide"
+        },
+        {
+          "h": 57.5,
+          "text": "Dreame A3 AWD Pro: Compare Capacity Versions"
+        },
+        {
+          "h": 86.25,
+          "text": "Mammotion LUBA 3 AWD: Household Fit and Alternatives"
+        },
+        {
+          "h": 57.5,
+          "text": "Robotic Pool Cleaner Buying Guide"
+        },
+        {
+          "h": 57.5,
+          "text": "Cordless Pool Robots: Battery and Retrieval Tradeoffs"
+        },
+        {
+          "h": 57.5,
+          "text": "Robotic Cleaners for Inground Pools"
+        },
+        {
+          "h": 57.5,
+          "text": "Robotic Cleaners for Above Ground Pools"
+        },
+        {
+          "h": 86.25,
+          "text": "Robotic Pool Skimmers: Surface Debris and Daily Upkeep"
+        },
+        {
+          "h": 57.5,
+          "text": "Beatbot vs Aiper: Compare by Pool Cleaning Task"
+        },
+        {
+          "h": 57.5,
+          "text": "Beatbot vs Dolphin: Cordless and Corded Tradeoffs"
+        },
+        {
+          "h": 86.25,
+          "text": "Robotic vs Suction Pool Cleaners: Setup and Ownership"
+        },
+        {
+          "h": 57.5,
+          "text": "Window Cleaning Robots: Glass Layout and Setup Guide"
+        },
+        {
+          "h": 57.5,
+          "text": "ECOVACS WINBOT W3 OMNI: Fit, Setup and Upkeep"
+        },
+        {
+          "h": 57.5,
+          "text": "ECOVACS WINBOT W2S: Model and Station Differences"
+        },
+        {
+          "h": 57.5,
+          "text": "Portable Dishwashers: Space, Hookups and Capacity"
+        },
+        {
+          "h": 57.5,
+          "text": "Countertop Dishwashers: Tank and Faucet Options"
+        },
+        {
+          "h": 57.5,
+          "text": "Drawer Dishwashers: Installation and Daily Use"
+        },
+        {
+          "h": 57.5,
+          "text": "Built In Dishwasher Buying Checklist"
+        }
+      ]
+    },
+    {
+      "path": "/guides/",
+      "width": 390,
+      "targets": [
+        {
+          "h": 57.5,
+          "text": "Robot Vacuum Buying Guide: Choose for Your Home"
+        },
+        {
+          "h": 57.5,
+          "text": "Robot Vacuum and Mop Combos: What to Compare"
+        },
+        {
+          "h": 86.25,
+          "text": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+        },
+        {
+          "h": 86.25,
+          "text": "Robot Vacuums for Carpet: Mop Handling, Rugs and Room Access"
+        },
+        {
+          "h": 86.25,
+          "text": "Robot Vacuums for Hardwood Floors: Water and Brush Choices"
+        },
+        {
+          "h": 86.25,
+          "text": "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do"
+        },
+        {
+          "h": 86.25,
+          "text": "Robot Vacuum Obstacle Avoidance: What Claims Really Mean"
+        },
+        {
+          "h": 86.25,
+          "text": "Roborock vs Dreame: Compare the Models That Fit Your Home"
+        },
+        {
+          "h": 57.5,
+          "text": "Roborock vs ECOVACS: Which Features Fit Your Home"
+        },
+        {
+          "h": 86.25,
+          "text": "Will the Roborock Saros 10R Fit? Furniture and Dock Planning"
+        },
+        {
+          "h": 57.5,
+          "text": "Dreame X50 Ultra: A Research Based Buying Guide"
+        },
+        {
+          "h": 57.5,
+          "text": "Robot Vacuum Not Charging: Checks Before Replacement"
+        },
+        {
+          "h": 57.5,
+          "text": "Vacuum Mop Combos for Hard Floors: A Buying Guide"
+        },
+        {
+          "h": 57.5,
+          "text": "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs"
+        },
+        {
+          "h": 86.25,
+          "text": "Steam Vacuum Cleaners: What the Product Actually Does"
+        },
+        {
+          "h": 57.5,
+          "text": "Carpet Cleaning Machines: Choose for Your Household"
+        },
+        {
+          "h": 57.5,
+          "text": "Carpet Cleaners for Pet Messes: Limits and Upkeep"
+        },
+        {
+          "h": 86.25,
+          "text": "Tineco Vacuum Mops: Compare Models and Maintenance"
+        },
+        {
+          "h": 57.5,
+          "text": "Wet Dry Vacuum vs Steam Mop: Which Job Needs Which"
+        },
+        {
+          "h": 57.5,
+          "text": "All in One Washer Dryer Buying Guide"
+        },
+        {
+          "h": 86.25,
+          "text": "Ventless Washer Dryer Combos: Installation and Drying"
+        },
+        {
+          "h": 57.5,
+          "text": "Heat Pump Dryers: Space, Cycles and Maintenance"
+        },
+        {
+          "h": 57.5,
+          "text": "Compact Washer and Dryer Sets: Measure Before Buying"
+        },
+        {
+          "h": 57.5,
+          "text": "Washer Dryer Combos for Apartments: A Fit Checklist"
+        },
+        {
+          "h": 57.5,
+          "text": "Washer Dryer Combo vs Separate Machines"
+        },
+        {
+          "h": 57.5,
+          "text": "Heat Pump vs Vented Dryers: Installation and Tradeoffs"
+        },
+        {
+          "h": 57.5,
+          "text": "Midea Washer Dryer Combo: Models and Buying Checks"
+        },
+        {
+          "h": 57.5,
+          "text": "Robot Lawn Mower Buying Guide by Yard Layout"
+        },
+        {
+          "h": 57.5,
+          "text": "Robot Mowers for One Acre: Capacity Beyond the Headline"
+        },
+        {
+          "h": 86.25,
+          "text": "Robot Mowers for Small Yards: Narrow Spaces and Setup"
+        },
+        {
+          "h": 57.5,
+          "text": "Robot Mowers for Hills: Slope Ratings and Yard Limits"
+        },
+        {
+          "h": 57.5,
+          "text": "Wire Free Robot Mowers: LiDAR, RTK and Vision"
+        },
+        {
+          "h": 86.25,
+          "text": "ECOVACS GOAT O1000 RTK: Model and Garage Bundle Guide"
+        },
+        {
+          "h": 57.5,
+          "text": "Dreame A3 AWD Pro: Compare Capacity Versions"
+        },
+        {
+          "h": 86.25,
+          "text": "Mammotion LUBA 3 AWD: Household Fit and Alternatives"
+        },
+        {
+          "h": 57.5,
+          "text": "Robotic Pool Cleaner Buying Guide"
+        },
+        {
+          "h": 57.5,
+          "text": "Cordless Pool Robots: Battery and Retrieval Tradeoffs"
+        },
+        {
+          "h": 57.5,
+          "text": "Robotic Cleaners for Inground Pools"
+        },
+        {
+          "h": 57.5,
+          "text": "Robotic Cleaners for Above Ground Pools"
+        },
+        {
+          "h": 86.25,
+          "text": "Robotic Pool Skimmers: Surface Debris and Daily Upkeep"
+        },
+        {
+          "h": 57.5,
+          "text": "Beatbot vs Aiper: Compare by Pool Cleaning Task"
+        },
+        {
+          "h": 57.5,
+          "text": "Beatbot vs Dolphin: Cordless and Corded Tradeoffs"
+        },
+        {
+          "h": 86.25,
+          "text": "Robotic vs Suction Pool Cleaners: Setup and Ownership"
+        },
+        {
+          "h": 57.5,
+          "text": "Window Cleaning Robots: Glass Layout and Setup Guide"
+        },
+        {
+          "h": 57.5,
+          "text": "ECOVACS WINBOT W3 OMNI: Fit, Setup and Upkeep"
+        },
+        {
+          "h": 57.5,
+          "text": "ECOVACS WINBOT W2S: Model and Station Differences"
+        },
+        {
+          "h": 57.5,
+          "text": "Portable Dishwashers: Space, Hookups and Capacity"
+        },
+        {
+          "h": 57.5,
+          "text": "Countertop Dishwashers: Tank and Faucet Options"
+        },
+        {
+          "h": 57.5,
+          "text": "Drawer Dishwashers: Installation and Daily Use"
+        },
+        {
+          "h": 57.5,
+          "text": "Built In Dishwasher Buying Checklist"
+        }
+      ]
+    },
+    {
+      "path": "/products/",
+      "width": 1440,
+      "targets": [
+        {
+          "h": 44,
+          "text": "Roborock Saros 10R"
+        },
+        {
+          "h": 44,
+          "text": "Roborock Saros 10"
+        },
+        {
+          "h": 44,
+          "text": "Roborock Qrevo Curv"
+        },
+        {
+          "h": 44,
+          "text": "Roborock Qrevo MaxV"
+        },
+        {
+          "h": 44,
+          "text": "Roborock Qrevo Pro"
+        },
+        {
+          "h": 44,
+          "text": "Roborock Qrevo Slim"
+        },
+        {
+          "h": 44,
+          "text": "Dreame X50 Ultra"
+        },
+        {
+          "h": 44,
+          "text": "Dreame X40 Ultra"
+        },
+        {
+          "h": 44,
+          "text": "Dreame L50 Ultra"
+        },
+        {
+          "h": 44,
+          "text": "Dreame L40s Ultra AE"
+        },
+        {
+          "h": 44,
+          "text": "Dreame D20 Pro Plus"
+        },
+        {
+          "h": 44,
+          "text": "Dreame Aqua10 Ultra Roller Complete"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS DEEBOT X8 PRO OMNI"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS DEEBOT X9 PRO OMNI"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS DEEBOT T50 PRO OMNI"
+        },
+        {
+          "h": 44,
+          "text": "Lefant M5 Pro"
+        },
+        {
+          "h": 44,
+          "text": "Dreame H15 Pro"
+        },
+        {
+          "h": 44,
+          "text": "Dreame H14 Pro"
+        },
+        {
+          "h": 44,
+          "text": "Dreame H15 Pro CarpetFlex"
+        },
+        {
+          "h": 44,
+          "text": "Roborock F25 Combo"
+        },
+        {
+          "h": 44,
+          "text": "Roborock F25 Ultra"
+        },
+        {
+          "h": 44,
+          "text": "Roborock F25 XT"
+        },
+        {
+          "h": 44,
+          "text": "Midea MLH25N7BWW Washer"
+        },
+        {
+          "h": 44,
+          "text": "Midea MLTW37A1BWW Washer"
+        },
+        {
+          "h": 44,
+          "text": "Midea MLTE37N1BWW Electric Dryer"
+        },
+        {
+          "h": 44,
+          "text": "Midea 2.7 cu. ft. Washer Dryer Combo"
+        },
+        {
+          "h": 44,
+          "text": "Midea MLTG37N1BWW Gas Dryer"
+        },
+        {
+          "h": 44,
+          "text": "Midea MLG45N1AWW Gas Dryer"
+        },
+        {
+          "h": 44,
+          "text": "Midea 4.4 cu. ft. Heat Pump Dryer"
+        },
+        {
+          "h": 44,
+          "text": "Dreame A3 AWD Pro 3500"
+        },
+        {
+          "h": 44,
+          "text": "Dreame A3 AWD 1000"
+        },
+        {
+          "h": 44,
+          "text": "Dreame A3 AWD 2000"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS GOAT O1000 LiDAR PRO"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS GOAT O1000 RTK"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS GOAT A2000 LiDAR PRO"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS GOAT A3000 LiDAR PRO"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS GOAT A2500 RTK"
+        },
+        {
+          "h": 44,
+          "text": "Beatbot Sora 10"
+        },
+        {
+          "h": 44,
+          "text": "Beatbot Sora 30"
+        },
+        {
+          "h": 44,
+          "text": "Beatbot AquaSense 2"
+        },
+        {
+          "h": 44,
+          "text": "Beatbot iSkim"
+        },
+        {
+          "h": 44,
+          "text": "Aiper EcoSurfer S2"
+        },
+        {
+          "h": 44,
+          "text": "Aiper Scuba S1 2026"
+        },
+        {
+          "h": 44,
+          "text": "Aiper Scuba V3"
+        },
+        {
+          "h": 44,
+          "text": "Aiper Scuba V3 Ultra"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS WINBOT W3 OMNI"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS WINBOT W2S OMNI"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS WINBOT W2 PRO OMNI"
+        },
+        {
+          "h": 44,
+          "text": "GarveeLife 5L Countertop Dishwasher"
+        },
+        {
+          "h": 44,
+          "text": "hOmeLabs 18-inch Built-in Dishwasher"
+        }
+      ]
+    },
+    {
+      "path": "/products/",
+      "width": 768,
+      "targets": [
+        {
+          "h": 44,
+          "text": "Roborock Saros 10R"
+        },
+        {
+          "h": 44,
+          "text": "Roborock Saros 10"
+        },
+        {
+          "h": 44,
+          "text": "Roborock Qrevo Curv"
+        },
+        {
+          "h": 44,
+          "text": "Roborock Qrevo MaxV"
+        },
+        {
+          "h": 44,
+          "text": "Roborock Qrevo Pro"
+        },
+        {
+          "h": 44,
+          "text": "Roborock Qrevo Slim"
+        },
+        {
+          "h": 44,
+          "text": "Dreame X50 Ultra"
+        },
+        {
+          "h": 44,
+          "text": "Dreame X40 Ultra"
+        },
+        {
+          "h": 44,
+          "text": "Dreame L50 Ultra"
+        },
+        {
+          "h": 44,
+          "text": "Dreame L40s Ultra AE"
+        },
+        {
+          "h": 44,
+          "text": "Dreame D20 Pro Plus"
+        },
+        {
+          "h": 59.78125,
+          "text": "Dreame Aqua10 Ultra Roller Complete"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS DEEBOT X8 PRO OMNI"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS DEEBOT X9 PRO OMNI"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS DEEBOT T50 PRO OMNI"
+        },
+        {
+          "h": 44,
+          "text": "Lefant M5 Pro"
+        },
+        {
+          "h": 44,
+          "text": "Dreame H15 Pro"
+        },
+        {
+          "h": 44,
+          "text": "Dreame H14 Pro"
+        },
+        {
+          "h": 44,
+          "text": "Dreame H15 Pro CarpetFlex"
+        },
+        {
+          "h": 44,
+          "text": "Roborock F25 Combo"
+        },
+        {
+          "h": 44,
+          "text": "Roborock F25 Ultra"
+        },
+        {
+          "h": 44,
+          "text": "Roborock F25 XT"
+        },
+        {
+          "h": 44,
+          "text": "Midea MLH25N7BWW Washer"
+        },
+        {
+          "h": 44,
+          "text": "Midea MLTW37A1BWW Washer"
+        },
+        {
+          "h": 59.78125,
+          "text": "Midea MLTE37N1BWW Electric Dryer"
+        },
+        {
+          "h": 59.78125,
+          "text": "Midea 2.7 cu. ft. Washer Dryer Combo"
+        },
+        {
+          "h": 44,
+          "text": "Midea MLTG37N1BWW Gas Dryer"
+        },
+        {
+          "h": 44,
+          "text": "Midea MLG45N1AWW Gas Dryer"
+        },
+        {
+          "h": 44,
+          "text": "Midea 4.4 cu. ft. Heat Pump Dryer"
+        },
+        {
+          "h": 44,
+          "text": "Dreame A3 AWD Pro 3500"
+        },
+        {
+          "h": 44,
+          "text": "Dreame A3 AWD 1000"
+        },
+        {
+          "h": 44,
+          "text": "Dreame A3 AWD 2000"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS GOAT O1000 LiDAR PRO"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS GOAT O1000 RTK"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS GOAT A2000 LiDAR PRO"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS GOAT A3000 LiDAR PRO"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS GOAT A2500 RTK"
+        },
+        {
+          "h": 44,
+          "text": "Beatbot Sora 10"
+        },
+        {
+          "h": 44,
+          "text": "Beatbot Sora 30"
+        },
+        {
+          "h": 44,
+          "text": "Beatbot AquaSense 2"
+        },
+        {
+          "h": 44,
+          "text": "Beatbot iSkim"
+        },
+        {
+          "h": 44,
+          "text": "Aiper EcoSurfer S2"
+        },
+        {
+          "h": 44,
+          "text": "Aiper Scuba S1 2026"
+        },
+        {
+          "h": 44,
+          "text": "Aiper Scuba V3"
+        },
+        {
+          "h": 44,
+          "text": "Aiper Scuba V3 Ultra"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS WINBOT W3 OMNI"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS WINBOT W2S OMNI"
+        },
+        {
+          "h": 44,
+          "text": "ECOVACS WINBOT W2 PRO OMNI"
+        },
+        {
+          "h": 59.78125,
+          "text": "GarveeLife 5L Countertop Dishwasher"
+        },
+        {
+          "h": 59.78125,
+          "text": "hOmeLabs 18-inch Built-in Dishwasher"
+        }
+      ]
+    },
+    {
+      "path": "/products/",
+      "width": 390,
+      "targets": [
+        {
+          "h": 44,
+          "text": "Roborock Saros 10R"
+        },
+        {
+          "h": 44,
+          "text": "Roborock Saros 10"
+        },
+        {
+          "h": 44,
+          "text": "Roborock Qrevo Curv"
+        },
+        {
+          "h": 44,
+          "text": "Roborock Qrevo MaxV"
+        },
+        {
+          "h": 44,
+          "text": "Roborock Qrevo Pro"
+        },
+        {
+          "h": 44,
+          "text": "Roborock Qrevo Slim"
+        },
+        {
+          "h": 44,
+          "text": "Dreame X50 Ultra"
+        },
+        {
+          "h": 44,
+          "text": "Dreame X40 Ultra"
+        },
+        {
+          "h": 44,
+          "text": "Dreame L50 Ultra"
+        },
+        {
+          "h": 44,
+          "text": "Dreame L40s Ultra AE"
+        },
+        {
+          "h": 44,
+          "text": "Dreame D20 Pro Plus"
+        },
+        {
+          "h": 57.1875,
+          "text": "Dreame Aqua10 Ultra Roller Complete"
+        },
+        {
+          "h": 57.1875,
+          "text": "ECOVACS DEEBOT X8 PRO OMNI"
+        },
+        {
+          "h": 57.1875,
+          "text": "ECOVACS DEEBOT X9 PRO OMNI"
+        },
+        {
+          "h": 57.1875,
+          "text": "ECOVACS DEEBOT T50 PRO OMNI"
+        },
+        {
+          "h": 44,
+          "text": "Lefant M5 Pro"
+        },
+        {
+          "h": 44,
+          "text": "Dreame H15 Pro"
+        },
+        {
+          "h": 44,
+          "text": "Dreame H14 Pro"
+        },
+        {
+          "h": 57.1875,
+          "text": "Dreame H15 Pro CarpetFlex"
+        },
+        {
+          "h": 44,
+          "text": "Roborock F25 Combo"
+        },
+        {
+          "h": 44,
+          "text": "Roborock F25 Ultra"
+        },
+        {
+          "h": 44,
+          "text": "Roborock F25 XT"
+        },
+        {
+          "h": 57.1875,
+          "text": "Midea MLH25N7BWW Washer"
+        },
+        {
+          "h": 57.1875,
+          "text": "Midea MLTW37A1BWW Washer"
+        },
+        {
+          "h": 57.1875,
+          "text": "Midea MLTE37N1BWW Electric Dryer"
+        },
+        {
+          "h": 57.1875,
+          "text": "Midea 2.7 cu. ft. Washer Dryer Combo"
+        },
+        {
+          "h": 57.1875,
+          "text": "Midea MLTG37N1BWW Gas Dryer"
+        },
+        {
+          "h": 57.1875,
+          "text": "Midea MLG45N1AWW Gas Dryer"
+        },
+        {
+          "h": 57.1875,
+          "text": "Midea 4.4 cu. ft. Heat Pump Dryer"
+        },
+        {
+          "h": 57.1875,
+          "text": "Dreame A3 AWD Pro 3500"
+        },
+        {
+          "h": 44,
+          "text": "Dreame A3 AWD 1000"
+        },
+        {
+          "h": 44,
+          "text": "Dreame A3 AWD 2000"
+        },
+        {
+          "h": 57.1875,
+          "text": "ECOVACS GOAT O1000 LiDAR PRO"
+        },
+        {
+          "h": 57.1875,
+          "text": "ECOVACS GOAT O1000 RTK"
+        },
+        {
+          "h": 57.1875,
+          "text": "ECOVACS GOAT A2000 LiDAR PRO"
+        },
+        {
+          "h": 57.1875,
+          "text": "ECOVACS GOAT A3000 LiDAR PRO"
+        },
+        {
+          "h": 57.1875,
+          "text": "ECOVACS GOAT A2500 RTK"
+        },
+        {
+          "h": 44,
+          "text": "Beatbot Sora 10"
+        },
+        {
+          "h": 44,
+          "text": "Beatbot Sora 30"
+        },
+        {
+          "h": 44,
+          "text": "Beatbot AquaSense 2"
+        },
+        {
+          "h": 44,
+          "text": "Beatbot iSkim"
+        },
+        {
+          "h": 44,
+          "text": "Aiper EcoSurfer S2"
+        },
+        {
+          "h": 44,
+          "text": "Aiper Scuba S1 2026"
+        },
+        {
+          "h": 44,
+          "text": "Aiper Scuba V3"
+        },
+        {
+          "h": 44,
+          "text": "Aiper Scuba V3 Ultra"
+        },
+        {
+          "h": 57.1875,
+          "text": "ECOVACS WINBOT W3 OMNI"
+        },
+        {
+          "h": 57.1875,
+          "text": "ECOVACS WINBOT W2S OMNI"
+        },
+        {
+          "h": 57.1875,
+          "text": "ECOVACS WINBOT W2 PRO OMNI"
+        },
+        {
+          "h": 85.78125,
+          "text": "GarveeLife 5L Countertop Dishwasher"
+        },
+        {
+          "h": 57.1875,
+          "text": "hOmeLabs 18-inch Built-in Dishwasher"
+        }
+      ]
+    }
+  ]
+}

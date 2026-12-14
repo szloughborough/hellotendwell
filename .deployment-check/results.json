@@ -1,0 +1,1689 @@
+{
+  "summary": {
+    "commit": "86ed249",
+    "checked_files": 223,
+    "byte_identical": 107,
+    "html_identical_after_cloudflare_normalization": 116,
+    "remaining_differences": [],
+    "errors": []
+  },
+  "files": [
+    {
+      "file": "404.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 2607,
+      "live_bytes": 2974,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 27298,
+      "live_bytes": 27665,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "robots.txt",
+      "status": 200,
+      "same": true,
+      "local_bytes": 73,
+      "live_bytes": 73
+    },
+    {
+      "file": "sitemap.xml",
+      "status": 200,
+      "same": true,
+      "local_bytes": 11130,
+      "live_bytes": 11130
+    },
+    {
+      "file": "404/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 2607,
+      "live_bytes": 2974,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "assets/analytics.js",
+      "status": 200,
+      "same": true,
+      "local_bytes": 2955,
+      "live_bytes": 2955
+    },
+    {
+      "file": "assets/app.js",
+      "status": 200,
+      "same": true,
+      "local_bytes": 7517,
+      "live_bytes": 7517
+    },
+    {
+      "file": "assets/favicon.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 247,
+      "live_bytes": 247
+    },
+    {
+      "file": "assets/guide-p01.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 886,
+      "live_bytes": 886
+    },
+    {
+      "file": "assets/guide-p02.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 883,
+      "live_bytes": 883
+    },
+    {
+      "file": "assets/guide-p03.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 980,
+      "live_bytes": 980
+    },
+    {
+      "file": "assets/guide-p04.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 979,
+      "live_bytes": 979
+    },
+    {
+      "file": "assets/guide-p05.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 977,
+      "live_bytes": 977
+    },
+    {
+      "file": "assets/guide-p06.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 988,
+      "live_bytes": 988
+    },
+    {
+      "file": "assets/guide-p07.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 975,
+      "live_bytes": 975
+    },
+    {
+      "file": "assets/guide-p08.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 976,
+      "live_bytes": 976
+    },
+    {
+      "file": "assets/guide-p09.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 888,
+      "live_bytes": 888
+    },
+    {
+      "file": "assets/guide-p10.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 979,
+      "live_bytes": 979
+    },
+    {
+      "file": "assets/guide-p11.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 886,
+      "live_bytes": 886
+    },
+    {
+      "file": "assets/guide-p12.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 891,
+      "live_bytes": 891
+    },
+    {
+      "file": "assets/guide-p13.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 906,
+      "live_bytes": 906
+    },
+    {
+      "file": "assets/guide-p14.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 917,
+      "live_bytes": 917
+    },
+    {
+      "file": "assets/guide-p15.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 995,
+      "live_bytes": 995
+    },
+    {
+      "file": "assets/guide-p16.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 995,
+      "live_bytes": 995
+    },
+    {
+      "file": "assets/guide-p17.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 907,
+      "live_bytes": 907
+    },
+    {
+      "file": "assets/guide-p18.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 995,
+      "live_bytes": 995
+    },
+    {
+      "file": "assets/guide-p19.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 906,
+      "live_bytes": 906
+    },
+    {
+      "file": "assets/guide-p20.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 994,
+      "live_bytes": 994
+    },
+    {
+      "file": "assets/guide-p21.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 858,
+      "live_bytes": 858
+    },
+    {
+      "file": "assets/guide-p22.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 958,
+      "live_bytes": 958
+    },
+    {
+      "file": "assets/guide-p23.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 860,
+      "live_bytes": 860
+    },
+    {
+      "file": "assets/guide-p24.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 864,
+      "live_bytes": 864
+    },
+    {
+      "file": "assets/guide-p25.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 959,
+      "live_bytes": 959
+    },
+    {
+      "file": "assets/guide-p26.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 872,
+      "live_bytes": 872
+    },
+    {
+      "file": "assets/guide-p27.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 874,
+      "live_bytes": 874
+    },
+    {
+      "file": "assets/guide-p28.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 958,
+      "live_bytes": 958
+    },
+    {
+      "file": "assets/guide-p29.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 847,
+      "live_bytes": 847
+    },
+    {
+      "file": "assets/guide-p30.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 944,
+      "live_bytes": 944
+    },
+    {
+      "file": "assets/guide-p31.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 858,
+      "live_bytes": 858
+    },
+    {
+      "file": "assets/guide-p32.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 863,
+      "live_bytes": 863
+    },
+    {
+      "file": "assets/guide-p33.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 862,
+      "live_bytes": 862
+    },
+    {
+      "file": "assets/guide-p34.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 850,
+      "live_bytes": 850
+    },
+    {
+      "file": "assets/guide-p35.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 865,
+      "live_bytes": 865
+    },
+    {
+      "file": "assets/guide-p36.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 861,
+      "live_bytes": 861
+    },
+    {
+      "file": "assets/guide-p37.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 885,
+      "live_bytes": 885
+    },
+    {
+      "file": "assets/guide-p38.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 971,
+      "live_bytes": 971
+    },
+    {
+      "file": "assets/guide-p39.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 889,
+      "live_bytes": 889
+    },
+    {
+      "file": "assets/guide-p40.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 887,
+      "live_bytes": 887
+    },
+    {
+      "file": "assets/guide-p41.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 885,
+      "live_bytes": 885
+    },
+    {
+      "file": "assets/guide-p42.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 886,
+      "live_bytes": 886
+    },
+    {
+      "file": "assets/guide-p43.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 886,
+      "live_bytes": 886
+    },
+    {
+      "file": "assets/guide-p44.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 853,
+      "live_bytes": 853
+    },
+    {
+      "file": "assets/guide-p45.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 846,
+      "live_bytes": 846
+    },
+    {
+      "file": "assets/guide-p46.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 850,
+      "live_bytes": 850
+    },
+    {
+      "file": "assets/guide-p47.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 878,
+      "live_bytes": 878
+    },
+    {
+      "file": "assets/guide-p48.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 876,
+      "live_bytes": 876
+    },
+    {
+      "file": "assets/guide-p49.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 875,
+      "live_bytes": 875
+    },
+    {
+      "file": "assets/guide-p50.svg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 865,
+      "live_bytes": 865
+    },
+    {
+      "file": "assets/products.json",
+      "status": 200,
+      "same": true,
+      "local_bytes": 29776,
+      "live_bytes": 29776
+    },
+    {
+      "file": "assets/style.css",
+      "status": 200,
+      "same": true,
+      "local_bytes": 32811,
+      "live_bytes": 32811
+    },
+    {
+      "file": "compare/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 4668,
+      "live_bytes": 5035,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "disclosure/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 5050,
+      "live_bytes": 5417,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "guides/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 55857,
+      "live_bytes": 56224,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "method/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 6704,
+      "live_bytes": 7071,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "privacy/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 5096,
+      "live_bytes": 5699,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 52004,
+      "live_bytes": 52371,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/aiper-ecosurfer-s2/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 17396,
+      "live_bytes": 17763,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/aiper-scuba-s1-2026/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 17504,
+      "live_bytes": 17871,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/aiper-scuba-v3/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 17409,
+      "live_bytes": 17776,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/aiper-scuba-v3-ultra/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 17431,
+      "live_bytes": 17798,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/beatbot-aquasense-2/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 17649,
+      "live_bytes": 18016,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/beatbot-iskim/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19015,
+      "live_bytes": 19382,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/beatbot-sora-10/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19158,
+      "live_bytes": 19525,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/beatbot-sora-30/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19166,
+      "live_bytes": 19533,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/dreame-a3-awd-1000/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19461,
+      "live_bytes": 19828,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/dreame-a3-awd-2000/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19454,
+      "live_bytes": 19821,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/dreame-a3-awd-pro-3500/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19966,
+      "live_bytes": 20333,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/dreame-aqua10-ultra-roller-complete/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19417,
+      "live_bytes": 19784,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/dreame-d20-pro-plus/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19139,
+      "live_bytes": 19506,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/dreame-h14-pro/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 17858,
+      "live_bytes": 18225,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/dreame-h15-pro/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 18970,
+      "live_bytes": 19337,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/dreame-h15-pro-carpetflex/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 18037,
+      "live_bytes": 18404,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/dreame-l40s-ultra-ae/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 17862,
+      "live_bytes": 18229,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/dreame-l50-ultra/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 17730,
+      "live_bytes": 18097,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/dreame-x40-ultra/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 18924,
+      "live_bytes": 19291,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/dreame-x50-ultra/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 20800,
+      "live_bytes": 21167,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/ecovacs-deebot-t50-pro-omni/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 18768,
+      "live_bytes": 19135,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/ecovacs-deebot-x8-pro-omni/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 18600,
+      "live_bytes": 18967,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/ecovacs-deebot-x9-pro-omni/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 18712,
+      "live_bytes": 19079,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/ecovacs-goat-a2000-lidar-pro/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 18892,
+      "live_bytes": 19259,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/ecovacs-goat-a2500-rtk/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19523,
+      "live_bytes": 19890,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/ecovacs-goat-a3000-lidar-pro/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 18870,
+      "live_bytes": 19237,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/ecovacs-goat-o1000-lidar-pro/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19015,
+      "live_bytes": 19382,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/ecovacs-goat-o1000-rtk/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19315,
+      "live_bytes": 19682,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/ecovacs-winbot-w2-pro-omni/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 17172,
+      "live_bytes": 17539,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/ecovacs-winbot-w2s-omni/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 18369,
+      "live_bytes": 18736,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/ecovacs-winbot-w3-omni/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 17562,
+      "live_bytes": 17929,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/garveelife-5l-countertop-dishwasher/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 15561,
+      "live_bytes": 15928,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/homelabs-18-inch-built-in-dishwasher/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 16551,
+      "live_bytes": 16918,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/lefant-m5-pro/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 18975,
+      "live_bytes": 19342,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/midea-2-7-cu-ft-washer-dryer-combo/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19442,
+      "live_bytes": 19809,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/midea-4-4-cu-ft-heat-pump-dryer/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 17588,
+      "live_bytes": 17955,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/midea-mlg45n1aww-gas-dryer/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19654,
+      "live_bytes": 20021,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/midea-mlh25n7bww-washer/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19613,
+      "live_bytes": 19980,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/midea-mlte37n1bww-electric-dryer/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19772,
+      "live_bytes": 20139,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/midea-mltg37n1bww-gas-dryer/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19526,
+      "live_bytes": 19893,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/midea-mltw37a1bww-washer/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19502,
+      "live_bytes": 19869,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/roborock-f25-combo/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19050,
+      "live_bytes": 19417,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/roborock-f25-ultra/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19000,
+      "live_bytes": 19367,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/roborock-f25-xt/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 18987,
+      "live_bytes": 19354,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/roborock-qrevo-curv/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19183,
+      "live_bytes": 19550,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/roborock-qrevo-maxv/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 17560,
+      "live_bytes": 17927,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/roborock-qrevo-pro/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19100,
+      "live_bytes": 19467,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/roborock-qrevo-slim/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 18923,
+      "live_bytes": 19290,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/roborock-saros-10/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 18066,
+      "live_bytes": 18433,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "products/roborock-saros-10r/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 21445,
+      "live_bytes": 21812,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "categories/dishes/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 12669,
+      "live_bytes": 13036,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "categories/floors/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 18656,
+      "live_bytes": 19023,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "categories/laundry/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 21299,
+      "live_bytes": 21666,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "categories/lawns/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 22104,
+      "live_bytes": 22471,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "categories/pools/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 21475,
+      "live_bytes": 21842,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "categories/robots/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 32802,
+      "live_bytes": 33169,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "categories/windows/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 12612,
+      "live_bytes": 12979,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/beatbot-vs-aiper/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 16756,
+      "live_bytes": 17123,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/beatbot-vs-dolphin/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 16173,
+      "live_bytes": 16540,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/best-carpet-cleaner-for-pets/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 14307,
+      "live_bytes": 14674,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/best-carpet-cleaner-machine/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 14278,
+      "live_bytes": 14645,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/best-robot-lawn-mower/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 15204,
+      "live_bytes": 15571,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/best-robot-lawn-mower-for-1-acre/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 14866,
+      "live_bytes": 15233,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/best-robot-lawn-mower-for-hills/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 15207,
+      "live_bytes": 15574,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/best-robot-lawn-mower-without-perimeter-wire/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 15413,
+      "live_bytes": 15780,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/best-robot-vacuum/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 14836,
+      "live_bytes": 15203,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/best-robot-vacuum-and-mop/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 14644,
+      "live_bytes": 15011,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/best-robot-vacuum-for-carpet/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 21124,
+      "live_bytes": 21491,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/best-robot-vacuum-for-hardwood-floors/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 14379,
+      "live_bytes": 14746,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/best-robot-vacuum-for-pet-hair/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 23506,
+      "live_bytes": 23873,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/best-robotic-pool-cleaner/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19300,
+      "live_bytes": 19667,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/best-washer-dryer-combo/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 15225,
+      "live_bytes": 15592,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/best-window-cleaning-robot/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 19696,
+      "live_bytes": 20063,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/built-in-dishwasher/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 13888,
+      "live_bytes": 14255,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/compact-washer-and-dryer/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 16448,
+      "live_bytes": 16815,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/cordless-robotic-pool-cleaner/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 16432,
+      "live_bytes": 16799,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/cordless-wet-dry-vacuum/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 14340,
+      "live_bytes": 14707,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/countertop-dishwasher/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 13977,
+      "live_bytes": 14344,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/drawer-dishwasher/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 14050,
+      "live_bytes": 14417,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/dreame-a3-awd-pro-robot-lawn-mower/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 16709,
+      "live_bytes": 17076,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/dreame-x50-ultra-robot-vacuum/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 17928,
+      "live_bytes": 18295,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/ecovacs-winbot-w2s-robot-window/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 15652,
+      "live_bytes": 16019,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/ecovacs-winbot-w3-omni-robot-window/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 14693,
+      "live_bytes": 15060,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/goat-o1000-rtk-robot-lawn-mower-garage/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 16911,
+      "live_bytes": 17278,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/heat-pump-dryer/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 14022,
+      "live_bytes": 14389,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/heat-pump-dryer-vs-vented-dryer/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 16972,
+      "live_bytes": 17339,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/mammotion-luba-3-awd-robotic-lawn-mower/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 15322,
+      "live_bytes": 15689,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/midea-washer-dryer-combo/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 16292,
+      "live_bytes": 16659,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/pool-robot-vs-suction-cleaner/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 15611,
+      "live_bytes": 15978,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/portable-dishwasher/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 13994,
+      "live_bytes": 14361,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/roborock-saros-10r-robot-vacuum/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 20565,
+      "live_bytes": 20932,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/roborock-vs-dreame/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 22005,
+      "live_bytes": 22372,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/roborock-vs-ecovacs/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 17403,
+      "live_bytes": 17770,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/robot-vacuum-not-charging/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 14714,
+      "live_bytes": 15081,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/robot-vacuum-self-emptying/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 21281,
+      "live_bytes": 21648,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/robot-vacuum-with-obstacle-avoidance/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 14632,
+      "live_bytes": 14999,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/robotic-lawn-mower-for-small-yards/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 15014,
+      "live_bytes": 15381,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/robotic-pool-cleaners-for-above-ground-pools/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 14879,
+      "live_bytes": 15246,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/robotic-pool-cleaners-for-inground-pools/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 16104,
+      "live_bytes": 16471,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/robotic-pool-skimmer/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 17139,
+      "live_bytes": 17506,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/steam-vacuum-cleaner/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 15125,
+      "live_bytes": 15492,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/tineco-vacuum-mop-reviews/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 14215,
+      "live_bytes": 14582,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/vacuum-mop-combo/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 14153,
+      "live_bytes": 14520,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/ventless-washer-dryer-combo/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 14311,
+      "live_bytes": 14678,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/washer-dryer-combo-for-apartment/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 15803,
+      "live_bytes": 16170,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/washer-dryer-combo-vs-separate/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 14279,
+      "live_bytes": 14646,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "blog/wet-dry-vacuum-vs-steam-mop/index.html",
+      "status": 200,
+      "same": false,
+      "local_bytes": 14575,
+      "live_bytes": 14942,
+      "same_without_cloudflare": true
+    },
+    {
+      "file": "assets/products/B08675L7TK.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 6994,
+      "live_bytes": 6994
+    },
+    {
+      "file": "assets/products/B08JWZZ7QG.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 870,
+      "live_bytes": 870
+    },
+    {
+      "file": "assets/products/B0BJ6ZCHWX.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 17413,
+      "live_bytes": 17413
+    },
+    {
+      "file": "assets/products/B0BJ73MYQY.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 17600,
+      "live_bytes": 17600
+    },
+    {
+      "file": "assets/products/B0C7CGMHCZ.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 6820,
+      "live_bytes": 6820
+    },
+    {
+      "file": "assets/products/B0C7CJ8WJM.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 6885,
+      "live_bytes": 6885
+    },
+    {
+      "file": "assets/products/B0C7CL53CS.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 6885,
+      "live_bytes": 6885
+    },
+    {
+      "file": "assets/products/B0CQ7JCN6Z.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 14129,
+      "live_bytes": 14129
+    },
+    {
+      "file": "assets/products/B0CX518TCS.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 14868,
+      "live_bytes": 14868
+    },
+    {
+      "file": "assets/products/B0CXD5YDTF.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 19750,
+      "live_bytes": 19750
+    },
+    {
+      "file": "assets/products/B0D81675BQ.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 16253,
+      "live_bytes": 16253
+    },
+    {
+      "file": "assets/products/B0DBQNYQ5M.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 21835,
+      "live_bytes": 21835
+    },
+    {
+      "file": "assets/products/B0DHCJ571Z.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 16295,
+      "live_bytes": 16295
+    },
+    {
+      "file": "assets/products/B0DHTW17RR.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 16072,
+      "live_bytes": 16072
+    },
+    {
+      "file": "assets/products/B0DK4QTRF5.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 20279,
+      "live_bytes": 20279
+    },
+    {
+      "file": "assets/products/B0DLH247PS.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 18206,
+      "live_bytes": 18206
+    },
+    {
+      "file": "assets/products/B0DM5J52GC.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 17104,
+      "live_bytes": 17104
+    },
+    {
+      "file": "assets/products/B0DPHGPLGM.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 234637,
+      "live_bytes": 234637
+    },
+    {
+      "file": "assets/products/B0DPMDQ2RD.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 159776,
+      "live_bytes": 159776
+    },
+    {
+      "file": "assets/products/B0DR8NJMCJ.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 85275,
+      "live_bytes": 85275
+    },
+    {
+      "file": "assets/products/B0DR8Y4VF9.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 47257,
+      "live_bytes": 47257
+    },
+    {
+      "file": "assets/products/B0DRG2HMD2.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 104417,
+      "live_bytes": 104417
+    },
+    {
+      "file": "assets/products/B0DRY1KR8Z.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 15756,
+      "live_bytes": 15756
+    },
+    {
+      "file": "assets/products/B0DSB92P1N.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 129597,
+      "live_bytes": 129597
+    },
+    {
+      "file": "assets/products/B0DZHNSL1H.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 8895,
+      "live_bytes": 8895
+    },
+    {
+      "file": "assets/products/B0DZXFNVQ2.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 116805,
+      "live_bytes": 116805
+    },
+    {
+      "file": "assets/products/B0F138D56C.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 18157,
+      "live_bytes": 18157
+    },
+    {
+      "file": "assets/products/B0F32THV6T.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 16645,
+      "live_bytes": 16645
+    },
+    {
+      "file": "assets/products/B0F3BXY5M1.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 11950,
+      "live_bytes": 11950
+    },
+    {
+      "file": "assets/products/B0F3J6FR1H.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 13872,
+      "live_bytes": 13872
+    },
+    {
+      "file": "assets/products/B0F83L872B.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 934,
+      "live_bytes": 934
+    },
+    {
+      "file": "assets/products/B0F9PHS282.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 18800,
+      "live_bytes": 18800
+    },
+    {
+      "file": "assets/products/B0FHHRXJ56.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 12368,
+      "live_bytes": 12368
+    },
+    {
+      "file": "assets/products/B0FJLBTLZW.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 14615,
+      "live_bytes": 14615
+    },
+    {
+      "file": "assets/products/B0FLJPZD5B.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 18031,
+      "live_bytes": 18031
+    },
+    {
+      "file": "assets/products/B0G4RK6QZX.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 24797,
+      "live_bytes": 24797
+    },
+    {
+      "file": "assets/products/B0G5XYX1VH.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 43050,
+      "live_bytes": 43050
+    },
+    {
+      "file": "assets/products/B0GGYYQLXL.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 99271,
+      "live_bytes": 99271
+    },
+    {
+      "file": "assets/products/B0GGZQTY2N.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 99271,
+      "live_bytes": 99271
+    },
+    {
+      "file": "assets/products/B0GJDQ59J1.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 40592,
+      "live_bytes": 40592
+    },
+    {
+      "file": "assets/products/B0GR8TQHV9.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 20683,
+      "live_bytes": 20683
+    },
+    {
+      "file": "assets/products/B0GS2BQBJ9.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 90945,
+      "live_bytes": 90945
+    },
+    {
+      "file": "assets/products/B0GS65PVHY.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 132441,
+      "live_bytes": 132441
+    },
+    {
+      "file": "assets/products/B0GTM1CG6X.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 21217,
+      "live_bytes": 21217
+    },
+    {
+      "file": "assets/products/B0GTTMZTD7.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 21217,
+      "live_bytes": 21217
+    },
+    {
+      "file": "assets/products/B0GWF6FPPS.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 91048,
+      "live_bytes": 91048
+    },
+    {
+      "file": "assets/products/B0GY8DDHTN.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 1043,
+      "live_bytes": 1043
+    },
+    {
+      "file": "assets/products/B0H3P677QR.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 233421,
+      "live_bytes": 233421
+    },
+    {
+      "file": "assets/products/B0H4QG6HD4.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 128796,
+      "live_bytes": 128796
+    },
+    {
+      "file": "assets/products/B0HF51H3FS.jpg",
+      "status": 200,
+      "same": true,
+      "local_bytes": 134232,
+      "live_bytes": 134232
+    }
+  ]
+}

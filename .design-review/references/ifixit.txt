@@ -1,0 +1,173 @@
+[p3 "iFixit" | space "Tendwell Phase 1 design review"(18): 2 managed, 0 untracked — p1 "Compare your home-care shortlist | Tendwell", p3* "iFixit"]
+root
+  container
+    anchor "Home" [ref=359, loc=css:a[aria-label="Home"], url=https://www.ifixit.com/]
+      svg_root
+    unordered_list
+      list_item
+        anchor [ref=360, loc=role:link[name="Fix Any Thing"], url=https://ifixit.com/Guide]
+          text "Fix Any Thing"
+        button "Fix Any Thing menu" [ref=361, loc=css:button[aria-label="Fix Any Thing menu"]]
+          svg_root
+      list_item
+        anchor [ref=362, url=https://www.ifixit.com/Community]
+          text "Community"
+        button "Community menu" [ref=363, loc=css:button[aria-label="Community menu"]]
+          svg_root
+      list_item
+        anchor [ref=364, loc=role:link[name="Store"], url=https://www.ifixit.com/Store]
+          text "Store"
+        button "Store menu" [ref=365, loc=css:button[aria-label="Store menu"]]
+          svg_root
+    container
+      container
+        svg_root
+        form
+          textbox "search" [ref=366, loc=css:input[placeholder="Search"]]
+            text "Search"
+        text "/"
+      container
+        button "Open location selector" [ref=367, loc=css:button[aria-label="Open location selector"]]
+          svg_root
+        anchor "Open workbench" [ref=368, loc=css:a[aria-label="Open workbench"], url=https://www.ifixit.com/go/workbench]
+          svg_root
+        button "Open cart" [ref=369, loc=css:button[aria-label="Open cart"]]
+          svg_root
+        anchor "Login" [ref=370, loc=css:a[aria-label="Login"], url=https://www.ifixit.com/Login?last_page=https%3A%2F%2Fwww.ifixit.com%2FTroubleshooting]
+          svg_root
+  container
+    heading
+      text "404"
+    paragraph
+      text "PAGE NOT FOUND"
+    paragraph
+      text "We can't find the page you're looking for. Whoops."
+  container
+    container
+      container
+        unordered_list
+          list_item
+            text "iFixit"
+          list_item
+            anchor [ref=371, loc=href:/Info/index, url=https://www.ifixit.com/Info/index]
+              text "About us"
+          list_item
+            anchor [ref=372, loc=href:/Support, url=https://www.ifixit.com/Support]
+              text "Customer Support"
+          list_item
+            anchor [ref=373, loc=href:https://meta.ifixit.com/, url=https://meta.ifixit.com/]
+              text "Discuss iFixit"
+          list_item
+            anchor [ref=374, loc=href:https://ifixit.com/about-us/careers, url=https://ifixit.com/about-us/careers]
+              text "Careers"
+          list_item
+            anchor [ref=375, loc=href:/Developers, url=https://www.ifixit.com/Developers]
+              text "Developers"
+        unordered_list
+          list_item
+            text "Resources"
+          list_item
+            anchor [ref=376, loc=href:https://ifixit.com/Community, url=https://ifixit.com/Community]
+              text "Community"
+          list_item
+            anchor [ref=377, loc=href:/pro, url=https://www.ifixit.com/pro]
+              text "Pro Wholesale"
+          list_item
+            anchor [ref=378, loc=href:https://ifixit.com/Retail, url=https://ifixit.com/Retail]
+              text "Retail Locator"
+          list_item
+            anchor [ref=379, loc=href:https://ifixit.com/solutions, url=https://ifixit.com/solutions]
+              text "For Manufacturers"
+          list_item
+            anchor [ref=380, loc=href:https://ifixit.com/Info/Media, url=https://ifixit.com/Info/Media]
+              text "Press"
+          list_item
+            anchor [ref=381, loc=href:https://ifixit.com/Page/all-categories, url=https://ifixit.com/Page/all-categories]
+              text "News"
+        unordered_list
+          list_item
+            text "Legal"
+          list_item
+            anchor [ref=382, loc=href:https://ifixit.com/Info/Accessibility, url=https://ifixit.com/Info/Accessibility]
+              text "Accessibility"
+          list_item
+            anchor [ref=383, loc=href:https://ifixit.com/Info/Privacy, url=https://ifixit.com/Info/Privacy]
+              text "Privacy"
+          list_item
+            anchor [ref=384, loc=href:https://ifixit.com/Info/Terms_Of_Use, url=https://ifixit.com/Info/Terms_Of_Use]
+              text "Terms"
+          list_item
+            anchor [ref=385, loc=role:link[name="Cookie Consent"]]
+              text "Cookie Consent"
+        unordered_list
+          list_item
+            anchor [ref=386, loc=role:link[name="Download the app"], url=https://www.ifixit.com/go/app]
+              text "Download the app"
+          list_item
+            anchor "Download on the App Store" [ref=387, loc=css:a[aria-label="Download on the App Store"], url=https://apps.apple.com/us/app/id6755199743]
+              image
+            anchor "Get it on Google Play" [ref=388, loc=css:a[aria-label="Get it on Google Play"], url=https://play.google.com/store/apps/details?id=com.ifixit.ifixitmobile]
+              image
+      container
+        container
+          paragraph
+            text "Stay in the loop"
+          paragraph
+            text "Learn something new every month!"
+        form
+          textbox "Enter your email" [ref=389, loc=css:input[placeholder="Enter your email"]]
+            text "Enter your email"
+          button [ref=390, loc=role:button[name="Subscribe"]]
+            text "Subscribe"
+        anchor [ref=391, loc=href:/Newsletter, url=https://www.ifixit.com/Newsletter]
+          svg_root
+          text "Let me read it first!"
+    container
+      anchor [ref=392, loc=href:/Translate, url=https://www.ifixit.com/Translate]
+        text "Help translate"
+        svg_root
+      container
+        anchor "TikTok" [ref=393, loc=css:a[aria-label="TikTok"], url=https://tiktok.com/@ifixit.com]
+          svg_root
+        anchor "Facebook" [ref=394, loc=css:a[aria-label="Facebook"], url=https://www.facebook.com/iFixit/]
+          svg_root
+        anchor "Twitter" [ref=395, loc=css:a[aria-label="Twitter"], url=https://twitter.com/ifixit]
+          svg_root
+        anchor "Instagram" [ref=396, loc=css:a[aria-label="Instagram"], url=https://www.instagram.com/ifixit/]
+          svg_root
+        anchor "YouTube" [ref=397, loc=css:a[aria-label="YouTube"], url=https://www.youtube.com/user/iFixitYourself]
+          svg_root
+        anchor "Mastodon" [ref=398, loc=css:a[aria-label="Mastodon"], url=https://mastodon.social/@iFixit]
+          svg_root
+        anchor "Bluesky" [ref=399, loc=css:a[aria-label="Bluesky"], url=https://bsky.app/profile/ifixit.com]
+          svg_root
+        anchor "Threads" [ref=400, loc=css:a[aria-label="Threads"], url=https://www.threads.com/@ifixit]
+          svg_root "Threads"
+        anchor "The Repair Association" [ref=401, loc=css:a[aria-label="The Repair Association"], url=https://repair.org/]
+          svg_root
+    container
+      anchor [ref=402, url=https://www.ifixit.com/cart]
+        image
+      anchor [ref=403, url=https://www.ifixit.com/cart]
+        image
+      anchor [ref=404, url=https://www.ifixit.com/cart]
+        image
+      anchor [ref=405, url=https://www.ifixit.com/cart]
+        image
+      anchor [ref=406, url=https://www.ifixit.com/cart]
+        image
+      anchor [ref=407, url=https://www.ifixit.com/cart]
+        image
+      anchor [ref=408, url=https://www.ifixit.com/cart]
+        image
+      anchor [ref=409, url=https://www.ifixit.com/cart]
+        image
+    container
+      container
+        text "©"
+        text "2026"
+        text "iFixit"
+      container
+        text "—"
+        anchor [ref=410, loc=href:https://ifixit.com/Info/Licensing, url=https://ifixit.com/Info/Licensing]
+          text "Licensed under Creative Commons"

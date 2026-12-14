@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-14",
+  "sha256": {
+    "build.py": "9d9f3b11adce69ae2913090275874b3a90a240c6386eb81427647c8f2bad3b6e",
+    "seo_enrich.py": "29ce046c159cae778968672b564615ab999c3b8e2ec265329cfdccf3f0bacd42",
+    "src/style.css": "8407636b3a1f815c086d65ab3d9034530fa5d427e3685037a784245d76664b3c",
+    "src/app.js": "e3645120d3992c041acdd1aa35d3bfaeefb0db971d645abed41ab0e2675450f6",
+    "src/analytics.js": "809325843f4e2eeabba101c57ff8ebed60781199a9262aa05e876167c4b0ad5f",
+    "src/favicon.svg": "bd3c679ad81733c686262a5ed3cc91ec99d6bd57d402128a3872948cb1f0310e",
+    "screenshots/after/verification/guides-1440.png": "cb68b3fcd94565feffcd506beb830058f9850900eca30e769d91d42a7872ead8",
+    "screenshots/after/verification/guides-390.png": "dc9feb70827c3cd04ab871538b3ab9d26558821a49441ce456e09b94768c3507",
+    "screenshots/after/verification/guides-768.png": "b6db058604655b94ea4c74cbefe1695a3c75db21f85ffba07ffbacdb5902594c",
+    "screenshots/after/verification/products-1440.png": "e1b19426f91e0a889d0fdbcb5dcd908665d1efc5e83986fb6456b29f74963cca",
+    "screenshots/after/verification/products-390.png": "7d857234de4bd6ea7b97128f9bf00b2a22f75513c6b3c77c497b3510e7f64183",
+    "screenshots/after/verification/products-768.png": "8be0d465bf13e069ad6827a72594e393b7d504f7741f362119b0eced28b66d8b"
+  }
+}

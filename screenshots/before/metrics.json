@@ -1,0 +1,3608 @@
+[
+  {
+    "name": "home",
+    "path": "/",
+    "title": "Home-Care Buying Guides & Product Comparisons | Tendwell",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 4694,
+    "h1": "Less to do.\nMore room\nto live.",
+    "smallTargets": 21,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 20.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 21.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 21.899999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 23.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "transferSize": 300,
+        "duration": 8.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p34.svg",
+        "transferSize": 0,
+        "duration": 5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p14.svg",
+        "transferSize": 300,
+        "duration": 8.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DPMDQ2RD.jpg",
+        "transferSize": 300,
+        "duration": 4.800000004470348
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F138D56C.jpg",
+        "transferSize": 300,
+        "duration": 7.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GJDQ59J1.jpg",
+        "transferSize": 300,
+        "duration": 7.5
+      }
+    ]
+  },
+  {
+    "name": "guides",
+    "path": "/guides/",
+    "title": "Home-care buying guides | Tendwell",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 10055,
+    "h1": "A little research goes a long way.",
+    "smallTargets": 9,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p14.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p34.svg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "transferSize": 300,
+        "duration": 10.399999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p02.svg",
+        "transferSize": 300,
+        "duration": 13.300000004470348
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p04.svg",
+        "transferSize": 300,
+        "duration": 16.899999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p05.svg",
+        "transferSize": 300,
+        "duration": 17.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p06.svg",
+        "transferSize": 300,
+        "duration": 15.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p07.svg",
+        "transferSize": 300,
+        "duration": 17.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p08.svg",
+        "transferSize": 300,
+        "duration": 20.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p09.svg",
+        "transferSize": 300,
+        "duration": 21.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p10.svg",
+        "transferSize": 300,
+        "duration": 27
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p11.svg",
+        "transferSize": 300,
+        "duration": 29.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p12.svg",
+        "transferSize": 300,
+        "duration": 29.599999994039536
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p13.svg",
+        "transferSize": 300,
+        "duration": 29.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p15.svg",
+        "transferSize": 300,
+        "duration": 32.20000000298023
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p16.svg",
+        "transferSize": 300,
+        "duration": 33.20000000298023
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p17.svg",
+        "transferSize": 300,
+        "duration": 34.899999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p18.svg",
+        "transferSize": 300,
+        "duration": 36.80000000447035
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p19.svg",
+        "transferSize": 0,
+        "duration": 3.7999999970197678
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p20.svg",
+        "transferSize": 0,
+        "duration": 3.7999999970197678
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p21.svg",
+        "transferSize": 0,
+        "duration": 3.899999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p22.svg",
+        "transferSize": 0,
+        "duration": 4.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p23.svg",
+        "transferSize": 0,
+        "duration": 5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p24.svg",
+        "transferSize": 0,
+        "duration": 5.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p25.svg",
+        "transferSize": 0,
+        "duration": 7.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p26.svg",
+        "transferSize": 0,
+        "duration": 9.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p27.svg",
+        "transferSize": 0,
+        "duration": 9.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p28.svg",
+        "transferSize": 0,
+        "duration": 9.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p29.svg",
+        "transferSize": 0,
+        "duration": 9.699999995529652
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p30.svg",
+        "transferSize": 0,
+        "duration": 9.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p31.svg",
+        "transferSize": 0,
+        "duration": 10.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p32.svg",
+        "transferSize": 0,
+        "duration": 10.899999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p33.svg",
+        "transferSize": 0,
+        "duration": 11.400000005960464
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p35.svg",
+        "transferSize": 0,
+        "duration": 11.800000004470348
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p36.svg",
+        "transferSize": 0,
+        "duration": 11.800000004470348
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p37.svg",
+        "transferSize": 0,
+        "duration": 12
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p38.svg",
+        "transferSize": 0,
+        "duration": 13.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p39.svg",
+        "transferSize": 0,
+        "duration": 13.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p40.svg",
+        "transferSize": 0,
+        "duration": 13.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p41.svg",
+        "transferSize": 0,
+        "duration": 14.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p42.svg",
+        "transferSize": 0,
+        "duration": 15
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p43.svg",
+        "transferSize": 0,
+        "duration": 15.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p44.svg",
+        "transferSize": 0,
+        "duration": 15.899999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p45.svg",
+        "transferSize": 0,
+        "duration": 16.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p46.svg",
+        "transferSize": 0,
+        "duration": 16.099999994039536
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p47.svg",
+        "transferSize": 0,
+        "duration": 16.69999999552965
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p48.svg",
+        "transferSize": 0,
+        "duration": 16.80000000447035
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p49.svg",
+        "transferSize": 0,
+        "duration": 17
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p50.svg",
+        "transferSize": 0,
+        "duration": 17.700000002980232
+      }
+    ]
+  },
+  {
+    "name": "products",
+    "path": "/products/",
+    "title": "Explore home-care products | Tendwell",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 7878,
+    "h1": "Choose your kind of help.",
+    "smallTargets": 109,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F138D56C.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GJDQ59J1.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DPMDQ2RD.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DLH247PS.jpg",
+        "transferSize": 0,
+        "duration": 5.200000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0D81675BQ.jpg",
+        "transferSize": 300,
+        "duration": 12.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0CQ7JCN6Z.jpg",
+        "transferSize": 300,
+        "duration": 15.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0FJLBTLZW.jpg",
+        "transferSize": 300,
+        "duration": 17.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DBQNYQ5M.jpg",
+        "transferSize": 300,
+        "duration": 21.30000000447035
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "transferSize": 0,
+        "duration": 13.300000004470348
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F3J6FR1H.jpg",
+        "transferSize": 300,
+        "duration": 21.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F32THV6T.jpg",
+        "transferSize": 300,
+        "duration": 21.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DZHNSL1H.jpg",
+        "transferSize": 300,
+        "duration": 21.399999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F3BXY5M1.jpg",
+        "transferSize": 300,
+        "duration": 26.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F9PHS282.jpg",
+        "transferSize": 300,
+        "duration": 32
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DR8NJMCJ.jpg",
+        "transferSize": 300,
+        "duration": 37.399999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DZXFNVQ2.jpg",
+        "transferSize": 300,
+        "duration": 37.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DSB92P1N.jpg",
+        "transferSize": 300,
+        "duration": 37.79999999701977
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0G4RK6QZX.jpg",
+        "transferSize": 300,
+        "duration": 35.69999999552965
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0FLJPZD5B.jpg",
+        "transferSize": 300,
+        "duration": 46.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0CXD5YDTF.jpg",
+        "transferSize": 300,
+        "duration": 43.899999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DK4QTRF5.jpg",
+        "transferSize": 300,
+        "duration": 49.900000005960464
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0FHHRXJ56.jpg",
+        "transferSize": 300,
+        "duration": 52.70000000298023
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHTW17RR.jpg",
+        "transferSize": 300,
+        "duration": 52.80000000447035
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0BJ73MYQY.jpg",
+        "transferSize": 300,
+        "duration": 53.399999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0C7CGMHCZ.jpg",
+        "transferSize": 300,
+        "duration": 53.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0C7CL53CS.jpg",
+        "transferSize": 300,
+        "duration": 8.900000005960464
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0CX518TCS.jpg",
+        "transferSize": 300,
+        "duration": 10.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0C7CJ8WJM.jpg",
+        "transferSize": 300,
+        "duration": 13
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B08675L7TK.jpg",
+        "transferSize": 300,
+        "duration": 15.399999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0BJ6ZCHWX.jpg",
+        "transferSize": 300,
+        "duration": 17.399999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0G5XYX1VH.jpg",
+        "transferSize": 300,
+        "duration": 18.599999994039536
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DR8Y4VF9.jpg",
+        "transferSize": 300,
+        "duration": 19.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GR8TQHV9.jpg",
+        "transferSize": 300,
+        "duration": 21
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GTM1CG6X.jpg",
+        "transferSize": 300,
+        "duration": 29
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GTTMZTD7.jpg",
+        "transferSize": 300,
+        "duration": 29.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0H4QG6HD4.jpg",
+        "transferSize": 300,
+        "duration": 31.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DRG2HMD2.jpg",
+        "transferSize": 300,
+        "duration": 32.20000000298023
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GGZQTY2N.jpg",
+        "transferSize": 300,
+        "duration": 43.29999999701977
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DRY1KR8Z.jpg",
+        "transferSize": 300,
+        "duration": 44.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GGYYQLXL.jpg",
+        "transferSize": 300,
+        "duration": 44.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GS2BQBJ9.jpg",
+        "transferSize": 300,
+        "duration": 44.79999999701977
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GWF6FPPS.jpg",
+        "transferSize": 300,
+        "duration": 58.79999999701977
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GS65PVHY.jpg",
+        "transferSize": 300,
+        "duration": 60.19999999552965
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DPHGPLGM.jpg",
+        "transferSize": 300,
+        "duration": 61.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0HF51H3FS.jpg",
+        "transferSize": 300,
+        "duration": 61.70000000298023
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GY8DDHTN.jpg",
+        "transferSize": 300,
+        "duration": 59.20000000298023
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0H3P677QR.jpg",
+        "transferSize": 300,
+        "duration": 62.899999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F83L872B.jpg",
+        "transferSize": 300,
+        "duration": 65.70000000298023
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B08JWZZ7QG.jpg",
+        "transferSize": 300,
+        "duration": 68.60000000149012
+      }
+    ]
+  },
+  {
+    "name": "category",
+    "path": "/categories/robots/",
+    "title": "Robot vacuums buying guides & products | Tendwell",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 6039,
+    "h1": "Everyday floors, handled.",
+    "smallTargets": 45,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DLH247PS.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0D81675BQ.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0CQ7JCN6Z.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0FJLBTLZW.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DBQNYQ5M.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DZHNSL1H.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F3J6FR1H.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F32THV6T.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F3BXY5M1.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F9PHS282.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DR8NJMCJ.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DZXFNVQ2.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DSB92P1N.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0G4RK6QZX.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p02.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p04.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p05.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p06.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p07.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p08.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p09.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p10.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p11.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p12.svg",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "article-best",
+    "path": "/blog/best-robot-vacuum-for-pet-hair/",
+    "title": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep | Tendwell",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 9753,
+    "h1": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep",
+    "quickAnswerY": 1458.96875,
+    "articleSectionY": 2780.53125,
+    "smallTargets": 32,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": "18px / 32.4px Arial, Helvetica, sans-serif",
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p05.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p07.svg",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "article-versus",
+    "path": "/blog/roborock-vs-dreame/",
+    "title": "Roborock vs Dreame: Compare the Models That Fit Your Home | Tendwell",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 8915,
+    "h1": "Roborock vs Dreame: Compare the Models That Fit Your Home",
+    "quickAnswerY": 1530.15625,
+    "articleSectionY": 2884.109375,
+    "smallTargets": 34,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": "18px / 32.4px Arial, Helvetica, sans-serif",
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p08.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p10.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p11.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p09.svg",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "article-how",
+    "path": "/blog/robot-vacuum-not-charging/",
+    "title": "Robot Vacuum Not Charging: Checks Before Replacement | Tendwell",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 5215,
+    "h1": "Robot Vacuum Not Charging: Checks Before Replacement",
+    "quickAnswerY": 958.78125,
+    "articleSectionY": 2023.734375,
+    "smallTargets": 22,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": "18px / 32.4px Arial, Helvetica, sans-serif",
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p12.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p06.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p07.svg",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "product",
+    "path": "/products/dreame-x50-ultra/",
+    "title": "Dreame X50 Ultra Buying Guide | Tendwell",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 6275,
+    "h1": "Dreame X50 Ultra",
+    "smallTargets": 24,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F3J6FR1H.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DLH247PS.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p04.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p06.svg",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "method",
+    "path": "/method/",
+    "title": "Our research approach | Tendwell",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 1964,
+    "h1": "Our research approach",
+    "smallTargets": 9,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "privacy",
+    "path": "/privacy/",
+    "title": "Privacy | Tendwell",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 1494,
+    "h1": "Privacy",
+    "smallTargets": 13,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "disclosure",
+    "path": "/disclosure/",
+    "title": "Affiliate disclosure | Tendwell",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 1343,
+    "h1": "Affiliate disclosure",
+    "smallTargets": 13,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "404",
+    "path": "/404/",
+    "title": "Page not found | Tendwell",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 925,
+    "h1": "This page isn\u9225\u6a9b here.",
+    "smallTargets": 13,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "compare-selected",
+    "path": "/compare/",
+    "title": "Compare your home-care shortlist | Tendwell",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "height": 2054,
+    "h1": "Compare the fit.",
+    "smallTargets": 11,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products.json",
+        "transferSize": 0,
+        "duration": 19.19999999552965
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DLH247PS.jpg",
+        "transferSize": 0,
+        "duration": 0
+      }
+    ],
+    "note": "Metrics captured after selecting two products; compare-empty PNGs remain earlier genuine empty state."
+  },
+  {
+    "name": "home",
+    "path": "/",
+    "title": "Home-Care Buying Guides & Product Comparisons | Tendwell",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 5252,
+    "h1": "Less to do.\nMore room\nto live.",
+    "smallTargets": 21,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p14.svg",
+        "transferSize": 0,
+        "duration": 6.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p34.svg",
+        "transferSize": 0,
+        "duration": 6.300000004470348
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DPMDQ2RD.jpg",
+        "transferSize": 0,
+        "duration": 7.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GJDQ59J1.jpg",
+        "transferSize": 0,
+        "duration": 6.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F138D56C.jpg",
+        "transferSize": 0,
+        "duration": 5.399999998509884
+      }
+    ]
+  },
+  {
+    "name": "guides",
+    "path": "/guides/",
+    "title": "Home-care buying guides | Tendwell",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 10220,
+    "h1": "A little research goes a long way.",
+    "smallTargets": 9,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p02.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p04.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p05.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p06.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p07.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p08.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p09.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p10.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p11.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p12.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p14.svg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p34.svg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p13.svg",
+        "transferSize": 0,
+        "duration": 2.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p15.svg",
+        "transferSize": 0,
+        "duration": 2.399999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p16.svg",
+        "transferSize": 0,
+        "duration": 2.399999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p17.svg",
+        "transferSize": 0,
+        "duration": 2.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p18.svg",
+        "transferSize": 0,
+        "duration": 2.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p19.svg",
+        "transferSize": 0,
+        "duration": 3.1999999955296516
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p20.svg",
+        "transferSize": 0,
+        "duration": 3.5999999940395355
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p21.svg",
+        "transferSize": 0,
+        "duration": 3.6999999955296516
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p22.svg",
+        "transferSize": 0,
+        "duration": 4.200000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p23.svg",
+        "transferSize": 0,
+        "duration": 4.300000004470348
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p24.svg",
+        "transferSize": 0,
+        "duration": 4.399999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p25.svg",
+        "transferSize": 0,
+        "duration": 5.300000004470348
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p26.svg",
+        "transferSize": 0,
+        "duration": 5.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p27.svg",
+        "transferSize": 0,
+        "duration": 5.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p28.svg",
+        "transferSize": 0,
+        "duration": 6
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p29.svg",
+        "transferSize": 0,
+        "duration": 6.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p30.svg",
+        "transferSize": 0,
+        "duration": 6.199999995529652
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p31.svg",
+        "transferSize": 0,
+        "duration": 7.199999995529652
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p32.svg",
+        "transferSize": 0,
+        "duration": 7.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p33.svg",
+        "transferSize": 0,
+        "duration": 7.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p35.svg",
+        "transferSize": 0,
+        "duration": 8.400000005960464
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p36.svg",
+        "transferSize": 0,
+        "duration": 8.800000004470348
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p37.svg",
+        "transferSize": 0,
+        "duration": 8.899999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p38.svg",
+        "transferSize": 0,
+        "duration": 12.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p39.svg",
+        "transferSize": 0,
+        "duration": 12.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p40.svg",
+        "transferSize": 0,
+        "duration": 12.399999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p41.svg",
+        "transferSize": 0,
+        "duration": 12.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p42.svg",
+        "transferSize": 0,
+        "duration": 13
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p43.svg",
+        "transferSize": 0,
+        "duration": 13.399999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p44.svg",
+        "transferSize": 0,
+        "duration": 14.099999994039536
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p45.svg",
+        "transferSize": 0,
+        "duration": 14.300000004470348
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p46.svg",
+        "transferSize": 0,
+        "duration": 14.400000005960464
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p47.svg",
+        "transferSize": 0,
+        "duration": 15
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p48.svg",
+        "transferSize": 0,
+        "duration": 15.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p49.svg",
+        "transferSize": 0,
+        "duration": 15.300000004470348
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p50.svg",
+        "transferSize": 0,
+        "duration": 15.899999998509884
+      }
+    ]
+  },
+  {
+    "name": "products",
+    "path": "/products/",
+    "title": "Explore home-care products | Tendwell",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 9953,
+    "h1": "Choose your kind of help.",
+    "smallTargets": 92,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DLH247PS.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0D81675BQ.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0CQ7JCN6Z.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0FJLBTLZW.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DBQNYQ5M.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DZHNSL1H.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F3J6FR1H.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F32THV6T.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F3BXY5M1.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F9PHS282.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DR8NJMCJ.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DZXFNVQ2.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DSB92P1N.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0G4RK6QZX.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F138D56C.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GJDQ59J1.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DPMDQ2RD.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0CXD5YDTF.jpg",
+        "transferSize": 0,
+        "duration": 6.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0FLJPZD5B.jpg",
+        "transferSize": 0,
+        "duration": 4.5999999940395355
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DK4QTRF5.jpg",
+        "transferSize": 0,
+        "duration": 5.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0FHHRXJ56.jpg",
+        "transferSize": 0,
+        "duration": 6
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHTW17RR.jpg",
+        "transferSize": 0,
+        "duration": 6.200000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0BJ73MYQY.jpg",
+        "transferSize": 0,
+        "duration": 6.699999995529652
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0C7CGMHCZ.jpg",
+        "transferSize": 0,
+        "duration": 6.899999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0C7CL53CS.jpg",
+        "transferSize": 0,
+        "duration": 8.699999995529652
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0CX518TCS.jpg",
+        "transferSize": 0,
+        "duration": 9.099999994039536
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0C7CJ8WJM.jpg",
+        "transferSize": 0,
+        "duration": 9.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B08675L7TK.jpg",
+        "transferSize": 0,
+        "duration": 9.400000005960464
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0BJ6ZCHWX.jpg",
+        "transferSize": 0,
+        "duration": 11
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0G5XYX1VH.jpg",
+        "transferSize": 0,
+        "duration": 13.399999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DR8Y4VF9.jpg",
+        "transferSize": 0,
+        "duration": 14.200000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GR8TQHV9.jpg",
+        "transferSize": 0,
+        "duration": 15.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GTM1CG6X.jpg",
+        "transferSize": 0,
+        "duration": 15.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GTTMZTD7.jpg",
+        "transferSize": 0,
+        "duration": 17
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0H4QG6HD4.jpg",
+        "transferSize": 0,
+        "duration": 19.399999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DRG2HMD2.jpg",
+        "transferSize": 0,
+        "duration": 19.69999999552965
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DRY1KR8Z.jpg",
+        "transferSize": 0,
+        "duration": 20.19999999552965
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GGZQTY2N.jpg",
+        "transferSize": 0,
+        "duration": 20.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GGYYQLXL.jpg",
+        "transferSize": 0,
+        "duration": 21.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GS2BQBJ9.jpg",
+        "transferSize": 0,
+        "duration": 22.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GS65PVHY.jpg",
+        "transferSize": 0,
+        "duration": 24.200000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GWF6FPPS.jpg",
+        "transferSize": 0,
+        "duration": 23.899999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DPHGPLGM.jpg",
+        "transferSize": 0,
+        "duration": 24.80000000447035
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GY8DDHTN.jpg",
+        "transferSize": 0,
+        "duration": 23.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0HF51H3FS.jpg",
+        "transferSize": 0,
+        "duration": 24.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0H3P677QR.jpg",
+        "transferSize": 0,
+        "duration": 26.200000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B08JWZZ7QG.jpg",
+        "transferSize": 0,
+        "duration": 25.899999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F83L872B.jpg",
+        "transferSize": 0,
+        "duration": 25.600000001490116
+      }
+    ]
+  },
+  {
+    "name": "category",
+    "path": "/categories/robots/",
+    "title": "Robot vacuums buying guides & products | Tendwell",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 7031,
+    "h1": "Everyday floors, handled.",
+    "smallTargets": 42,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DLH247PS.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0D81675BQ.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0CQ7JCN6Z.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0FJLBTLZW.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DBQNYQ5M.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DZHNSL1H.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F3J6FR1H.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F32THV6T.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F3BXY5M1.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F9PHS282.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DR8NJMCJ.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DZXFNVQ2.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DSB92P1N.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0G4RK6QZX.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p02.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p04.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p05.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p06.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p07.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p08.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p09.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p10.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p11.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p12.svg",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "article-best",
+    "path": "/blog/best-robot-vacuum-for-pet-hair/",
+    "title": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep | Tendwell",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 11220,
+    "h1": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep",
+    "quickAnswerY": 1614.28125,
+    "articleSectionY": 3113.46875,
+    "smallTargets": 31,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": "18px / 32.4px Arial, Helvetica, sans-serif",
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p05.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p07.svg",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "article-versus",
+    "path": "/blog/roborock-vs-dreame/",
+    "title": "Roborock vs Dreame: Compare the Models That Fit Your Home | Tendwell",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 10224,
+    "h1": "Roborock vs Dreame: Compare the Models That Fit Your Home",
+    "quickAnswerY": 1589.484375,
+    "articleSectionY": 3088.671875,
+    "smallTargets": 31,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": "18px / 32.4px Arial, Helvetica, sans-serif",
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p08.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p10.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p11.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p09.svg",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "article-how",
+    "path": "/blog/robot-vacuum-not-charging/",
+    "title": "Robot Vacuum Not Charging: Checks Before Replacement | Tendwell",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 5643,
+    "h1": "Robot Vacuum Not Charging: Checks Before Replacement",
+    "quickAnswerY": 839.765625,
+    "articleSectionY": 1961.78125,
+    "smallTargets": 22,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": "18px / 32.4px Arial, Helvetica, sans-serif",
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p12.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p06.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p07.svg",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "product",
+    "path": "/products/dreame-x50-ultra/",
+    "title": "Dreame X50 Ultra Buying Guide | Tendwell",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 7369,
+    "h1": "Dreame X50 Ultra",
+    "smallTargets": 24,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F3J6FR1H.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DLH247PS.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p04.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p06.svg",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "method",
+    "path": "/method/",
+    "title": "Our research approach | Tendwell",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 1953,
+    "h1": "Our research approach",
+    "smallTargets": 9,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "privacy",
+    "path": "/privacy/",
+    "title": "Privacy | Tendwell",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 1484,
+    "h1": "Privacy",
+    "smallTargets": 13,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "disclosure",
+    "path": "/disclosure/",
+    "title": "Affiliate disclosure | Tendwell",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 1332,
+    "h1": "Affiliate disclosure",
+    "smallTargets": 13,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "404",
+    "path": "/404/",
+    "title": "Page not found | Tendwell",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 915,
+    "h1": "This page isn\u9225\u6a9b here.",
+    "smallTargets": 13,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "compare-selected",
+    "path": "/compare/",
+    "title": "Compare your home-care shortlist | Tendwell",
+    "width": 768,
+    "scrollWidth": 753,
+    "height": 2349,
+    "h1": "Compare the fit.",
+    "smallTargets": 11,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products.json",
+        "transferSize": 0,
+        "duration": 18.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DLH247PS.jpg",
+        "transferSize": 0,
+        "duration": 0
+      }
+    ],
+    "note": "Metrics captured after selecting two products; compare-empty PNGs remain earlier genuine empty state."
+  },
+  {
+    "name": "home",
+    "path": "/",
+    "title": "Home-Care Buying Guides & Product Comparisons | Tendwell",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 6751,
+    "h1": "Less to do.\nMore room\nto live.",
+    "smallTargets": 16,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p14.svg",
+        "transferSize": 0,
+        "duration": 2
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p34.svg",
+        "transferSize": 0,
+        "duration": 2.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DPMDQ2RD.jpg",
+        "transferSize": 0,
+        "duration": 3.2999999970197678
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GJDQ59J1.jpg",
+        "transferSize": 0,
+        "duration": 2.6999999955296516
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F138D56C.jpg",
+        "transferSize": 0,
+        "duration": 2.899999998509884
+      }
+    ]
+  },
+  {
+    "name": "guides",
+    "path": "/guides/",
+    "title": "Home-care buying guides | Tendwell",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 24407,
+    "h1": "A little research goes a long way.",
+    "smallTargets": 9,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p04.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p06.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p07.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p08.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p09.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p10.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p11.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p12.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p14.svg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p34.svg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p02.svg",
+        "transferSize": 0,
+        "duration": 2.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p05.svg",
+        "transferSize": 0,
+        "duration": 2.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p13.svg",
+        "transferSize": 0,
+        "duration": 4.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p15.svg",
+        "transferSize": 0,
+        "duration": 5.300000004470348
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p16.svg",
+        "transferSize": 0,
+        "duration": 5.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p17.svg",
+        "transferSize": 0,
+        "duration": 5.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p18.svg",
+        "transferSize": 0,
+        "duration": 6.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p19.svg",
+        "transferSize": 0,
+        "duration": 6.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p20.svg",
+        "transferSize": 0,
+        "duration": 6.899999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p21.svg",
+        "transferSize": 0,
+        "duration": 7.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p22.svg",
+        "transferSize": 0,
+        "duration": 7.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p23.svg",
+        "transferSize": 0,
+        "duration": 7.899999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p24.svg",
+        "transferSize": 0,
+        "duration": 8.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p25.svg",
+        "transferSize": 0,
+        "duration": 8.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p26.svg",
+        "transferSize": 0,
+        "duration": 9
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p27.svg",
+        "transferSize": 0,
+        "duration": 9.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p28.svg",
+        "transferSize": 0,
+        "duration": 9.900000005960464
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p29.svg",
+        "transferSize": 0,
+        "duration": 9.900000005960464
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p30.svg",
+        "transferSize": 0,
+        "duration": 10.300000004470348
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p31.svg",
+        "transferSize": 0,
+        "duration": 10.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p32.svg",
+        "transferSize": 0,
+        "duration": 10.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p33.svg",
+        "transferSize": 0,
+        "duration": 11.399999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p35.svg",
+        "transferSize": 0,
+        "duration": 11.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p36.svg",
+        "transferSize": 0,
+        "duration": 12
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p37.svg",
+        "transferSize": 0,
+        "duration": 12.099999994039536
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p38.svg",
+        "transferSize": 0,
+        "duration": 12.399999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p39.svg",
+        "transferSize": 0,
+        "duration": 12.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p40.svg",
+        "transferSize": 0,
+        "duration": 13.599999994039536
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p41.svg",
+        "transferSize": 0,
+        "duration": 13.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p42.svg",
+        "transferSize": 0,
+        "duration": 13.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p43.svg",
+        "transferSize": 0,
+        "duration": 14.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p44.svg",
+        "transferSize": 0,
+        "duration": 14.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p45.svg",
+        "transferSize": 0,
+        "duration": 14.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p46.svg",
+        "transferSize": 0,
+        "duration": 15.200000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p47.svg",
+        "transferSize": 0,
+        "duration": 15.199999995529652
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p48.svg",
+        "transferSize": 0,
+        "duration": 15.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p49.svg",
+        "transferSize": 0,
+        "duration": 15.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p50.svg",
+        "transferSize": 0,
+        "duration": 16.299999997019768
+      }
+    ]
+  },
+  {
+    "name": "products",
+    "path": "/products/",
+    "title": "Explore home-care products | Tendwell",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 13045,
+    "h1": "Choose your kind of help.",
+    "smallTargets": 78,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DLH247PS.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F3J6FR1H.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F138D56C.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GJDQ59J1.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DPMDQ2RD.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0D81675BQ.jpg",
+        "transferSize": 0,
+        "duration": 2.5999999940395355
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0CQ7JCN6Z.jpg",
+        "transferSize": 0,
+        "duration": 2.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0FJLBTLZW.jpg",
+        "transferSize": 0,
+        "duration": 3.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DBQNYQ5M.jpg",
+        "transferSize": 0,
+        "duration": 4
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DZHNSL1H.jpg",
+        "transferSize": 0,
+        "duration": 4.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F32THV6T.jpg",
+        "transferSize": 0,
+        "duration": 5.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F3BXY5M1.jpg",
+        "transferSize": 0,
+        "duration": 10.200000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F9PHS282.jpg",
+        "transferSize": 0,
+        "duration": 10.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DR8NJMCJ.jpg",
+        "transferSize": 0,
+        "duration": 11.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DZXFNVQ2.jpg",
+        "transferSize": 0,
+        "duration": 11.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DSB92P1N.jpg",
+        "transferSize": 0,
+        "duration": 4
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0G4RK6QZX.jpg",
+        "transferSize": 0,
+        "duration": 4.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0CXD5YDTF.jpg",
+        "transferSize": 0,
+        "duration": 5.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0FLJPZD5B.jpg",
+        "transferSize": 0,
+        "duration": 5.699999995529652
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DK4QTRF5.jpg",
+        "transferSize": 0,
+        "duration": 9.400000005960464
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0FHHRXJ56.jpg",
+        "transferSize": 0,
+        "duration": 10.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHTW17RR.jpg",
+        "transferSize": 0,
+        "duration": 10.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0BJ73MYQY.jpg",
+        "transferSize": 0,
+        "duration": 10.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0C7CGMHCZ.jpg",
+        "transferSize": 0,
+        "duration": 11.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0CX518TCS.jpg",
+        "transferSize": 0,
+        "duration": 11.099999994039536
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0C7CL53CS.jpg",
+        "transferSize": 0,
+        "duration": 11
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0C7CJ8WJM.jpg",
+        "transferSize": 0,
+        "duration": 12.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B08675L7TK.jpg",
+        "transferSize": 0,
+        "duration": 13.400000005960464
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0BJ6ZCHWX.jpg",
+        "transferSize": 0,
+        "duration": 13.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0G5XYX1VH.jpg",
+        "transferSize": 0,
+        "duration": 13.899999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DR8Y4VF9.jpg",
+        "transferSize": 0,
+        "duration": 14.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GR8TQHV9.jpg",
+        "transferSize": 0,
+        "duration": 15.200000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GTM1CG6X.jpg",
+        "transferSize": 0,
+        "duration": 15.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GTTMZTD7.jpg",
+        "transferSize": 0,
+        "duration": 16.69999999552965
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0H4QG6HD4.jpg",
+        "transferSize": 0,
+        "duration": 18.399999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DRG2HMD2.jpg",
+        "transferSize": 0,
+        "duration": 19.69999999552965
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GGZQTY2N.jpg",
+        "transferSize": 0,
+        "duration": 20
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GGYYQLXL.jpg",
+        "transferSize": 0,
+        "duration": 20.099999994039536
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DRY1KR8Z.jpg",
+        "transferSize": 0,
+        "duration": 19.400000005960464
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GS2BQBJ9.jpg",
+        "transferSize": 0,
+        "duration": 24.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GS65PVHY.jpg",
+        "transferSize": 0,
+        "duration": 25.899999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GWF6FPPS.jpg",
+        "transferSize": 0,
+        "duration": 25.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DPHGPLGM.jpg",
+        "transferSize": 0,
+        "duration": 27
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0GY8DDHTN.jpg",
+        "transferSize": 0,
+        "duration": 25
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0HF51H3FS.jpg",
+        "transferSize": 0,
+        "duration": 26.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0H3P677QR.jpg",
+        "transferSize": 0,
+        "duration": 28.69999999552965
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F83L872B.jpg",
+        "transferSize": 0,
+        "duration": 27.899999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B08JWZZ7QG.jpg",
+        "transferSize": 0,
+        "duration": 28.19999999552965
+      }
+    ]
+  },
+  {
+    "name": "category",
+    "path": "/categories/robots/",
+    "title": "Robot vacuums buying guides & products | Tendwell",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 11347,
+    "h1": "Everyday floors, handled.",
+    "smallTargets": 33,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DLH247PS.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0D81675BQ.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0CQ7JCN6Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0FJLBTLZW.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DBQNYQ5M.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DZHNSL1H.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F3J6FR1H.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F32THV6T.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F3BXY5M1.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F9PHS282.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DR8NJMCJ.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DZXFNVQ2.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DSB92P1N.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0G4RK6QZX.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p02.svg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p04.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p05.svg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p06.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p07.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p08.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p09.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p10.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p11.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p12.svg",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "article-best",
+    "path": "/blog/best-robot-vacuum-for-pet-hair/",
+    "title": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep | Tendwell",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 13670,
+    "h1": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep",
+    "quickAnswerY": 1705.90625,
+    "articleSectionY": 3277.8125,
+    "smallTargets": 28,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": "17px / 30.6px Arial, Helvetica, sans-serif",
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p05.svg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p07.svg",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "article-versus",
+    "path": "/blog/roborock-vs-dreame/",
+    "title": "Roborock vs Dreame: Compare the Models That Fit Your Home | Tendwell",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 12367,
+    "h1": "Roborock vs Dreame: Compare the Models That Fit Your Home",
+    "quickAnswerY": 1739.5,
+    "articleSectionY": 3311.40625,
+    "smallTargets": 29,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": "17px / 30.6px Arial, Helvetica, sans-serif",
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p08.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p10.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p11.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p09.svg",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "article-how",
+    "path": "/blog/robot-vacuum-not-charging/",
+    "title": "Robot Vacuum Not Charging: Checks Before Replacement | Tendwell",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 7442,
+    "h1": "Robot Vacuum Not Charging: Checks Before Replacement",
+    "quickAnswerY": 1037,
+    "articleSectionY": 2263.9375,
+    "smallTargets": 18,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": "17px / 30.6px Arial, Helvetica, sans-serif",
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p12.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p06.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p07.svg",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "product",
+    "path": "/products/dreame-x50-ultra/",
+    "title": "Dreame X50 Ultra Buying Guide | Tendwell",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 9320,
+    "h1": "Dreame X50 Ultra",
+    "smallTargets": 20,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0F3J6FR1H.jpg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DLH247PS.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p04.svg",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p06.svg",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "method",
+    "path": "/method/",
+    "title": "Our research approach | Tendwell",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 2764,
+    "h1": "Our research approach",
+    "smallTargets": 9,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "privacy",
+    "path": "/privacy/",
+    "title": "Privacy | Tendwell",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 1884,
+    "h1": "Privacy",
+    "smallTargets": 9,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "disclosure",
+    "path": "/disclosure/",
+    "title": "Affiliate disclosure | Tendwell",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 1750,
+    "h1": "Affiliate disclosure",
+    "smallTargets": 9,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "404",
+    "path": "/404/",
+    "title": "Page not found | Tendwell",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 1044,
+    "h1": "This page isn\u9225\u6a9b here.",
+    "smallTargets": 9,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "name": "compare-selected",
+    "path": "/compare/",
+    "title": "Compare your home-care shortlist | Tendwell",
+    "width": 390,
+    "scrollWidth": 375,
+    "height": 2945,
+    "h1": "Compare the fit.",
+    "smallTargets": 11,
+    "bodyFont": "16px / 25.6px Arial, Helvetica, sans-serif",
+    "articleFont": null,
+    "imagesBroken": 0,
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "transferSize": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products.json",
+        "transferSize": 0,
+        "duration": 40
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "transferSize": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DLH247PS.jpg",
+        "transferSize": 0,
+        "duration": 0
+      }
+    ],
+    "note": "Metrics captured after selecting two products; compare-empty PNGs remain earlier genuine empty state."
+  }
+]

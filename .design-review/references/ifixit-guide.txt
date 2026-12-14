@@ -1,0 +1,321 @@
+[p3 "针对所有物品的修理手册 - iFixit" | space "Tendwell Phase 1 design review"(18): 2 managed, 0 untracked — p1 "Compare your home-care shortlist | Tendwell", p3* "针对所有物品的修理手册 - iFixit"]
+root
+  anchor [ref=411, loc=href:/Guide#content, url=https://zh.ifixit.com/Guide#content]
+    text "跳转到主内容"
+  container
+    container
+      anchor "主页" [ref=412, loc=css:a[aria-label="主页"], url=https://zh.ifixit.com/]
+        svg_root
+      unordered_list
+        list_item
+          anchor [ref=413, loc=role:link[name="修好任何东西"], url=https://zh.ifixit.com/Guide]
+            text "修好任何东西"
+          button "修好任何东西菜单" [ref=414, loc=css:button[aria-label="修好任何东西菜单"]]
+            svg_root
+        list_item
+          anchor [ref=415, loc=role:link[name="社区"], url=https://zh.ifixit.com/Community]
+            text "社区"
+          button "社区菜单" [ref=416, loc=css:button[aria-label="社区菜单"]]
+            svg_root
+        list_item
+          anchor [ref=417, loc=role:link[name="商店"], url=https://www.ifixit.com/Store]
+            text "商店"
+          button "商店菜单" [ref=418, loc=css:button[aria-label="商店菜单"]]
+            svg_root
+      container
+        container
+          svg_root
+          form
+            textbox "搜索" [ref=419, loc=css:input[placeholder="搜索"]]
+              text "搜索"
+          text "/"
+        container
+          button "打开地区选择器" [ref=420, loc=css:button[aria-label="打开地区选择器"]]
+            svg_root
+          anchor "打开工作台" [ref=421, loc=css:a[aria-label="打开工作台"], url=http://www.ifixit.com/go/workbench]
+            svg_root
+          button "Open cart" [ref=422, loc=css:button[aria-label="Open cart"]]
+            svg_root
+          anchor "登录" [ref=423, loc=css:a[aria-label="登录"], url=https://zh.ifixit.com/Login]
+            svg_root
+    container
+      paragraph
+        text "iFixit 使用跟踪技术来增强网站功能、分析流量以及提供个性化的电子邮件和广告。您同意我们的 cookie 使用和"
+        anchor [ref=424, loc=role:link[name="隐私政策"], url=https://zh.ifixit.com/Info/Privacy]
+          text "隐私政策"
+        text "。"
+      container
+        button [ref=425, loc=role:button[name="拒绝所有Cookie"]]
+          text "拒绝所有Cookie"
+        button [ref=426, loc=role:button[name="详细信息"]]
+          text "详细信息"
+        button [ref=427, loc=role:button[name="允许所有Cookie"]]
+          text "允许所有Cookie"
+    container
+      container
+        heading
+          text "维修指南"
+        container
+          anchor [ref=428, loc=href:/Info, url=https://zh.ifixit.com/Info]
+            text "了解更多"
+          anchor [ref=429, loc=href:/Guide/new, url=https://zh.ifixit.com/Guide/new]
+            text "创建指南"
+      anchor [ref=430, loc=role:link[name="第一次维修吗？ 来学习修理东西吧。 你可以的！"], url=https://zh.ifixit.com/Community]
+        image
+        container
+          heading
+            text "第一次维修吗？"
+          paragraph
+            text "来学习修理东西吧。"
+          paragraph
+            text "你可以的！"
+      container
+        paragraph
+          text "你需要修理什么？"
+        container
+          anchor "Apple 的 Macintosh 笔记本电脑和桌面台式机的维修指南和拆解信息。" [ref=431, url=https://zh.ifixit.com/Device/Mac]
+            paragraph
+              text "Mac"
+            image
+          anchor "所有制造商和服务提供商（包括Apple iPhone、Google Pixel和Samsung Galaxy）提供的手机维修指南和拆卸信息。获取您自己亲手修理手机所需的一切。" [ref=432, url=https://zh.ifixit.com/Device/Phone]
+            paragraph
+              text "手机"
+            image
+          anchor "自 1986 年以来生产的大多数游戏主机的完整拆解与安装指南。" [ref=433, url=https://zh.ifixit.com/Device/Game_Console]
+            paragraph
+              text "游戏主机"
+            image
+          anchor "适用于各种形状、尺寸和颜色的笔记本电脑维修指南和拆解步骤" [ref=434, loc=href:/Device/PC_Laptop, url=https://zh.ifixit.com/Device/PC_Laptop]
+            paragraph
+              text "笔记本电脑"
+            image
+          anchor "各类家电的全面拆解与安装指南。" [ref=435, url=https://zh.ifixit.com/Device/Appliance]
+            paragraph
+              text "家电"
+            image
+          anchor "为四轮载人或载货车准备的维修手册" [ref=436, url=https://zh.ifixit.com/Device/Car_and_Truck]
+            paragraph
+              text "汽车和卡车"
+            image
+          anchor "电钻、电锯、磨床、射钉枪、旋转工具以及其他电动工具的维修拆卸指南。" [ref=437, loc=href:/Device/Power_Tool, url=https://zh.ifixit.com/Device/Power_Tool]
+            paragraph
+              text "电动工具"
+            image
+          anchor "医疗中使用的设备的维修手册和支持文件。" [ref=438, url=https://zh.ifixit.com/Device/Medical_Device]
+            paragraph
+              text "医疗设备"
+            image
+        paragraph
+          text "成千上万的分步骤维修指南"
+        anchor [ref=439, loc=href:/Device/Electronics, url=https://zh.ifixit.com/Device/Electronics]
+          paragraph
+            container "电子设备个子类别的数量"
+              text "64077"
+            text "电子设备"
+        anchor [ref=440, loc=href:/Device/Computer_Hardware, url=https://zh.ifixit.com/Device/Computer_Hardware]
+          paragraph
+            container "電腦硬體个子类别的数量"
+              text "18345"
+            text "電腦硬體"
+        anchor [ref=441, loc=href:/Device/Apparel, url=https://zh.ifixit.com/Device/Apparel]
+          paragraph
+            container "服飾个子类别的数量"
+              text "4749"
+            text "服飾"
+        anchor [ref=442, loc=href:/Device/Tool, url=https://zh.ifixit.com/Device/Tool]
+          paragraph
+            container "工具个子类别的数量"
+              text "73097"
+            text "工具"
+        anchor [ref=443, loc=href:/Device/Skills, url=https://zh.ifixit.com/Device/Skills]
+          paragraph
+            container "技巧个子类别的数量"
+              text "1717"
+            text "技巧"
+        anchor [ref=444, loc=role:link[name="98134 家电"], url=https://zh.ifixit.com/Device/Appliance]
+          paragraph
+            container "家电个子类别的数量"
+              text "98134"
+            text "家电"
+        anchor [ref=445, loc=href:/Device/Household, url=https://zh.ifixit.com/Device/Household]
+          paragraph
+            container "家居个子类别的数量"
+              text "17606"
+            text "家居"
+        anchor [ref=446, loc=href:/Device/Vehicle, url=https://zh.ifixit.com/Device/Vehicle]
+          paragraph
+            container "交通工具个子类别的数量"
+              text "6025"
+            text "交通工具"
+        anchor [ref=447, loc=href:/Device/Tablet, url=https://zh.ifixit.com/Device/Tablet]
+          paragraph
+            container "平板电脑个子类别的数量"
+              text "10689"
+            text "平板电脑"
+        anchor [ref=448, loc=role:link[name="13640 汽车和卡车"], url=https://zh.ifixit.com/Device/Car_and_Truck]
+          paragraph
+            container "汽车和卡车个子类别的数量"
+              text "13640"
+            text "汽车和卡车"
+        anchor [ref=449, loc=role:link[name="33566 手机"], url=https://zh.ifixit.com/Device/Phone]
+          paragraph
+            container "手机个子类别的数量"
+              text "33566"
+            text "手机"
+        anchor [ref=450, loc=href:/Device/Camera, url=https://zh.ifixit.com/Device/Camera]
+          paragraph
+            container "相机个子类别的数量"
+              text "12697"
+            text "相机"
+        anchor [ref=451, loc=role:link[name="70801 医疗设备"], url=https://zh.ifixit.com/Device/Medical_Device]
+          paragraph
+            container "医疗设备个子类别的数量"
+              text "70801"
+            text "医疗设备"
+        anchor [ref=452, loc=role:link[name="6313 游戏主机"], url=https://zh.ifixit.com/Device/Game_Console]
+          paragraph
+            container "游戏主机个子类别的数量"
+              text "6313"
+            text "游戏主机"
+        anchor [ref=453, loc=role:link[name="3509 Mac"], url=https://zh.ifixit.com/Device/Mac]
+          paragraph
+            container "Mac个子类别的数量"
+              text "3509"
+            text "Mac"
+        anchor [ref=454, loc=href:/Device/PC, url=https://zh.ifixit.com/Device/PC]
+          paragraph
+            container "PC个子类别的数量"
+              text "86473"
+            text "PC"
+      heading
+        text "苹果电池大作战"
+      anchor [ref=455, loc=role:link[name="MacBook Pro 15\" Unibody 2012中期款 电池更换"], url=https://zh.ifixit.com/Guide/MacBook+Pro+15-Inch+Unibody+2012%E4%B8%AD%E6%9C%9F%E6%AC%BE+%E7%94%B5%E6%B1%A0%E6%9B%B4%E6%8D%A2/10759]
+        image
+        heading
+          text "MacBook Pro 15" Unibody 2012中期款 电池更换"
+      anchor [ref=456, loc=role:link[name="2012年中期视网膜屏Macbook Pro 15''电池替换教程"], url=https://zh.ifixit.com/Guide/2012%E5%B9%B4%E4%B8%AD%E6%9C%9F%E8%A7%86%E7%BD%91%E8%86%9C%E5%B1%8FMacbook+Pro+15%27%27%E7%94%B5%E6%B1%A0%E6%9B%BF%E6%8D%A2%E6%95%99%E7%A8%8B/89197]
+        image
+        heading
+          text "2012年中期视网膜屏Macbook Pro 15''电池替换教程"
+      anchor [ref=457, loc=role:link[name="MacBook Pro 15英寸 视网膜显示屏 2014年年中 电池更换"], url=https://zh.ifixit.com/Guide/MacBook+Pro+15%E8%8B%B1%E5%AF%B8+%E8%A7%86%E7%BD%91%E8%86%9C%E6%98%BE%E7%A4%BA%E5%B1%8F+2014%E5%B9%B4%E5%B9%B4%E4%B8%AD+%E7%94%B5%E6%B1%A0%E6%9B%B4%E6%8D%A2/90276]
+        image
+        heading
+          text "MacBook Pro 15英寸 视网膜显示屏 2014年年中 电池更换"
+      anchor [ref=458, loc=role:link[name="MacBook Pro（15英寸，带有Retina显示屏，2015年中旬）电池更换"], url=https://zh.ifixit.com/Guide/MacBook+Pro%EF%BC%8815%E8%8B%B1%E5%AF%B8%EF%BC%8C%E5%B8%A6%E6%9C%89Retina%E6%98%BE%E7%A4%BA%E5%B1%8F%EF%BC%8C2015%E5%B9%B4%E4%B8%AD%E6%97%AC%EF%BC%89%E7%94%B5%E6%B1%A0%E6%9B%B4%E6%8D%A2/89284]
+        image
+        heading
+          text "MacBook Pro（15英寸，带有Retina显示屏，2015年中旬）电池更换"
+      anchor [ref=459, loc=role:link[name="为 2020 年初 13 寸 MacBook Air 更换电池"], url=https://zh.ifixit.com/Guide/%E4%B8%BA+2020+%E5%B9%B4%E5%88%9D+13+%E5%AF%B8+MacBook+Air+%E6%9B%B4%E6%8D%A2%E7%94%B5%E6%B1%A0/142673]
+        image
+        heading
+          text "为 2020 年初 13 寸 MacBook Air 更换电池"
+      anchor [ref=460, loc=role:link[name="2020年末13寸 MacBook Air 电池更换"], url=https://zh.ifixit.com/Guide/2020%E5%B9%B4%E6%9C%AB13%E5%AF%B8+MacBook+Air+%E7%94%B5%E6%B1%A0%E6%9B%B4%E6%8D%A2/142559]
+        image
+        heading
+          text "2020年末13寸 MacBook Air 电池更换"
+    container
+      unordered_list
+        list_item
+          text "iFixit"
+        list_item
+          anchor [ref=461, loc=href:/about-us, url=https://zh.ifixit.com/about-us]
+            text "关于我们"
+        list_item
+          anchor [ref=462, loc=href:http://www.ifixit.com/Support, url=http://www.ifixit.com/Support]
+            text "客服"
+        list_item
+          anchor [ref=463, loc=href:https://meta.ifixit.com/, url=https://meta.ifixit.com/]
+            text "讨论 iFixit"
+        list_item
+          anchor [ref=464, loc=href:/about-us/careers, url=https://zh.ifixit.com/about-us/careers]
+            text "招聘信息"
+        list_item
+          anchor [ref=465, loc=role:link[name="新闻简报"], url=https://zh.ifixit.com/Newsletter]
+            text "新闻简报"
+        list_item
+          anchor [ref=466, loc=href:/Developers, url=https://zh.ifixit.com/Developers]
+            text "开发者"
+      unordered_list
+        list_item
+          text "资源"
+        list_item
+          anchor [ref=467, loc=href:/Info/Media, url=https://zh.ifixit.com/Info/Media]
+            text "媒体资讯"
+        list_item
+          anchor [ref=468, loc=href:/News, url=https://zh.ifixit.com/News]
+            text "新闻"
+        list_item
+          anchor [ref=469, loc=href:http://www.ifixit.com/pro, url=http://www.ifixit.com/pro]
+            text "专业批发"
+        list_item
+          anchor [ref=470, loc=href:/Retail, url=https://zh.ifixit.com/Retail]
+            text "零售商店信息"
+        list_item
+          anchor [ref=471, loc=href:/services, url=https://zh.ifixit.com/services]
+            text "针对制造商"
+      unordered_list
+        list_item
+          text "法律条款"
+        list_item
+          anchor [ref=472, loc=href:/Info/Accessibility, url=https://zh.ifixit.com/Info/Accessibility]
+            text "无障碍"
+        list_item
+          anchor [ref=473, loc=role:link[name="隐私"], url=https://zh.ifixit.com/Info/Privacy]
+            text "隐私"
+        list_item
+          anchor [ref=474, loc=href:/Info/Terms_of_Use, url=https://zh.ifixit.com/Info/Terms_of_Use]
+            text "条款"
+        list_item
+          anchor [ref=475, loc=role:link[name="同意 Cookie"]]
+            text "同意 Cookie"
+      unordered_list
+        list_item
+          anchor [ref=476, loc=href:http://www.ifixit.com/go/app, url=http://www.ifixit.com/go/app]
+            text "下载应用程序"
+        list_item
+          anchor "Download on the App Store" [ref=477, loc=css:a[aria-label="Download on the App Store"], url=https://apps.apple.com/us/app/id6755199743]
+            image
+          anchor "Get it on Google Play" [ref=478, loc=css:a[aria-label="Get it on Google Play"], url=https://play.google.com/store/apps/details?id=com.ifixit.ifixitmobile]
+            image
+      paragraph
+        text "订阅新闻"
+      paragraph
+        text "每个月都能学到新东西！"
+      form
+        textbox "请输入你的email" [ref=479, loc=css:input[placeholder="请输入你的email"]]
+          text "请输入你的email"
+        button [ref=480, loc=role:button[name="订阅"]]
+          text "订阅"
+      anchor [ref=481, loc=role:link[name="查看往期新闻简报"], url=https://zh.ifixit.com/Newsletter]
+        svg_root
+        text "查看往期新闻简报"
+      anchor [ref=482, loc=href:/Translate, url=https://zh.ifixit.com/Translate]
+        text "Help translate"
+        svg_root
+      anchor "TikTok" [ref=483, loc=css:a[aria-label="TikTok"], url=https://tiktok.com/@ifixit.com]
+        svg_root
+      anchor "Facebook" [ref=484, loc=css:a[aria-label="Facebook"], url=https://www.facebook.com/iFixit/]
+        svg_root
+      anchor "Twitter" [ref=485, loc=css:a[aria-label="Twitter"], url=https://twitter.com/ifixit]
+        svg_root
+      anchor "Instagram" [ref=486, loc=css:a[aria-label="Instagram"], url=https://www.instagram.com/ifixit/]
+        svg_root
+      anchor "YouTube" [ref=487, loc=css:a[aria-label="YouTube"], url=https://www.youtube.com/user/iFixitYourself]
+        svg_root
+      anchor "Mastodon" [ref=488, loc=css:a[aria-label="Mastodon"], url=https://mastodon.social/@iFixit]
+        svg_root
+      anchor "Bluesky" [ref=489, loc=css:a[aria-label="Bluesky"], url=https://bsky.app/profile/ifixit.com]
+        svg_root
+      anchor "Threads" [ref=490, loc=css:a[aria-label="Threads"], url=https://www.threads.com/@ifixit]
+        svg_root "Threads"
+      anchor "The Repair Association" [ref=491, loc=css:a[aria-label="The Repair Association"], url=https://repair.org/]
+        svg_root
+      anchor [ref=492, loc=href:/Manifesto, url=https://zh.ifixit.com/Manifesto]
+        svg_root
+        text "维修光荣"
+      text "©"
+      text "2026"
+      text "iFixit"
+      text "—"
+      anchor [ref=493, loc=href:/Info/Licensing, url=https://zh.ifixit.com/Info/Licensing]
+        text "在知识共享下授权"

@@ -1,0 +1,5954 @@
+[
+  {
+    "path": "/guides/",
+    "width": 1440,
+    "title": "Home-care buying guides | Tendwell",
+    "scrollWidth": 1425,
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "A little research goes a long way."
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuum Buying Guide: Choose for Your Home"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuum and Mop Combos: What to Compare"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuums for Carpet: Mop Handling, Rugs and Room Access"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuums for Hardwood Floors: Water and Brush Choices"
+      },
+      {
+        "tag": "H3",
+        "text": "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuum Obstacle Avoidance: What Claims Really Mean"
+      },
+      {
+        "tag": "H3",
+        "text": "Roborock vs Dreame: Compare the Models That Fit Your Home"
+      },
+      {
+        "tag": "H3",
+        "text": "Roborock vs ECOVACS: Which Features Fit Your Home"
+      },
+      {
+        "tag": "H3",
+        "text": "Will the Roborock Saros 10R Fit? Furniture and Dock Planning"
+      },
+      {
+        "tag": "H3",
+        "text": "Dreame X50 Ultra: A Research Based Buying Guide"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuum Not Charging: Checks Before Replacement"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Lawn Mower Buying Guide by Yard Layout"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Mowers for One Acre: Capacity Beyond the Headline"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Mowers for Small Yards: Narrow Spaces and Setup"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Mowers for Hills: Slope Ratings and Yard Limits"
+      },
+      {
+        "tag": "H3",
+        "text": "Wire Free Robot Mowers: LiDAR, RTK and Vision"
+      },
+      {
+        "tag": "H3",
+        "text": "ECOVACS GOAT O1000 RTK: Model and Garage Bundle Guide"
+      },
+      {
+        "tag": "H3",
+        "text": "Dreame A3 AWD Pro: Compare Capacity Versions"
+      },
+      {
+        "tag": "H3",
+        "text": "Mammotion LUBA 3 AWD: Household Fit and Alternatives"
+      },
+      {
+        "tag": "H3",
+        "text": "Robotic Pool Cleaner Buying Guide"
+      },
+      {
+        "tag": "H3",
+        "text": "Cordless Pool Robots: Battery and Retrieval Tradeoffs"
+      },
+      {
+        "tag": "H3",
+        "text": "Robotic Cleaners for Inground Pools"
+      },
+      {
+        "tag": "H3",
+        "text": "Robotic Cleaners for Above Ground Pools"
+      },
+      {
+        "tag": "H3",
+        "text": "Robotic Pool Skimmers: Surface Debris and Daily Upkeep"
+      },
+      {
+        "tag": "H3",
+        "text": "Beatbot vs Aiper: Compare by Pool Cleaning Task"
+      },
+      {
+        "tag": "H3",
+        "text": "Beatbot vs Dolphin: Cordless and Corded Tradeoffs"
+      },
+      {
+        "tag": "H3",
+        "text": "Robotic vs Suction Pool Cleaners: Setup and Ownership"
+      },
+      {
+        "tag": "H3",
+        "text": "All in One Washer Dryer Buying Guide"
+      },
+      {
+        "tag": "H3",
+        "text": "Ventless Washer Dryer Combos: Installation and Drying"
+      },
+      {
+        "tag": "H3",
+        "text": "Heat Pump Dryers: Space, Cycles and Maintenance"
+      },
+      {
+        "tag": "H3",
+        "text": "Compact Washer and Dryer Sets: Measure Before Buying"
+      },
+      {
+        "tag": "H3",
+        "text": "Washer Dryer Combos for Apartments: A Fit Checklist"
+      },
+      {
+        "tag": "H3",
+        "text": "Washer Dryer Combo vs Separate Machines"
+      },
+      {
+        "tag": "H3",
+        "text": "Heat Pump vs Vented Dryers: Installation and Tradeoffs"
+      },
+      {
+        "tag": "H3",
+        "text": "Midea Washer Dryer Combo: Models and Buying Checks"
+      },
+      {
+        "tag": "H3",
+        "text": "Vacuum Mop Combos for Hard Floors: A Buying Guide"
+      },
+      {
+        "tag": "H3",
+        "text": "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs"
+      },
+      {
+        "tag": "H3",
+        "text": "Steam Vacuum Cleaners: What the Product Actually Does"
+      },
+      {
+        "tag": "H3",
+        "text": "Carpet Cleaning Machines: Choose for Your Household"
+      },
+      {
+        "tag": "H3",
+        "text": "Carpet Cleaners for Pet Messes: Limits and Upkeep"
+      },
+      {
+        "tag": "H3",
+        "text": "Tineco Vacuum Mops: Compare Models and Maintenance"
+      },
+      {
+        "tag": "H3",
+        "text": "Wet Dry Vacuum vs Steam Mop: Which Job Needs Which"
+      },
+      {
+        "tag": "H3",
+        "text": "Window Cleaning Robots: Glass Layout and Setup Guide"
+      },
+      {
+        "tag": "H3",
+        "text": "ECOVACS WINBOT W3 OMNI: Fit, Setup and Upkeep"
+      },
+      {
+        "tag": "H3",
+        "text": "ECOVACS WINBOT W2S: Model and Station Differences"
+      },
+      {
+        "tag": "H3",
+        "text": "Portable Dishwashers: Space, Hookups and Capacity"
+      },
+      {
+        "tag": "H3",
+        "text": "Countertop Dishwashers: Tank and Faucet Options"
+      },
+      {
+        "tag": "H3",
+        "text": "Drawer Dishwashers: Installation and Daily Use"
+      },
+      {
+        "tag": "H3",
+        "text": "Built In Dishwasher Buying Checklist"
+      }
+    ],
+    "smallTargets": [
+      {
+        "tag": "A",
+        "cls": "logo",
+        "text": "t·Tendwell",
+        "w": 140.703125,
+        "h": 42,
+        "font": "23px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Explore products",
+        "w": 97.5625,
+        "h": 25.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Buying guides",
+        "w": 81.671875,
+        "h": 25.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Compare",
+        "w": 53.46875,
+        "h": 25.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Our approach",
+        "w": 79.5,
+        "h": 25.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "logo",
+        "text": "Tendwell",
+        "w": 634.5,
+        "h": 36.796875,
+        "font": "23px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Product directory",
+        "w": 317.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "All buying guides",
+        "w": 317.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Your comparison",
+        "w": 317.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Analytics preferences",
+        "w": 168.96875,
+        "h": 31.59375,
+        "font": "16px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgb(240, 240, 240)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Research & editorial approach",
+        "w": 317.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Affiliate disclosure",
+        "w": 317.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Privacy",
+        "w": 317.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Learn more",
+        "w": 46.03125,
+        "h": 10,
+        "font": "9px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View comparison →",
+        "w": 106.5,
+        "h": 19.1875,
+        "font": "12px",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Clear",
+        "w": 35.90625,
+        "h": 18,
+        "font": "10px",
+        "color": "rgb(219, 230, 215)",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "broken": 0,
+    "images": [
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 0
+      }
+    ],
+    "navigation": [
+      {
+        "duration": 83.40000000596046,
+        "domContentLoaded": 35.900000005960464,
+        "transfer": 0
+      }
+    ],
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "bytes": 0,
+        "duration": 19.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "bytes": 0,
+        "duration": 20.69999999552965
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "bytes": 0,
+        "duration": 20.799999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "bytes": 0,
+        "duration": 3.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p02.svg",
+        "bytes": 0,
+        "duration": 3.7999999970197678
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "bytes": 0,
+        "duration": 9
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p04.svg",
+        "bytes": 0,
+        "duration": 9.099999994039536
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p05.svg",
+        "bytes": 0,
+        "duration": 9
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p06.svg",
+        "bytes": 0,
+        "duration": 9.200000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p07.svg",
+        "bytes": 0,
+        "duration": 11.400000005960464
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p08.svg",
+        "bytes": 0,
+        "duration": 11.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p09.svg",
+        "bytes": 0,
+        "duration": 12.399999998509884
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p10.svg",
+        "bytes": 0,
+        "duration": 12.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p11.svg",
+        "bytes": 0,
+        "duration": 12.600000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p12.svg",
+        "bytes": 0,
+        "duration": 12.700000002980232
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p13.svg",
+        "bytes": 0,
+        "duration": 13.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p14.svg",
+        "bytes": 0,
+        "duration": 13.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p15.svg",
+        "bytes": 0,
+        "duration": 14.100000001490116
+      }
+    ]
+  },
+  {
+    "path": "/blog/best-robot-vacuum-for-pet-hair/",
+    "width": 1440,
+    "title": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep | Tendwell",
+    "scrollWidth": 1425,
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+      },
+      {
+        "tag": "H2",
+        "text": "A pet-hair shortlist starts with the surface"
+      },
+      {
+        "tag": "H2",
+        "text": "The short answer"
+      },
+      {
+        "tag": "H2",
+        "text": "Southwest: dry grit at the entryway"
+      },
+      {
+        "tag": "H2",
+        "text": "Describe the hair problem"
+      },
+      {
+        "tag": "H2",
+        "text": "Inspect the parts you will clean"
+      },
+      {
+        "tag": "H2",
+        "text": "Keep accident handling separate"
+      },
+      {
+        "tag": "H2",
+        "text": "Evaluate a normal week"
+      },
+      {
+        "tag": "H2",
+        "text": "Choose priorities for your pet’s routine"
+      },
+      {
+        "tag": "H2",
+        "text": "Keep a simple maintenance record"
+      },
+      {
+        "tag": "H2",
+        "text": "Pet hair on hardwood floors: protect the finish first"
+      },
+      {
+        "tag": "H2",
+        "text": "Pet hair on carpet: check access and mop behavior"
+      },
+      {
+        "tag": "H2",
+        "text": "Self-emptying, long hair and vacuum-only choices"
+      },
+      {
+        "tag": "H2",
+        "text": "Start with the hair you actually clean"
+      },
+      {
+        "tag": "H2",
+        "text": "What a pet owner should compare before buying"
+      },
+      {
+        "tag": "H2",
+        "text": "Use a floor-preparation routine around pets"
+      },
+      {
+        "tag": "H2",
+        "text": "Use a return-window trial instead of trusting a pet-hair label"
+      },
+      {
+        "tag": "H2",
+        "text": "Sources & scope"
+      },
+      {
+        "tag": "H2",
+        "text": "Products to research further"
+      },
+      {
+        "tag": "H3",
+        "text": "Roborock Saros 10R"
+      },
+      {
+        "tag": "H3",
+        "text": "Dreame X50 Ultra"
+      },
+      {
+        "tag": "H2",
+        "text": "Related reading"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuum Buying Guide: Choose for Your Home"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuums for Hardwood Floors: Water and Brush Choices"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuum Obstacle Avoidance: What Claims Really Mean"
+      }
+    ],
+    "smallTargets": [
+      {
+        "tag": "A",
+        "cls": "logo",
+        "text": "t·Tendwell",
+        "w": 140.703125,
+        "h": 42,
+        "font": "23px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Explore products",
+        "w": 97.5625,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Buying guides",
+        "w": 81.671875,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Compare",
+        "w": 53.46875,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Our approach",
+        "w": 79.5,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Guides",
+        "w": 31.6875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Robot vacuums",
+        "w": 69.484375,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "How this works",
+        "w": 67.25,
+        "h": 11,
+        "font": "10px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Describe the hair problem",
+        "w": 206.109375,
+        "h": 20,
+        "font": "18px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Inspect the parts you will clean",
+        "w": 245.140625,
+        "h": 20,
+        "font": "18px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Keep accident handling separate",
+        "w": 262.203125,
+        "h": 20,
+        "font": "18px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "National Weather Service: dust storms",
+        "w": 306.796875,
+        "h": 20,
+        "font": "18px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Check carpet and mop compatibility",
+        "w": 285.140625,
+        "h": 20,
+        "font": "18px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Plan a self-emptying dock routine",
+        "w": 266.15625,
+        "h": 20,
+        "font": "18px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Compare Roborock and Dreame by home fit",
+        "w": 353.171875,
+        "h": 20,
+        "font": "18px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Dreame X50 Ultra specifications and US offer",
+        "w": 362.84375,
+        "h": 20,
+        "font": "18px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Compare carpet-specific buying checks",
+        "w": 314.140625,
+        "h": 20,
+        "font": "18px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Roborock Saros 10R US ↗",
+        "w": 146.734375,
+        "h": 14,
+        "font": "12px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Dreame X50 Ultra US ↗",
+        "w": 131.375,
+        "h": 14,
+        "font": "12px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Read our research approach →",
+        "w": 210.125,
+        "h": 17,
+        "font": "15px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Roborock Saros 10R",
+        "w": 150.15625,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View profile →",
+        "w": 64.296875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Dreame X50 Ultra",
+        "w": 129.25,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View profile →",
+        "w": 64.296875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "logo",
+        "text": "Tendwell",
+        "w": 634.5,
+        "h": 36.796875,
+        "font": "23px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Product directory",
+        "w": 317.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "All buying guides",
+        "w": 317.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Your comparison",
+        "w": 317.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Analytics preferences",
+        "w": 168.96875,
+        "h": 31.59375,
+        "font": "16px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgb(240, 240, 240)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Research & editorial approach",
+        "w": 317.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Affiliate disclosure",
+        "w": 317.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Privacy",
+        "w": 317.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Learn more",
+        "w": 46.03125,
+        "h": 10,
+        "font": "9px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View comparison →",
+        "w": 106.5,
+        "h": 19.1875,
+        "font": "12px",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Clear",
+        "w": 35.90625,
+        "h": 18,
+        "font": "10px",
+        "color": "rgb(219, 230, 215)",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "broken": 0,
+    "images": [
+      {
+        "loading": "auto",
+        "w": 720,
+        "h": 288,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 672,
+        "h": 360,
+        "nw": 500
+      },
+      {
+        "loading": "lazy",
+        "w": 266,
+        "h": 196,
+        "nw": 500
+      },
+      {
+        "loading": "lazy",
+        "w": 266,
+        "h": 196,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      }
+    ],
+    "navigation": [
+      {
+        "duration": 49.399999998509884,
+        "domContentLoaded": 15.399999998509884,
+        "transfer": 300
+      }
+    ],
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p05.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p07.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "bytes": 300,
+        "duration": 3.399999998509884
+      }
+    ]
+  },
+  {
+    "path": "/products/dreame-x50-ultra/",
+    "width": 1440,
+    "title": "Dreame X50 Ultra Buying Guide | Tendwell",
+    "scrollWidth": 1425,
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Dreame X50 Ultra"
+      },
+      {
+        "tag": "H2",
+        "text": "A dated reference for your budget"
+      },
+      {
+        "tag": "H2",
+        "text": "Match this model to your home"
+      },
+      {
+        "tag": "H2",
+        "text": "Key benefits to evaluate"
+      },
+      {
+        "tag": "H2",
+        "text": "Key specifications"
+      },
+      {
+        "tag": "H2",
+        "text": "Product features"
+      },
+      {
+        "tag": "H2",
+        "text": "Application & usage scenarios"
+      },
+      {
+        "tag": "H2",
+        "text": "Product details & version checks"
+      },
+      {
+        "tag": "H2",
+        "text": "What’s included"
+      },
+      {
+        "tag": "H2",
+        "text": "Customer reviews"
+      },
+      {
+        "tag": "H2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "tag": "H2",
+        "text": "Related products to compare"
+      },
+      {
+        "tag": "H3",
+        "text": "Dreame L50 Ultra"
+      },
+      {
+        "tag": "H3",
+        "text": "Roborock Saros 10R"
+      },
+      {
+        "tag": "H3",
+        "text": "Roborock Saros 10"
+      },
+      {
+        "tag": "H2",
+        "text": "Guides for your decision"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuums for Carpet: Mop Handling, Rugs and Room Access"
+      },
+      {
+        "tag": "H3",
+        "text": "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do"
+      },
+      {
+        "tag": "H2",
+        "text": "Check the exact offer before you buy"
+      }
+    ],
+    "smallTargets": [
+      {
+        "tag": "A",
+        "cls": "logo",
+        "text": "t·Tendwell",
+        "w": 140.703125,
+        "h": 42,
+        "font": "23px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Explore products",
+        "w": 97.5625,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Buying guides",
+        "w": 81.671875,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Compare",
+        "w": 53.46875,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Our approach",
+        "w": 79.5,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Products",
+        "w": 39.46875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Robot vacuums",
+        "w": 69.484375,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "How this works",
+        "w": 67.25,
+        "h": 11,
+        "font": "10px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Dreame X50 Ultra — manufacturer source",
+        "w": 224.765625,
+        "h": 14,
+        "font": "12px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "text": "",
+        "w": 20,
+        "h": 20,
+        "font": "14px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "text": "",
+        "w": 20,
+        "h": 20,
+        "font": "14px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "text": "",
+        "w": 20,
+        "h": 20,
+        "font": "14px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Is this a hands-on review?",
+        "w": 738,
+        "h": 27.75,
+        "font": "15px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Where can I check the current price and rating?",
+        "w": 738,
+        "h": 27.75,
+        "font": "15px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "How do I avoid buying the wrong version?",
+        "w": 738,
+        "h": 27.75,
+        "font": "15px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "What should I check before ordering?",
+        "w": 738,
+        "h": 27.75,
+        "font": "15px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Dreame L50 Ultra",
+        "w": 127.375,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View profile →",
+        "w": 64.296875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Roborock Saros 10R",
+        "w": 150.15625,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View profile →",
+        "w": 64.296875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Roborock Saros 10",
+        "w": 138.296875,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View profile →",
+        "w": 64.296875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "How this works",
+        "w": 67.25,
+        "h": 11,
+        "font": "10px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "logo",
+        "text": "Tendwell",
+        "w": 634.5,
+        "h": 36.796875,
+        "font": "23px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Product directory",
+        "w": 317.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "All buying guides",
+        "w": 317.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Your comparison",
+        "w": 317.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Analytics preferences",
+        "w": 168.96875,
+        "h": 31.59375,
+        "font": "16px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgb(240, 240, 240)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Research & editorial approach",
+        "w": 317.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Affiliate disclosure",
+        "w": 317.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Privacy",
+        "w": 317.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Learn more",
+        "w": 46.03125,
+        "h": 10,
+        "font": "9px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View comparison →",
+        "w": 106.5,
+        "h": 19.1875,
+        "font": "12px",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Clear",
+        "w": 35.90625,
+        "h": 18,
+        "font": "10px",
+        "color": "rgb(219, 230, 215)",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "broken": 0,
+    "images": [
+      {
+        "loading": "eager",
+        "w": 536,
+        "h": 408,
+        "nw": 500
+      },
+      {
+        "loading": "lazy",
+        "w": 266,
+        "h": 196,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 266,
+        "h": 196,
+        "nw": 500
+      },
+      {
+        "loading": "lazy",
+        "w": 266,
+        "h": 196,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 170,
+        "nw": 300
+      }
+    ],
+    "navigation": [
+      {
+        "duration": 43.70000000298023,
+        "domContentLoaded": 15.5,
+        "transfer": 300
+      }
+    ],
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "bytes": 0,
+        "duration": 19.299999997019768
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "bytes": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p04.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p06.svg",
+        "bytes": 0,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "path": "/guides/",
+    "width": 768,
+    "title": "Home-care buying guides | Tendwell",
+    "scrollWidth": 753,
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "A little research goes a long way."
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuum Buying Guide: Choose for Your Home"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuum and Mop Combos: What to Compare"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuums for Carpet: Mop Handling, Rugs and Room Access"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuums for Hardwood Floors: Water and Brush Choices"
+      },
+      {
+        "tag": "H3",
+        "text": "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuum Obstacle Avoidance: What Claims Really Mean"
+      },
+      {
+        "tag": "H3",
+        "text": "Roborock vs Dreame: Compare the Models That Fit Your Home"
+      },
+      {
+        "tag": "H3",
+        "text": "Roborock vs ECOVACS: Which Features Fit Your Home"
+      },
+      {
+        "tag": "H3",
+        "text": "Will the Roborock Saros 10R Fit? Furniture and Dock Planning"
+      },
+      {
+        "tag": "H3",
+        "text": "Dreame X50 Ultra: A Research Based Buying Guide"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuum Not Charging: Checks Before Replacement"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Lawn Mower Buying Guide by Yard Layout"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Mowers for One Acre: Capacity Beyond the Headline"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Mowers for Small Yards: Narrow Spaces and Setup"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Mowers for Hills: Slope Ratings and Yard Limits"
+      },
+      {
+        "tag": "H3",
+        "text": "Wire Free Robot Mowers: LiDAR, RTK and Vision"
+      },
+      {
+        "tag": "H3",
+        "text": "ECOVACS GOAT O1000 RTK: Model and Garage Bundle Guide"
+      },
+      {
+        "tag": "H3",
+        "text": "Dreame A3 AWD Pro: Compare Capacity Versions"
+      },
+      {
+        "tag": "H3",
+        "text": "Mammotion LUBA 3 AWD: Household Fit and Alternatives"
+      },
+      {
+        "tag": "H3",
+        "text": "Robotic Pool Cleaner Buying Guide"
+      },
+      {
+        "tag": "H3",
+        "text": "Cordless Pool Robots: Battery and Retrieval Tradeoffs"
+      },
+      {
+        "tag": "H3",
+        "text": "Robotic Cleaners for Inground Pools"
+      },
+      {
+        "tag": "H3",
+        "text": "Robotic Cleaners for Above Ground Pools"
+      },
+      {
+        "tag": "H3",
+        "text": "Robotic Pool Skimmers: Surface Debris and Daily Upkeep"
+      },
+      {
+        "tag": "H3",
+        "text": "Beatbot vs Aiper: Compare by Pool Cleaning Task"
+      },
+      {
+        "tag": "H3",
+        "text": "Beatbot vs Dolphin: Cordless and Corded Tradeoffs"
+      },
+      {
+        "tag": "H3",
+        "text": "Robotic vs Suction Pool Cleaners: Setup and Ownership"
+      },
+      {
+        "tag": "H3",
+        "text": "All in One Washer Dryer Buying Guide"
+      },
+      {
+        "tag": "H3",
+        "text": "Ventless Washer Dryer Combos: Installation and Drying"
+      },
+      {
+        "tag": "H3",
+        "text": "Heat Pump Dryers: Space, Cycles and Maintenance"
+      },
+      {
+        "tag": "H3",
+        "text": "Compact Washer and Dryer Sets: Measure Before Buying"
+      },
+      {
+        "tag": "H3",
+        "text": "Washer Dryer Combos for Apartments: A Fit Checklist"
+      },
+      {
+        "tag": "H3",
+        "text": "Washer Dryer Combo vs Separate Machines"
+      },
+      {
+        "tag": "H3",
+        "text": "Heat Pump vs Vented Dryers: Installation and Tradeoffs"
+      },
+      {
+        "tag": "H3",
+        "text": "Midea Washer Dryer Combo: Models and Buying Checks"
+      },
+      {
+        "tag": "H3",
+        "text": "Vacuum Mop Combos for Hard Floors: A Buying Guide"
+      },
+      {
+        "tag": "H3",
+        "text": "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs"
+      },
+      {
+        "tag": "H3",
+        "text": "Steam Vacuum Cleaners: What the Product Actually Does"
+      },
+      {
+        "tag": "H3",
+        "text": "Carpet Cleaning Machines: Choose for Your Household"
+      },
+      {
+        "tag": "H3",
+        "text": "Carpet Cleaners for Pet Messes: Limits and Upkeep"
+      },
+      {
+        "tag": "H3",
+        "text": "Tineco Vacuum Mops: Compare Models and Maintenance"
+      },
+      {
+        "tag": "H3",
+        "text": "Wet Dry Vacuum vs Steam Mop: Which Job Needs Which"
+      },
+      {
+        "tag": "H3",
+        "text": "Window Cleaning Robots: Glass Layout and Setup Guide"
+      },
+      {
+        "tag": "H3",
+        "text": "ECOVACS WINBOT W3 OMNI: Fit, Setup and Upkeep"
+      },
+      {
+        "tag": "H3",
+        "text": "ECOVACS WINBOT W2S: Model and Station Differences"
+      },
+      {
+        "tag": "H3",
+        "text": "Portable Dishwashers: Space, Hookups and Capacity"
+      },
+      {
+        "tag": "H3",
+        "text": "Countertop Dishwashers: Tank and Faucet Options"
+      },
+      {
+        "tag": "H3",
+        "text": "Drawer Dishwashers: Installation and Daily Use"
+      },
+      {
+        "tag": "H3",
+        "text": "Built In Dishwasher Buying Checklist"
+      }
+    ],
+    "smallTargets": [
+      {
+        "tag": "A",
+        "cls": "logo",
+        "text": "t·Tendwell",
+        "w": 140.703125,
+        "h": 42,
+        "font": "23px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Explore products",
+        "w": 97.5625,
+        "h": 25.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Buying guides",
+        "w": 81.671875,
+        "h": 25.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Compare",
+        "w": 53.46875,
+        "h": 25.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Our approach",
+        "w": 79.5,
+        "h": 25.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "logo",
+        "text": "Tendwell",
+        "w": 298.5,
+        "h": 36.796875,
+        "font": "23px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Product directory",
+        "w": 149.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "All buying guides",
+        "w": 149.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Your comparison",
+        "w": 149.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Research & editorial approach",
+        "w": 149.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Affiliate disclosure",
+        "w": 149.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Privacy",
+        "w": 149.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Learn more",
+        "w": 46.03125,
+        "h": 10,
+        "font": "9px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View comparison →",
+        "w": 106.5,
+        "h": 19.1875,
+        "font": "12px",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Clear",
+        "w": 35.90625,
+        "h": 18,
+        "font": "10px",
+        "color": "rgb(219, 230, 215)",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "broken": 0,
+    "images": [
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 0
+      }
+    ],
+    "navigation": [
+      {
+        "duration": 64.09999999403954,
+        "domContentLoaded": 15.199999995529652,
+        "transfer": 0
+      }
+    ],
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p02.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p04.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p05.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p06.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p07.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p08.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p09.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p10.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p11.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p12.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p13.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p14.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p15.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p16.svg",
+        "bytes": 0,
+        "duration": 5.800000004470348
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p17.svg",
+        "bytes": 0,
+        "duration": 6.100000001490116
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p18.svg",
+        "bytes": 0,
+        "duration": 6.299999997019768
+      }
+    ]
+  },
+  {
+    "path": "/blog/best-robot-vacuum-for-pet-hair/",
+    "width": 768,
+    "title": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep | Tendwell",
+    "scrollWidth": 753,
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+      },
+      {
+        "tag": "H2",
+        "text": "A pet-hair shortlist starts with the surface"
+      },
+      {
+        "tag": "H2",
+        "text": "The short answer"
+      },
+      {
+        "tag": "H2",
+        "text": "Southwest: dry grit at the entryway"
+      },
+      {
+        "tag": "H2",
+        "text": "Describe the hair problem"
+      },
+      {
+        "tag": "H2",
+        "text": "Inspect the parts you will clean"
+      },
+      {
+        "tag": "H2",
+        "text": "Keep accident handling separate"
+      },
+      {
+        "tag": "H2",
+        "text": "Evaluate a normal week"
+      },
+      {
+        "tag": "H2",
+        "text": "Choose priorities for your pet’s routine"
+      },
+      {
+        "tag": "H2",
+        "text": "Keep a simple maintenance record"
+      },
+      {
+        "tag": "H2",
+        "text": "Pet hair on hardwood floors: protect the finish first"
+      },
+      {
+        "tag": "H2",
+        "text": "Pet hair on carpet: check access and mop behavior"
+      },
+      {
+        "tag": "H2",
+        "text": "Self-emptying, long hair and vacuum-only choices"
+      },
+      {
+        "tag": "H2",
+        "text": "Start with the hair you actually clean"
+      },
+      {
+        "tag": "H2",
+        "text": "What a pet owner should compare before buying"
+      },
+      {
+        "tag": "H2",
+        "text": "Use a floor-preparation routine around pets"
+      },
+      {
+        "tag": "H2",
+        "text": "Use a return-window trial instead of trusting a pet-hair label"
+      },
+      {
+        "tag": "H2",
+        "text": "Sources & scope"
+      },
+      {
+        "tag": "H2",
+        "text": "Products to research further"
+      },
+      {
+        "tag": "H3",
+        "text": "Roborock Saros 10R"
+      },
+      {
+        "tag": "H3",
+        "text": "Dreame X50 Ultra"
+      },
+      {
+        "tag": "H2",
+        "text": "Related reading"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuum Buying Guide: Choose for Your Home"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuums for Hardwood Floors: Water and Brush Choices"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuum Obstacle Avoidance: What Claims Really Mean"
+      }
+    ],
+    "smallTargets": [
+      {
+        "tag": "A",
+        "cls": "logo",
+        "text": "t·Tendwell",
+        "w": 140.703125,
+        "h": 42,
+        "font": "23px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Explore products",
+        "w": 97.5625,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Buying guides",
+        "w": 81.671875,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Compare",
+        "w": 53.46875,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Our approach",
+        "w": 79.5,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Guides",
+        "w": 31.6875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Robot vacuums",
+        "w": 69.484375,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "How this works",
+        "w": 67.25,
+        "h": 11,
+        "font": "10px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Describe the hair problem",
+        "w": 206.109375,
+        "h": 20,
+        "font": "18px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Inspect the parts you will clean",
+        "w": 245.140625,
+        "h": 20,
+        "font": "18px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Keep accident handling separate",
+        "w": 262.203125,
+        "h": 20,
+        "font": "18px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "National Weather Service: dust storms",
+        "w": 306.796875,
+        "h": 20,
+        "font": "18px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Check carpet and mop compatibility",
+        "w": 285.140625,
+        "h": 20,
+        "font": "18px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Plan a self-emptying dock routine",
+        "w": 266.15625,
+        "h": 20,
+        "font": "18px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Compare Roborock and Dreame by home fit",
+        "w": 353.171875,
+        "h": 20,
+        "font": "18px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Compare carpet-specific buying checks",
+        "w": 314.140625,
+        "h": 20,
+        "font": "18px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Roborock Saros 10R US ↗",
+        "w": 146.734375,
+        "h": 14,
+        "font": "12px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Dreame X50 Ultra US ↗",
+        "w": 131.375,
+        "h": 14,
+        "font": "12px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Read our research approach →",
+        "w": 210.125,
+        "h": 17,
+        "font": "15px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Roborock Saros 10R",
+        "w": 150.15625,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View profile →",
+        "w": 64.296875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Dreame X50 Ultra",
+        "w": 129.25,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View profile →",
+        "w": 64.296875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "logo",
+        "text": "Tendwell",
+        "w": 298.5,
+        "h": 36.796875,
+        "font": "23px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Product directory",
+        "w": 149.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "All buying guides",
+        "w": 149.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Your comparison",
+        "w": 149.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Research & editorial approach",
+        "w": 149.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Affiliate disclosure",
+        "w": 149.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Privacy",
+        "w": 149.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Learn more",
+        "w": 46.03125,
+        "h": 10,
+        "font": "9px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View comparison →",
+        "w": 106.5,
+        "h": 19.1875,
+        "font": "12px",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Clear",
+        "w": 35.90625,
+        "h": 18,
+        "font": "10px",
+        "color": "rgb(219, 230, 215)",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "broken": 0,
+    "images": [
+      {
+        "loading": "auto",
+        "w": 472,
+        "h": 189,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 424,
+        "h": 360,
+        "nw": 500
+      },
+      {
+        "loading": "lazy",
+        "w": 176,
+        "h": 196,
+        "nw": 500
+      },
+      {
+        "loading": "lazy",
+        "w": 176,
+        "h": 196,
+        "nw": 500
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      }
+    ],
+    "navigation": [
+      {
+        "duration": 44.5,
+        "domContentLoaded": 15.199999995529652,
+        "transfer": 0
+      }
+    ],
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "bytes": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p05.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p07.svg",
+        "bytes": 0,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "path": "/products/dreame-x50-ultra/",
+    "width": 768,
+    "title": "Dreame X50 Ultra Buying Guide | Tendwell",
+    "scrollWidth": 753,
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Dreame X50 Ultra"
+      },
+      {
+        "tag": "H2",
+        "text": "A dated reference for your budget"
+      },
+      {
+        "tag": "H2",
+        "text": "Match this model to your home"
+      },
+      {
+        "tag": "H2",
+        "text": "Key benefits to evaluate"
+      },
+      {
+        "tag": "H2",
+        "text": "Key specifications"
+      },
+      {
+        "tag": "H2",
+        "text": "Product features"
+      },
+      {
+        "tag": "H2",
+        "text": "Application & usage scenarios"
+      },
+      {
+        "tag": "H2",
+        "text": "Product details & version checks"
+      },
+      {
+        "tag": "H2",
+        "text": "What’s included"
+      },
+      {
+        "tag": "H2",
+        "text": "Customer reviews"
+      },
+      {
+        "tag": "H2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "tag": "H2",
+        "text": "Related products to compare"
+      },
+      {
+        "tag": "H3",
+        "text": "Dreame L50 Ultra"
+      },
+      {
+        "tag": "H3",
+        "text": "Roborock Saros 10R"
+      },
+      {
+        "tag": "H3",
+        "text": "Roborock Saros 10"
+      },
+      {
+        "tag": "H2",
+        "text": "Guides for your decision"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuums for Carpet: Mop Handling, Rugs and Room Access"
+      },
+      {
+        "tag": "H3",
+        "text": "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do"
+      },
+      {
+        "tag": "H2",
+        "text": "Check the exact offer before you buy"
+      }
+    ],
+    "smallTargets": [
+      {
+        "tag": "A",
+        "cls": "logo",
+        "text": "t·Tendwell",
+        "w": 140.703125,
+        "h": 42,
+        "font": "23px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Explore products",
+        "w": 97.5625,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Buying guides",
+        "w": 81.671875,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Compare",
+        "w": 53.46875,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Our approach",
+        "w": 79.5,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Products",
+        "w": 39.46875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Robot vacuums",
+        "w": 69.484375,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "How this works",
+        "w": 67.25,
+        "h": 11,
+        "font": "10px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Dreame X50 Ultra — manufacturer source",
+        "w": 224.765625,
+        "h": 14,
+        "font": "12px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "text": "",
+        "w": 20,
+        "h": 20,
+        "font": "14px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "text": "",
+        "w": 20,
+        "h": 20,
+        "font": "14px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "text": "",
+        "w": 20,
+        "h": 20,
+        "font": "14px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Is this a hands-on review?",
+        "w": 391.1875,
+        "h": 27.75,
+        "font": "15px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Where can I check the current price and rating?",
+        "w": 391.1875,
+        "h": 27.75,
+        "font": "15px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "How do I avoid buying the wrong version?",
+        "w": 391.1875,
+        "h": 27.75,
+        "font": "15px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "What should I check before ordering?",
+        "w": 391.1875,
+        "h": 27.75,
+        "font": "15px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Dreame L50 Ultra",
+        "w": 127.375,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View profile →",
+        "w": 64.296875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Roborock Saros 10R",
+        "w": 150.15625,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View profile →",
+        "w": 64.296875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Roborock Saros 10",
+        "w": 138.296875,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View profile →",
+        "w": 64.296875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "How this works",
+        "w": 67.25,
+        "h": 11,
+        "font": "10px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "logo",
+        "text": "Tendwell",
+        "w": 298.5,
+        "h": 36.796875,
+        "font": "23px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Product directory",
+        "w": 149.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "All buying guides",
+        "w": 149.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Your comparison",
+        "w": 149.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Research & editorial approach",
+        "w": 149.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Affiliate disclosure",
+        "w": 149.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Privacy",
+        "w": 149.25,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Learn more",
+        "w": 46.03125,
+        "h": 10,
+        "font": "9px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View comparison →",
+        "w": 106.5,
+        "h": 19.1875,
+        "font": "12px",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Clear",
+        "w": 35.90625,
+        "h": 18,
+        "font": "10px",
+        "color": "rgb(219, 230, 215)",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "broken": 0,
+    "images": [
+      {
+        "loading": "eager",
+        "w": 269,
+        "h": 368,
+        "nw": 500
+      },
+      {
+        "loading": "lazy",
+        "w": 176,
+        "h": 196,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 176,
+        "h": 196,
+        "nw": 500
+      },
+      {
+        "loading": "lazy",
+        "w": 176,
+        "h": 196,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 216,
+        "h": 87,
+        "nw": 300
+      }
+    ],
+    "navigation": [
+      {
+        "duration": 58.899999998509884,
+        "domContentLoaded": 18.399999998509884,
+        "transfer": 0
+      }
+    ],
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "bytes": 300,
+        "duration": 35.5
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "bytes": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p04.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p06.svg",
+        "bytes": 0,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "path": "/guides/",
+    "width": 390,
+    "title": "Home-care buying guides | Tendwell",
+    "scrollWidth": 375,
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "A little research goes a long way."
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuum Buying Guide: Choose for Your Home"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuum and Mop Combos: What to Compare"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuums for Carpet: Mop Handling, Rugs and Room Access"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuums for Hardwood Floors: Water and Brush Choices"
+      },
+      {
+        "tag": "H3",
+        "text": "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuum Obstacle Avoidance: What Claims Really Mean"
+      },
+      {
+        "tag": "H3",
+        "text": "Roborock vs Dreame: Compare the Models That Fit Your Home"
+      },
+      {
+        "tag": "H3",
+        "text": "Roborock vs ECOVACS: Which Features Fit Your Home"
+      },
+      {
+        "tag": "H3",
+        "text": "Will the Roborock Saros 10R Fit? Furniture and Dock Planning"
+      },
+      {
+        "tag": "H3",
+        "text": "Dreame X50 Ultra: A Research Based Buying Guide"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuum Not Charging: Checks Before Replacement"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Lawn Mower Buying Guide by Yard Layout"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Mowers for One Acre: Capacity Beyond the Headline"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Mowers for Small Yards: Narrow Spaces and Setup"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Mowers for Hills: Slope Ratings and Yard Limits"
+      },
+      {
+        "tag": "H3",
+        "text": "Wire Free Robot Mowers: LiDAR, RTK and Vision"
+      },
+      {
+        "tag": "H3",
+        "text": "ECOVACS GOAT O1000 RTK: Model and Garage Bundle Guide"
+      },
+      {
+        "tag": "H3",
+        "text": "Dreame A3 AWD Pro: Compare Capacity Versions"
+      },
+      {
+        "tag": "H3",
+        "text": "Mammotion LUBA 3 AWD: Household Fit and Alternatives"
+      },
+      {
+        "tag": "H3",
+        "text": "Robotic Pool Cleaner Buying Guide"
+      },
+      {
+        "tag": "H3",
+        "text": "Cordless Pool Robots: Battery and Retrieval Tradeoffs"
+      },
+      {
+        "tag": "H3",
+        "text": "Robotic Cleaners for Inground Pools"
+      },
+      {
+        "tag": "H3",
+        "text": "Robotic Cleaners for Above Ground Pools"
+      },
+      {
+        "tag": "H3",
+        "text": "Robotic Pool Skimmers: Surface Debris and Daily Upkeep"
+      },
+      {
+        "tag": "H3",
+        "text": "Beatbot vs Aiper: Compare by Pool Cleaning Task"
+      },
+      {
+        "tag": "H3",
+        "text": "Beatbot vs Dolphin: Cordless and Corded Tradeoffs"
+      },
+      {
+        "tag": "H3",
+        "text": "Robotic vs Suction Pool Cleaners: Setup and Ownership"
+      },
+      {
+        "tag": "H3",
+        "text": "All in One Washer Dryer Buying Guide"
+      },
+      {
+        "tag": "H3",
+        "text": "Ventless Washer Dryer Combos: Installation and Drying"
+      },
+      {
+        "tag": "H3",
+        "text": "Heat Pump Dryers: Space, Cycles and Maintenance"
+      },
+      {
+        "tag": "H3",
+        "text": "Compact Washer and Dryer Sets: Measure Before Buying"
+      },
+      {
+        "tag": "H3",
+        "text": "Washer Dryer Combos for Apartments: A Fit Checklist"
+      },
+      {
+        "tag": "H3",
+        "text": "Washer Dryer Combo vs Separate Machines"
+      },
+      {
+        "tag": "H3",
+        "text": "Heat Pump vs Vented Dryers: Installation and Tradeoffs"
+      },
+      {
+        "tag": "H3",
+        "text": "Midea Washer Dryer Combo: Models and Buying Checks"
+      },
+      {
+        "tag": "H3",
+        "text": "Vacuum Mop Combos for Hard Floors: A Buying Guide"
+      },
+      {
+        "tag": "H3",
+        "text": "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs"
+      },
+      {
+        "tag": "H3",
+        "text": "Steam Vacuum Cleaners: What the Product Actually Does"
+      },
+      {
+        "tag": "H3",
+        "text": "Carpet Cleaning Machines: Choose for Your Household"
+      },
+      {
+        "tag": "H3",
+        "text": "Carpet Cleaners for Pet Messes: Limits and Upkeep"
+      },
+      {
+        "tag": "H3",
+        "text": "Tineco Vacuum Mops: Compare Models and Maintenance"
+      },
+      {
+        "tag": "H3",
+        "text": "Wet Dry Vacuum vs Steam Mop: Which Job Needs Which"
+      },
+      {
+        "tag": "H3",
+        "text": "Window Cleaning Robots: Glass Layout and Setup Guide"
+      },
+      {
+        "tag": "H3",
+        "text": "ECOVACS WINBOT W3 OMNI: Fit, Setup and Upkeep"
+      },
+      {
+        "tag": "H3",
+        "text": "ECOVACS WINBOT W2S: Model and Station Differences"
+      },
+      {
+        "tag": "H3",
+        "text": "Portable Dishwashers: Space, Hookups and Capacity"
+      },
+      {
+        "tag": "H3",
+        "text": "Countertop Dishwashers: Tank and Faucet Options"
+      },
+      {
+        "tag": "H3",
+        "text": "Drawer Dishwashers: Installation and Daily Use"
+      },
+      {
+        "tag": "H3",
+        "text": "Built In Dishwasher Buying Checklist"
+      }
+    ],
+    "smallTargets": [
+      {
+        "tag": "A",
+        "cls": "logo",
+        "text": "t·Tendwell",
+        "w": 125.296875,
+        "h": 35,
+        "font": "21px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "logo",
+        "text": "Tendwell",
+        "w": 339,
+        "h": 33.59375,
+        "font": "21px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Product directory",
+        "w": 154.5,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "All buying guides",
+        "w": 154.5,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Your comparison",
+        "w": 154.5,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Research & editorial approach",
+        "w": 154.5,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Affiliate disclosure",
+        "w": 154.5,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Privacy",
+        "w": 154.5,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Learn more",
+        "w": 46.03125,
+        "h": 10,
+        "font": "9px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View comparison →",
+        "w": 115.375,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Clear",
+        "w": 35.90625,
+        "h": 18,
+        "font": "10px",
+        "color": "rgb(219, 230, 215)",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "broken": 0,
+    "images": [
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 0
+      }
+    ],
+    "navigation": [
+      {
+        "duration": 54.600000001490116,
+        "domContentLoaded": 20.5,
+        "transfer": 0
+      }
+    ],
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p02.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p04.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p05.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p06.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p07.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p08.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p09.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p10.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p11.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p12.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p13.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p14.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p15.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p16.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p17.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p18.svg",
+        "bytes": 0,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "path": "/blog/best-robot-vacuum-for-pet-hair/",
+    "width": 390,
+    "title": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep | Tendwell",
+    "scrollWidth": 375,
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+      },
+      {
+        "tag": "H2",
+        "text": "A pet-hair shortlist starts with the surface"
+      },
+      {
+        "tag": "H2",
+        "text": "The short answer"
+      },
+      {
+        "tag": "H2",
+        "text": "Southwest: dry grit at the entryway"
+      },
+      {
+        "tag": "H2",
+        "text": "Describe the hair problem"
+      },
+      {
+        "tag": "H2",
+        "text": "Inspect the parts you will clean"
+      },
+      {
+        "tag": "H2",
+        "text": "Keep accident handling separate"
+      },
+      {
+        "tag": "H2",
+        "text": "Evaluate a normal week"
+      },
+      {
+        "tag": "H2",
+        "text": "Choose priorities for your pet’s routine"
+      },
+      {
+        "tag": "H2",
+        "text": "Keep a simple maintenance record"
+      },
+      {
+        "tag": "H2",
+        "text": "Pet hair on hardwood floors: protect the finish first"
+      },
+      {
+        "tag": "H2",
+        "text": "Pet hair on carpet: check access and mop behavior"
+      },
+      {
+        "tag": "H2",
+        "text": "Self-emptying, long hair and vacuum-only choices"
+      },
+      {
+        "tag": "H2",
+        "text": "Start with the hair you actually clean"
+      },
+      {
+        "tag": "H2",
+        "text": "What a pet owner should compare before buying"
+      },
+      {
+        "tag": "H2",
+        "text": "Use a floor-preparation routine around pets"
+      },
+      {
+        "tag": "H2",
+        "text": "Use a return-window trial instead of trusting a pet-hair label"
+      },
+      {
+        "tag": "H2",
+        "text": "Sources & scope"
+      },
+      {
+        "tag": "H2",
+        "text": "Products to research further"
+      },
+      {
+        "tag": "H3",
+        "text": "Roborock Saros 10R"
+      },
+      {
+        "tag": "H3",
+        "text": "Dreame X50 Ultra"
+      },
+      {
+        "tag": "H2",
+        "text": "Related reading"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuum Buying Guide: Choose for Your Home"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuums for Hardwood Floors: Water and Brush Choices"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuum Obstacle Avoidance: What Claims Really Mean"
+      }
+    ],
+    "smallTargets": [
+      {
+        "tag": "A",
+        "cls": "logo",
+        "text": "t·Tendwell",
+        "w": 125.296875,
+        "h": 35,
+        "font": "21px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Guides",
+        "w": 38.03125,
+        "h": 18,
+        "font": "12px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Robot vacuums",
+        "w": 83.375,
+        "h": 18,
+        "font": "12px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "How this works",
+        "w": 67.25,
+        "h": 11,
+        "font": "10px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Describe the hair problem",
+        "w": 194.65625,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Inspect the parts you will clean",
+        "w": 231.515625,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Keep accident handling separate",
+        "w": 247.640625,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "National Weather Service: dust storms",
+        "w": 289.75,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Roborock Saros 10R buying guide",
+        "w": 258.9375,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Check carpet and mop compatibility",
+        "w": 269.296875,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Plan a self-emptying dock routine",
+        "w": 251.359375,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Compare Roborock and Dreame by home fit",
+        "w": 333.546875,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Compare carpet-specific buying checks",
+        "w": 296.6875,
+        "h": 19,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Roborock Saros 10R US ↗",
+        "w": 146.734375,
+        "h": 14,
+        "font": "12px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Dreame X50 Ultra US ↗",
+        "w": 131.375,
+        "h": 14,
+        "font": "12px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Read our research approach →",
+        "w": 210.125,
+        "h": 17,
+        "font": "15px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Roborock Saros 10R",
+        "w": 132.484375,
+        "h": 17,
+        "font": "15px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View profile →",
+        "w": 64.296875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Dreame X50 Ultra",
+        "w": 114.046875,
+        "h": 17,
+        "font": "15px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View profile →",
+        "w": 64.296875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "logo",
+        "text": "Tendwell",
+        "w": 339,
+        "h": 33.59375,
+        "font": "21px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Product directory",
+        "w": 154.5,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "All buying guides",
+        "w": 154.5,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Your comparison",
+        "w": 154.5,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Research & editorial approach",
+        "w": 154.5,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Affiliate disclosure",
+        "w": 154.5,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Privacy",
+        "w": 154.5,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Learn more",
+        "w": 46.03125,
+        "h": 10,
+        "font": "9px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View comparison →",
+        "w": 115.375,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Clear",
+        "w": 35.90625,
+        "h": 18,
+        "font": "10px",
+        "color": "rgb(219, 230, 215)",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "broken": 0,
+    "images": [
+      {
+        "loading": "auto",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 299,
+        "h": 299,
+        "nw": 500
+      },
+      {
+        "loading": "lazy",
+        "w": 128,
+        "h": 153,
+        "nw": 500
+      },
+      {
+        "loading": "lazy",
+        "w": 128,
+        "h": 153,
+        "nw": 500
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      }
+    ],
+    "navigation": [
+      {
+        "duration": 58.30000000447035,
+        "domContentLoaded": 12.600000001490116,
+        "transfer": 0
+      }
+    ],
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "bytes": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p01.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p05.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p07.svg",
+        "bytes": 0,
+        "duration": 0
+      }
+    ]
+  },
+  {
+    "path": "/products/dreame-x50-ultra/",
+    "width": 390,
+    "title": "Dreame X50 Ultra Buying Guide | Tendwell",
+    "scrollWidth": 375,
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Dreame X50 Ultra"
+      },
+      {
+        "tag": "H2",
+        "text": "A dated reference for your budget"
+      },
+      {
+        "tag": "H2",
+        "text": "Match this model to your home"
+      },
+      {
+        "tag": "H2",
+        "text": "Key benefits to evaluate"
+      },
+      {
+        "tag": "H2",
+        "text": "Key specifications"
+      },
+      {
+        "tag": "H2",
+        "text": "Product features"
+      },
+      {
+        "tag": "H2",
+        "text": "Application & usage scenarios"
+      },
+      {
+        "tag": "H2",
+        "text": "Product details & version checks"
+      },
+      {
+        "tag": "H2",
+        "text": "What’s included"
+      },
+      {
+        "tag": "H2",
+        "text": "Customer reviews"
+      },
+      {
+        "tag": "H2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "tag": "H2",
+        "text": "Related products to compare"
+      },
+      {
+        "tag": "H3",
+        "text": "Dreame L50 Ultra"
+      },
+      {
+        "tag": "H3",
+        "text": "Roborock Saros 10R"
+      },
+      {
+        "tag": "H3",
+        "text": "Roborock Saros 10"
+      },
+      {
+        "tag": "H2",
+        "text": "Guides for your decision"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+      },
+      {
+        "tag": "H3",
+        "text": "Robot Vacuums for Carpet: Mop Handling, Rugs and Room Access"
+      },
+      {
+        "tag": "H3",
+        "text": "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do"
+      },
+      {
+        "tag": "H2",
+        "text": "Check the exact offer before you buy"
+      }
+    ],
+    "smallTargets": [
+      {
+        "tag": "A",
+        "cls": "logo",
+        "text": "t·Tendwell",
+        "w": 125.296875,
+        "h": 35,
+        "font": "21px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Products",
+        "w": 47.359375,
+        "h": 18,
+        "font": "12px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Robot vacuums",
+        "w": 83.375,
+        "h": 18,
+        "font": "12px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "How this works",
+        "w": 67.25,
+        "h": 11,
+        "font": "10px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Dreame X50 Ultra — manufacturer source",
+        "w": 224.765625,
+        "h": 14,
+        "font": "12px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "text": "",
+        "w": 20,
+        "h": 20,
+        "font": "14px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "text": "",
+        "w": 20,
+        "h": 20,
+        "font": "14px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "text": "",
+        "w": 20,
+        "h": 20,
+        "font": "14px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "Is this a hands-on review?",
+        "w": 335,
+        "h": 30.59375,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SUMMARY",
+        "cls": "",
+        "text": "What should I check before ordering?",
+        "w": 335,
+        "h": 30.59375,
+        "font": "17px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Dreame L50 Ultra",
+        "w": 112.390625,
+        "h": 17,
+        "font": "15px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View profile →",
+        "w": 64.296875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Roborock Saros 10R",
+        "w": 132.484375,
+        "h": 17,
+        "font": "15px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View profile →",
+        "w": 64.296875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Roborock Saros 10",
+        "w": 122.03125,
+        "h": 17,
+        "font": "15px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View profile →",
+        "w": 64.296875,
+        "h": 16,
+        "font": "10px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "read-link",
+        "text": "Read the guide ↗",
+        "w": 335,
+        "h": 41.59375,
+        "font": "11px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "How this works",
+        "w": 67.25,
+        "h": 11,
+        "font": "10px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "logo",
+        "text": "Tendwell",
+        "w": 339,
+        "h": 33.59375,
+        "font": "21px",
+        "color": "rgb(34, 60, 54)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Product directory",
+        "w": 154.5,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "All buying guides",
+        "w": 154.5,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Your comparison",
+        "w": 154.5,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Research & editorial approach",
+        "w": 154.5,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Affiliate disclosure",
+        "w": 154.5,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Privacy",
+        "w": 154.5,
+        "h": 17.59375,
+        "font": "11px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "Learn more",
+        "w": 46.03125,
+        "h": 10,
+        "font": "9px",
+        "color": "rgb(80, 97, 88)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "",
+        "text": "View comparison →",
+        "w": 115.375,
+        "h": 20.796875,
+        "font": "13px",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "Clear",
+        "w": 35.90625,
+        "h": 18,
+        "font": "10px",
+        "color": "rgb(219, 230, 215)",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "broken": 0,
+    "images": [
+      {
+        "loading": "eager",
+        "w": 273,
+        "h": 278,
+        "nw": 500
+      },
+      {
+        "loading": "lazy",
+        "w": 128,
+        "h": 153,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 128,
+        "h": 153,
+        "nw": 500
+      },
+      {
+        "loading": "lazy",
+        "w": 128,
+        "h": 153,
+        "nw": 0
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      },
+      {
+        "loading": "lazy",
+        "w": 335,
+        "h": 134,
+        "nw": 300
+      }
+    ],
+    "navigation": [
+      {
+        "duration": 52.899999998509884,
+        "domContentLoaded": 14.800000004470348,
+        "transfer": 0
+      }
+    ],
+    "resources": [
+      {
+        "name": "http://127.0.0.1:8765/assets/analytics.js",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/style.css",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/app.js",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DM5J52GC.jpg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+        "bytes": 300,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p03.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p04.svg",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:8765/assets/guide-p06.svg",
+        "bytes": 0,
+        "duration": 0
+      }
+    ]
+  }
+]

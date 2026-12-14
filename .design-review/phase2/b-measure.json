@@ -1,0 +1,3763 @@
+[
+  {
+    "url": "/",
+    "width": 1440,
+    "scroll": 1425,
+    "h1": 1,
+    "headings": [
+      "H1",
+      "H2",
+      "H2",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2"
+    ],
+    "images": [
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 344,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot AquaSense 2",
+        "w": 344,
+        "n": 2000,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS WINBOT W3 OMNI",
+        "w": 344,
+        "n": 1000,
+        "overflow": false
+      }
+    ],
+    "small": [
+      {
+        "text": "Roborock Saros 10R",
+        "w": 190.625,
+        "h": 33
+      },
+      {
+        "text": "Beatbot AquaSense 2",
+        "w": 201.84375,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS WINBOT W3 OMNI",
+        "w": 261.734375,
+        "h": 33
+      },
+      {
+        "text": "Learn more",
+        "w": 66.625,
+        "h": 20
+      }
+    ],
+    "tables": [],
+    "labels": [],
+    "mutation": true
+  },
+  {
+    "url": "/",
+    "width": 768,
+    "scroll": 753,
+    "h1": 1,
+    "headings": [
+      "H1",
+      "H2",
+      "H2",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2"
+    ],
+    "images": [
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 281,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot AquaSense 2",
+        "w": 281,
+        "n": 2000,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS WINBOT W3 OMNI",
+        "w": 281,
+        "n": 1000,
+        "overflow": false
+      }
+    ],
+    "small": [
+      {
+        "text": "Washer Dryer Combo vs Separate Machines",
+        "w": 540.171875,
+        "h": 36
+      },
+      {
+        "text": "Roborock Saros 10R",
+        "w": 190.625,
+        "h": 33
+      },
+      {
+        "text": "Beatbot AquaSense 2",
+        "w": 201.84375,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS WINBOT W3 OMNI",
+        "w": 261.734375,
+        "h": 33
+      },
+      {
+        "text": "Learn more",
+        "w": 66.625,
+        "h": 20
+      }
+    ],
+    "tables": [],
+    "labels": [],
+    "mutation": true
+  },
+  {
+    "url": "/",
+    "width": 390,
+    "scroll": 375,
+    "h1": 1,
+    "headings": [
+      "H1",
+      "H2",
+      "H2",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2"
+    ],
+    "images": [
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 86,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot AquaSense 2",
+        "w": 86,
+        "n": 2000,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS WINBOT W3 OMNI",
+        "w": 86,
+        "n": 1000,
+        "overflow": false
+      }
+    ],
+    "small": [
+      {
+        "text": "Roborock Saros 10R",
+        "w": 182.328125,
+        "h": 32
+      },
+      {
+        "text": "Beatbot AquaSense 2",
+        "w": 193.078125,
+        "h": 32
+      },
+      {
+        "text": "Learn more",
+        "w": 66.625,
+        "h": 20
+      }
+    ],
+    "tables": [],
+    "labels": [],
+    "mutation": true
+  },
+  {
+    "url": "/",
+    "width": 320,
+    "scroll": 305,
+    "h1": 1,
+    "headings": [
+      "H1",
+      "H2",
+      "H2",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2"
+    ],
+    "images": [
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 66,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot AquaSense 2",
+        "w": 66,
+        "n": 2000,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS WINBOT W3 OMNI",
+        "w": 66,
+        "n": 1000,
+        "overflow": false
+      }
+    ],
+    "small": [
+      {
+        "text": "Learn more",
+        "w": 66.625,
+        "h": 20
+      }
+    ],
+    "tables": [],
+    "labels": [],
+    "mutation": true
+  },
+  {
+    "url": "/products/",
+    "width": 1440,
+    "scroll": 1425,
+    "h1": 1,
+    "headings": [
+      "H1",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H2"
+    ],
+    "images": [
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 344,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Saros 10",
+        "w": 344,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Qrevo Curv",
+        "w": 344,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Qrevo MaxV",
+        "w": 344,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Qrevo Pro",
+        "w": 344,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Qrevo Slim",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame X50 Ultra",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame X40 Ultra",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame L50 Ultra",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame L40s Ultra AE",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame D20 Pro Plus",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame Aqua10 Ultra Roller Complete",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS DEEBOT X8 PRO OMNI",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS DEEBOT X9 PRO OMNI",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS DEEBOT T50 PRO OMNI",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Lefant M5 Pro",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame H15 Pro",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame H14 Pro",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame H15 Pro CarpetFlex",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock F25 Combo",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock F25 Ultra",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock F25 XT",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLH25N7BWW Washer",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLTW37A1BWW Washer",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLTE37N1BWW Electric Dryer",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea 2.7 cu. ft. Washer Dryer Combo",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLTG37N1BWW Gas Dryer",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLG45N1AWW Gas Dryer",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea 4.4 cu. ft. Heat Pump Dryer",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame A3 AWD Pro 3500",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame A3 AWD 1000",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame A3 AWD 2000",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT O1000 LiDAR PRO",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT O1000 RTK",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT A2000 LiDAR PRO",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT A3000 LiDAR PRO",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT A2500 RTK",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot Sora 10",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot Sora 30",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot AquaSense 2",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot iSkim",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Aiper EcoSurfer S2",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Aiper Scuba S1 2026",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Aiper Scuba V3",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Aiper Scuba V3 Ultra",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS WINBOT W3 OMNI",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS WINBOT W2S OMNI",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS WINBOT W2 PRO OMNI",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "GarveeLife 5L Countertop Dishwasher",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "hOmeLabs 18-inch Built-in Dishwasher",
+        "w": 344,
+        "n": 0,
+        "overflow": false
+      }
+    ],
+    "small": [
+      {
+        "text": "Roborock Saros 10R",
+        "w": 190.625,
+        "h": 33
+      },
+      {
+        "text": "Roborock Saros 10",
+        "w": 177.34375,
+        "h": 33
+      },
+      {
+        "text": "Roborock Qrevo Curv",
+        "w": 203.359375,
+        "h": 33
+      },
+      {
+        "text": "Roborock Qrevo MaxV",
+        "w": 209.234375,
+        "h": 33
+      },
+      {
+        "text": "Roborock Qrevo Pro",
+        "w": 191.9375,
+        "h": 33
+      },
+      {
+        "text": "Roborock Qrevo Slim",
+        "w": 201.40625,
+        "h": 33
+      },
+      {
+        "text": "Dreame X50 Ultra",
+        "w": 166.203125,
+        "h": 33
+      },
+      {
+        "text": "Dreame X40 Ultra",
+        "w": 166.203125,
+        "h": 33
+      },
+      {
+        "text": "Dreame L50 Ultra",
+        "w": 165.296875,
+        "h": 33
+      },
+      {
+        "text": "Dreame L40s Ultra AE",
+        "w": 203.640625,
+        "h": 33
+      },
+      {
+        "text": "Dreame D20 Pro Plus",
+        "w": 198.921875,
+        "h": 33
+      },
+      {
+        "text": "Dreame Aqua10 Ultra Roller Complete",
+        "w": 361.078125,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS DEEBOT X8 PRO OMNI",
+        "w": 300.625,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS DEEBOT X9 PRO OMNI",
+        "w": 300.625,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS DEEBOT T50 PRO OMNI",
+        "w": 312.1875,
+        "h": 33
+      },
+      {
+        "text": "Lefant M5 Pro",
+        "w": 130.71875,
+        "h": 33
+      },
+      {
+        "text": "Dreame H15 Pro",
+        "w": 154.609375,
+        "h": 33
+      },
+      {
+        "text": "Dreame H14 Pro",
+        "w": 154.609375,
+        "h": 33
+      },
+      {
+        "text": "Dreame H15 Pro CarpetFlex",
+        "w": 262.21875,
+        "h": 33
+      },
+      {
+        "text": "Roborock F25 Combo",
+        "w": 204.359375,
+        "h": 33
+      },
+      {
+        "text": "Roborock F25 Ultra",
+        "w": 182.96875,
+        "h": 33
+      },
+      {
+        "text": "Roborock F25 XT",
+        "w": 159.09375,
+        "h": 33
+      },
+      {
+        "text": "Midea MLH25N7BWW Washer",
+        "w": 278.40625,
+        "h": 33
+      },
+      {
+        "text": "Midea MLTW37A1BWW Washer",
+        "w": 288.734375,
+        "h": 33
+      },
+      {
+        "text": "Midea MLTE37N1BWW Electric Dryer",
+        "w": 342.90625,
+        "h": 33
+      },
+      {
+        "text": "Midea 2.7 cu. ft. Washer Dryer Combo",
+        "w": 354.65625,
+        "h": 33
+      },
+      {
+        "text": "Midea MLTG37N1BWW Gas Dryer",
+        "w": 308.125,
+        "h": 33
+      },
+      {
+        "text": "Midea MLG45N1AWW Gas Dryer",
+        "w": 297.796875,
+        "h": 33
+      },
+      {
+        "text": "Midea 4.4 cu. ft. Heat Pump Dryer",
+        "w": 316.875,
+        "h": 33
+      },
+      {
+        "text": "Dreame A3 AWD Pro 3500",
+        "w": 239.640625,
+        "h": 33
+      },
+      {
+        "text": "Dreame A3 AWD 1000",
+        "w": 202.046875,
+        "h": 33
+      },
+      {
+        "text": "Dreame A3 AWD 2000",
+        "w": 202.046875,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS GOAT O1000 LiDAR PRO",
+        "w": 315.640625,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS GOAT O1000 RTK",
+        "w": 251.984375,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS GOAT A2000 LiDAR PRO",
+        "w": 312.96875,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS GOAT A3000 LiDAR PRO",
+        "w": 312.96875,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS GOAT A2500 RTK",
+        "w": 249.3125,
+        "h": 33
+      },
+      {
+        "text": "Beatbot Sora 10",
+        "w": 150.921875,
+        "h": 33
+      },
+      {
+        "text": "Beatbot Sora 30",
+        "w": 150.921875,
+        "h": 33
+      },
+      {
+        "text": "Beatbot AquaSense 2",
+        "w": 201.84375,
+        "h": 33
+      },
+      {
+        "text": "Beatbot iSkim",
+        "w": 134.390625,
+        "h": 33
+      },
+      {
+        "text": "Aiper EcoSurfer S2",
+        "w": 175.4375,
+        "h": 33
+      },
+      {
+        "text": "Aiper Scuba S1 2026",
+        "w": 191.328125,
+        "h": 33
+      },
+      {
+        "text": "Aiper Scuba V3",
+        "w": 141.0625,
+        "h": 33
+      },
+      {
+        "text": "Aiper Scuba V3 Ultra",
+        "w": 193.03125,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS WINBOT W3 OMNI",
+        "w": 261.734375,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS WINBOT W2S OMNI",
+        "w": 273.921875,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS WINBOT W2 PRO OMNI",
+        "w": 307.453125,
+        "h": 33
+      },
+      {
+        "text": "GarveeLife 5L Countertop Dishwasher",
+        "w": 359.421875,
+        "h": 33
+      },
+      {
+        "text": "hOmeLabs 18-inch Built-in Dishwasher",
+        "w": 367.984375,
+        "h": 33
+      },
+      {
+        "text": "Dreame D20 Pro Plus",
+        "w": 139.234375,
+        "h": 22
+      },
+      {
+        "text": "Dreame Aqua10 Ultra Roller Complete",
+        "w": 252.5,
+        "h": 22
+      },
+      {
+        "text": "ECOVACS DEEBOT X8 PRO OMNI",
+        "w": 210.921875,
+        "h": 22
+      },
+      {
+        "text": "ECOVACS DEEBOT X9 PRO OMNI",
+        "w": 210.921875,
+        "h": 22
+      },
+      {
+        "text": "ECOVACS DEEBOT T50 PRO OMNI",
+        "w": 219.25,
+        "h": 22
+      },
+      {
+        "text": "Lefant M5 Pro",
+        "w": 91.171875,
+        "h": 22
+      },
+      {
+        "text": "Learn more",
+        "w": 66.625,
+        "h": 20
+      }
+    ],
+    "tables": [],
+    "labels": [],
+    "mutation": true
+  },
+  {
+    "url": "/products/",
+    "width": 768,
+    "scroll": 753,
+    "h1": 1,
+    "headings": [
+      "H1",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H2"
+    ],
+    "images": [
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 281,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Saros 10",
+        "w": 281,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Qrevo Curv",
+        "w": 281,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Qrevo MaxV",
+        "w": 281,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Qrevo Pro",
+        "w": 281,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Qrevo Slim",
+        "w": 281,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame X50 Ultra",
+        "w": 281,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame X40 Ultra",
+        "w": 281,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame L50 Ultra",
+        "w": 281,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame L40s Ultra AE",
+        "w": 281,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame D20 Pro Plus",
+        "w": 281,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame Aqua10 Ultra Roller Complete",
+        "w": 281,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS DEEBOT X8 PRO OMNI",
+        "w": 281,
+        "n": 1600,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS DEEBOT X9 PRO OMNI",
+        "w": 281,
+        "n": 1500,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS DEEBOT T50 PRO OMNI",
+        "w": 281,
+        "n": 2000,
+        "overflow": false
+      },
+      {
+        "alt": "Lefant M5 Pro",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame H15 Pro",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame H14 Pro",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame H15 Pro CarpetFlex",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock F25 Combo",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock F25 Ultra",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock F25 XT",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLH25N7BWW Washer",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLTW37A1BWW Washer",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLTE37N1BWW Electric Dryer",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea 2.7 cu. ft. Washer Dryer Combo",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLTG37N1BWW Gas Dryer",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLG45N1AWW Gas Dryer",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea 4.4 cu. ft. Heat Pump Dryer",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame A3 AWD Pro 3500",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame A3 AWD 1000",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame A3 AWD 2000",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT O1000 LiDAR PRO",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT O1000 RTK",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT A2000 LiDAR PRO",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT A3000 LiDAR PRO",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT A2500 RTK",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot Sora 10",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot Sora 30",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot AquaSense 2",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot iSkim",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Aiper EcoSurfer S2",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Aiper Scuba S1 2026",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Aiper Scuba V3",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Aiper Scuba V3 Ultra",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS WINBOT W3 OMNI",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS WINBOT W2S OMNI",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS WINBOT W2 PRO OMNI",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "GarveeLife 5L Countertop Dishwasher",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "hOmeLabs 18-inch Built-in Dishwasher",
+        "w": 281,
+        "n": 0,
+        "overflow": false
+      }
+    ],
+    "small": [
+      {
+        "text": "Roborock Saros 10R",
+        "w": 190.625,
+        "h": 33
+      },
+      {
+        "text": "Roborock Saros 10",
+        "w": 177.34375,
+        "h": 33
+      },
+      {
+        "text": "Roborock Qrevo Curv",
+        "w": 203.359375,
+        "h": 33
+      },
+      {
+        "text": "Roborock Qrevo MaxV",
+        "w": 209.234375,
+        "h": 33
+      },
+      {
+        "text": "Roborock Qrevo Pro",
+        "w": 191.9375,
+        "h": 33
+      },
+      {
+        "text": "Roborock Qrevo Slim",
+        "w": 201.40625,
+        "h": 33
+      },
+      {
+        "text": "Dreame X50 Ultra",
+        "w": 166.203125,
+        "h": 33
+      },
+      {
+        "text": "Dreame X40 Ultra",
+        "w": 166.203125,
+        "h": 33
+      },
+      {
+        "text": "Dreame L50 Ultra",
+        "w": 165.296875,
+        "h": 33
+      },
+      {
+        "text": "Dreame L40s Ultra AE",
+        "w": 203.640625,
+        "h": 33
+      },
+      {
+        "text": "Dreame D20 Pro Plus",
+        "w": 198.921875,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS DEEBOT X8 PRO OMNI",
+        "w": 300.625,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS DEEBOT X9 PRO OMNI",
+        "w": 300.625,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS DEEBOT T50 PRO OMNI",
+        "w": 312.1875,
+        "h": 33
+      },
+      {
+        "text": "Lefant M5 Pro",
+        "w": 130.71875,
+        "h": 33
+      },
+      {
+        "text": "Dreame H15 Pro",
+        "w": 154.609375,
+        "h": 33
+      },
+      {
+        "text": "Dreame H14 Pro",
+        "w": 154.609375,
+        "h": 33
+      },
+      {
+        "text": "Dreame H15 Pro CarpetFlex",
+        "w": 262.21875,
+        "h": 33
+      },
+      {
+        "text": "Roborock F25 Combo",
+        "w": 204.359375,
+        "h": 33
+      },
+      {
+        "text": "Roborock F25 Ultra",
+        "w": 182.96875,
+        "h": 33
+      },
+      {
+        "text": "Roborock F25 XT",
+        "w": 159.09375,
+        "h": 33
+      },
+      {
+        "text": "Midea MLH25N7BWW Washer",
+        "w": 278.40625,
+        "h": 33
+      },
+      {
+        "text": "Midea MLTW37A1BWW Washer",
+        "w": 288.734375,
+        "h": 33
+      },
+      {
+        "text": "Midea MLTG37N1BWW Gas Dryer",
+        "w": 308.125,
+        "h": 33
+      },
+      {
+        "text": "Midea MLG45N1AWW Gas Dryer",
+        "w": 297.796875,
+        "h": 33
+      },
+      {
+        "text": "Midea 4.4 cu. ft. Heat Pump Dryer",
+        "w": 316.875,
+        "h": 33
+      },
+      {
+        "text": "Dreame A3 AWD Pro 3500",
+        "w": 239.640625,
+        "h": 33
+      },
+      {
+        "text": "Dreame A3 AWD 1000",
+        "w": 202.046875,
+        "h": 33
+      },
+      {
+        "text": "Dreame A3 AWD 2000",
+        "w": 202.046875,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS GOAT O1000 LiDAR PRO",
+        "w": 315.640625,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS GOAT O1000 RTK",
+        "w": 251.984375,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS GOAT A2000 LiDAR PRO",
+        "w": 312.96875,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS GOAT A3000 LiDAR PRO",
+        "w": 312.96875,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS GOAT A2500 RTK",
+        "w": 249.3125,
+        "h": 33
+      },
+      {
+        "text": "Beatbot Sora 10",
+        "w": 150.921875,
+        "h": 33
+      },
+      {
+        "text": "Beatbot Sora 30",
+        "w": 150.921875,
+        "h": 33
+      },
+      {
+        "text": "Beatbot AquaSense 2",
+        "w": 201.84375,
+        "h": 33
+      },
+      {
+        "text": "Beatbot iSkim",
+        "w": 134.390625,
+        "h": 33
+      },
+      {
+        "text": "Aiper EcoSurfer S2",
+        "w": 175.4375,
+        "h": 33
+      },
+      {
+        "text": "Aiper Scuba S1 2026",
+        "w": 191.328125,
+        "h": 33
+      },
+      {
+        "text": "Aiper Scuba V3",
+        "w": 141.0625,
+        "h": 33
+      },
+      {
+        "text": "Aiper Scuba V3 Ultra",
+        "w": 193.03125,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS WINBOT W3 OMNI",
+        "w": 261.734375,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS WINBOT W2S OMNI",
+        "w": 273.921875,
+        "h": 33
+      },
+      {
+        "text": "ECOVACS WINBOT W2 PRO OMNI",
+        "w": 307.453125,
+        "h": 33
+      },
+      {
+        "text": "Dreame D20 Pro Plus",
+        "w": 139.234375,
+        "h": 22
+      },
+      {
+        "text": "Dreame Aqua10 Ultra Roller Complete",
+        "w": 252.5,
+        "h": 22
+      },
+      {
+        "text": "ECOVACS DEEBOT X8 PRO OMNI",
+        "w": 210.921875,
+        "h": 22
+      },
+      {
+        "text": "ECOVACS DEEBOT X9 PRO OMNI",
+        "w": 210.921875,
+        "h": 22
+      },
+      {
+        "text": "ECOVACS DEEBOT T50 PRO OMNI",
+        "w": 219.25,
+        "h": 22
+      },
+      {
+        "text": "Lefant M5 Pro",
+        "w": 91.171875,
+        "h": 22
+      },
+      {
+        "text": "Learn more",
+        "w": 66.625,
+        "h": 20
+      }
+    ],
+    "tables": [],
+    "labels": [],
+    "mutation": true
+  },
+  {
+    "url": "/products/",
+    "width": 390,
+    "scroll": 375,
+    "h1": 1,
+    "headings": [
+      "H1",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H2"
+    ],
+    "images": [
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 86,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Saros 10",
+        "w": 86,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Qrevo Curv",
+        "w": 86,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Qrevo MaxV",
+        "w": 86,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Qrevo Pro",
+        "w": 86,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Qrevo Slim",
+        "w": 86,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame X50 Ultra",
+        "w": 86,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame X40 Ultra",
+        "w": 86,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame L50 Ultra",
+        "w": 86,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame L40s Ultra AE",
+        "w": 86,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame D20 Pro Plus",
+        "w": 86,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame Aqua10 Ultra Roller Complete",
+        "w": 86,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS DEEBOT X8 PRO OMNI",
+        "w": 86,
+        "n": 1600,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS DEEBOT X9 PRO OMNI",
+        "w": 86,
+        "n": 1500,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS DEEBOT T50 PRO OMNI",
+        "w": 86,
+        "n": 2000,
+        "overflow": false
+      },
+      {
+        "alt": "Lefant M5 Pro",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame H15 Pro",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame H14 Pro",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame H15 Pro CarpetFlex",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock F25 Combo",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock F25 Ultra",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock F25 XT",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLH25N7BWW Washer",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLTW37A1BWW Washer",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLTE37N1BWW Electric Dryer",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea 2.7 cu. ft. Washer Dryer Combo",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLTG37N1BWW Gas Dryer",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLG45N1AWW Gas Dryer",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea 4.4 cu. ft. Heat Pump Dryer",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame A3 AWD Pro 3500",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame A3 AWD 1000",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame A3 AWD 2000",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT O1000 LiDAR PRO",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT O1000 RTK",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT A2000 LiDAR PRO",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT A3000 LiDAR PRO",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT A2500 RTK",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot Sora 10",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot Sora 30",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot AquaSense 2",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot iSkim",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Aiper EcoSurfer S2",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Aiper Scuba S1 2026",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Aiper Scuba V3",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Aiper Scuba V3 Ultra",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS WINBOT W3 OMNI",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS WINBOT W2S OMNI",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS WINBOT W2 PRO OMNI",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "GarveeLife 5L Countertop Dishwasher",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "hOmeLabs 18-inch Built-in Dishwasher",
+        "w": 86,
+        "n": 0,
+        "overflow": false
+      }
+    ],
+    "small": [
+      {
+        "text": "Roborock Saros 10R",
+        "w": 182.328125,
+        "h": 32
+      },
+      {
+        "text": "Roborock Saros 10",
+        "w": 169.640625,
+        "h": 32
+      },
+      {
+        "text": "Roborock Qrevo Curv",
+        "w": 194.515625,
+        "h": 32
+      },
+      {
+        "text": "Roborock Qrevo MaxV",
+        "w": 200.140625,
+        "h": 32
+      },
+      {
+        "text": "Roborock Qrevo Pro",
+        "w": 183.59375,
+        "h": 32
+      },
+      {
+        "text": "Roborock Qrevo Slim",
+        "w": 192.65625,
+        "h": 32
+      },
+      {
+        "text": "Dreame X50 Ultra",
+        "w": 158.96875,
+        "h": 32
+      },
+      {
+        "text": "Dreame X40 Ultra",
+        "w": 158.96875,
+        "h": 32
+      },
+      {
+        "text": "Dreame L50 Ultra",
+        "w": 158.109375,
+        "h": 32
+      },
+      {
+        "text": "Dreame L40s Ultra AE",
+        "w": 194.78125,
+        "h": 32
+      },
+      {
+        "text": "Dreame D20 Pro Plus",
+        "w": 190.28125,
+        "h": 32
+      },
+      {
+        "text": "Lefant M5 Pro",
+        "w": 125.046875,
+        "h": 32
+      },
+      {
+        "text": "Dreame H15 Pro",
+        "w": 147.890625,
+        "h": 32
+      },
+      {
+        "text": "Dreame H14 Pro",
+        "w": 147.890625,
+        "h": 32
+      },
+      {
+        "text": "Roborock F25 Combo",
+        "w": 195.484375,
+        "h": 32
+      },
+      {
+        "text": "Roborock F25 Ultra",
+        "w": 175.015625,
+        "h": 32
+      },
+      {
+        "text": "Roborock F25 XT",
+        "w": 152.1875,
+        "h": 32
+      },
+      {
+        "text": "Dreame A3 AWD 1000",
+        "w": 193.265625,
+        "h": 32
+      },
+      {
+        "text": "Dreame A3 AWD 2000",
+        "w": 193.265625,
+        "h": 32
+      },
+      {
+        "text": "Beatbot Sora 10",
+        "w": 144.359375,
+        "h": 32
+      },
+      {
+        "text": "Beatbot Sora 30",
+        "w": 144.359375,
+        "h": 32
+      },
+      {
+        "text": "Beatbot AquaSense 2",
+        "w": 193.078125,
+        "h": 32
+      },
+      {
+        "text": "Beatbot iSkim",
+        "w": 128.546875,
+        "h": 32
+      },
+      {
+        "text": "Aiper EcoSurfer S2",
+        "w": 167.8125,
+        "h": 32
+      },
+      {
+        "text": "Aiper Scuba S1 2026",
+        "w": 183.015625,
+        "h": 32
+      },
+      {
+        "text": "Aiper Scuba V3",
+        "w": 134.921875,
+        "h": 32
+      },
+      {
+        "text": "Aiper Scuba V3 Ultra",
+        "w": 184.640625,
+        "h": 32
+      },
+      {
+        "text": "Dreame D20 Pro Plus",
+        "w": 139.234375,
+        "h": 22
+      },
+      {
+        "text": "Dreame Aqua10 Ultra Roller Complete",
+        "w": 252.5,
+        "h": 22
+      },
+      {
+        "text": "ECOVACS DEEBOT X8 PRO OMNI",
+        "w": 210.921875,
+        "h": 22
+      },
+      {
+        "text": "ECOVACS DEEBOT X9 PRO OMNI",
+        "w": 210.921875,
+        "h": 22
+      },
+      {
+        "text": "ECOVACS DEEBOT T50 PRO OMNI",
+        "w": 219.25,
+        "h": 22
+      },
+      {
+        "text": "Lefant M5 Pro",
+        "w": 91.171875,
+        "h": 22
+      },
+      {
+        "text": "Learn more",
+        "w": 66.625,
+        "h": 20
+      }
+    ],
+    "tables": [],
+    "labels": [],
+    "mutation": true
+  },
+  {
+    "url": "/products/",
+    "width": 320,
+    "scroll": 305,
+    "h1": 1,
+    "headings": [
+      "H1",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H2"
+    ],
+    "images": [
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 66,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Saros 10",
+        "w": 66,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Qrevo Curv",
+        "w": 66,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Qrevo MaxV",
+        "w": 66,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Qrevo Pro",
+        "w": 66,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Qrevo Slim",
+        "w": 66,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame X50 Ultra",
+        "w": 66,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame X40 Ultra",
+        "w": 66,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame L50 Ultra",
+        "w": 66,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame L40s Ultra AE",
+        "w": 66,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame D20 Pro Plus",
+        "w": 66,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame Aqua10 Ultra Roller Complete",
+        "w": 66,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS DEEBOT X8 PRO OMNI",
+        "w": 66,
+        "n": 1600,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS DEEBOT X9 PRO OMNI",
+        "w": 66,
+        "n": 1500,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS DEEBOT T50 PRO OMNI",
+        "w": 66,
+        "n": 2000,
+        "overflow": false
+      },
+      {
+        "alt": "Lefant M5 Pro",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame H15 Pro",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame H14 Pro",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame H15 Pro CarpetFlex",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock F25 Combo",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock F25 Ultra",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock F25 XT",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLH25N7BWW Washer",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLTW37A1BWW Washer",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLTE37N1BWW Electric Dryer",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea 2.7 cu. ft. Washer Dryer Combo",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLTG37N1BWW Gas Dryer",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea MLG45N1AWW Gas Dryer",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Midea 4.4 cu. ft. Heat Pump Dryer",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame A3 AWD Pro 3500",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame A3 AWD 1000",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame A3 AWD 2000",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT O1000 LiDAR PRO",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT O1000 RTK",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT A2000 LiDAR PRO",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT A3000 LiDAR PRO",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS GOAT A2500 RTK",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot Sora 10",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot Sora 30",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot AquaSense 2",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Beatbot iSkim",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Aiper EcoSurfer S2",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Aiper Scuba S1 2026",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Aiper Scuba V3",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "Aiper Scuba V3 Ultra",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS WINBOT W3 OMNI",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS WINBOT W2S OMNI",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "ECOVACS WINBOT W2 PRO OMNI",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "GarveeLife 5L Countertop Dishwasher",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      },
+      {
+        "alt": "hOmeLabs 18-inch Built-in Dishwasher",
+        "w": 66,
+        "n": 0,
+        "overflow": false
+      }
+    ],
+    "small": [
+      {
+        "text": "Dreame X50 Ultra",
+        "w": 158.96875,
+        "h": 32
+      },
+      {
+        "text": "Dreame X40 Ultra",
+        "w": 158.96875,
+        "h": 32
+      },
+      {
+        "text": "Dreame L50 Ultra",
+        "w": 158.109375,
+        "h": 32
+      },
+      {
+        "text": "Lefant M5 Pro",
+        "w": 125.046875,
+        "h": 32
+      },
+      {
+        "text": "Dreame H15 Pro",
+        "w": 147.890625,
+        "h": 32
+      },
+      {
+        "text": "Dreame H14 Pro",
+        "w": 147.890625,
+        "h": 32
+      },
+      {
+        "text": "Roborock F25 XT",
+        "w": 152.1875,
+        "h": 32
+      },
+      {
+        "text": "Beatbot Sora 10",
+        "w": 144.359375,
+        "h": 32
+      },
+      {
+        "text": "Beatbot Sora 30",
+        "w": 144.359375,
+        "h": 32
+      },
+      {
+        "text": "Beatbot iSkim",
+        "w": 128.546875,
+        "h": 32
+      },
+      {
+        "text": "Aiper Scuba V3",
+        "w": 134.921875,
+        "h": 32
+      },
+      {
+        "text": "Dreame D20 Pro Plus",
+        "w": 139.234375,
+        "h": 22
+      },
+      {
+        "text": "Lefant M5 Pro",
+        "w": 91.171875,
+        "h": 22
+      },
+      {
+        "text": "Learn more",
+        "w": 66.625,
+        "h": 20
+      }
+    ],
+    "tables": [],
+    "labels": [],
+    "mutation": true
+  },
+  {
+    "url": "/blog/best-robot-vacuum-for-pet-hair/",
+    "width": 1440,
+    "scroll": 1425,
+    "h1": 1,
+    "headings": [
+      "H1",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3"
+    ],
+    "images": [
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 560,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep — Robot vacuums planning illustration",
+        "w": 608,
+        "n": 300,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 344,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame X50 Ultra",
+        "w": 344,
+        "n": 500,
+        "overflow": false
+      }
+    ],
+    "small": [
+      {
+        "text": "Guides",
+        "w": 40.296875,
+        "h": 28
+      },
+      {
+        "text": "Robot vacuums",
+        "w": 90.4375,
+        "h": 28
+      },
+      {
+        "text": "How this works",
+        "w": 89.265625,
+        "h": 20
+      },
+      {
+        "text": "Describe the hair problem",
+        "w": 173.0625,
+        "h": 22
+      },
+      {
+        "text": "Inspect the parts you will clean",
+        "w": 205.625,
+        "h": 22
+      },
+      {
+        "text": "Keep accident handling separate",
+        "w": 217.5,
+        "h": 22
+      },
+      {
+        "text": "Check sources & scope",
+        "w": 141.15625,
+        "h": 32
+      },
+      {
+        "text": "Check carpet and mop compatibility",
+        "w": 271.796875,
+        "h": 25
+      },
+      {
+        "text": "Plan a self-emptying dock routine",
+        "w": 252,
+        "h": 25
+      },
+      {
+        "text": "Compare Roborock and Dreame by home fit",
+        "w": 327.96875,
+        "h": 25
+      },
+      {
+        "text": "Dreame X50 Ultra specifications and US offer",
+        "w": 333.03125,
+        "h": 25
+      },
+      {
+        "text": "Compare carpet-specific buying checks",
+        "w": 293,
+        "h": 25
+      },
+      {
+        "text": "Roborock Saros 10R US",
+        "w": 164.765625,
+        "h": 24
+      },
+      {
+        "text": "Dreame X50 Ultra US",
+        "w": 146.28125,
+        "h": 24
+      },
+      {
+        "text": "Read our research approach",
+        "w": 210.453125,
+        "h": 25
+      },
+      {
+        "text": "National Weather Service: dust storms",
+        "w": 285.234375,
+        "h": 25
+      },
+      {
+        "text": "Roborock Saros 10R buying guide",
+        "w": 250.765625,
+        "h": 25
+      },
+      {
+        "text": "Roborock Saros 10R",
+        "w": 190.625,
+        "h": 33
+      },
+      {
+        "text": "Dreame X50 Ultra",
+        "w": 166.203125,
+        "h": 33
+      },
+      {
+        "text": "Learn more",
+        "w": 66.625,
+        "h": 20
+      }
+    ],
+    "tables": [
+      {
+        "th": 7,
+        "caption": false
+      }
+    ],
+    "labels": [],
+    "mutation": true
+  },
+  {
+    "url": "/blog/best-robot-vacuum-for-pet-hair/",
+    "width": 768,
+    "scroll": 753,
+    "h1": 1,
+    "headings": [
+      "H1",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3"
+    ],
+    "images": [
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 560,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep — Robot vacuums planning illustration",
+        "w": 608,
+        "n": 300,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 281,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame X50 Ultra",
+        "w": 281,
+        "n": 500,
+        "overflow": false
+      }
+    ],
+    "small": [
+      {
+        "text": "Guides",
+        "w": 40.296875,
+        "h": 28
+      },
+      {
+        "text": "Robot vacuums",
+        "w": 90.4375,
+        "h": 28
+      },
+      {
+        "text": "How this works",
+        "w": 89.265625,
+        "h": 20
+      },
+      {
+        "text": "Describe the hair problem",
+        "w": 173.0625,
+        "h": 22
+      },
+      {
+        "text": "Inspect the parts you will clean",
+        "w": 205.625,
+        "h": 22
+      },
+      {
+        "text": "Keep accident handling separate",
+        "w": 217.5,
+        "h": 22
+      },
+      {
+        "text": "Check sources & scope",
+        "w": 141.15625,
+        "h": 32
+      },
+      {
+        "text": "Check carpet and mop compatibility",
+        "w": 271.796875,
+        "h": 25
+      },
+      {
+        "text": "Plan a self-emptying dock routine",
+        "w": 252,
+        "h": 25
+      },
+      {
+        "text": "Compare Roborock and Dreame by home fit",
+        "w": 327.96875,
+        "h": 25
+      },
+      {
+        "text": "Dreame X50 Ultra specifications and US offer",
+        "w": 333.03125,
+        "h": 25
+      },
+      {
+        "text": "Compare carpet-specific buying checks",
+        "w": 293,
+        "h": 25
+      },
+      {
+        "text": "Roborock Saros 10R US",
+        "w": 164.765625,
+        "h": 24
+      },
+      {
+        "text": "Dreame X50 Ultra US",
+        "w": 146.28125,
+        "h": 24
+      },
+      {
+        "text": "Read our research approach",
+        "w": 210.453125,
+        "h": 25
+      },
+      {
+        "text": "National Weather Service: dust storms",
+        "w": 285.234375,
+        "h": 25
+      },
+      {
+        "text": "Roborock Saros 10R buying guide",
+        "w": 250.765625,
+        "h": 25
+      },
+      {
+        "text": "Roborock Saros 10R",
+        "w": 190.625,
+        "h": 33
+      },
+      {
+        "text": "Dreame X50 Ultra",
+        "w": 166.203125,
+        "h": 33
+      },
+      {
+        "text": "Learn more",
+        "w": 66.625,
+        "h": 20
+      }
+    ],
+    "tables": [
+      {
+        "th": 7,
+        "caption": false
+      }
+    ],
+    "labels": [],
+    "mutation": true
+  },
+  {
+    "url": "/blog/best-robot-vacuum-for-pet-hair/",
+    "width": 390,
+    "scroll": 375,
+    "h1": 1,
+    "headings": [
+      "H1",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3"
+    ],
+    "images": [
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 295,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep — Robot vacuums planning illustration",
+        "w": 335,
+        "n": 300,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 86,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame X50 Ultra",
+        "w": 86,
+        "n": 500,
+        "overflow": false
+      }
+    ],
+    "small": [
+      {
+        "text": "Guides",
+        "w": 40.296875,
+        "h": 28
+      },
+      {
+        "text": "Robot vacuums",
+        "w": 90.4375,
+        "h": 28
+      },
+      {
+        "text": "How this works",
+        "w": 89.265625,
+        "h": 20
+      },
+      {
+        "text": "Describe the hair problem",
+        "w": 173.0625,
+        "h": 22
+      },
+      {
+        "text": "Inspect the parts you will clean",
+        "w": 205.625,
+        "h": 22
+      },
+      {
+        "text": "Keep accident handling separate",
+        "w": 217.5,
+        "h": 22
+      },
+      {
+        "text": "Check sources & scope",
+        "w": 141.15625,
+        "h": 32
+      },
+      {
+        "text": "Check carpet and mop compatibility",
+        "w": 271.796875,
+        "h": 25
+      },
+      {
+        "text": "Plan a self-emptying dock routine",
+        "w": 252,
+        "h": 25
+      },
+      {
+        "text": "Compare Roborock and Dreame by home fit",
+        "w": 327.96875,
+        "h": 25
+      },
+      {
+        "text": "Compare carpet-specific buying checks",
+        "w": 293,
+        "h": 25
+      },
+      {
+        "text": "Roborock Saros 10R US",
+        "w": 164.765625,
+        "h": 24
+      },
+      {
+        "text": "Dreame X50 Ultra US",
+        "w": 146.28125,
+        "h": 24
+      },
+      {
+        "text": "Read our research approach",
+        "w": 210.453125,
+        "h": 25
+      },
+      {
+        "text": "National Weather Service: dust storms",
+        "w": 285.234375,
+        "h": 25
+      },
+      {
+        "text": "Roborock Saros 10R buying guide",
+        "w": 250.765625,
+        "h": 25
+      },
+      {
+        "text": "Roborock Saros 10R",
+        "w": 182.328125,
+        "h": 32
+      },
+      {
+        "text": "Dreame X50 Ultra",
+        "w": 158.96875,
+        "h": 32
+      },
+      {
+        "text": "Learn more",
+        "w": 66.625,
+        "h": 20
+      }
+    ],
+    "tables": [
+      {
+        "th": 7,
+        "caption": false
+      }
+    ],
+    "labels": [],
+    "mutation": true
+  },
+  {
+    "url": "/blog/best-robot-vacuum-for-pet-hair/",
+    "width": 320,
+    "scroll": 305,
+    "h1": 1,
+    "headings": [
+      "H1",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3"
+    ],
+    "images": [
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 225,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep — Robot vacuums planning illustration",
+        "w": 265,
+        "n": 300,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 66,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame X50 Ultra",
+        "w": 66,
+        "n": 500,
+        "overflow": false
+      }
+    ],
+    "small": [
+      {
+        "text": "Guides",
+        "w": 40.296875,
+        "h": 28
+      },
+      {
+        "text": "Robot vacuums",
+        "w": 90.4375,
+        "h": 28
+      },
+      {
+        "text": "How this works",
+        "w": 229.84375,
+        "h": 42.390625
+      },
+      {
+        "text": "Describe the hair problem",
+        "w": 173.0625,
+        "h": 22
+      },
+      {
+        "text": "Check sources & scope",
+        "w": 141.15625,
+        "h": 32
+      },
+      {
+        "text": "Plan a self-emptying dock routine",
+        "w": 252,
+        "h": 25
+      },
+      {
+        "text": "Roborock Saros 10R US",
+        "w": 164.765625,
+        "h": 24
+      },
+      {
+        "text": "Dreame X50 Ultra US",
+        "w": 146.28125,
+        "h": 24
+      },
+      {
+        "text": "Read our research approach",
+        "w": 210.453125,
+        "h": 25
+      },
+      {
+        "text": "Dreame X50 Ultra",
+        "w": 158.96875,
+        "h": 32
+      },
+      {
+        "text": "Learn more",
+        "w": 66.625,
+        "h": 20
+      }
+    ],
+    "tables": [
+      {
+        "th": 7,
+        "caption": false
+      }
+    ],
+    "labels": [],
+    "mutation": true
+  },
+  {
+    "url": "/products/dreame-x50-ultra/",
+    "width": 1440,
+    "scroll": 1425,
+    "h1": 1,
+    "headings": [
+      "H1",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2"
+    ],
+    "images": [
+      {
+        "alt": "Dreame X50 Ultra",
+        "w": 252,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame L50 Ultra",
+        "w": 344,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 344,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Saros 10",
+        "w": 344,
+        "n": 500,
+        "overflow": false
+      }
+    ],
+    "small": [
+      {
+        "text": "Products",
+        "w": 52.328125,
+        "h": 28
+      },
+      {
+        "text": "Robot vacuums",
+        "w": 90.4375,
+        "h": 28
+      },
+      {
+        "text": "How this works",
+        "w": 89.265625,
+        "h": 20
+      },
+      {
+        "text": "FAQ",
+        "w": 29.765625,
+        "h": 44
+      },
+      {
+        "text": "Dreame X50 Ultra — manufacturer source",
+        "w": 308.109375,
+        "h": 25
+      },
+      {
+        "text": "",
+        "w": 20,
+        "h": 20
+      },
+      {
+        "text": "",
+        "w": 20,
+        "h": 20
+      },
+      {
+        "text": "",
+        "w": 20,
+        "h": 20
+      },
+      {
+        "text": "Dreame L50 Ultra",
+        "w": 165.296875,
+        "h": 33
+      },
+      {
+        "text": "Roborock Saros 10R",
+        "w": 190.625,
+        "h": 33
+      },
+      {
+        "text": "Roborock Saros 10",
+        "w": 177.34375,
+        "h": 33
+      },
+      {
+        "text": "How this works",
+        "w": 89.265625,
+        "h": 20
+      },
+      {
+        "text": "Learn more",
+        "w": 66.625,
+        "h": 20
+      }
+    ],
+    "tables": [
+      {
+        "th": 7,
+        "caption": false
+      },
+      {
+        "th": 4,
+        "caption": false
+      }
+    ],
+    "labels": [],
+    "mutation": true
+  },
+  {
+    "url": "/products/dreame-x50-ultra/",
+    "width": 768,
+    "scroll": 753,
+    "h1": 1,
+    "headings": [
+      "H1",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2"
+    ],
+    "images": [
+      {
+        "alt": "Dreame X50 Ultra",
+        "w": 212,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame L50 Ultra",
+        "w": 281,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 281,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Saros 10",
+        "w": 281,
+        "n": 500,
+        "overflow": false
+      }
+    ],
+    "small": [
+      {
+        "text": "Products",
+        "w": 52.328125,
+        "h": 28
+      },
+      {
+        "text": "Robot vacuums",
+        "w": 90.4375,
+        "h": 28
+      },
+      {
+        "text": "How this works",
+        "w": 89.265625,
+        "h": 20
+      },
+      {
+        "text": "FAQ",
+        "w": 29.765625,
+        "h": 44
+      },
+      {
+        "text": "Dreame X50 Ultra — manufacturer source",
+        "w": 308.109375,
+        "h": 25
+      },
+      {
+        "text": "",
+        "w": 20,
+        "h": 20
+      },
+      {
+        "text": "",
+        "w": 20,
+        "h": 20
+      },
+      {
+        "text": "",
+        "w": 20,
+        "h": 20
+      },
+      {
+        "text": "Dreame L50 Ultra",
+        "w": 165.296875,
+        "h": 33
+      },
+      {
+        "text": "Roborock Saros 10R",
+        "w": 190.625,
+        "h": 33
+      },
+      {
+        "text": "Roborock Saros 10",
+        "w": 177.34375,
+        "h": 33
+      },
+      {
+        "text": "How this works",
+        "w": 89.265625,
+        "h": 20
+      },
+      {
+        "text": "Learn more",
+        "w": 66.625,
+        "h": 20
+      }
+    ],
+    "tables": [
+      {
+        "th": 7,
+        "caption": false
+      },
+      {
+        "th": 4,
+        "caption": false
+      }
+    ],
+    "labels": [],
+    "mutation": true
+  },
+  {
+    "url": "/products/dreame-x50-ultra/",
+    "width": 390,
+    "scroll": 375,
+    "h1": 1,
+    "headings": [
+      "H1",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2"
+    ],
+    "images": [
+      {
+        "alt": "Dreame X50 Ultra",
+        "w": 120,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame L50 Ultra",
+        "w": 86,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 86,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Saros 10",
+        "w": 86,
+        "n": 500,
+        "overflow": false
+      }
+    ],
+    "small": [
+      {
+        "text": "Products",
+        "w": 52.328125,
+        "h": 28
+      },
+      {
+        "text": "Robot vacuums",
+        "w": 90.4375,
+        "h": 28
+      },
+      {
+        "text": "How this works",
+        "w": 89.265625,
+        "h": 20
+      },
+      {
+        "text": "FAQ",
+        "w": 28.125,
+        "h": 44
+      },
+      {
+        "text": "Dreame X50 Ultra — manufacturer source",
+        "w": 308.109375,
+        "h": 25
+      },
+      {
+        "text": "",
+        "w": 20,
+        "h": 20
+      },
+      {
+        "text": "",
+        "w": 20,
+        "h": 20
+      },
+      {
+        "text": "",
+        "w": 20,
+        "h": 20
+      },
+      {
+        "text": "Dreame L50 Ultra",
+        "w": 158.109375,
+        "h": 32
+      },
+      {
+        "text": "Roborock Saros 10R",
+        "w": 182.328125,
+        "h": 32
+      },
+      {
+        "text": "Roborock Saros 10",
+        "w": 169.640625,
+        "h": 32
+      },
+      {
+        "text": "How this works",
+        "w": 89.265625,
+        "h": 20
+      },
+      {
+        "text": "Learn more",
+        "w": 66.625,
+        "h": 20
+      }
+    ],
+    "tables": [
+      {
+        "th": 7,
+        "caption": false
+      },
+      {
+        "th": 4,
+        "caption": false
+      }
+    ],
+    "labels": [],
+    "mutation": true
+  },
+  {
+    "url": "/products/dreame-x50-ultra/",
+    "width": 320,
+    "scroll": 305,
+    "h1": 1,
+    "headings": [
+      "H1",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2",
+      "H3",
+      "H3",
+      "H3",
+      "H2"
+    ],
+    "images": [
+      {
+        "alt": "Dreame X50 Ultra",
+        "w": 120,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Dreame L50 Ultra",
+        "w": 66,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Saros 10R",
+        "w": 66,
+        "n": 500,
+        "overflow": false
+      },
+      {
+        "alt": "Roborock Saros 10",
+        "w": 66,
+        "n": 500,
+        "overflow": false
+      }
+    ],
+    "small": [
+      {
+        "text": "Products",
+        "w": 52.328125,
+        "h": 28
+      },
+      {
+        "text": "Robot vacuums",
+        "w": 90.4375,
+        "h": 28
+      },
+      {
+        "text": "How this works",
+        "w": 229.84375,
+        "h": 42.390625
+      },
+      {
+        "text": "FAQ",
+        "w": 28.125,
+        "h": 44
+      },
+      {
+        "text": "",
+        "w": 20,
+        "h": 20
+      },
+      {
+        "text": "",
+        "w": 20,
+        "h": 20
+      },
+      {
+        "text": "",
+        "w": 20,
+        "h": 20
+      },
+      {
+        "text": "Dreame L50 Ultra",
+        "w": 158.109375,
+        "h": 32
+      },
+      {
+        "text": "How this works",
+        "w": 89.265625,
+        "h": 20
+      },
+      {
+        "text": "Learn more",
+        "w": 66.625,
+        "h": 20
+      }
+    ],
+    "tables": [
+      {
+        "th": 7,
+        "caption": false
+      },
+      {
+        "th": 4,
+        "caption": false
+      }
+    ],
+    "labels": [],
+    "mutation": true
+  }
+]

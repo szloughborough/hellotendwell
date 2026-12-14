@@ -1,0 +1,81 @@
+{
+  "keyboard": [
+    {
+      "action": "Enter menu then Tab",
+      "expanded": "true",
+      "focus": "Buying guides",
+      "visible": true,
+      "outline": "rgb(37, 93, 162) solid 3px"
+    },
+    {
+      "action": "Escape inside menu",
+      "expanded": "false",
+      "focus": "",
+      "visible": true,
+      "outline": "rgb(32, 45, 51) none 3px"
+    },
+    {
+      "action": "Skip link Enter",
+      "hash": "#main",
+      "active": "",
+      "mainTop": 181.796875
+    }
+  ],
+  "zoom": [
+    {
+      "url": "/guides/",
+      "innerWidth": 1280,
+      "devicePixelRatio": 1,
+      "visualScale": 1,
+      "client": 1265,
+      "scroll": 1265,
+      "bodyFont": "18px"
+    },
+    {
+      "url": "/products/",
+      "innerWidth": 1280,
+      "devicePixelRatio": 1,
+      "visualScale": 1,
+      "client": 1265,
+      "scroll": 1265,
+      "bodyFont": "18px"
+    },
+    {
+      "url": "/blog/best-robot-vacuum-for-pet-hair/",
+      "innerWidth": 1280,
+      "devicePixelRatio": 1,
+      "visualScale": 1,
+      "client": 1265,
+      "scroll": 1265,
+      "bodyFont": "18px"
+    },
+    {
+      "url": "/products/dreame-x50-ultra/",
+      "innerWidth": 1280,
+      "devicePixelRatio": 1,
+      "visualScale": 1,
+      "client": 1265,
+      "scroll": 1265,
+      "bodyFont": "18px"
+    },
+    {
+      "url": "/compare/",
+      "innerWidth": 1280,
+      "devicePixelRatio": 1,
+      "visualScale": 1,
+      "client": 1265,
+      "scroll": 1265,
+      "bodyFont": "18px"
+    }
+  ],
+  "touch": [
+    {
+      "action": "synthetic tap menu",
+      "expanded": "true"
+    },
+    {
+      "action": "synthetic vertical touch scroll",
+      "scrollY": 0
+    }
+  ]
+}

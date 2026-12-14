@@ -17,9 +17,8 @@
   function preferences(){
     if(document.getElementById('analytics-choice'))return;
     const box=document.createElement('section');box.id='analytics-choice';box.setAttribute('aria-label','Analytics preferences');
-    box.style.cssText='position:fixed;bottom:16px;left:16px;right:16px;max-width:550px;padding:22px;background:#fffefb;color:#223c36;border:1px solid #64716a;border-radius:8px;z-index:50;box-shadow:0 4px 24px #0003;font:14px/1.6 Arial';
-    box.innerHTML='<strong>Help us improve Tendwell?</strong><p>With your permission, Google Analytics measures visits and Microsoft Clarity records interactions to help us improve the site. Optional analytics stays off until you accept. <a href="/privacy/">Privacy details</a></p><button type="button" data-choice="yes">Accept analytics</button> <button type="button" data-choice="no">Reject analytics</button>';
-    box.querySelectorAll('button').forEach(b=>{b.style.cssText='min-height:44px;padding:10px;margin:4px;border:1px solid #193e38;background:#f8f6ef;border-radius:4px';b.onclick=()=>{try{localStorage.setItem(key,b.dataset.choice);}catch{}box.remove();if(b.dataset.choice==='yes')start();else if(loaded){window.gtag('consent','update',{analytics_storage:'denied'});window.clarity('consentv2',{analytics_Storage:'denied',ad_Storage:'denied'});location.reload();}};});document.body.append(box);
+    box.innerHTML='<div><div><strong>Help us improve Tendwell?</strong><p>With your permission, Google Analytics measures visits and Microsoft Clarity records interactions to help us improve the site. Optional analytics stays off until you accept. <a href="/privacy/">Privacy details</a></p></div><div class="consent-actions"><button type="button" data-choice="yes">Accept analytics</button><button type="button" data-choice="no">Reject analytics</button></div></div>';
+    box.querySelectorAll('button').forEach(b=>{b.onclick=()=>{try{localStorage.setItem(key,b.dataset.choice);}catch{}box.remove();if(b.dataset.choice==='yes')start();else if(loaded){window.gtag('consent','update',{analytics_storage:'denied'});window.clarity('consentv2',{analytics_Storage:'denied',ad_Storage:'denied'});location.reload();}};});document.querySelector('.site-header').before(box);
   }
   document.addEventListener('click',event=>{
     const link=event.target.closest && event.target.closest('a[rel~="sponsored"]');

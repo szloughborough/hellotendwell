@@ -1,0 +1,557 @@
+[
+  {
+    "url": "/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "contrastSamples": 134,
+    "contrastFailures": [],
+    "complex": [],
+    "minimum": 5.53,
+    "tables": [],
+    "labels": []
+  },
+  {
+    "url": "/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "contrastSamples": 130,
+    "contrastFailures": [],
+    "complex": [],
+    "minimum": 5.53,
+    "tables": [],
+    "labels": []
+  },
+  {
+    "url": "/",
+    "width": 320,
+    "client": 305,
+    "scroll": 305,
+    "contrastSamples": 130,
+    "contrastFailures": [],
+    "complex": [],
+    "minimum": 5.53,
+    "tables": [],
+    "labels": []
+  },
+  {
+    "url": "/guides/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "contrastSamples": 208,
+    "contrastFailures": [],
+    "complex": [],
+    "minimum": 5.93,
+    "tables": [],
+    "labels": []
+  },
+  {
+    "url": "/guides/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "contrastSamples": 205,
+    "contrastFailures": [],
+    "complex": [],
+    "minimum": 5.93,
+    "tables": [],
+    "labels": []
+  },
+  {
+    "url": "/guides/",
+    "width": 320,
+    "client": 305,
+    "scroll": 305,
+    "contrastSamples": 205,
+    "contrastFailures": [],
+    "complex": [],
+    "minimum": 5.93,
+    "tables": [],
+    "labels": []
+  },
+  {
+    "url": "/products/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "contrastSamples": 519,
+    "contrastFailures": [],
+    "complex": [],
+    "minimum": 5.93,
+    "tables": [],
+    "labels": []
+  },
+  {
+    "url": "/products/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "contrastSamples": 515,
+    "contrastFailures": [],
+    "complex": [],
+    "minimum": 5.93,
+    "tables": [],
+    "labels": []
+  },
+  {
+    "url": "/products/",
+    "width": 320,
+    "client": 305,
+    "scroll": 305,
+    "contrastSamples": 515,
+    "contrastFailures": [],
+    "complex": [],
+    "minimum": 5.93,
+    "tables": [],
+    "labels": []
+  },
+  {
+    "url": "/blog/best-robot-vacuum-for-pet-hair/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "contrastSamples": 176,
+    "contrastFailures": [],
+    "complex": [],
+    "minimum": 5.93,
+    "tables": [
+      {
+        "caption": false,
+        "role": null,
+        "headers": [
+          {
+            "text": "Your home",
+            "scope": "col",
+            "id": ""
+          },
+          {
+            "text": "What matters",
+            "scope": "col",
+            "id": ""
+          },
+          {
+            "text": "Before you choose",
+            "scope": "col",
+            "id": ""
+          },
+          {
+            "text": "Loose fur on hard floors",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Hair worked into carpet",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Accident-prone pets",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Heavy shedding",
+            "scope": "row",
+            "id": ""
+          }
+        ],
+        "cells": 8
+      }
+    ],
+    "labels": []
+  },
+  {
+    "url": "/blog/best-robot-vacuum-for-pet-hair/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "contrastSamples": 165,
+    "contrastFailures": [],
+    "complex": [],
+    "minimum": 5.93,
+    "tables": [
+      {
+        "caption": false,
+        "role": null,
+        "headers": [
+          {
+            "text": "Your home",
+            "scope": "col",
+            "id": ""
+          },
+          {
+            "text": "What matters",
+            "scope": "col",
+            "id": ""
+          },
+          {
+            "text": "Before you choose",
+            "scope": "col",
+            "id": ""
+          },
+          {
+            "text": "Loose fur on hard floors",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Hair worked into carpet",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Accident-prone pets",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Heavy shedding",
+            "scope": "row",
+            "id": ""
+          }
+        ],
+        "cells": 8
+      }
+    ],
+    "labels": []
+  },
+  {
+    "url": "/blog/best-robot-vacuum-for-pet-hair/",
+    "width": 320,
+    "client": 305,
+    "scroll": 305,
+    "contrastSamples": 165,
+    "contrastFailures": [],
+    "complex": [],
+    "minimum": 5.93,
+    "tables": [
+      {
+        "caption": false,
+        "role": null,
+        "headers": [
+          {
+            "text": "Your home",
+            "scope": "col",
+            "id": ""
+          },
+          {
+            "text": "What matters",
+            "scope": "col",
+            "id": ""
+          },
+          {
+            "text": "Before you choose",
+            "scope": "col",
+            "id": ""
+          },
+          {
+            "text": "Loose fur on hard floors",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Hair worked into carpet",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Accident-prone pets",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Heavy shedding",
+            "scope": "row",
+            "id": ""
+          }
+        ],
+        "cells": 8
+      }
+    ],
+    "labels": []
+  },
+  {
+    "url": "/products/dreame-x50-ultra/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "contrastSamples": 198,
+    "contrastFailures": [],
+    "complex": [],
+    "minimum": 5.53,
+    "tables": [
+      {
+        "caption": false,
+        "role": null,
+        "headers": [
+          {
+            "text": "Your home",
+            "scope": "col",
+            "id": ""
+          },
+          {
+            "text": "What matters",
+            "scope": "col",
+            "id": ""
+          },
+          {
+            "text": "Before you choose",
+            "scope": "col",
+            "id": ""
+          },
+          {
+            "text": "Low furniture",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Doorway thresholds",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Rugs and mopping",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Ownership",
+            "scope": "row",
+            "id": ""
+          }
+        ],
+        "cells": 8
+      },
+      {
+        "caption": false,
+        "role": null,
+        "headers": [
+          {
+            "text": "Model",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Brand",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "US ASIN",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Category",
+            "scope": "row",
+            "id": ""
+          }
+        ],
+        "cells": 4
+      }
+    ],
+    "labels": []
+  },
+  {
+    "url": "/products/dreame-x50-ultra/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "contrastSamples": 191,
+    "contrastFailures": [],
+    "complex": [],
+    "minimum": 5.53,
+    "tables": [
+      {
+        "caption": false,
+        "role": null,
+        "headers": [
+          {
+            "text": "Your home",
+            "scope": "col",
+            "id": ""
+          },
+          {
+            "text": "What matters",
+            "scope": "col",
+            "id": ""
+          },
+          {
+            "text": "Before you choose",
+            "scope": "col",
+            "id": ""
+          },
+          {
+            "text": "Low furniture",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Doorway thresholds",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Rugs and mopping",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Ownership",
+            "scope": "row",
+            "id": ""
+          }
+        ],
+        "cells": 8
+      },
+      {
+        "caption": false,
+        "role": null,
+        "headers": [
+          {
+            "text": "Model",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Brand",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "US ASIN",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Category",
+            "scope": "row",
+            "id": ""
+          }
+        ],
+        "cells": 4
+      }
+    ],
+    "labels": []
+  },
+  {
+    "url": "/products/dreame-x50-ultra/",
+    "width": 320,
+    "client": 305,
+    "scroll": 305,
+    "contrastSamples": 191,
+    "contrastFailures": [],
+    "complex": [],
+    "minimum": 5.53,
+    "tables": [
+      {
+        "caption": false,
+        "role": null,
+        "headers": [
+          {
+            "text": "Your home",
+            "scope": "col",
+            "id": ""
+          },
+          {
+            "text": "What matters",
+            "scope": "col",
+            "id": ""
+          },
+          {
+            "text": "Before you choose",
+            "scope": "col",
+            "id": ""
+          },
+          {
+            "text": "Low furniture",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Doorway thresholds",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Rugs and mopping",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Ownership",
+            "scope": "row",
+            "id": ""
+          }
+        ],
+        "cells": 8
+      },
+      {
+        "caption": false,
+        "role": null,
+        "headers": [
+          {
+            "text": "Model",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Brand",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "US ASIN",
+            "scope": "row",
+            "id": ""
+          },
+          {
+            "text": "Category",
+            "scope": "row",
+            "id": ""
+          }
+        ],
+        "cells": 4
+      }
+    ],
+    "labels": []
+  },
+  {
+    "url": "/compare/",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "contrastSamples": 37,
+    "contrastFailures": [],
+    "complex": [],
+    "minimum": 5.93,
+    "tables": [],
+    "labels": []
+  },
+  {
+    "url": "/compare/",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "contrastSamples": 33,
+    "contrastFailures": [],
+    "complex": [],
+    "minimum": 5.93,
+    "tables": [],
+    "labels": []
+  },
+  {
+    "url": "/compare/",
+    "width": 320,
+    "client": 305,
+    "scroll": 305,
+    "contrastSamples": 33,
+    "contrastFailures": [],
+    "complex": [],
+    "minimum": 5.93,
+    "tables": [],
+    "labels": []
+  }
+]
