@@ -39,7 +39,7 @@ def digest_files(paths,root):
  return h.hexdigest()
 def fingerprints(root=ROOT):
  generated=[p for p in (root/'dist').rglob('*') if p.is_file()]
- inputs=[root/x for x in ['build.py','interactive.py','product_presentation.py','seo_enrich.py','release_build.py','release.json','quality.config.json','template-version.json']]
+ inputs=[root/x for x in ['build.py','interactive.py','product_presentation.py','editorial_briefs.py','seo_enrich.py','release_build.py','release.json','quality.config.json','template-version.json']]
  inputs += [p for d in ['data','src'] for p in (root/d).rglob('*') if p.is_file()]
  inputs += list((root/'scripts').glob('*.py'))+[root/'package.json']
  return {'artifact_sha256':digest_files(generated,root/'dist'),'input_sha256':digest_files(inputs,root),'config_sha256':hashlib.sha256((root/'quality.config.json').read_bytes()).hexdigest()}
@@ -127,7 +127,7 @@ def audit(root=ROOT):
    if child in graph and child not in distances:distances[child]=distances[parent]+1;q.append(child)
  orphan=sorted(set(expected_canonical)-set(distances));add('HOME-REACHABILITY','failed' if orphan else 'passed',{'orphans':orphan,'maximum_depth':max(distances.values())})
  add('CONTEXTUAL-RELEVANCE','not_tested','Global navigation reachability is measured separately; semantic relevance needs editorial review.')
- add('KEYWORD-HEADING-PLAN','not_tested','No approved keyword dataset found. reports/keyword-url-map.csv is a URL inventory, not inferred keyword approval. Existing headings preserved.')
+ add('KEYWORD-HEADING-PLAN','not_tested','The editorial intent map and outline proposals do not yet constitute a complete rendered heading contract. Full H1/H2/H3 deployment and source-to-section alignment remain unverified; intent approval is not automatic content acceptance.')
  summaries=[]
  for p in products:
   doc=pages.get('products/'+p['slug']+'/index.html');nodes=doc.find('p','product-fit-intro') if doc else [];words=len(nodes[0].text().split()) if nodes else 0

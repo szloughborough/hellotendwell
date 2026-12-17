@@ -176,13 +176,14 @@ def article_visual(a,k):
  return '<figure class="guide-illustration"><img src="/assets/'+name+'" width="900" height="360" alt="'+E(a['title'])+' — '+E(C[k][0])+' planning illustration"><figcaption>Original Tendwell illustration. A planning aid, not a product test or scale drawing.</figcaption></figure>'
 
 def articles():
+ from editorial_briefs import reading_brief
  for a in A:
   k=category(a);c=C[k];secs=a['sections'];related=[GUIDE_BY_ID[x] for x in GUIDE_ROUTES[a['page_id']]]
   exact=[BY[x] for x in a.get('product_asins',[]) if x in BY];ps=exact[:3]
   contents=''.join(f'<a href="#section-{i}">{E(sec["heading"])}</a>' for i,sec in enumerate(secs))
   body=f'<div class="wrap breadcrumbs"><a href="/guides/">Guides</a><span>/</span><a href="/categories/{k}/">{c[0]}</a></div><section class="article-head wrap"><h1>{E(a["title"])}</h1><div class="article-meta"><span>Research-based guide</span><span>Updated {E(a.get("updated_at","October 26, 2026"))}</span><span>No hands-on testing</span></div>{disclosure()}</section>'
   body+='<div class="article-layout wrap"><article class="prose article-copy">'
-  body+='<section class="quick-answer" aria-label="Quick answer"><h2>The short answer</h2><p>'+E(a.get('dek',''))+'</p><ul>'+''.join('<li><a href="#section-'+str(i)+'">'+E(sec['heading'])+'</a></li>' for i,sec in enumerate(secs[:3]))+'</ul></section>'
+  body+=reading_brief(a) or '<section class="quick-answer" aria-label="Quick answer"><h2>The short answer</h2><p>'+E(a.get('dek',''))+'</p><ul>'+''.join('<li><a href="#section-'+str(i)+'">'+E(sec['heading'])+'</a></li>' for i,sec in enumerate(secs[:3]))+'</ul></section>'
   body+='<div class="scope-inline"><span>'+str(len(a.get('sources',[])))+' source links · research, not a product test</span><a href="#sources">Check sources & scope</a></div><details class="mobile-toc"><summary>In this guide</summary><nav aria-label="Article sections">'+contents+'</nav></details>'
   if a.get('decision_rows'):body+='<section><h2>'+E(a.get('decision_title','Choose for your home'))+'</h2>'+decision_table(a['decision_rows'])+'</section>'
   for i,sec in enumerate(secs):

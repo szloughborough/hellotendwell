@@ -44,3 +44,16 @@
 .listed-facts{font-size:16px;line-height:1.55;color:var(--ink)}.listed-facts>p{font-size:14px;color:var(--muted);margin:0 0 8px}.listed-facts ul{margin:0;padding-left:20px}.listed-facts li+li{margin-top:8px}.evidence-gap{font-size:16px;line-height:1.55;color:var(--muted);margin:0}.single-product-image{display:block}.single-product-image img{width:100%;object-fit:contain}.detail-summary .listed-facts{border-block:1px solid var(--line);padding-block:16px;margin-block:20px}.directory-reading .topic-index a{min-height:100px}
 .guide-card h2 a,.guide-card h3 a,.card-body h2 a,.card-body h3 a{display:flex;align-items:center;min-height:44px}
 @media(max-width:700px){.single-product-image{width:120px;flex-shrink:0}.detail-art p{flex:1;min-width:0}}
+
+/* Reading route: ordered decisions with context, rather than a duplicate contents list. */
+.reading-brief{border-block:2px solid var(--navy);padding-block:24px;margin-bottom:32px}
+.prose .reading-brief h2{font-size:28px;line-height:1.25;margin:0 0 16px}
+.reading-brief-answer{margin:0 0 24px}
+.prose .reading-route{list-style:none;counter-reset:reading-step;margin:0;padding:0}
+.reading-route li{counter-increment:reading-step;display:grid;grid-template-columns:24px minmax(0,1fr);column-gap:16px;padding-block:16px;border-top:1px solid var(--line)}
+.reading-route li::before{content:counter(reading-step);grid-row:1/3;font-size:16px;font-weight:600;color:var(--muted);padding-top:10px;font-variant-numeric:tabular-nums}
+.reading-route a{display:flex;align-items:center;min-height:44px;font-weight:600;justify-self:start;max-width:100%;text-underline-offset:4px}
+.prose .reading-route p{grid-column:2;font-size:17px;line-height:1.6;margin:0}
+.prose .reading-brief-next{font-size:16px;line-height:1.5;margin:16px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.reading-brief-next a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:700px){.reading-brief{padding-block:20px;margin-bottom:24px}.prose .reading-brief h2{font-size:25px}.reading-route li{column-gap:12px;padding-block:12px}}

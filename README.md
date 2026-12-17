@@ -5,6 +5,8 @@ US household-upkeep research site. Python standard library, no paid APIs require
 ## Build
 `python release_build.py` creates `dist/` according to the existing `release.json` sign-off. For local review, run `npm run preview:build` after building, then `npm run preview:start`: `dist-preview/` has noindex HTML, an empty sitemap and disabled optional analytics.
 
+The current Affiliate Site Builder adoption is local work on `codex/affiliate-v2-adoption`, not a new release approval. See `reports/editorial-implementation-review.md` for the latest article changes and remaining gates. Run `python scripts/editorial_test.py` after building to check the new reading routes. Research candidates and article outlines in `research/` are review material, not automatic content inputs; `editorial_briefs.py` uses existing article advice only.
+
 ## Public release gate
 Do not set `public_release_approved` until content/keyword review, exact affiliate checks, operator/contact details, domain ownership and browser QA are complete. Fill real operator and contact details in `release.json`. This flag is an operational sign-off, not an automated factual validation.
 

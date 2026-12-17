@@ -1,0 +1,1307 @@
+{
+  "approved_intent_plan_sha256": "05a2be3a6b49024d36e18ae43987a651ff59313f359447565bafce51dd6ad16f",
+  "date": "2026-12-17",
+  "articles": [
+    {
+      "page_id": "p01",
+      "url": "/blog/best-robot-vacuum/",
+      "primary_keyword": "robot vacuum buying guide",
+      "intent_question": "Choose a robot vacuum for the whole home",
+      "proposed_h1": "Robot vacuum buying guide",
+      "h2": {
+        "question-1": "Choose a robot vacuum for the rooms it must reach",
+        "question-2": "Decide which robot vacuum chores the dock should handle",
+        "question-3": "Compare robot vacuum specifications under the same conditions",
+        "question-4": "Set a household acceptance checklist for your robot vacuum"
+      },
+      "existing_source_urls": [
+        "https://us.roborock.com/products/roborock-saros-10r",
+        "https://www.dreametech.com/products/x50-ultra-robot-vacuum"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p02",
+      "url": "/blog/best-robot-vacuum-and-mop/",
+      "primary_keyword": "robot vacuum and mop",
+      "intent_question": "Evaluate combined vacuuming and mopping",
+      "proposed_h1": "Robot vacuum and mop",
+      "h2": {
+        "question-1": "Match robot vacuum and mop behavior to your rugs",
+        "question-2": "Separate floor mopping from dock pad washing",
+        "question-3": "Plan a robot vacuum and mop route for mixed floors",
+        "question-4": "Decide whether the mop automation solves your daily chore"
+      },
+      "existing_source_urls": [
+        "https://us.roborock.com/products/roborock-saros-10r",
+        "https://www.dreametech.com/products/x50-ultra-robot-vacuum"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p03",
+      "url": "/blog/best-robot-vacuum-for-pet-hair/",
+      "primary_keyword": "robot vacuum for pet hair",
+      "intent_question": "Plan for fur, brush cleaning and pet-related obstacles",
+      "proposed_h1": "Robot vacuum for pet hair",
+      "h2": {
+        "question-1": "Match a pet-hair robot vacuum to fur and floor types",
+        "question-2": "Compare brush access and bin care for pet hair",
+        "question-3": "Keep pet accidents outside the robot vacuum routine",
+        "question-4": "Evaluate a pet-hair robot vacuum during an ordinary week"
+      },
+      "existing_source_urls": [
+        "https://us.roborock.com/products/roborock-saros-10r",
+        "https://www.dreametech.com/products/x50-ultra-robot-vacuum"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p04",
+      "url": "/blog/best-robot-vacuum-for-carpet/",
+      "primary_keyword": "robot vacuum for carpet",
+      "intent_question": "Evaluate rugs, pile and mop separation",
+      "proposed_h1": "Robot vacuum for carpet",
+      "h2": {
+        "question-1": "Map carpet pile, edges and access for a robot vacuum",
+        "question-2": "Choose how the robot vacuum handles wet mops near carpet",
+        "question-3": "Compare carpet pickup evidence beyond suction ratings",
+        "question-4": "Check a robot vacuum on the carpet areas that matter most"
+      },
+      "existing_source_urls": [
+        "https://us.roborock.com/products/roborock-saros-10r",
+        "https://www.dreametech.com/products/x50-ultra-robot-vacuum"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p05",
+      "url": "/blog/best-robot-vacuum-for-hardwood-floors/",
+      "primary_keyword": "robot vacuum for hardwood floors",
+      "intent_question": "Evaluate water control and floor-care compatibility",
+      "proposed_h1": "Robot vacuum for hardwood floors",
+      "h2": {
+        "question-1": "Read your hardwood floor care instructions before choosing a robot",
+        "question-2": "Compare dry pickup and water control on hardwood floors",
+        "question-3": "Plan robot vacuum routes around hardwood and rugs",
+        "question-4": "Decide what a hardwood-floor robot should improve"
+      },
+      "existing_source_urls": [
+        "https://us.roborock.com/products/roborock-saros-10r"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p06",
+      "url": "/blog/robot-vacuum-self-emptying/",
+      "primary_keyword": "self emptying robot vacuum",
+      "intent_question": "Understand dock automation and remaining chores",
+      "proposed_h1": "Self emptying robot vacuum",
+      "h2": {
+        "question-1": "Separate self-emptying dust collection from mop care",
+        "question-2": "Measure the self-emptying dock's service space",
+        "question-3": "Calculate self-emptying bags and other consumables",
+        "question-4": "Choose a self-emptying schedule that fits your household"
+      },
+      "existing_source_urls": [
+        "https://us.roborock.com/products/roborock-saros-10r",
+        "https://www.dreametech.com/products/x50-ultra-robot-vacuum"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p07",
+      "url": "/blog/robot-vacuum-with-obstacle-avoidance/",
+      "primary_keyword": "robot vacuum obstacle avoidance",
+      "intent_question": "Understand obstacle claims and limitations",
+      "proposed_h1": "Robot vacuum obstacle avoidance",
+      "h2": {
+        "question-1": "Distinguish robot vacuum mapping from obstacle avoidance",
+        "question-2": "List the objects your robot should avoid",
+        "question-3": "Check obstacle-avoidance settings and evidence",
+        "question-4": "Observe robot vacuum interventions without creating hazards"
+      },
+      "existing_source_urls": [
+        "https://us.roborock.com/products/roborock-saros-10r",
+        "https://www.dreametech.com/products/x50-ultra-robot-vacuum"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p08",
+      "url": "/blog/roborock-vs-dreame/",
+      "primary_keyword": "Roborock vs Dreame",
+      "intent_question": "Compare brand ranges using specific model evidence",
+      "proposed_h1": "Roborock vs Dreame",
+      "h2": {
+        "question-1": "Choose equivalent Roborock and Dreame models",
+        "question-2": "Compare Roborock and Dreame access requirements",
+        "question-3": "Compare the work left after each cleaning cycle",
+        "question-4": "Make a conditional Roborock versus Dreame decision"
+      },
+      "existing_source_urls": [
+        "https://us.roborock.com/products/roborock-saros-10r",
+        "https://www.dreametech.com/products/x50-ultra-robot-vacuum"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p09",
+      "url": "/blog/roborock-vs-ecovacs/",
+      "primary_keyword": "Roborock vs ECOVACS",
+      "intent_question": "Compare model approaches rather than declare a brand winner",
+      "proposed_h1": "Roborock vs ECOVACS",
+      "h2": {
+        "question-1": "Choose comparable Roborock and ECOVACS models",
+        "question-2": "Compare the mop systems for the same floor task",
+        "question-3": "Check Roborock and ECOVACS docks against your layout",
+        "question-4": "Confirm support and package terms for the selected models"
+      },
+      "existing_source_urls": [
+        "https://us.roborock.com/products/roborock-saros-10r",
+        "https://www.ecovacs.com/us/shop/deebot-robotic-vacuum-cleaner/deebot-x8-pro-omni"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p10",
+      "url": "/blog/roborock-saros-10r-robot-vacuum/",
+      "primary_keyword": "Roborock Saros 10R clearance",
+      "intent_question": "Plan furniture access and dock placement, not duplicate the product profile",
+      "proposed_h1": "Roborock Saros 10R clearance",
+      "h2": {
+        "question-1": "Measure the complete Saros 10R furniture route",
+        "question-2": "Plan Saros 10R dock access and tank servicing",
+        "question-3": "Keep Saros 10R operating configurations separate",
+        "question-4": "Use a clearance worksheet before ordering the Saros 10R"
+      },
+      "existing_source_urls": [
+        "https://us.roborock.com/products/roborock-saros-10r"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p11",
+      "url": "/blog/dreame-x50-ultra-robot-vacuum/",
+      "primary_keyword": "Dreame X50 Ultra maintenance",
+      "intent_question": "Understand ownership tasks, not duplicate the product profile",
+      "proposed_h1": "Dreame X50 Ultra maintenance",
+      "h2": {
+        "question-1": "Build an X50 Ultra maintenance routine from its manual",
+        "question-2": "Keep X50 Ultra brush, mop and dock tasks separate",
+        "question-3": "Check which X50 Ultra Complete accessories you will use",
+        "question-4": "Compare X50 Ultra upkeep with your current routine"
+      },
+      "existing_source_urls": [
+        "https://www.dreametech.com/products/x50-ultra-robot-vacuum"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p12",
+      "url": "/blog/robot-vacuum-not-charging/",
+      "primary_keyword": "robot vacuum not charging",
+      "intent_question": "Troubleshoot charging before replacing equipment",
+      "proposed_h1": "Robot vacuum not charging",
+      "h2": {
+        "question-1": "Describe how the robot vacuum fails to charge",
+        "question-2": "Check external power using the model instructions",
+        "question-3": "Match robot vacuum charging parts to the exact model",
+        "question-4": "Prepare a charging-fault report for official support"
+      },
+      "existing_source_urls": [
+        "https://support.roborock.com/hc/en-us/articles/4418165654681-What-should-I-do-if-the-device-doesn-t-charge"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p13",
+      "url": "/blog/best-robot-lawn-mower/",
+      "primary_keyword": "robot lawn mower buying guide",
+      "intent_question": "Choose navigation and capacity for the actual yard",
+      "proposed_h1": "Robot lawn mower buying guide",
+      "h2": {
+        "question-1": "Map the area a robot lawn mower must reach",
+        "question-2": "Choose robot mower navigation for the difficult yard areas",
+        "question-3": "Allow working time beyond the rated lawn area",
+        "question-4": "Plan border finishing after the robot mower"
+      },
+      "existing_source_urls": [
+        "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-o1000-rtk",
+        "https://yardcare.dreametech.com/products/a3-awd-pro-robot-lawn-mower/",
+        "https://us.mammotion.com/products/luba-3-awd-robot-lawn-mower"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p14",
+      "url": "/blog/best-robot-lawn-mower-for-1-acre/",
+      "primary_keyword": "robot lawn mower for 1 acre",
+      "intent_question": "Assess usable coverage and operating schedule",
+      "proposed_h1": "Robot lawn mower for 1 acre",
+      "h2": {
+        "question-1": "Measure the mowable grass on a one-acre property",
+        "question-2": "Check charging and mowing time for a one-acre schedule",
+        "question-3": "Keep robot mower capacity variants separate",
+        "question-4": "Compare upkeep across a larger mowing area"
+      },
+      "existing_source_urls": [
+        "https://yardcare.dreametech.com/products/a3-awd-pro-robot-lawn-mower/",
+        "https://us.mammotion.com/products/luba-3-awd-robot-lawn-mower"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p15",
+      "url": "/blog/robotic-lawn-mower-for-small-yards/",
+      "primary_keyword": "robot lawn mower for small yards",
+      "intent_question": "Assess narrow spaces and installation burden",
+      "proposed_h1": "Robot lawn mower for small yards",
+      "h2": {
+        "question-1": "Find the narrowest route in a small yard",
+        "question-2": "Place the robot mower charger without blocking access",
+        "question-3": "Plan the edge work left in a small garden",
+        "question-4": "Decide whether a robot mower saves your specific task"
+      },
+      "existing_source_urls": [
+        "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-o1000-rtk",
+        "https://yardcare.dreametech.com/products/a3-awd-pro-robot-lawn-mower/"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p16",
+      "url": "/blog/best-robot-lawn-mower-for-hills/",
+      "primary_keyword": "robot lawn mower for hills",
+      "intent_question": "Interpret slopes and boundary limitations",
+      "proposed_h1": "Robot lawn mower for hills",
+      "h2": {
+        "question-1": "Measure lawn slope before comparing robot mowers",
+        "question-2": "Distinguish mowing slope from boundary slope",
+        "question-3": "Evaluate traction and terrain on a hilly lawn",
+        "question-4": "Choose a conservative robot mower operating area"
+      },
+      "existing_source_urls": [
+        "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-o1000-rtk",
+        "https://yardcare.dreametech.com/products/a3-awd-pro-robot-lawn-mower/",
+        "https://us.mammotion.com/products/luba-3-awd-robot-lawn-mower"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p17",
+      "url": "/blog/best-robot-lawn-mower-without-perimeter-wire/",
+      "primary_keyword": "robot lawn mower without perimeter wire",
+      "intent_question": "Compare RTK, LiDAR and vision setup needs",
+      "proposed_h1": "Robot lawn mower without perimeter wire",
+      "h2": {
+        "question-1": "Understand what a wire-free robot mower still needs",
+        "question-2": "Compare RTK, LiDAR and vision around your yard",
+        "question-3": "Plan map changes and excluded areas without perimeter wire",
+        "question-4": "Choose a wire-free installation you can maintain"
+      },
+      "existing_source_urls": [
+        "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-o1000-rtk",
+        "https://yardcare.dreametech.com/products/a3-awd-pro-robot-lawn-mower/",
+        "https://us.mammotion.com/products/luba-3-awd-robot-lawn-mower"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p18",
+      "url": "/blog/goat-o1000-rtk-robot-lawn-mower-garage/",
+      "primary_keyword": "GOAT O1000 RTK garage compatibility",
+      "intent_question": "Separate mower specifications from garage bundle contents",
+      "proposed_h1": "GOAT O1000 RTK garage compatibility",
+      "h2": {
+        "question-1": "Identify the GOAT O1000 RTK before choosing a garage",
+        "question-2": "Check garage fit against the exact GOAT configuration",
+        "question-3": "Plan the O1000 RTK installation from model instructions",
+        "question-4": "Separate garage bundle contents from mower features"
+      },
+      "existing_source_urls": [
+        "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-o1000-rtk",
+        "https://help.ecovacs.com/us/support/goat-o1000-rtk"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p19",
+      "url": "/blog/dreame-a3-awd-pro-robot-lawn-mower/",
+      "primary_keyword": "Dreame A3 AWD Pro capacity versions",
+      "intent_question": "Choose between explicitly identified capacity variants",
+      "proposed_h1": "Dreame A3 AWD Pro capacity versions",
+      "h2": {
+        "question-1": "Identify each Dreame A3 AWD Pro capacity version",
+        "question-2": "Verify the A3 AWD Pro area rating and region",
+        "question-3": "Compare A3 AWD Pro scheduling for the actual lawn",
+        "question-4": "Separate Pro accessories from capacity differences"
+      },
+      "existing_source_urls": [
+        "https://yardcare.dreametech.com/products/a3-awd-pro-robot-lawn-mower/"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p20",
+      "url": "/blog/mammotion-luba-3-awd-robotic-lawn-mower/",
+      "primary_keyword": "Mammotion LUBA 3 AWD buying guide",
+      "intent_question": "Evaluate this external model with separately sourced documentation",
+      "proposed_h1": "Mammotion LUBA 3 AWD buying guide",
+      "h2": {
+        "question-1": "Identify the exact LUBA 3 AWD capacity version",
+        "question-2": "Check LUBA positioning requirements against the yard",
+        "question-3": "Plan LUBA 3 AWD service and boundary work",
+        "question-4": "Compare alternatives using the same mowing requirements"
+      },
+      "existing_source_urls": [
+        "https://us.mammotion.com/products/luba-3-awd-robot-lawn-mower",
+        "https://yardcare.dreametech.com/products/a3-awd-pro-robot-lawn-mower/",
+        "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-o1000-rtk"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p21",
+      "url": "/blog/best-robotic-pool-cleaner/",
+      "primary_keyword": "robotic pool cleaner buying guide",
+      "intent_question": "Choose coverage, filtration and retrieval for a pool",
+      "proposed_h1": "Robotic pool cleaner buying guide",
+      "h2": {
+        "question-1": "Separate pool-floor, wall, waterline and surface jobs",
+        "question-2": "Match a robotic pool cleaner to the pool construction",
+        "question-3": "Compare filtration, retrieval and cycle conditions",
+        "question-4": "Plan a week of robotic pool-cleaner upkeep"
+      },
+      "existing_source_urls": [
+        "https://beatbot.com/pages/aquasense-2-ultra",
+        "https://aiper.com/us/aiper-scuba-series/aiper-scuba-x1-pro-max",
+        "https://www.maytronics.com/en-us/robotic-pool-cleaners/dolphin-residential-pool-cleaners/cordless/"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p22",
+      "url": "/blog/cordless-robotic-pool-cleaner/",
+      "primary_keyword": "cordless robotic pool cleaner",
+      "intent_question": "Evaluate charging and retrieval tradeoffs",
+      "proposed_h1": "Cordless robotic pool cleaner",
+      "h2": {
+        "question-1": "Compare cordless pool-robot runtime in the same mode",
+        "question-2": "Plan a dry and accessible pool-robot charging location",
+        "question-3": "Check cordless robot retrieval before purchase",
+        "question-4": "Decide when cordless cleaning suits your pool routine"
+      },
+      "existing_source_urls": [
+        "https://beatbot.com/pages/aquasense-2-ultra",
+        "https://www.maytronics.com/en-us/robotic-pool-cleaners/dolphin-residential-pool-cleaners/cordless/",
+        "https://aiper.com/us/aiper-scuba-series/aiper-scuba-x1-pro-max"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p23",
+      "url": "/blog/robotic-pool-cleaners-for-inground-pools/",
+      "primary_keyword": "robotic pool cleaner for inground pools",
+      "intent_question": "Match pool finish, shape and cleaning coverage",
+      "proposed_h1": "Robotic pool cleaner for inground pools",
+      "h2": {
+        "question-1": "Record the inground pool's finish and shape",
+        "question-2": "Separate inground floor, wall and waterline requirements",
+        "question-3": "Choose filtration for the debris in your inground pool",
+        "question-4": "Shortlist inground pool robots against the hardest task"
+      },
+      "existing_source_urls": [
+        "https://beatbot.com/pages/aquasense-2-ultra",
+        "https://aiper.com/us/aiper-scuba-series/aiper-scuba-x1-pro-max"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p24",
+      "url": "/blog/robotic-pool-cleaners-for-above-ground-pools/",
+      "primary_keyword": "robotic pool cleaner for above ground pools",
+      "intent_question": "Check liner and wall compatibility before selection",
+      "proposed_h1": "Robotic pool cleaner for above ground pools",
+      "h2": {
+        "question-1": "Confirm the above-ground pool's construction",
+        "question-2": "Check whether the pool needs floor-only cleaning",
+        "question-3": "Plan lifting a robot over the above-ground pool wall",
+        "question-4": "Check model compatibility before comparing price"
+      },
+      "existing_source_urls": [
+        "https://beatbot.com/pages/aquasense-2-ultra",
+        "https://www.maytronics.com/global/robots-residential-pools/above-ground-pools.html"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p25",
+      "url": "/blog/robotic-pool-skimmer/",
+      "primary_keyword": "robotic pool skimmer",
+      "intent_question": "Distinguish floating debris removal from submerged cleaning",
+      "proposed_h1": "Robotic pool skimmer",
+      "h2": {
+        "question-1": "Describe the floating debris a pool skimmer must collect",
+        "question-2": "Check solar exposure and charging conditions for the skimmer",
+        "question-3": "Plan emptying and retrieving a robotic pool skimmer",
+        "question-4": "Combine surface skimming with other pool-cleaning tasks"
+      },
+      "existing_source_urls": [
+        "https://beatbot.com/products/iskim-ultra",
+        "https://beatbot.com/pages/aquasense-2-ultra"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p26",
+      "url": "/blog/beatbot-vs-aiper/",
+      "primary_keyword": "Beatbot vs Aiper",
+      "intent_question": "Compare models performing the same pool-cleaning task",
+      "proposed_h1": "Beatbot vs Aiper",
+      "h2": {
+        "question-1": "Compare Beatbot and Aiper models doing the same task",
+        "question-2": "Check each model's pool coverage and filtration",
+        "question-3": "Compare Beatbot and Aiper charging and retrieval",
+        "question-4": "Choose between the models using your pool's constraints"
+      },
+      "existing_source_urls": [
+        "https://beatbot.com/pages/aquasense-2-ultra",
+        "https://aiper.com/us/aiper-scuba-series/aiper-scuba-x1-pro-max"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p27",
+      "url": "/blog/beatbot-vs-dolphin/",
+      "primary_keyword": "Beatbot vs Dolphin",
+      "intent_question": "Compare cordless and corded ownership approaches",
+      "proposed_h1": "Beatbot vs Dolphin",
+      "h2": {
+        "question-1": "Choose comparable Beatbot and Dolphin models",
+        "question-2": "Compare cordless and corded pool-cleaning routines",
+        "question-3": "Check filtration and retrieval on the same basis",
+        "question-4": "Decide which ownership pattern fits your pool"
+      },
+      "existing_source_urls": [
+        "https://beatbot.com/pages/aquasense-2-ultra",
+        "https://www.maytronics.com/en-us/robotic-pool-cleaners/dolphin-residential-pool-cleaners/cordless/"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p28",
+      "url": "/blog/pool-robot-vs-suction-cleaner/",
+      "primary_keyword": "robotic pool cleaner vs suction cleaner",
+      "intent_question": "Compare installation and operating dependencies",
+      "proposed_h1": "Robotic pool cleaner vs suction cleaner",
+      "h2": {
+        "question-1": "Compare robotic and suction pool-cleaner dependencies",
+        "question-2": "Check setup and routing for each pool-cleaner type",
+        "question-3": "Compare debris handling and routine servicing",
+        "question-4": "Choose between robotic and suction cleaning for your pool"
+      },
+      "existing_source_urls": [
+        "https://www.pentair.com/en-us/pool-spa/products/cleaners/suction-pool-cleaners.html",
+        "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/cleaners/kreepy-krauly/kreepy-krauly-suction-side-inground-pool-cleaner/manual/kreepy-krauly-owners-manual-english.pdf",
+        "https://www.maytronics.com/en-us/robotic-pool-cleaners/dolphin-residential-pool-cleaners/cordless/"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p29",
+      "url": "/blog/best-washer-dryer-combo/",
+      "primary_keyword": "washer dryer combo buying guide",
+      "intent_question": "Choose a combined washer/dryer for household loads",
+      "proposed_h1": "Washer dryer combo buying guide",
+      "h2": {
+        "question-1": "Match a washer dryer combo to your household loads",
+        "question-2": "Separate washing capacity from drying capacity",
+        "question-3": "Check combo installation before planning the room",
+        "question-4": "Compare all-in-one cycles with your weekly laundry routine"
+      },
+      "existing_source_urls": [
+        "https://www.midea.com/content/dam/midea-aem/us/manuals/MLH25N7BWW-User-Manual.pdf",
+        "https://www.midea.com/us/laundry/dryers-electric/midea-4-4-cu-ft-front-load-dryer-stackable.mle25h7bww",
+        "https://www.midea.com/us/laundry/Washer-Dryer-Combo"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p30",
+      "url": "/blog/ventless-washer-dryer-combo/",
+      "primary_keyword": "ventless washer dryer combo",
+      "intent_question": "Understand installation and drying requirements",
+      "proposed_h1": "Ventless washer dryer combo",
+      "h2": {
+        "question-1": "Distinguish ventless drying methods in washer dryer combos",
+        "question-2": "Check the ventless combo's connections and drainage",
+        "question-3": "Plan complete wash-and-dry loads in a ventless machine",
+        "question-4": "Understand the maintenance a ventless combo retains"
+      },
+      "existing_source_urls": [
+        "https://www.midea.com/us/laundry/dryers-electric/midea-4-4-cu-ft-front-load-dryer-stackable.mle25h7bww",
+        "https://www.midea.com/us/laundry/Washer-Dryer-Combo"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p31",
+      "url": "/blog/heat-pump-dryer/",
+      "primary_keyword": "heat pump dryer",
+      "intent_question": "Understand technology and maintenance independently of combo machines",
+      "proposed_h1": "Heat pump dryer",
+      "h2": {
+        "question-1": "Understand how a heat pump dryer handles moisture",
+        "question-2": "Check heat pump dryer placement and connections",
+        "question-3": "Plan heat pump filter and condenser care",
+        "question-4": "Decide whether heat pump drying fits your load schedule"
+      },
+      "existing_source_urls": [
+        "https://www.midea.com/us/laundry/dryers-electric/midea-4-4-cu-ft-front-load-dryer-stackable.mle25h7bww"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p32",
+      "url": "/blog/compact-washer-and-dryer/",
+      "primary_keyword": "compact washer and dryer",
+      "intent_question": "Plan a separate compact pair and stacking space",
+      "proposed_h1": "Compact washer and dryer",
+      "h2": {
+        "question-1": "Measure the full compact washer and dryer installation",
+        "question-2": "Confirm a matching compact stacking kit and pair",
+        "question-3": "Compare compact washer and dryer capacities separately",
+        "question-4": "Plan access for servicing a compact laundry pair"
+      },
+      "existing_source_urls": [
+        "https://www.midea.com/content/dam/midea-aem/us/manuals/MLH25N7BWW-User-Manual.pdf",
+        "https://www.midea.com/us/laundry/dryers-electric/midea-4-4-cu-ft-front-load-dryer-stackable.mle25h7bww"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p33",
+      "url": "/blog/washer-dryer-combo-for-apartment/",
+      "primary_keyword": "washer dryer combo for apartment",
+      "intent_question": "Check tenancy, connections and installation constraints",
+      "proposed_h1": "Washer dryer combo for apartment",
+      "h2": {
+        "question-1": "Check apartment permission before ordering a laundry combo",
+        "question-2": "Verify apartment connections and delivery access",
+        "question-3": "Match combo load size to the apartment routine",
+        "question-4": "Plan installation and support with the property owner"
+      },
+      "existing_source_urls": [
+        "https://www.midea.com/content/dam/midea-aem/us/manuals/MLH25N7BWW-User-Manual.pdf",
+        "https://www.midea.com/us/laundry/Washer-Dryer-Combo"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p34",
+      "url": "/blog/washer-dryer-combo-vs-separate/",
+      "primary_keyword": "washer dryer combo vs separate",
+      "intent_question": "Compare throughput, space and household routines",
+      "proposed_h1": "Washer dryer combo vs separate",
+      "h2": {
+        "question-1": "Compare laundry throughput in a combo and separate machines",
+        "question-2": "Measure installation space for both laundry layouts",
+        "question-3": "Plan maintenance and downtime for each arrangement",
+        "question-4": "Choose a combo or separate pair around your weekly loads"
+      },
+      "existing_source_urls": [
+        "https://www.midea.com/content/dam/midea-aem/us/manuals/MLH25N7BWW-User-Manual.pdf",
+        "https://www.midea.com/us/laundry/dryers-electric/6-7-cu-ft-electric-dryer",
+        "https://www.midea.com/us/laundry/Washer-Dryer-Combo"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p35",
+      "url": "/blog/heat-pump-dryer-vs-vented-dryer/",
+      "primary_keyword": "heat pump dryer vs vented dryer",
+      "intent_question": "Compare ventilation and ownership tradeoffs",
+      "proposed_h1": "Heat pump dryer vs vented dryer",
+      "h2": {
+        "question-1": "Compare heat pump and vented dryer installation",
+        "question-2": "Check drying-cycle evidence on the same load basis",
+        "question-3": "Plan heat pump filters and vented dryer duct care",
+        "question-4": "Choose dryer technology around the existing laundry space"
+      },
+      "existing_source_urls": [
+        "https://www.midea.com/us/laundry/dryers-electric/6-7-cu-ft-electric-dryer",
+        "https://www.midea.com/content/dam/midea-aem/us/manuals/MLTE37N1BWW-MLTG37N1BWW-User-Manual.pdf",
+        "https://www.midea.com/us/laundry/dryers-electric/midea-4-4-cu-ft-front-load-dryer-stackable.mle25h7bww"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p36",
+      "url": "/blog/midea-washer-dryer-combo/",
+      "primary_keyword": "Midea washer dryer combo models",
+      "intent_question": "Distinguish the brand model range and installation requirements",
+      "proposed_h1": "Midea washer dryer combo models",
+      "h2": {
+        "question-1": "Identify the exact Midea washer dryer combo model",
+        "question-2": "Verify Midea washing and drying capacities separately",
+        "question-3": "Check the Midea model's installation documents",
+        "question-4": "Compare Midea configurations without mixing dryer technologies"
+      },
+      "existing_source_urls": [
+        "https://www.midea.com/content/dam/midea-aem/us/manuals/MLH25N7BWW-User-Manual.pdf",
+        "https://www.midea.com/us/laundry/top-load/top-load-washer-with-agitator.mltw37a1bww",
+        "https://www.midea.com/us/laundry/dryers-electric/midea-4-4-cu-ft-front-load-dryer-stackable.mle25h7bww",
+        "https://www.midea.com/us/laundry/Washer-Dryer-Combo"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p37",
+      "url": "/blog/vacuum-mop-combo/",
+      "primary_keyword": "vacuum mop combo",
+      "intent_question": "Choose a hard-floor washing format",
+      "proposed_h1": "Vacuum mop combo",
+      "h2": {
+        "question-1": "Choose a vacuum mop combo for the floor-care instructions",
+        "question-2": "Separate hard-floor washing from carpet extraction",
+        "question-3": "Check vacuum mop tank handling and furniture access",
+        "question-4": "Plan cleaning the vacuum mop after a wet mess"
+      },
+      "existing_source_urls": [
+        "https://us.tineco.com/products/floor-one-s7-stretch.html",
+        "https://us.tineco.com/support/instruction-manual/"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p38",
+      "url": "/blog/cordless-wet-dry-vacuum/",
+      "primary_keyword": "cordless wet dry vacuum",
+      "intent_question": "Distinguish floor washers from utility wet/dry vacuums",
+      "proposed_h1": "Cordless wet dry vacuum",
+      "h2": {
+        "question-1": "Distinguish cordless floor washers from utility wet dry vacuums",
+        "question-2": "Match a cordless wet dry vacuum to the actual mess",
+        "question-3": "Compare battery and tank claims under their stated conditions",
+        "question-4": "Plan cordless wet dry vacuum cleanup and storage"
+      },
+      "existing_source_urls": [
+        "https://us.tineco.com/support/instruction-manual/"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p39",
+      "url": "/blog/steam-vacuum-cleaner/",
+      "primary_keyword": "steam vacuum cleaner",
+      "intent_question": "Clarify steam washing versus suction and extraction",
+      "proposed_h1": "Steam vacuum cleaner",
+      "h2": {
+        "question-1": "Identify what the steam vacuum cleaner actually does",
+        "question-2": "Check whether your surface permits steam treatment",
+        "question-3": "Separate steam generation from dirt extraction",
+        "question-4": "Compare steam-cleaner upkeep and handling requirements"
+      },
+      "existing_source_urls": [
+        "https://www.bissell.com/en-us/product/revolution-hydrosteam-pet-carpet-cleaner-3432.html",
+        "https://us.tineco.com/support/instruction-manual/"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p40",
+      "url": "/blog/best-carpet-cleaner-machine/",
+      "primary_keyword": "carpet cleaner machine buying guide",
+      "intent_question": "Choose carpet extraction equipment, separate from floor washers",
+      "proposed_h1": "Carpet cleaner machine buying guide",
+      "h2": {
+        "question-1": "Choose a carpet cleaner for the area and type of mess",
+        "question-2": "Check carpet and upholstery compatibility before extraction",
+        "question-3": "Plan water handling, drying and storage",
+        "question-4": "Compare carpet cleaning machines without borrowing vacuum claims"
+      },
+      "existing_source_urls": [
+        "https://www.bissell.com/en-us/product/revolution-hydrosteam-pet-carpet-cleaner-3432.html"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p41",
+      "url": "/blog/best-carpet-cleaner-for-pets/",
+      "primary_keyword": "carpet cleaner for pets",
+      "intent_question": "Plan pet-stain extraction and after-use cleaning",
+      "proposed_h1": "Carpet cleaner for pets",
+      "h2": {
+        "question-1": "Choose pet-mess extraction for the affected material",
+        "question-2": "Separate stain treatment from ordinary vacuuming",
+        "question-3": "Plan tank and tool cleanup after pet messes",
+        "question-4": "Evaluate a pet carpet cleaner against recurring household tasks"
+      },
+      "existing_source_urls": [
+        "https://www.bissell.com/en-us/product/revolution-hydrosteam-pet-carpet-cleaner-3432.html"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p42",
+      "url": "/blog/tineco-vacuum-mop-reviews/",
+      "primary_keyword": "Tineco vacuum mop models",
+      "intent_question": "Compare exact models from separate manufacturer research",
+      "proposed_h1": "Tineco vacuum mop models",
+      "h2": {
+        "question-1": "Identify the exact Tineco vacuum mop model",
+        "question-2": "Check each Tineco model's floor and cleaning functions",
+        "question-3": "Compare Tineco tanks, reach and maintenance instructions",
+        "question-4": "Choose a Tineco configuration without mixing model generations"
+      },
+      "existing_source_urls": [
+        "https://us.tineco.com/products/floor-one-s7-stretch.html",
+        "https://us.tineco.com/support/instruction-manual/"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p43",
+      "url": "/blog/wet-dry-vacuum-vs-steam-mop/",
+      "primary_keyword": "wet dry vacuum vs steam mop",
+      "intent_question": "Choose a cleaning method for the floor-care instructions",
+      "proposed_h1": "Wet dry vacuum vs steam mop",
+      "h2": {
+        "question-1": "Compare wet dry pickup with steam-mop treatment",
+        "question-2": "Let the floor-care instructions decide the cleaning method",
+        "question-3": "Plan preparation and cleanup for each method",
+        "question-4": "Choose a wet dry vacuum or steam mop for the recurring task"
+      },
+      "existing_source_urls": [
+        "https://us.tineco.com/support/instruction-manual/",
+        "https://www.bissell.com/en-us/product/revolution-hydrosteam-pet-carpet-cleaner-3432.html"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p44",
+      "url": "/blog/best-window-cleaning-robot/",
+      "primary_keyword": "window cleaning robot buying guide",
+      "intent_question": "Check glass layout, access and setup requirements",
+      "proposed_h1": "Window cleaning robot buying guide",
+      "h2": {
+        "question-1": "Check glass layout before choosing a window cleaning robot",
+        "question-2": "Plan access and anchoring from the exact model instructions",
+        "question-3": "Compare window robot station and pad-care requirements",
+        "question-4": "Decide which windows still need another cleaning method"
+      },
+      "existing_source_urls": [
+        "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot/winbot-w3-omni",
+        "https://www.ecovacs.com/us/winbot-window-cleaning-robot/winbot-w2s",
+        "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot",
+        "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot/winbot-mini"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p45",
+      "url": "/blog/ecovacs-winbot-w3-omni-robot-window/",
+      "primary_keyword": "WINBOT W3 OMNI setup",
+      "intent_question": "Plan placement and pad care, separate from the model profile",
+      "proposed_h1": "WINBOT W3 OMNI setup",
+      "h2": {
+        "question-1": "Identify the WINBOT W3 OMNI and its station",
+        "question-2": "Plan W3 OMNI placement using its installation instructions",
+        "question-3": "Organize W3 OMNI pad care and the cleaning sequence",
+        "question-4": "Check the W3 package and the windows it can serve"
+      },
+      "existing_source_urls": [
+        "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot/winbot-w3-omni"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p46",
+      "url": "/blog/ecovacs-winbot-w2s-robot-window/",
+      "primary_keyword": "WINBOT W2S station differences",
+      "intent_question": "Identify the exact station variant before comparing",
+      "proposed_h1": "WINBOT W2S station differences",
+      "h2": {
+        "question-1": "Separate WINBOT W2S station and model variants",
+        "question-2": "Compare the W2S power arrangements from exact documentation",
+        "question-3": "Plan W2S movement between windows",
+        "question-4": "Check which W2S accessories are included in the offer"
+      },
+      "existing_source_urls": [
+        "https://www.ecovacs.com/us/winbot-window-cleaning-robot/winbot-w2s",
+        "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot",
+        "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot/winbot-w2s-pro-omni"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p47",
+      "url": "/blog/portable-dishwasher/",
+      "primary_keyword": "portable dishwasher",
+      "intent_question": "Compare movable formats and connection requirements",
+      "proposed_h1": "Portable dishwasher",
+      "h2": {
+        "question-1": "Distinguish rolling and countertop portable dishwashers",
+        "question-2": "Check portable dishwasher water and drainage connections",
+        "question-3": "Measure delivery, storage and door-opening space",
+        "question-4": "Choose a portable dishwasher for the actual dish load"
+      },
+      "existing_source_urls": [
+        "https://products.geappliances.com/appliance/gea-support-search-content?contentId=22365"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p48",
+      "url": "/blog/countertop-dishwasher/",
+      "primary_keyword": "countertop dishwasher",
+      "intent_question": "Choose tank or faucet installation on a counter",
+      "proposed_h1": "Countertop dishwasher",
+      "h2": {
+        "question-1": "Compare countertop dishwasher tank and faucet setups",
+        "question-2": "Measure counter, door and drain-route clearance",
+        "question-3": "Check rack fit for the dishes used every day",
+        "question-4": "Plan filling and servicing a countertop dishwasher"
+      },
+      "existing_source_urls": [
+        "https://products.geappliances.com/appliance/gea-support-search-content?contentId=22365"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p49",
+      "url": "/blog/drawer-dishwasher/",
+      "primary_keyword": "drawer dishwasher",
+      "intent_question": "Assess drawer layout and cabinet installation",
+      "proposed_h1": "Drawer dishwasher",
+      "h2": {
+        "question-1": "Choose a drawer dishwasher configuration for the household",
+        "question-2": "Check drawer movement and cabinet installation",
+        "question-3": "Match drawer loading to plates and cookware",
+        "question-4": "Confirm model-specific panels and installation accessories"
+      },
+      "existing_source_urls": [
+        "https://www.fisherpaykel.com/us/dishwashing/dishdrawer-dishwashers/"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    },
+    {
+      "page_id": "p50",
+      "url": "/blog/built-in-dishwasher/",
+      "primary_keyword": "built in dishwasher buying guide",
+      "intent_question": "Plan fixed cabinet fit and installation scope",
+      "proposed_h1": "Built in dishwasher buying guide",
+      "h2": {
+        "question-1": "Measure the cabinet opening for a built-in dishwasher",
+        "question-2": "Confirm built-in dishwasher connections and installation scope",
+        "question-3": "Check rack layout against everyday dishes",
+        "question-4": "Plan delivery, service access and ownership costs"
+      },
+      "existing_source_urls": [
+        "https://www.fisherpaykel.com/us/dishwashing/dishdrawer-dishwashers/"
+      ],
+      "source_status": "existing_references_not_freshly_verified_for_each_outline",
+      "writing_constraints": [
+        "Answer each heading with practical steps and source-specific conditions.",
+        "Keep unapproved or conflicting candidate facts out of public content and schema.",
+        "Preserve original substantive content and existing section anchors when integrating.",
+        "Verify any external-model statements separately; do not imply hands-on testing."
+      ],
+      "status": "authored_outline_not_deployed",
+      "render_contract_status": "Supporting headings and source-to-paragraph alignment still need implementation review."
+    }
+  ]
+}

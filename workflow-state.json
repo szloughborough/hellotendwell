@@ -6,6 +6,11 @@
       "hash": "f6d0930574df36c8b81a87067cbc181065451bec8b141cc13c1d46a2c65b903d",
       "evidence": "User: 保留全部型号、隔离争议字段. Approves model list and isolation scope only; candidate facts remain needs_review.",
       "at": "2026-12-17T13:13:14.353696+00:00"
+    },
+    "planning": {
+      "hash": "45233fc276cbc7e8a43fa901bba0f12b7430b3aaf5dc4f9211c3a7331d87e499",
+      "evidence": "User: 确认, in reply to the 114-URL content responsibility proposal and request to continue outlines and copy. Approval is for intent allocation, not unreviewed product facts, final QA or deployment.",
+      "at": "2026-12-17T13:16:00.801223+00:00"
     }
   },
   "stages": {
@@ -189,6 +194,76 @@
         {
           "rule": "GALLERY-COVERAGE",
           "status": "advisory"
+        }
+      ],
+      "status": "implemented-awaiting-review"
+    },
+    "content": {
+      "at": "2026-12-17T13:30:43.536655+00:00",
+      "command": "record",
+      "stage": "content",
+      "evidence": null,
+      "fingerprints": {
+        "artifact_sha256": "6218fde53d897f82fc2362d89c8f1921edfa5150d2067ff2b3238f189171103c",
+        "input_sha256": "0627466f996c0891c2c373f29ef37b224eb213f98afb9cbded5d95549849c1c8",
+        "config_sha256": "f4d8f50f688a338e975e4745b735c3b10cad49a65e5a7797d6ac0174c48afc46"
+      },
+      "outputs": [
+        "reports/product-research.md",
+        "reports/product-research-continuation.md",
+        "research/product-candidates.json",
+        "reports/keyword-url-map.csv",
+        "reports/visual-proposal.md",
+        "reports/content-qa-report.md",
+        "reports/website-update-report.md",
+        "reports/build/quality-audit.json",
+        "reports/build/browser-evidence.json",
+        "screenshots/affiliate-v2/README.md",
+        "reports/seo-planning-review.md",
+        "research/article-outlines.json",
+        "reports/editorial-implementation-review.md",
+        "reports/evidence/2026-12-17/editorial-reading.json"
+      ],
+      "pending": [
+        {
+          "rule": "CARD-FACT-COVERAGE",
+          "status": "failed"
+        },
+        {
+          "rule": "CONTEXTUAL-RELEVANCE",
+          "status": "not_tested"
+        },
+        {
+          "rule": "KEYWORD-HEADING-PLAN",
+          "status": "not_tested"
+        },
+        {
+          "rule": "PRODUCT-SUMMARY",
+          "status": "failed"
+        },
+        {
+          "rule": "DIRECTORY-FAQ-MODULE",
+          "status": "failed"
+        },
+        {
+          "rule": "DIRECTORY-FAQ-RESEARCH",
+          "status": "not_tested"
+        },
+        {
+          "rule": "MODEL-FAQ-SPECIFICITY",
+          "status": "advisory"
+        },
+        {
+          "rule": "MEDIA-RIGHTS",
+          "status": "not_tested"
+        },
+        {
+          "rule": "GALLERY-COVERAGE",
+          "status": "advisory"
+        },
+        {
+          "rule": "CURRENT-BROWSER-EVIDENCE",
+          "status": "failed"
         }
       ],
       "status": "implemented-awaiting-review"
@@ -526,6 +601,201 @@
         {
           "rule": "GALLERY-COVERAGE",
           "status": "advisory"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T13:16:00.801223+00:00",
+      "command": "approve",
+      "stage": "planning",
+      "evidence": "User: 确认, in reply to the 114-URL content responsibility proposal and request to continue outlines and copy. Approval is for intent allocation, not unreviewed product facts, final QA or deployment.",
+      "fingerprints": {
+        "artifact_sha256": "f081b3d16229dc306c1e37f12618ea89e0b36dffa13dbea3aad24db12a915c3b",
+        "input_sha256": "bfdd8fb6a30314fbc4e668447e3aeb30154d760fadeb603dc41779679582761b",
+        "config_sha256": "f4d8f50f688a338e975e4745b735c3b10cad49a65e5a7797d6ac0174c48afc46"
+      },
+      "outputs": [
+        "reports/product-research.md",
+        "reports/product-research-continuation.md",
+        "research/product-candidates.json",
+        "reports/keyword-url-map.csv",
+        "reports/visual-proposal.md",
+        "reports/content-qa-report.md",
+        "reports/website-update-report.md",
+        "reports/build/quality-audit.json",
+        "reports/build/browser-evidence.json",
+        "screenshots/affiliate-v2/README.md"
+      ],
+      "pending": [
+        {
+          "rule": "CARD-FACT-COVERAGE",
+          "status": "failed"
+        },
+        {
+          "rule": "CONTEXTUAL-RELEVANCE",
+          "status": "not_tested"
+        },
+        {
+          "rule": "KEYWORD-HEADING-PLAN",
+          "status": "not_tested"
+        },
+        {
+          "rule": "PRODUCT-SUMMARY",
+          "status": "failed"
+        },
+        {
+          "rule": "DIRECTORY-FAQ-MODULE",
+          "status": "failed"
+        },
+        {
+          "rule": "DIRECTORY-FAQ-RESEARCH",
+          "status": "not_tested"
+        },
+        {
+          "rule": "MODEL-FAQ-SPECIFICITY",
+          "status": "advisory"
+        },
+        {
+          "rule": "MEDIA-RIGHTS",
+          "status": "not_tested"
+        },
+        {
+          "rule": "GALLERY-COVERAGE",
+          "status": "advisory"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T13:24:40.643037+00:00",
+      "command": "record",
+      "stage": "content",
+      "evidence": null,
+      "fingerprints": {
+        "artifact_sha256": "6218fde53d897f82fc2362d89c8f1921edfa5150d2067ff2b3238f189171103c",
+        "input_sha256": "b1676f10a57bb05910beac873bbd725eff3678a21aa95e7771012430791cc004",
+        "config_sha256": "f4d8f50f688a338e975e4745b735c3b10cad49a65e5a7797d6ac0174c48afc46"
+      },
+      "outputs": [
+        "reports/product-research.md",
+        "reports/product-research-continuation.md",
+        "research/product-candidates.json",
+        "reports/keyword-url-map.csv",
+        "reports/visual-proposal.md",
+        "reports/content-qa-report.md",
+        "reports/website-update-report.md",
+        "reports/build/quality-audit.json",
+        "reports/build/browser-evidence.json",
+        "screenshots/affiliate-v2/README.md"
+      ],
+      "pending": [
+        {
+          "rule": "CARD-FACT-COVERAGE",
+          "status": "failed"
+        },
+        {
+          "rule": "CONTEXTUAL-RELEVANCE",
+          "status": "not_tested"
+        },
+        {
+          "rule": "KEYWORD-HEADING-PLAN",
+          "status": "not_tested"
+        },
+        {
+          "rule": "PRODUCT-SUMMARY",
+          "status": "failed"
+        },
+        {
+          "rule": "DIRECTORY-FAQ-MODULE",
+          "status": "failed"
+        },
+        {
+          "rule": "DIRECTORY-FAQ-RESEARCH",
+          "status": "not_tested"
+        },
+        {
+          "rule": "MODEL-FAQ-SPECIFICITY",
+          "status": "advisory"
+        },
+        {
+          "rule": "MEDIA-RIGHTS",
+          "status": "not_tested"
+        },
+        {
+          "rule": "GALLERY-COVERAGE",
+          "status": "advisory"
+        },
+        {
+          "rule": "CURRENT-BROWSER-EVIDENCE",
+          "status": "failed"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T13:30:43.536655+00:00",
+      "command": "record",
+      "stage": "content",
+      "evidence": null,
+      "fingerprints": {
+        "artifact_sha256": "6218fde53d897f82fc2362d89c8f1921edfa5150d2067ff2b3238f189171103c",
+        "input_sha256": "0627466f996c0891c2c373f29ef37b224eb213f98afb9cbded5d95549849c1c8",
+        "config_sha256": "f4d8f50f688a338e975e4745b735c3b10cad49a65e5a7797d6ac0174c48afc46"
+      },
+      "outputs": [
+        "reports/product-research.md",
+        "reports/product-research-continuation.md",
+        "research/product-candidates.json",
+        "reports/keyword-url-map.csv",
+        "reports/visual-proposal.md",
+        "reports/content-qa-report.md",
+        "reports/website-update-report.md",
+        "reports/build/quality-audit.json",
+        "reports/build/browser-evidence.json",
+        "screenshots/affiliate-v2/README.md",
+        "reports/seo-planning-review.md",
+        "research/article-outlines.json",
+        "reports/editorial-implementation-review.md",
+        "reports/evidence/2026-12-17/editorial-reading.json"
+      ],
+      "pending": [
+        {
+          "rule": "CARD-FACT-COVERAGE",
+          "status": "failed"
+        },
+        {
+          "rule": "CONTEXTUAL-RELEVANCE",
+          "status": "not_tested"
+        },
+        {
+          "rule": "KEYWORD-HEADING-PLAN",
+          "status": "not_tested"
+        },
+        {
+          "rule": "PRODUCT-SUMMARY",
+          "status": "failed"
+        },
+        {
+          "rule": "DIRECTORY-FAQ-MODULE",
+          "status": "failed"
+        },
+        {
+          "rule": "DIRECTORY-FAQ-RESEARCH",
+          "status": "not_tested"
+        },
+        {
+          "rule": "MODEL-FAQ-SPECIFICITY",
+          "status": "advisory"
+        },
+        {
+          "rule": "MEDIA-RIGHTS",
+          "status": "not_tested"
+        },
+        {
+          "rule": "GALLERY-COVERAGE",
+          "status": "advisory"
+        },
+        {
+          "rule": "CURRENT-BROWSER-EVIDENCE",
+          "status": "failed"
         }
       ]
     }

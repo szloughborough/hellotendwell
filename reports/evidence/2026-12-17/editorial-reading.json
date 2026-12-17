@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-17",
+  "fingerprints": {
+    "artifact_sha256": "6218fde53d897f82fc2362d89c8f1921edfa5150d2067ff2b3238f189171103c",
+    "input_sha256": "0627466f996c0891c2c373f29ef37b224eb213f98afb9cbded5d95549849c1c8",
+    "config_sha256": "f4d8f50f688a338e975e4745b735c3b10cad49a65e5a7797d6ac0174c48afc46"
+  },
+  "scope": {
+    "articles": [
+      "p01",
+      "p10",
+      "p11"
+    ],
+    "viewports": [
+      1440,
+      768,
+      390
+    ],
+    "extra_reflow_check": 320,
+    "environment": "Chromium desktop emulation; local noindex preview; optional analytics disabled",
+    "not_tested": [
+      "physical touch",
+      "screen reader",
+      "native browser zoom",
+      "real-user performance",
+      "whole-site current visual QA",
+      "source validity of legacy product claims"
+    ]
+  },
+  "states": [
+    {
+      "name": "guide",
+      "width": 1440,
+      "viewport": 1440,
+      "overflow": false,
+      "h1": "Robot Vacuum Buying Guide: Choose for Your Home",
+      "briefTitle": "Choose a robot vacuum in the right order",
+      "steps": 3,
+      "routeTargetsValid": true,
+      "robots": "noindex,nofollow",
+      "stepDisplay": "grid",
+      "sourceLinks": 2
+    },
+    {
+      "name": "guide",
+      "width": 768,
+      "viewport": 768,
+      "overflow": false,
+      "h1": "Robot Vacuum Buying Guide: Choose for Your Home",
+      "briefTitle": "Choose a robot vacuum in the right order",
+      "steps": 3,
+      "routeTargetsValid": true,
+      "robots": "noindex,nofollow",
+      "stepDisplay": "grid",
+      "sourceLinks": 2
+    },
+    {
+      "name": "guide",
+      "width": 390,
+      "viewport": 390,
+      "overflow": false,
+      "h1": "Robot Vacuum Buying Guide: Choose for Your Home",
+      "briefTitle": "Choose a robot vacuum in the right order",
+      "steps": 3,
+      "routeTargetsValid": true,
+      "robots": "noindex,nofollow",
+      "stepDisplay": "grid",
+      "sourceLinks": 2
+    },
+    {
+      "name": "saros",
+      "width": 1440,
+      "viewport": 1440,
+      "overflow": false,
+      "h1": "Will the Roborock Saros 10R Fit? Furniture and Dock Planning",
+      "briefTitle": "Plan the Saros 10R route before the purchase",
+      "steps": 3,
+      "routeTargetsValid": true,
+      "robots": "noindex,nofollow",
+      "stepDisplay": "grid",
+      "sourceLinks": 1
+    },
+    {
+      "name": "saros",
+      "width": 768,
+      "viewport": 768,
+      "overflow": false,
+      "h1": "Will the Roborock Saros 10R Fit? Furniture and Dock Planning",
+      "briefTitle": "Plan the Saros 10R route before the purchase",
+      "steps": 3,
+      "routeTargetsValid": true,
+      "robots": "noindex,nofollow",
+      "stepDisplay": "grid",
+      "sourceLinks": 1
+    },
+    {
+      "name": "saros",
+      "width": 390,
+      "viewport": 390,
+      "overflow": false,
+      "h1": "Will the Roborock Saros 10R Fit? Furniture and Dock Planning",
+      "briefTitle": "Plan the Saros 10R route before the purchase",
+      "steps": 3,
+      "routeTargetsValid": true,
+      "robots": "noindex,nofollow",
+      "stepDisplay": "grid",
+      "sourceLinks": 1
+    },
+    {
+      "name": "x50",
+      "width": 1440,
+      "viewport": 1440,
+      "overflow": false,
+      "h1": "Dreame X50 Ultra: A Research Based Buying Guide",
+      "briefTitle": "Make an X50 Ultra upkeep checklist",
+      "steps": 3,
+      "routeTargetsValid": true,
+      "robots": "noindex,nofollow",
+      "stepDisplay": "grid",
+      "sourceLinks": 1
+    },
+    {
+      "name": "x50",
+      "width": 768,
+      "viewport": 768,
+      "overflow": false,
+      "h1": "Dreame X50 Ultra: A Research Based Buying Guide",
+      "briefTitle": "Make an X50 Ultra upkeep checklist",
+      "steps": 3,
+      "routeTargetsValid": true,
+      "robots": "noindex,nofollow",
+      "stepDisplay": "grid",
+      "sourceLinks": 1
+    },
+    {
+      "name": "x50",
+      "width": 390,
+      "viewport": 390,
+      "overflow": false,
+      "h1": "Dreame X50 Ultra: A Research Based Buying Guide",
+      "briefTitle": "Make an X50 Ultra upkeep checklist",
+      "steps": 3,
+      "routeTargetsValid": true,
+      "robots": "noindex,nofollow",
+      "stepDisplay": "grid",
+      "sourceLinks": 1
+    }
+  ],
+  "interactions": [
+    {
+      "name": "guide",
+      "action": "reading anchor click",
+      "hash": "#section-0",
+      "targetVisible": true
+    },
+    {
+      "name": "guide",
+      "action": "keyboard focus",
+      "text": "Check access",
+      "visible": true,
+      "outline": "solid",
+      "minimumLinkHeight": 44
+    },
+    {
+      "name": "saros",
+      "action": "reading anchor click",
+      "hash": "#section-6",
+      "targetVisible": true
+    },
+    {
+      "name": "saros",
+      "action": "keyboard focus",
+      "text": "Measure the route",
+      "visible": true,
+      "outline": "solid",
+      "minimumLinkHeight": 44
+    },
+    {
+      "name": "x50",
+      "action": "reading anchor click",
+      "hash": "#section-5",
+      "targetVisible": true
+    },
+    {
+      "name": "x50",
+      "action": "keyboard focus",
+      "text": "Identify the package",
+      "visible": true,
+      "outline": "solid",
+      "minimumLinkHeight": 44
+    },
+    {
+      "action": "mobile menu escape",
+      "expanded": "false",
+      "focusReturned": true
+    },
+    {
+      "action": "320px reflow",
+      "viewport": 320,
+      "overflow": false
+    }
+  ],
+  "metrics": {
+    "heading": "28px",
+    "body": "18px",
+    "textColor": "rgb(32, 45, 51)",
+    "linkColor": "rgb(32, 45, 51)",
+    "bodyOnWhite": 14.145482097413712,
+    "linkOnWhite": 14.145482097413712,
+    "overflow": false,
+    "stepDisplay": "grid",
+    "loaded_css_sha256": "d3722e178a1560acfd21f499ab9532b4a4faf60aae4dba88582d0d5543ef7c09"
+  },
+  "screenshots": {
+    "screenshots/before/editorial-guide-1440.png": "61f0d56a5b44059477b8873760181302cb5ce376d99d59c261d513bda57628c0",
+    "screenshots/before/editorial-guide-390.png": "6ac7ac81d54bcbf1edfb7db9d463edc9ba92f6147ac2dd653126aee9920ec67d",
+    "screenshots/before/editorial-guide-768.png": "b0f13d35d868f0dff983aa99f8f96622633ae5d60b7f406bbab92851f2de6b45",
+    "screenshots/before/editorial-saros-1440.png": "32f3aa589a8d6c8367c3f1694ad865e164d708d07e8df8f381f6b33664420036",
+    "screenshots/before/editorial-saros-390.png": "865ddcc36416a6493e64a8a0cdc93af53c529cc40e072f6a946b1f761abe2a4e",
+    "screenshots/before/editorial-saros-768.png": "9b1adc5eae3cba5df5f9de9a7975d9711e25aff034f01230e13cf49104790df4",
+    "screenshots/before/editorial-x50-1440.png": "c9d8ba7c15bd6ae3b6535b39ed5dc2b3bb54f3043d7010734df57504af706141",
+    "screenshots/before/editorial-x50-390.png": "025cd1d55b252b8b3cb3a8c84c3b5cdcacb2c5875573e61cd8d4225bf02e7678",
+    "screenshots/before/editorial-x50-768.png": "3b2e1262a505c3eb31f0b824b8bd6d7cd390bdc0caaf93141d7d13fbaed2f0df",
+    "screenshots/after/editorial-guide-1440.png": "a0fffdd6a88f2c63704b7ca5774928b3976428191d34b6bb6fde3d990e9a46ec",
+    "screenshots/after/editorial-guide-390.png": "f162b4f1dc9a980642ad81b348c3649026030089219af8d391985b927f03c60c",
+    "screenshots/after/editorial-guide-768.png": "ff2ccc9803e8426406398ce46cab1459538d6529703c454d7253f8f0803a0ef3",
+    "screenshots/after/editorial-guide-component-1440.png": "e4571b4b506e1f2eb98bf6a54c62c442df55008cdd2efdd4cc97859ebed51439",
+    "screenshots/after/editorial-guide-component-768.png": "abddb7b85ab04eec28163ff86d82fabf8810965d1d229519fdbc9b93542c844f",
+    "screenshots/after/editorial-guide-focus-390.png": "08a16a6d46b9aa38ce9ea66eee4efd0eaaa83ea6d5e8d6d59e290125533eef2e",
+    "screenshots/after/editorial-saros-1440.png": "35b985c0c252b200155a275195b00aea207e62e2077031bb69dbb4186a481428",
+    "screenshots/after/editorial-saros-390.png": "7aa81578bf2b6f28a6da968a009e3d8deffabb62792a2ab9843c00b73e4f20e7",
+    "screenshots/after/editorial-saros-768.png": "a5b111eccf0ec32aee39a3bb1a46c53e06778dce71f816a610e9eb6902485e0b",
+    "screenshots/after/editorial-saros-focus-390.png": "9fa4be052383cc47d3582c0450e691675f6d3116a745829d010ac21bea654dc0",
+    "screenshots/after/editorial-x50-1440.png": "c2b8e7332c89c1837ccbb31e6dff0e2a2c096f5d1666acc5bd2c7a61bd840b11",
+    "screenshots/after/editorial-x50-390.png": "0402120580bf7eac8aa1ec413820797e2b95922e9db8372240e7d42d1e24557a",
+    "screenshots/after/editorial-x50-768.png": "156b92d98303a4d8a08e439764b708365e216dc9db586b3b767e7aeb8c8b28a4",
+    "screenshots/after/editorial-x50-focus-390.png": "415fcb276b282ca339093205dc4a34e31196bd48a03effe72ca48f45cfe6d958"
+  },
+  "mechanical_detector": {
+    "command": "impeccable detect --json --changed",
+    "observed_findings": []
+  },
+  "notes": [
+    "Round 04 stopped on an ambiguous menu selector; rounds 06–08 provide the completed evidence.",
+    "Round 05 identified stale CSS. Round 06 overwrote after full-page captures with cache disabled; round 07 overwrote focus captures. Loaded CSS hash verified.",
+    "Full-page captures are evidence for the reading component and layout, not a claim that all below-fold lazy images were inspected."
+  ]
+}

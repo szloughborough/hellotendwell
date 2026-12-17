@@ -1,0 +1,21 @@
+const task=await useTaskSpace('Tendwell editorial reading review');
+const page=task.page('p1');
+const fs=await import('node:fs/promises');
+const crypto=await import('node:crypto');
+await page.cdp('Network.enable');
+await page.cdp('Network.setCacheDisabled',{cacheDisabled:true});
+await page.cdp('Emulation.setDeviceMetricsOverride',{width:768,height:1000,deviceScaleFactor:1,mobile:false});
+await page.goto('http://127.0.0.1:20845/blog/best-robot-vacuum/');
+await page.evaluate(()=>{document.documentElement.style.scrollBehavior='auto';document.querySelector('.reading-brief').scrollIntoView({behavior:'instant'});});
+await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+await page.screenshot({path:'H:/codex/hellotendwell/screenshots/after/editorial-guide-component-768.png'});
+const metrics=await page.evaluate(()=>{
+ const b=document.querySelector('.reading-brief'),s=getComputedStyle(b),a=getComputedStyle(b.querySelector('a'));
+ const luminance=c=>{const v=c.match(/[\d.]+/g).slice(0,3).map(v=>{v=Number(v)/255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4;});return .2126*v[0]+.7152*v[1]+.0722*v[2];};
+ const contrast=(x,y)=>{const l=[luminance(x),luminance(y)].sort((a,b)=>b-a);return (l[0]+.05)/(l[1]+.05);};
+ return {heading: getComputedStyle(b.querySelector('h2')).fontSize,body:s.fontSize,textColor:s.color,linkColor:a.color,bodyOnWhite:contrast(s.color,'rgb(255,255,255)'),linkOnWhite:contrast(a.color,'rgb(255,255,255)'),overflow:document.documentElement.scrollWidth>innerWidth,stepDisplay:getComputedStyle(b.querySelector('li')).display};
+});
+const css=await page.fetch('/assets/style.css');
+metrics.loaded_css_sha256=crypto.createHash('sha256').update(css.body).digest('hex');
+await fs.writeFile('H:/codex/hellotendwell/reports/build/editorial-metrics.json',JSON.stringify(metrics,null,2));
+console.log(metrics);

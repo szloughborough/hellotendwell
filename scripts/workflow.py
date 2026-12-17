@@ -7,7 +7,7 @@ FILE=ROOT/'workflow-state.json'
 def scope_hash(stage):
  paths={'research':['data/products.json','data/media-manifest.json','research/decision-context.json','research/claim-plan.json','research/product-candidates.json','research/field-isolation-policy.json'],
         'planning':['data/page-contract.json','reports/keyword-url-map.csv','research/seo-seeds.json','research/heading-plan-draft.json','research/sitemap-plan.txt'],
-        'visual':['build.py','src/style.css','product_presentation.py','DESIGN.md']}
+        'visual':['build.py','src/style.css','product_presentation.py','editorial_briefs.py','DESIGN.md']}
  if stage=='qa':return hashlib.sha256(json.dumps(fingerprints(),sort_keys=True).encode()).hexdigest()
  h=hashlib.sha256()
  for file in paths[stage]:
@@ -20,6 +20,7 @@ if args.command=='status':
 if not args.stage:parser.error('stage required')
 entry={'at':datetime.now(timezone.utc).isoformat(),'command':args.command,'stage':args.stage,'evidence':args.evidence,'fingerprints':fingerprints()}
 entry['outputs']=[name for name in ['reports/product-research.md','reports/product-research-continuation.md','research/product-candidates.json','reports/keyword-url-map.csv','reports/visual-proposal.md','reports/content-qa-report.md','reports/website-update-report.md','reports/build/quality-audit.json','reports/build/browser-evidence.json','screenshots/affiliate-v2/README.md'] if (ROOT/name).exists()]
+entry['outputs'] += [name for name in ['reports/seo-planning-review.md','research/article-outlines.json','reports/editorial-implementation-review.md','reports/evidence/2026-12-17/editorial-reading.json'] if (ROOT/name).exists()]
 report_path=ROOT/'reports/build/quality-audit.json'
 entry['pending']=[{'rule':c['rule'],'status':c['status']} for c in load(report_path)['checks'] if c['status']!='passed'] if report_path.exists() else [{'rule':'quality-audit','status':'not_tested'}]
 if args.command=='approve':

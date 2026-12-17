@@ -1,0 +1,34 @@
+const task=await useTaskSpace('Tendwell editorial reading review');
+const page=task.page('p1');
+const fs=await import('node:fs/promises');
+await page.cdp('Network.enable');
+await page.cdp('Network.setCacheDisabled',{cacheDisabled:true});
+const results=[];
+for(const [name,path] of [['guide','best-robot-vacuum'],['saros','roborock-saros-10r-robot-vacuum'],['x50','dreame-x50-ultra-robot-vacuum']]){
+ await page.cdp('Emulation.setDeviceMetricsOverride',{width:390,height:1000,deviceScaleFactor:1,mobile:false});
+ await page.goto('http://127.0.0.1:20845/blog/'+path+'/');
+ await page.waitForFunction(()=>getComputedStyle(document.querySelector('.reading-route li')).display==='grid');
+ await page.click('.reading-route li:first-child a');
+ await page.waitForFunction(()=>!!location.hash && document.querySelector(location.hash).getBoundingClientRect().top>=-1 && document.querySelector(location.hash).getBoundingClientRect().top<innerHeight);
+ results.push({name,action:'reading anchor click',...await page.evaluate(()=>({hash:location.hash,targetVisible:document.querySelector(location.hash).getBoundingClientRect().top<innerHeight}))});
+ await page.goto('http://127.0.0.1:20845/blog/'+path+'/');
+ await page.focus('.reading-route li:first-child a');
+ await page.keyboard.press('Tab');
+ await page.keyboard.press('Shift+Tab');
+ await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+ results.push({name,action:'keyboard focus',...await page.evaluate(()=>({text:document.activeElement.textContent,visible:document.activeElement.matches(':focus-visible'),outline:getComputedStyle(document.activeElement).outlineStyle,minimumLinkHeight:Math.min(...[...document.querySelectorAll('.reading-brief a')].map(a=>a.getBoundingClientRect().height))}))});
+ await page.screenshot({path:`H:/codex/hellotendwell/screenshots/after/editorial-${name}-focus-390.png`});
+}
+await page.click('.menu-toggle');
+await page.focus('#main-nav a:first-child');
+await page.keyboard.press('Escape');
+results.push({action:'mobile menu escape',...await page.evaluate(()=>({expanded:document.querySelector('.menu-toggle').getAttribute('aria-expanded'),focusReturned:document.activeElement===document.querySelector('.menu-toggle')}))});
+await page.cdp('Emulation.setDeviceMetricsOverride',{width:320,height:1000,deviceScaleFactor:1,mobile:false});
+results.push({action:'320px reflow',...await page.evaluate(()=>({viewport:innerWidth,overflow:document.documentElement.scrollWidth>innerWidth}))});
+await page.cdp('Emulation.setDeviceMetricsOverride',{width:1440,height:1000,deviceScaleFactor:1,mobile:false});
+await page.goto('http://127.0.0.1:20845/blog/best-robot-vacuum/');
+await page.evaluate(()=>{document.documentElement.style.scrollBehavior='auto';document.querySelector('.reading-brief').scrollIntoView({behavior:'instant'});});
+await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+await page.screenshot({path:'H:/codex/hellotendwell/screenshots/after/editorial-guide-component-1440.png'});
+await fs.writeFile('H:/codex/hellotendwell/reports/build/editorial-interactions.json',JSON.stringify(results,null,2));
+console.log(results);

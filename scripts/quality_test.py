@@ -24,7 +24,7 @@ class QualityGuards(unittest.TestCase):
   with tempfile.TemporaryDirectory(prefix='tendwell-quality-') as directory:
    r=Path(directory)
    for name in ['data','src','dist','scripts']:shutil.copytree(ROOT/name,r/name,ignore=shutil.ignore_patterns('__pycache__'))
-   for name in ['build.py','interactive.py','product_presentation.py','seo_enrich.py','release_build.py','release.json','quality.config.json','template-version.json','package.json']:shutil.copy2(ROOT/name,r/name)
+   for name in ['build.py','interactive.py','product_presentation.py','editorial_briefs.py','seo_enrich.py','release_build.py','release.json','quality.config.json','template-version.json','package.json']:shutil.copy2(ROOT/name,r/name)
    original=audit(r);self.assertEqual(next(c['status'] for c in original['checks'] if c['rule']=='CARD-FACT-IDENTITY'),'passed')
    p=r/'dist/products/index.html';s=p.read_text(encoding='utf8');needle='data-fact-source="';start=s.index(needle);end=s.index('>',start)+1;s=s[:end]+'Invented performance claim. '+s[end:];p.write_text(s,encoding='utf8')
    report=audit(r);self.assertEqual(next(c['status'] for c in report['checks'] if c['rule']=='CARD-FACT-IDENTITY'),'failed')
