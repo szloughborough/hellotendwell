@@ -1,0 +1,2057 @@
+{
+  "status": "internal_candidates_not_approved",
+  "retrieved_at": "2026-12-17",
+  "warning": "Text matching checks transcription only. It does not establish model scope, truth, conditions, ASIN identity, availability, or approval.",
+  "products": [
+    {
+      "asin": "B0DHCJ571Z",
+      "name": "Roborock Saros 10R",
+      "existing_url": "/products/roborock-saros-10r/",
+      "source_url": "https://global.roborock.com/pages/roborock-saros-10r",
+      "source_title": "\n    \n      Saros 10R - Beyond Slim. Beyond Powerful. | Roborock Global Official Store\n    \n  ",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "32ef9315efcf3dc3c870357b6a891115e1440d74e54ea24a586673d2d9ad7333",
+      "source_key": "saros-10r-global",
+      "region": "Global",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "The old US source now resolves to a Saros 20 page. Global specifications do not establish the exact US package or network variant."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "Listed body height: 7.98 cm",
+          "source_search_excerpt": "7.98cm Ultra-Thin Design",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "StarSight Autonomous System 2.0 navigation",
+          "source_search_excerpt": "StarSight Autonomous System 2.0",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Dock supports automatic mop removal",
+          "source_search_excerpt": "Auto Mop Removal",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0DLH247PS",
+      "name": "Roborock Saros 10",
+      "existing_url": "/products/roborock-saros-10/",
+      "source_url": "https://us.roborock.com/products/roborock-saros-10",
+      "source_title": "Roborock Saros 10 Robot Vacuum with Dual Anti-tangle System (Upgraded  | Roborock US Official Store",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "d0fdf61acbe73d7c66131ab2d0cdc7133ccc0b0bbcac1164347036f469a98652",
+      "source_key": "saros-10",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "Retractable navigation sensor; 3.14-inch listed lowered profile",
+          "source_search_excerpt": "3.14-inch (7.98cm) Ultra-Thin Design",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "VibraRise 4.0 mopping system",
+          "source_search_excerpt": "VibraRise® 4.0 Mopping System",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "2.4 GHz Wi-Fi only",
+          "source_search_excerpt": "Only support 2.4GHz Wi-Fi. 5GHz is not supported.",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0D81675BQ",
+      "name": "Roborock Qrevo Curv",
+      "existing_url": "/products/roborock-qrevo-curv/",
+      "source_url": "https://us.roborock.com/pages/roborock-qrevo-curv-series",
+      "source_title": "\n      \n        Roborock Qrevo Curv Series - Power, Gracefully Delivered. | Roborock US Official Store\n      \n    ",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "58afab5c87aa90732ba4e209478498b71360712b8cc917cdd90c2dc0005bf5f7",
+      "source_key": "curv-us-series",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "The source compares Curv and CurvX. Use only the Curv section; do not inherit the CurvX 22,000 Pa figure or 7.98 cm profile."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "Manufacturer-rated 18,500 Pa suction",
+          "source_search_excerpt": "18,500 Pa HyperForce",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "AdaptiLift adjustable chassis",
+          "source_search_excerpt": "AdaptiLift",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "DuoDivide main brush",
+          "source_search_excerpt": "DuoDivide",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0CQ7JCN6Z",
+      "name": "Roborock Qrevo MaxV",
+      "existing_url": "/products/roborock-qrevo-maxv/",
+      "source_url": "https://us.roborock.com/products/roborock-qrevo-maxv",
+      "source_title": "Roborock Qrevo MaxV with Multifunctional Dock 2.0 | Roborock US Official Store",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "cf44662b023356f0e3625f11291b43cd4ef669499cc4ef2b38f4cd23fa66317b",
+      "source_key": "qrevo-maxv",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "The existing catalog title ends in a refurbished-condition marker. The manufacturer model page does not confirm the Amazon offer condition, accessories or warranty."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "Manufacturer-rated 7,000 Pa suction",
+          "source_search_excerpt": "7000Pa Extreme Suction",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "PreciSense LiDAR navigation",
+          "source_search_excerpt": "PreciSense® LiDAR Navigation",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Dual spinning mops",
+          "source_search_excerpt": "Dual Spinning Mops",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0FJLBTLZW",
+      "name": "Roborock Qrevo Pro",
+      "existing_url": "/products/roborock-qrevo-pro/",
+      "source_url": "https://us.roborock.com/products/certified-refurbished-90-new-roborock-qrevo-pro-robot-vacuum-with-multifunctional-dock-2-0",
+      "source_title": "\n      \n        【Certified Refurbished 90% New】Roborock Qrevo Pro Robot Vacuum with Mu | Roborock US Official Store\n      \n    ",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "12c4756428d1a4ad03b4a6859aade38597f48ba3338da84f86192fcd7f28428f",
+      "source_key": "qrevo-pro-refurb",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "The current official page is explicitly a certified-refurbished offer. Its condition and commercial terms must not be attributed to the existing ASIN without a separate match."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "FlexiArm edge-mopping system",
+          "source_search_excerpt": "FlexiArm",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Hot-water mop washing",
+          "source_search_excerpt": "Hot Water Mop Washing",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Dual spinning mop pads",
+          "source_search_excerpt": "Dual Spinning Mops",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0DBQNYQ5M",
+      "name": "Roborock Qrevo Slim",
+      "existing_url": "/products/roborock-qrevo-slim/",
+      "source_url": "https://us.roborock.com/products/roborock-qrevo-slim",
+      "source_title": "Roborock Qrevo Slim Robot Vacuum with Multifunctional Self-Cleaning Do | Roborock US Official Store",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "47e735b068e45655498e476719125e7ac8779ad471983fe4c2151e9338a7a145",
+      "source_key": "qrevo-slim",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "The page mixes DuoRoller and DuoDivide brush names. Brush configuration is excluded pending reconciliation."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "Listed body height: 8.2 cm / 3.23 inches",
+          "source_search_excerpt": "8.2cm (3.23-inch)",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "StarSight navigation",
+          "source_search_excerpt": "StarSight",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "2.4 GHz Wi-Fi only",
+          "source_search_excerpt": "Only support 2.4GHz Wi-Fi. 5GHz is not supported",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0DM5J52GC",
+      "name": "Dreame X50 Ultra",
+      "existing_url": "/products/dreame-x50-ultra/",
+      "source_url": "https://www.dreametech.com/products/x50-ultra-robot-vacuum",
+      "source_title": "Dreame X50 Ultra Robot Vacuum and Mop | Dreame US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "f7323af561580b55aceab175d9f8ff95864b48d91bb5ed0d709268e9d1aa154e",
+      "source_key": "x50",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "Confirm Ultra versus Ultra Complete package; lowered height is a configuration, not guaranteed furniture access."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "VersaLift retractable navigation assembly",
+          "source_search_excerpt": "VersaLift",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Mop-removal carpet strategy",
+          "source_search_excerpt": "Mop Removal",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Listed lowered configuration: 89 mm",
+          "source_search_excerpt": "Drops to 89mm",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0DZHNSL1H",
+      "name": "Dreame X40 Ultra",
+      "existing_url": "/products/dreame-x40-ultra/",
+      "source_url": "https://www.dreametech.com/products/dreametech-x40-ultra-robot-vacuum",
+      "source_title": "Dreame X40 Ultra Robot Vacuum Cleaner and Mop | Dreame US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "51f383888683b4bb5be4030eb547c02fc1f7de27cd625fd4a4ae09422ab3fbf2",
+      "source_key": "x40",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "SideReach extending side brush",
+          "source_search_excerpt": "SideReach",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "MopExtend extending mop",
+          "source_search_excerpt": "MopExtend",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Removable mops",
+          "source_search_excerpt": "Mop removal",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0F3J6FR1H",
+      "name": "Dreame L50 Ultra",
+      "existing_url": "/products/dreame-l50-ultra/",
+      "source_url": "https://www.dreametech.com/products/l50-ultra-robot-vacuum",
+      "source_title": "Dreame L50 Ultra Robot Vacuum & Mop | Dreame US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "1d7a1796518323acefd116786f928ce651a4c0b26972f76233f4391e4e8f7467",
+      "source_key": "l50",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "Manufacturer-rated 19,500 Pa suction",
+          "source_search_excerpt": "19,500Pa Vormax",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Hot-water dock mop washing",
+          "source_search_excerpt": "Auto-Cleans Mop Pads with 167℉ Hot Water",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Automatic water-tank refilling",
+          "source_search_excerpt": "Steady Water Tank Refilling",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0F32THV6T",
+      "name": "Dreame L40s Ultra AE",
+      "existing_url": "/products/dreame-l40s-ultra-ae/",
+      "source_url": "https://www.dreametech.com/products/l40s-ultra-ae-robot-vacuum",
+      "source_title": "Dreame L40s Ultra AE Robot Vacuum | Dreame US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "454fd22a186dc777cf0f55dc299eb79c3ccb464292838b909f4a1b384499aa96",
+      "source_key": "l40ae",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "Manufacturer-rated 19,000 Pa suction",
+          "source_search_excerpt": "19,000Pa Vormax",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Listed battery capacity: 5,200 mAh",
+          "source_search_excerpt": "Battery Capacity (mAh)5,200mAh",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Listed clean/used tanks: 4.5 L / 4.0 L",
+          "source_search_excerpt": "Clean/Used Water Tank Capacity4.5L/4.0L",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0F3BXY5M1",
+      "name": "Dreame D20 Pro Plus",
+      "existing_url": "/products/dreame-d20-pro-plus/",
+      "source_url": "https://www.dreametech.com/products/d20-pro-plus-robot-vacuum",
+      "source_title": "Dreame D20 Pro Plus Robot Vacuum and Mop | Dreame US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "70ed071be91e9d49ac10377f28f15f1226b4e6eecc5d9ce48ded58c5f5a02b87",
+      "source_key": "d20",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "HyperStream detangling DuoBrush",
+          "source_search_excerpt": "HyperStream",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Listed onboard water tank: 350 ml",
+          "source_search_excerpt": "Water Tank Capacity 350ml",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Listed station dust bag: 5 L",
+          "source_search_excerpt": "Dust Bag Capacity 5L",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0F9PHS282",
+      "name": "Dreame Aqua10 Ultra Roller Complete",
+      "existing_url": "/products/dreame-aqua10-ultra-roller-complete/",
+      "source_url": "https://www.dreametech.com/products/aqua10-ultra-roller-robot-vacuum",
+      "source_title": "Aqua10 Ultra Roller Robot Vacuum and Mop | Dreame US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "711263080df19f4d746d48cd9faf53b402f5f1a519a3a8783e05098277d56bb8",
+      "source_key": "aqua10",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "The source describes Aqua10 Ultra Roller. The Complete bundle and its included accessories remain unverified for the Amazon offer."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "AquaRoll continuously refreshed roller mopping",
+          "source_search_excerpt": "AquaRoll",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "AutoSeal carpet separation mechanism",
+          "source_search_excerpt": "AutoSeal",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Retractable VersaLift assembly",
+          "source_search_excerpt": "VersaLift",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0DR8NJMCJ",
+      "name": "ECOVACS DEEBOT X8 PRO OMNI",
+      "existing_url": "/products/ecovacs-deebot-x8-pro-omni/",
+      "source_url": "https://www.ecovacs.com/us/shop/deebot-robotic-vacuum-cleaner/deebot-x8-pro-omni",
+      "source_title": "DEEBOT X8 PRO OMNI Self-Empty Robot Vacuum & Mop (Strong Suction, Edge, Anti-tangle) - ECOVACS US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "29102ffeeb8edbae148cc7c01e55c6f52b0d603c613fbc055da606cab152f139",
+      "source_key": "x8",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "OZMO roller mopping system",
+          "source_search_excerpt": "OZMO ROLLER",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "ZeroTangle 2.0 brush system",
+          "source_search_excerpt": "ZeroTangle 2.0",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "TruEdge 2.0 edge-cleaning system",
+          "source_search_excerpt": "TruEdge 2.0",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0DZXFNVQ2",
+      "name": "ECOVACS DEEBOT X9 PRO OMNI",
+      "existing_url": "/products/ecovacs-deebot-x9-pro-omni/",
+      "source_url": "https://www.ecovacs.com/us/shop/deebot-robotic-vacuum-cleaner/deebot-x9-pro-omni",
+      "source_title": "DEEBOT X9 PRO OMNI Robot Vacuum & Mop for Pet Hair (Strong Suction, Auto-Empty, Carpet) - ECOVACS US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "7ab9ae51df74f2de27777d5035e751b6c081f453c4ea6253eb58b8aec494affa",
+      "source_key": "x9",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "BLAST airflow system",
+          "source_search_excerpt": "BLAST",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "OZMO roller mopping system",
+          "source_search_excerpt": "OZMO ROLLER",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "ZeroTangle 3.0 brush system",
+          "source_search_excerpt": "ZeroTangle 3.0",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0DSB92P1N",
+      "name": "ECOVACS DEEBOT T50 PRO OMNI",
+      "existing_url": "/products/ecovacs-deebot-t50-pro-omni/",
+      "source_url": "https://www.ecovacs.com/us/shop/deebot-robotic-vacuum-cleaner/deebot-t50-pro-omni",
+      "source_title": "DEEBOT T50 PRO OMNI Robot Vacuum & Mop with LiDAR (Strong Suction, Carpet, Slim) - ECOVACS US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "6ca148b32ef3dc07774c4099736588557dd8ecd12b070934b8e5cddfd3578b01",
+      "source_key": "t50-pro",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "Listed body height: 3.19 inches",
+          "source_search_excerpt": "3.19inch Ultra-Thin",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Manufacturer-rated 15,000 Pa suction",
+          "source_search_excerpt": "15000Pa Powerful Suction",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "ZeroTangle 2.0 brush system",
+          "source_search_excerpt": "ZeroTangle 2.0",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0G4RK6QZX",
+      "name": "Lefant M5 Pro",
+      "existing_url": "/products/lefant-m5-pro/",
+      "source_url": "https://us.lefant.com/products/lefant-m5-series-robot-vacuum-cleaner-pro-max",
+      "source_title": "Lefant M5, M5 Pro & M5 Max Robot Vacuums | Christmas Deals – LeFun Robotics GmbH",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "8f716a820a389ec7b36790f0155fcb52f91cb536a1a38008fec0892eee4581a8",
+      "source_key": "lefant",
+      "region": "US storefront",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "M5, M5 Pro and M5 Max share one page. The 25,000 Pa hero figure belongs to Max, not Pro."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "M5 Pro manufacturer-rated suction: 23,000 Pa",
+          "source_search_excerpt": "M5 PRO23,000 Pa",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "M5 Pro station hot-water roller washing: 75°C",
+          "source_search_excerpt": "M5 PRO | 75°C Hot-Water Washing",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Separate fresh-water and used-water paths",
+          "source_search_excerpt": "Separate Dirty Water Collection",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0F138D56C",
+      "name": "Dreame H15 Pro",
+      "existing_url": "/products/dreame-h15-pro/",
+      "source_url": "https://vacuummop.dreametech.com/products/h15-pro-wet-dry-vacuum",
+      "source_title": "Dreame H15 Pro Wet Dry Vacuum – Dreame Vacuum Mop",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "cd2f0063c59805ba63e9e84196b4ec11b4cd72cdfa09b4b85e607d54df898312",
+      "source_key": "h15",
+      "region": "US storefront",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "US promotions also call this H15 Pro Heat. Confirm the exact heated configuration rather than borrowing from other H15 variants."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "Heated floor washing listed at 185°F",
+          "source_search_excerpt": "185°F Hot Water Floor Cleaning",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Listed clean-water tank: 800 ml",
+          "source_search_excerpt": "Clean Water Tank:800ml",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Listed runtime depends on mode: 72 min quiet / 20 min hot-water",
+          "source_search_excerpt": "Maximum Runtime:72min (Quiet Mode); 20min (Hot Water Mode)",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0CXD5YDTF",
+      "name": "Dreame H14 Pro",
+      "existing_url": "/products/dreame-h14-pro/",
+      "source_url": "https://global.dreametech.com/collections/wet-dry-vacuum/products/h14-pro",
+      "source_title": "H14 Pro – Dreame Global",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "7616502b86c7c8c792494a4ebc7a84d6fb2708d99d06dc3777358826f88cc97e",
+      "source_key": "h14",
+      "region": "Global",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "Global source only; US electrical, supplied accessories and exact ASIN configuration are not established."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "Listed clean-water tank: 880 ml",
+          "source_search_excerpt": "Clean Water Tank 880mL",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Dual-edge brush design",
+          "source_search_excerpt": "Brush Type Dual Edge Cleaning",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Lie-flat body configuration",
+          "source_search_excerpt": "180°",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0FLJPZD5B",
+      "name": "Dreame H15 Pro CarpetFlex",
+      "existing_url": "/products/dreame-h15-pro-carpetflex/",
+      "source_url": "https://vacuummop.dreametech.com/products/h15-pro-carpetflex-wet-dry-vacuum",
+      "source_title": "Dreame H15 Pro CarpetFlex Wet Dry Vacuum – Dreame Vacuum Mop",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "11665fee935a58365b7f008f29e8fb017597dd9c1fee1bb0ddd3513489c45f29",
+      "source_key": "carpetflex",
+      "region": "US storefront",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "The official support page specifies vacuum-only use with the carpet brush. Do not describe it as wet carpet shampooing."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "Interchangeable hard-floor and carpet brushes",
+          "source_search_excerpt": "Dual-Brush",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Manufacturer-rated 23,000 Pa suction",
+          "source_search_excerpt": "23,000Pa",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Lie-flat cleaning configuration",
+          "source_search_excerpt": "180°",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0DK4QTRF5",
+      "name": "Roborock F25 Combo",
+      "existing_url": "/products/roborock-f25-combo/",
+      "source_url": "https://us.roborock.com/products/roborock-f25-combo-series",
+      "source_title": "\n      \n        Roborock F25 Combo & F25 ACE Combo Wet and Dry Vacuum Cleaner | Roborock US Official Store\n      \n    ",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "55cf21bc78d23d94885cfc01fba430588ebdb719d21c821530358908cbecbc60",
+      "source_key": "f25-combo",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "The page also covers ACE Combo. Do not assign ACE-only app or drive features, or its 740 ml tank, to basic Combo."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "Basic F25 Combo clean-water tank: 870 ml",
+          "source_search_excerpt": "F25 Combo 870ml",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Dirty-water tank listed at 720 ml",
+          "source_search_excerpt": "Dirty Water Tank: 720 ml",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Detachable multi-tool cleaning format",
+          "source_search_excerpt": "5-in-1",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0FHHRXJ56",
+      "name": "Roborock F25 Ultra",
+      "existing_url": "/products/roborock-f25-ultra/",
+      "source_url": "https://us.roborock.com/products/roborock-f25-ultra",
+      "source_title": "\n      \n        Roborock F25 Ultra Wet & Dry Vacuum with Steam and High Temperature Cl | Roborock US Official Store\n      \n    ",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "ab2303389186dc83bb82ae81c734605b6c05773c0573027e05afb74a2f015a1d",
+      "source_key": "f25-ultra",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "Quoted heating temperatures must retain their measurement conditions. They are not guaranteed floor-surface temperatures."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "Steam-cleaning mode",
+          "source_search_excerpt": "Steam",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Hot-water cleaning mode",
+          "source_search_excerpt": "Hot Water",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Lie-flat access configuration",
+          "source_search_excerpt": "FlatReach",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0DHTW17RR",
+      "name": "Roborock F25 XT",
+      "existing_url": "/products/roborock-f25-xt/",
+      "source_url": "https://us.roborock.com/products/roborock-f25-xt-wet-and-dry-vacuum-cleaner",
+      "source_title": "\n      \n        Roborock F25 XT Wet and Dry Vacuum Cleaner | Roborock US Official Store\n      \n    ",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "77498981511dcabf1583c8ef7487f4491ec0cf22defb725bab91153e443a2dda",
+      "source_key": "f25-xt",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "The XT page contains an FAQ titled for F25 ACE. FAQ-derived specifications and app claims remain excluded until the XT manual is checked."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "Manufacturer-rated 20,000 Pa suction",
+          "source_search_excerpt": "20000Pa Suction Power",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Lie-flat configuration",
+          "source_search_excerpt": "FlatReach",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Dual-scraper roller system",
+          "source_search_excerpt": "Dual Scrapers",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0BJ73MYQY",
+      "name": "Midea MLH25N7BWW Washer",
+      "existing_url": "/products/midea-mlh25n7bww-washer/",
+      "source_url": "https://www.midea.com/us/laundry/washer/midea-24-stackable-front-load-washer.mlh25n7bww",
+      "source_title": "Midea 24\" Stackable Front Load Washer with 16 Cycles MLH25N7BWW | Midea US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "17dcf2a40ef1db6c966213349101f0e76d7c5100fb5697f2a1bca9846d9306eb",
+      "source_key": "midea25",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "US listed wash capacity: 2.5 cu. ft. (IEC 2.9)",
+          "source_search_excerpt": "Rated Capacity2.5 cu. ft. (IEC 2.9)",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Steam-care option",
+          "source_search_excerpt": "Steam",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "16-cycle front-load washer",
+          "source_search_excerpt": "16 Cycles",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0C7CGMHCZ",
+      "name": "Midea MLTW37A1BWW Washer",
+      "existing_url": "/products/midea-mltw37a1bww-washer/",
+      "source_url": "https://www.midea.com/us/laundry/top-load/top-load-washer-with-agitator.mltw37a1bww",
+      "source_title": "Midea 3.7 cu. ft. Top Load Washer with Auto Load Sensing MLTW37A1BWW | Midea US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "367987dfb5d31d04f581b010dcfa47f1ae1693fec1ec1605fe3552905d16d979",
+      "source_key": "midea-37-washer",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "Manufacturer-listed wash capacity: 3.7 cu. ft.",
+          "source_search_excerpt": "3.7 cu. ft.",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Agitator washing mechanism",
+          "source_search_excerpt": "Agitator",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Automatic load sensing",
+          "source_search_excerpt": "Auto Load Sensing",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0C7CL53CS",
+      "name": "Midea MLTE37N1BWW Electric Dryer",
+      "existing_url": "/products/midea-mlte37n1bww-electric-dryer/",
+      "source_url": "https://www.midea.com/us/laundry/electric-dryer/6-7-cu-ft-electric-dryer.mlte37n1bww",
+      "source_title": "Midea 6.7 cu. ft. Front Load Electric Dryer with Sensor Dry MLTE37N1BWW | Midea US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "c5378ae91f4af06be2f32ead86582b6b0bb0aa8bbab69a7bdb4de4c84d8a6b98",
+      "source_key": "midea67e-new",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "Manufacturer-listed capacity: 6.7 cu. ft.",
+          "source_search_excerpt": "6.7 cu. ft.",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Electric dryer configuration",
+          "source_search_excerpt": "Electric Dryer",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Moisture-sensing drying control",
+          "source_search_excerpt": "Sensor Dry",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0CX518TCS",
+      "name": "Midea 2.7 cu. ft. Washer Dryer Combo",
+      "existing_url": "/products/midea-2-7-cu-ft-washer-dryer-combo/",
+      "source_url": "https://www.midea.com/us/laundry/Washer-Dryer-Combo/combo-washer-dryer-2-7-cu-ft.mlc27n3aww",
+      "source_title": "Midea 2.7 cu. ft. All-in-One Washer & Dryer Combo MLC27N3AWW | Midea US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "1aabb2db0f8e1d6ceda52eea3a3457e0df18176dbe1c9f451d4277d488981cb3",
+      "source_key": "midea27",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "A third-party ASIN manual corroborates MLC27N3AWW, but exact seller package and separate drying-load limit still need review. The model identifier is not counted as a performance feature."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "Listed wash capacity: 2.7 cu. ft. (IEC 3.1)",
+          "source_search_excerpt": "Rated Capacity2.7 cu. ft. (IEC 3.1)",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Single-unit washing and drying",
+          "source_search_excerpt": "All-in-One Washer & Dryer Combo",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Manufacturer model identifier: MLC27N3AWW",
+          "source_search_excerpt": "Model NumberMLC27N3AWW",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0C7CJ8WJM",
+      "name": "Midea MLTG37N1BWW Gas Dryer",
+      "existing_url": "/products/midea-mltg37n1bww-gas-dryer/",
+      "source_url": "https://www.midea.com/us/laundry/gas-dryer/6-7-cu-ft-gas-dryer.mltg37n1bww",
+      "source_title": "Midea 6.7 cu. ft. Large Capacity Gas Tumble Dryer with Sensor Dry MLTG37N1BWW | Midea US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "85acaf814e2383a5acfd281822902f888f164524c4681f25e11e94bd5546fcc5",
+      "source_key": "midea67g-new",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "Manufacturer-listed capacity: 6.7 cu. ft.",
+          "source_search_excerpt": "6.7 cu. ft.",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Gas-heated dryer configuration",
+          "source_search_excerpt": "Gas Tumble Dryer",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Moisture-sensing drying control",
+          "source_search_excerpt": "Sensor Dry",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B08675L7TK",
+      "name": "Midea MLG45N1AWW Gas Dryer",
+      "existing_url": "/products/midea-mlg45n1aww-gas-dryer/",
+      "source_url": "https://www.midea.com/content/dam/midea-aem/us/laundry/dryers/8-0-cu-ft-front-load-gas-dryer-mlg45n1aww/MLE45N1AWW_MLG45N1AWW_Front%20Load%20Dryer_Spec%20Sheet.pdf",
+      "source_title": null,
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "2cf3f3cb5d8f952eb6b7bacdc56587c8f4ea2f7bf469af1a18e510b2dbd218f3",
+      "source_key": "midea80-spec",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "The live product-page table incorrectly names electric MLE45N1AWW. Use the model-scoped gas column in the official paired-model PDF, not the contradictory web table."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "MLG45N1AWW is the gas model",
+          "source_search_excerpt": "MLG45N1AWW Gas, White",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Manufacturer-listed capacity: 8.0 cu. ft.",
+          "source_search_excerpt": "8.0 Cu. Ft. Capacity",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Ten listed drying cycles",
+          "source_search_excerpt": "10 Total Cycles",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0BJ6ZCHWX",
+      "name": "Midea 4.4 cu. ft. Heat Pump Dryer",
+      "existing_url": "/products/midea-4-4-cu-ft-heat-pump-dryer/",
+      "source_url": "https://www.midea.com/us/laundry/dryers-electric/midea-4-4-cu-ft-front-load-dryer-stackable.mle25h7bww",
+      "source_title": "Midea 4.4 cu. ft. Stackable Front Load Electric Dryer with Heat Pump MLE25H7BWW | Midea US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "aba094d89ebf5d111fe4cee1096e0dcbb3f26a8aa69e4f6f2c9b9bc0b24df5a5",
+      "source_key": "midea44-correct",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "ASIN evidence points to MLE25H7BWW, not newer MLHE27H7BWW. The official page headline says 4.4 cu. ft. but its table says 6.7 and conflicting dimensions. Numeric capacity, dimensions and electrical specifications are quarantined. The manufacturer page also says no longer available; this does not establish third-party stock or discontinuation."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "Manufacturer page identifies MLE25H7BWW",
+          "source_search_excerpt": "Model Number MLE25H7BWW",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Heat-pump, ventless design",
+          "source_search_excerpt": "built-in heat pump",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Moisture-sensing drying control",
+          "source_search_excerpt": "Sensor Dry",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0GJDQ59J1",
+      "name": "ECOVACS WINBOT W3 OMNI",
+      "existing_url": "/products/ecovacs-winbot-w3-omni/",
+      "source_url": "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot/winbot-w3-omni",
+      "source_title": "WINBOT W3 OMNI Window Cleaning Robot - ECOVACS US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "40619877b3e3f70380ca6d455b96c3f353e92b6be47cddcfa8153e0d1a13f0d2",
+      "source_key": "w3",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "OMNI station with pad-cleaning functions",
+          "source_search_excerpt": "OMNI Station",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "TruEdge edge-cleaning system",
+          "source_search_excerpt": "TruEdge",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "WIN-SLAM navigation system",
+          "source_search_excerpt": "WIN-SLAM",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0G5XYX1VH",
+      "name": "ECOVACS WINBOT W2S OMNI",
+      "existing_url": "/products/ecovacs-winbot-w2s-omni/",
+      "source_url": "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot/winbot-w2s-omni",
+      "source_title": "WINBOT W2S OMNI Window Cleaning Robot (6-in-1 Station, TruEdge Precision, Triple Wide-Angle Spray) - ECOVACS US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "d7e2d5cad785244319e168e7cc29bbb85723d4c86bf28975736f9c33ebbf3994",
+      "source_key": "w2s",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "Integrated six-function station",
+          "source_search_excerpt": "6-in-1",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "TruEdge edge-cleaning system",
+          "source_search_excerpt": "TruEdge",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Triple wide-angle water spraying",
+          "source_search_excerpt": "Triple Wide-Angle",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0DR8Y4VF9",
+      "name": "ECOVACS WINBOT W2 PRO OMNI",
+      "existing_url": "/products/ecovacs-winbot-w2-pro-omni/",
+      "source_url": "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot/winbot-w2-pro-omni",
+      "source_title": "WINBOT W2 PRO OMNI Window Cleaning Robot (Portable Station, Auto Spray, Quiet) - ECOVACS US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "1b407d8039b0dbe02afc7d22b6becb75d3a8977f9ebf9230f718a1770905394a",
+      "source_key": "w2pro",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "Portable multifunction station",
+          "source_search_excerpt": "Portable Station",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Three-nozzle water spraying",
+          "source_search_excerpt": "Three-Nozzle",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "WIN-SLAM 4.0 navigation",
+          "source_search_excerpt": "WIN-SLAM 4.0",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0GR8TQHV9",
+      "name": "Dreame A3 AWD Pro 3500",
+      "existing_url": "/products/dreame-a3-awd-pro-3500/",
+      "source_url": "https://yardcare.dreametech.com/products/a3-awd-pro-robot-lawn-mower",
+      "source_title": "\n      Dreame A3 AWD Pro Robot Lawn Mower\n      \n      \n       – Dreame Yard Care\n    ",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "4318772fd42d7e31b0d3fc5ffcf9bedf88cd7a0d078694404c176cfba6ab3da0",
+      "source_key": "a3pro",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "The same page offers several area-capacity variants. Keep 3500 separate from 2500 and 5000; no universal slope-access guarantee is implied."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "3500 version manufacturer-rated area: 0.87 acre",
+          "source_search_excerpt": "0.87 Acre",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Dual-disc cutting width: 15.8 inches",
+          "source_search_excerpt": "15.8",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "LiDAR and binocular vision navigation",
+          "source_search_excerpt": "360° 3D LiDAR",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0GTM1CG6X",
+      "name": "Dreame A3 AWD 1000",
+      "existing_url": "/products/dreame-a3-awd-1000/",
+      "source_url": "https://yardcare.dreametech.com/products/a3-awd-robot-lawn-mower",
+      "source_title": "\n      Dreame A3 AWD Robot Lawn Mower\n      \n      \n       – Dreame Yard Care\n    ",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "ba723929828c79dc57360f96f19f38ce751d5d8405e4696ed14d0d1499d43a52",
+      "source_key": "a3awd",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "1000 version manufacturer-rated area: 0.25 acre",
+          "source_search_excerpt": "A3 AWD 1000:1,000m² 0.25 Acre",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Listed cutting width: 7.9 inches",
+          "source_search_excerpt": "Mowing Width 7.9",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "LiDAR and binocular vision obstacle sensing",
+          "source_search_excerpt": "360°3D LIDAR + Binocular Al Vision",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0GTTMZTD7",
+      "name": "Dreame A3 AWD 2000",
+      "existing_url": "/products/dreame-a3-awd-2000/",
+      "source_url": "https://yardcare.dreametech.com/products/a3-awd-robot-lawn-mower",
+      "source_title": "\n      Dreame A3 AWD Robot Lawn Mower\n      \n      \n       – Dreame Yard Care\n    ",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "ba723929828c79dc57360f96f19f38ce751d5d8405e4696ed14d0d1499d43a52",
+      "source_key": "a3awd",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "2000 version manufacturer-rated area: 0.50 acre",
+          "source_search_excerpt": "A3 AWD 2000:2,000m² 0.50 Acre",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Listed cutting width: 7.9 inches",
+          "source_search_excerpt": "Mowing Width 7.9",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "LiDAR and binocular vision obstacle sensing",
+          "source_search_excerpt": "360°3D LIDAR + Binocular Al Vision",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0H4QG6HD4",
+      "name": "ECOVACS GOAT O1000 LiDAR PRO",
+      "existing_url": "/products/ecovacs-goat-o1000-lidar-pro/",
+      "source_url": "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-o1000-lidar-pro",
+      "source_title": "GOAT O1000 LiDAR PRO Robot Lawn Mower - ECOVACS US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "f1d57ce8c6a3b0393652c6f81f7b05efc9487b6faf491ab436e0bee511d6e60e",
+      "source_key": "goat-o1000-lidar",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "Dual-LiDAR navigation",
+          "source_search_excerpt": "Dual-LiDAR",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Integrated edge-trimming system",
+          "source_search_excerpt": "TruEdge",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "App-managed mowing maps",
+          "source_search_excerpt": "App",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0DRG2HMD2",
+      "name": "ECOVACS GOAT O1000 RTK",
+      "existing_url": "/products/ecovacs-goat-o1000-rtk/",
+      "source_url": "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-o1000-rtk",
+      "source_title": "GOAT O1000 RTK Care Kit (45% Slope Climbing,Narrow Path Navigation) - ECOVACS US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "4c8dde38c742c1838d52500663809c9cf85669634f5ac16b73f423106a0b3cbd",
+      "source_key": "goat-rtk",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "The live page is a Care Kit offer. Model-level information does not verify whether this ASIN includes a care kit or garage."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "RTK-based navigation",
+          "source_search_excerpt": "RTK",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Manufacturer-listed narrow-path navigation",
+          "source_search_excerpt": "Narrow Path Navigation",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Manufacturer-rated slope: 45 percent",
+          "source_search_excerpt": "45%",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0GGZQTY2N",
+      "name": "ECOVACS GOAT A2000 LiDAR PRO",
+      "existing_url": "/products/ecovacs-goat-a2000-lidar-pro/",
+      "source_url": "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-a2000-lidar-pro",
+      "source_title": "GOAT A2000 LiDAR PRO Robot Lawn Mower - ECOVACS US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "300ecdf49647dff77603ecca550f4df99a9c1866a20523f68d07b2515fd82730",
+      "source_key": "goat-a2000",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "Dual-LiDAR navigation",
+          "source_search_excerpt": "Dual-LiDAR",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "TruEdge trimming system",
+          "source_search_excerpt": "TruEdge",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "App-managed mowing maps",
+          "source_search_excerpt": "App",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0GGYYQLXL",
+      "name": "ECOVACS GOAT A3000 LiDAR PRO",
+      "existing_url": "/products/ecovacs-goat-a3000-lidar-pro/",
+      "source_url": "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-a3000-lidar-pro",
+      "source_title": "GOAT A3000 LiDAR PRO Robot Lawn Mower (360° LiDAR Navigation, Trimmer Mowing, TrueEdge Precision) - ECOVACS US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "21c6d745fc77d1c6c95affd046ad0878fd6d6c635e6ff7055a56364d1580540d",
+      "source_key": "goat-a3000",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "360-degree LiDAR navigation",
+          "source_search_excerpt": "360° LiDAR",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Trimmer-based edge mowing",
+          "source_search_excerpt": "Trimmer",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "TruEdge edge-management system",
+          "source_search_excerpt": "TrueEdge",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0DRY1KR8Z",
+      "name": "ECOVACS GOAT A2500 RTK",
+      "existing_url": "/products/ecovacs-goat-a2500-rtk/",
+      "source_url": "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-a2500-rtk",
+      "source_title": "GOAT A2500 RTK Robot Lawn Mower (1/2 Acre, Mapping, Dual Blade-Disc) - ECOVACS US",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "c44a38fee18fe8c201a297c818855977aca79117980da66dd2edde42bea2a96c",
+      "source_key": "goat-a2500",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "The US title states 1/2 acre while the old catalog describes 5/8 acre. Area capacity is quarantined until region/version differences are resolved."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "RTK-based mapping",
+          "source_search_excerpt": "RTK",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Dual blade-disc mowing system",
+          "source_search_excerpt": "Dual Blade-Disc",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Automated mapping functions",
+          "source_search_excerpt": "Mapping",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0GS2BQBJ9",
+      "name": "Beatbot Sora 10",
+      "existing_url": "/products/beatbot-sora-10/",
+      "source_url": "https://beatbot.com/products/sora-10",
+      "source_title": "Beatbot Sora 10 Entry-Level Pool Robot for Floor, Wall & Shallow Areas",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "29ec8dc90de19e35408a649adf3062da5f7dd89f2608f3e678caecaeffce0551",
+      "source_key": "sora10",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "Listed basket capacity: 5 L",
+          "source_search_excerpt": "Filter basket capacity 5L",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Listed battery capacity: 7,800 mAh",
+          "source_search_excerpt": "Battery capacity 7800 mAh",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Two front roller brushes",
+          "source_search_excerpt": "2 Front Roller Brushes",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0GS65PVHY",
+      "name": "Beatbot Sora 30",
+      "existing_url": "/products/beatbot-sora-30/",
+      "source_url": "https://beatbot.com/products/sora-30",
+      "source_title": "Beatbot Sora 30 Everyday Pool Robot for 5L Large Debris & Easy Surface Retrieval",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "64a975961eeb8c29c0df4eddf2e4b1d5ac6098865d82f0e542e3cad960372171",
+      "source_key": "sora30",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "The optional 3-micron filter is a separately purchased accessory, not automatically included."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "Listed basket capacity: 5 L",
+          "source_search_excerpt": "Filter basket capacity 5L",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Listed battery capacity: 10,000 mAh",
+          "source_search_excerpt": "Battery capacity 10,000 mAh",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Four bottom roller brushes",
+          "source_search_excerpt": "4 bottom roller brushes",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0DPMDQ2RD",
+      "name": "Beatbot AquaSense 2",
+      "existing_url": "/products/beatbot-aquasense-2/",
+      "source_url": "https://beatbot.com/products/aquasense-2",
+      "source_title": "Beatbot AquaSense 2 Cordless Pool Cleaner for Deep Floor, Wall & Waterline Cleaning",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "75a7b0b32b8072b68fa94f31b6a2be6560e55ebab024f39d153f4d6d2f0366e4",
+      "source_key": "aquasense2",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "Replace the old Ultra-page citation with the base-model page in the proposed update. Do not add Pro/Ultra surface skimming or clarification functions."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "Base AquaSense 2 handles floors, walls and waterline",
+          "source_search_excerpt": "Floor, Wall",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Wireless charging dock",
+          "source_search_excerpt": "Wireless Charging Dock",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Listed battery capacity: 10,000 mAh",
+          "source_search_excerpt": "10,000mAh",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0GWF6FPPS",
+      "name": "Beatbot iSkim",
+      "existing_url": "/products/beatbot-iskim/",
+      "source_url": "https://beatbot.com/products/iskim",
+      "source_title": "Beatbot iSkim Robotic Pool Skimmer",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "e67a44e3c83b55244ca53ce368a406c7134b8a1563fc35b0240a6ac218f088da",
+      "source_key": "iskim",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "Listed collection basket: 9 L",
+          "source_search_excerpt": "Filter Basket Capacity 9L",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Dual ultrasonic obstacle sensors and IMU",
+          "source_search_excerpt": "Dual-ultrasonic sensors + IMU",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Solar charging and app control",
+          "source_search_excerpt": "Solar-Powered",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0DPHGPLGM",
+      "name": "Aiper EcoSurfer S2",
+      "existing_url": "/products/aiper-ecosurfer-s2/",
+      "source_url": "https://aiper.com/us/aiper-surfer-s2",
+      "source_title": "EcoSurfer S2 Solar-Powered Pool Skimmer | Aiper",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "cc22d67e7f26c9d5a6215903353e67dd9482e67cb229c1aaf97fc6e0427da04f",
+      "source_key": "ecosurfer",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "Top-loaded basket: 4 L",
+          "source_search_excerpt": "Top Loaded 4L",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Listed filter level: 150 micrometers",
+          "source_search_excerpt": "150μm",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Optical obstacle sensors",
+          "source_search_excerpt": "Optical Sensors",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0HF51H3FS",
+      "name": "Aiper Scuba S1 2026",
+      "existing_url": "/products/aiper-scuba-s1-2026/",
+      "source_url": "https://aiper.com/us/aiper-scuba-series/aiper-scuba-s1",
+      "source_title": "Scuba S1 Flagship In-Ground Pool Cleaner | Aiper",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "1c3885c7c4646768480bcdf759351d54fe2f8ea81ee5c7eaade6bf2094e7476f",
+      "source_key": "scuba-s1",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "The official page identifies Scuba S1 but the catalog calls this ASIN a 2026 version. Do not transfer year-specific runtime or filter claims until the generation is matched."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "WavePath 2.0 navigation",
+          "source_search_excerpt": "WavePath™ Navigation 2.0",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Tracked drive system",
+          "source_search_excerpt": "Caterpillar",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Floor and wall route planning",
+          "source_search_excerpt": "N-shaped pattern",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0GY8DDHTN",
+      "name": "Aiper Scuba V3",
+      "existing_url": "/products/aiper-scuba-v3/",
+      "source_url": "https://aiper.com/us/aiper-scuba-v3",
+      "source_title": "Scuba V3 Cognitive AI Robotic Pool Cleaner | Aiper",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "277e38af10d39dafe806e6af968a78937c9df74faa0b60ada04ac1b41c7380c2",
+      "source_key": "scuba-v3",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "Cognitive AI camera-based navigation",
+          "source_search_excerpt": "Cognitive AI",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Wireless charging dock",
+          "source_search_excerpt": "Compact charging dock delivers quick, wireless power",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "MicroMesh filtration system",
+          "source_search_excerpt": "MicroMesh",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0H3P677QR",
+      "name": "Aiper Scuba V3 Ultra",
+      "existing_url": "/products/aiper-scuba-v3-ultra/",
+      "source_url": "https://aiper.com/us/aiper-scuba-v3-ultra",
+      "source_title": "The World's Best Cordless Robotic Pool Cleaner | Aiper",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "58a418dba302d042ca0c3ed88a308ffd346d95878a5942f176c6f1bd5ab14e8c",
+      "source_key": "scuba-v3-ultra",
+      "region": "US",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [],
+      "facts": [
+        {
+          "candidate_statement": "Dual-camera AI vision",
+          "source_search_excerpt": "Dual-Camera AI Patrol Cleaning with VisionPath 2.0",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Manufacturer lists surface cleaning among its coverage modes",
+          "source_search_excerpt": "cleaning across the floor, walls, waterline, surface",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Dual-brush cleaning arrangement",
+          "source_search_excerpt": "8500 GPH Suction with Dual Brushes",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B0F83L872B",
+      "name": "GarveeLife 5L Countertop Dishwasher",
+      "existing_url": "/products/garveelife-5l-countertop-dishwasher/",
+      "source_url": "https://www.garvee.com/products/garvee-portable-dishwasher-dishwasher-countertop-with-pho-15i7w1kj",
+      "source_title": "Countertop Dishwasher with Extra-Drying Function | GARVEE",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "dbf2a84d70ab4ab29ba3522a1843db142125e3263adeb2bf2c6a05cd44c68fea",
+      "source_key": "garvee-product",
+      "region": "US storefront",
+      "source_kind": "manufacturer_page",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "The GARVEE candidate SKU is pho-15i7w1kj. Brand/category/capacity agree but the exact GarveeLife ASIN-to-SKU identity has not been established; no specifications are promoted as verified for this ASIN."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "Candidate manufacturer listing has a 5 L manual tank",
+          "source_search_excerpt": "5L manual water tank",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Candidate listing has six washing programs",
+          "source_search_excerpt": "6 washing programs",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Candidate listing supports faucet connection",
+          "source_search_excerpt": "Easy faucet connection",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    },
+    {
+      "asin": "B08JWZZ7QG",
+      "name": "hOmeLabs 18-inch Built-in Dishwasher",
+      "existing_url": "/products/homelabs-18-inch-built-in-dishwasher/",
+      "source_url": "https://www.manualslib.com/manual/2365753/Home-Hme030286n.html",
+      "source_title": "HOME HME030286N MANUAL Pdf Download | ManualsLib",
+      "http_status": 200,
+      "retrieved_at": "2026-12-17",
+      "source_sha256": "f68b4c0d80065764ecf9182517600045454edbd16275487ae0100832f5ab9318",
+      "source_key": "homelabs-manual-archive",
+      "region": "US manual archive",
+      "source_kind": "archived_manufacturer_manual",
+      "identity_status": "model_source_candidate_asin_configuration_not_confirmed",
+      "availability": "unknown",
+      "review_status": "needs_review",
+      "scope_notes": [
+        "The current brand page does not provide this model's specifications. The manual is a third-party archive, not a fresh manufacturer-hosted download. Verify current seller configuration and support terms."
+      ],
+      "facts": [
+        {
+          "candidate_statement": "Cycle time remaining indicator",
+          "source_search_excerpt": "Time remaining indicator Indicates the remaining cycle time",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Nominal 18-inch built-in form factor",
+          "source_search_excerpt": "18\" Built In Dishwasher",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        },
+        {
+          "candidate_statement": "Delay start in one-hour increments up to 24 hours",
+          "source_search_excerpt": "Start of a cycle can be delayed in 1-hour increments up to 24 hours",
+          "excerpt_match": "normalized_text_match",
+          "review_status": "needs_review",
+          "publishable": false
+        }
+      ]
+    }
+  ]
+}
