@@ -1,0 +1,608 @@
+{
+  "date": "2026-12-17",
+  "scope": "Independent noindex reviewed-facts preview; not release or whole-site QA",
+  "normal_build_fingerprints": {
+    "artifact_sha256": "6218fde53d897f82fc2362d89c8f1921edfa5150d2067ff2b3238f189171103c",
+    "input_sha256": "991ba75a766df756126ad0f09959bb25811e1d5b389c0d63eefd82110d52168e",
+    "config_sha256": "f4d8f50f688a338e975e4745b735c3b10cad49a65e5a7797d6ac0174c48afc46"
+  },
+  "research_preview_artifact_sha256": "9263c1ea1894d7cd2e708506fe6f19dd9bbb128d9dbca36308eab411c646b06e",
+  "extra_input_hashes": {
+    "reviewed_presentation.py": "48eea95237fae76196976c5cfa2161922615b487ee63d0f26e0422bb9053c159",
+    "research/product-summaries.tsv": "bf4ad8158820c33d8aebf8db2c297532dc1caf132200c6c35856c358b31ceb02",
+    "research/field-review-session.json": "1748fe480c893dbd39bd02d32009f94f2002d8eefafbbae11ee092131c159197",
+    "research/delegation.json": "7a0476a673f8bf9eb762bd2c956b3ae1efc09617569075301b9327648b2f230a"
+  },
+  "browser": {
+    "states": [
+      {
+        "asin": "B0DHCJ571Z",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 55,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0DLH247PS",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 54,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0D81675BQ",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 52,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0CQ7JCN6Z",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 53,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0FJLBTLZW",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 51,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0DBQNYQ5M",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 52,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0DM5J52GC",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 53,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0DZHNSL1H",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 54,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0F3J6FR1H",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 54,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0F32THV6T",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 52,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0F3BXY5M1",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 54,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0F9PHS282",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 53,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0DR8NJMCJ",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 53,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0DZXFNVQ2",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 55,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0DSB92P1N",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 54,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0G4RK6QZX",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 53,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0F138D56C",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 56,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0CXD5YDTF",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 55,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0FLJPZD5B",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 54,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0DK4QTRF5",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 54,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0FHHRXJ56",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 55,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0DHTW17RR",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 54,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0BJ73MYQY",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 54,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0C7CGMHCZ",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 54,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0C7CL53CS",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 54,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0CX518TCS",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 10,
+        "facts": 0,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0C7CJ8WJM",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 54,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B08675L7TK",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 53,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0BJ6ZCHWX",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 10,
+        "facts": 0,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0GJDQ59J1",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 54,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0G5XYX1VH",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 55,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0DR8Y4VF9",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 55,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0GR8TQHV9",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 56,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0GTM1CG6X",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 57,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0GTTMZTD7",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 56,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0H4QG6HD4",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 56,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0DRG2HMD2",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 54,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0GGZQTY2N",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 57,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0GGYYQLXL",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 56,
+        "facts": 2,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0DRY1KR8Z",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 56,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0GS2BQBJ9",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 56,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0GS65PVHY",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 54,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0DPMDQ2RD",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 55,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0GWF6FPPS",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 56,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0DPHGPLGM",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 55,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0HF51H3FS",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 7,
+        "facts": 0,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0GY8DDHTN",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 56,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0H3P677QR",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 58,
+        "facts": 3,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B0F83L872B",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 8,
+        "facts": 0,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      },
+      {
+        "asin": "B08JWZZ7QG",
+        "viewport": 390,
+        "overflow": false,
+        "summaryWords": 8,
+        "facts": 0,
+        "robots": "noindex,nofollow",
+        "imageLoaded": true
+      }
+    ],
+    "pictures": [
+      {
+        "name": "saros",
+        "width": 1440,
+        "route": "products/roborock-saros-10r/",
+        "overflow": false
+      },
+      {
+        "name": "saros",
+        "width": 768,
+        "route": "products/roborock-saros-10r/",
+        "overflow": false
+      },
+      {
+        "name": "saros",
+        "width": 390,
+        "route": "products/roborock-saros-10r/",
+        "overflow": false
+      },
+      {
+        "name": "maxv",
+        "width": 1440,
+        "route": "products/roborock-qrevo-maxv/",
+        "overflow": false
+      },
+      {
+        "name": "maxv",
+        "width": 768,
+        "route": "products/roborock-qrevo-maxv/",
+        "overflow": false
+      },
+      {
+        "name": "maxv",
+        "width": 390,
+        "route": "products/roborock-qrevo-maxv/",
+        "overflow": false
+      },
+      {
+        "name": "pending",
+        "width": 1440,
+        "route": "products/midea-4-4-cu-ft-heat-pump-dryer/",
+        "overflow": false
+      },
+      {
+        "name": "pending",
+        "width": 768,
+        "route": "products/midea-4-4-cu-ft-heat-pump-dryer/",
+        "overflow": false
+      },
+      {
+        "name": "pending",
+        "width": 390,
+        "route": "products/midea-4-4-cu-ft-heat-pump-dryer/",
+        "overflow": false
+      },
+      {
+        "name": "directory",
+        "width": 1440,
+        "route": "products/",
+        "overflow": false
+      },
+      {
+        "name": "directory",
+        "width": 768,
+        "route": "products/",
+        "overflow": false
+      },
+      {
+        "name": "directory",
+        "width": 390,
+        "route": "products/",
+        "overflow": false
+      }
+    ]
+  },
+  "interactions": {
+    "search": {
+      "count": "4 products shown",
+      "visible": [
+        "B0D81675BQ",
+        "B0CQ7JCN6Z",
+        "B0FJLBTLZW",
+        "B0DBQNYQ5M"
+      ]
+    },
+    "comparison": {
+      "pressed": "true",
+      "trayVisible": true
+    },
+    "focusVisible": true,
+    "imageUrl": "http://127.0.0.1:20845/assets/products/B0DHCJ571Z.jpg",
+    "narrow": {
+      "viewport": 320,
+      "overflow": false
+    }
+  },
+  "screenshots": {
+    "screenshots/before/facts-directory-1440.png": "edb9d1512857f1c2c520099c369aae48f391fbfd3b58f135b22108edc06d4bff",
+    "screenshots/before/facts-directory-390.png": "0cbc44cf8850254caf702d8009b70646f436dae4b2acd62a3aa3533d5e88bf34",
+    "screenshots/before/facts-directory-768.png": "607246b383a2ee477b0f095b00537573cf4eb7b119446f9483129c5ae7829bc8",
+    "screenshots/before/facts-maxv-1440.png": "cd61f45e80ee560c7647c94b134441dc4dab6a44a19563dcc70c7d35effad33d",
+    "screenshots/before/facts-maxv-390.png": "056c679df7b29884aa632e083f6a21011a6c7b81eb72f7d48aae5512fd705123",
+    "screenshots/before/facts-maxv-768.png": "2f23e86c390b71af161fd37239f45903a0f99ace97496951cc8f996eda977a81",
+    "screenshots/before/facts-pending-1440.png": "7fd78ddd321736e086aa55d08bd23ab332eeea4d97c3455f374adc4a7c614b8a",
+    "screenshots/before/facts-pending-390.png": "c772177acb32aa9938b1baae45545cdc402955029b56f052acec33eecd8a4361",
+    "screenshots/before/facts-pending-768.png": "1c853d93dd21b0f4c66f509aa018bbb42ff911bc28a4fedf8846cea977e0e090",
+    "screenshots/before/facts-saros-1440.png": "c927ea8509a17dfe058e8791a3ad6edd579934efebcba3d888b4e6bdaf940af2",
+    "screenshots/before/facts-saros-390.png": "5284bf4bc0a126f94bb0ad74c39c05425d66255e48c444ce98c5416b036ba3fb",
+    "screenshots/before/facts-saros-768.png": "b5d3e4f3bb1dbb65b5d54140ac9700e80925c006ee64dac2e8db6c308f809489",
+    "screenshots/after/facts-directory-1440.png": "3953bb05eebcf4cc159ece4d84bff97420ee18a5288733be0d7e780e7434e74c",
+    "screenshots/after/facts-directory-390.png": "de50bf2fb88f2484e9ead1181f087c6b6e915071f9f74d2202afb467418f65cc",
+    "screenshots/after/facts-directory-768.png": "061758782e417da7c8d419d115f221e605ee6259f66c03a81c5bd9f3c2554d21",
+    "screenshots/after/facts-maxv-1440.png": "01208aacc71e58179b967f7ad5fe20e19f7cbc665b77cf764aac75829c7747f7",
+    "screenshots/after/facts-maxv-390.png": "edeaa42b61e9e1fcc270e07b49dbac8215534d7e010d98e3573b9fd36448b3e9",
+    "screenshots/after/facts-maxv-768.png": "6b2b1a4ade04594f60a305e660c973556deaeca6924cf362781c5501a8f68ac3",
+    "screenshots/after/facts-maxv-hero-1440.png": "fe3f109c6cda41fcb6ab243cc43d8acb99f836acfe450619f97b5bedb2c2fccf",
+    "screenshots/after/facts-pending-1440.png": "0a0d88119105855119aefe25cc37bee67b87c5c62170460ee33e99ef234fdd74",
+    "screenshots/after/facts-pending-390.png": "9efd5ea1e00138c056116af48291114ee315432a7f7e0b71e0d7398ecfef1210",
+    "screenshots/after/facts-pending-768.png": "8e2e1016eed910ef44e86494221d0331b1e1fb2d7ee88f55ebe47b7776578372",
+    "screenshots/after/facts-pending-hero-390.png": "31ae8dbfd319b7f1233737afc7f1ec9b40a2ca4480e3477e74f1cf5d12e1e1eb",
+    "screenshots/after/facts-saros-1440.png": "e31efdeb00e2606713d6bcf192f095c50aec49f75361eddd85d532d849b91ef3",
+    "screenshots/after/facts-saros-390.png": "4509152296f4241c906bb675ad16286fe4391fbcdc1d1955f6fc99a76f462f37",
+    "screenshots/after/facts-saros-768.png": "0adffa7baf754776ddd09d3bfd25cc026bec6720bc5ac2980780e5719232ee0e",
+    "screenshots/after/facts-saros-hero-390.png": "0b307449402d6f9a1ab55016be8be288d7889aa0f2d1d6530140e12b6b3a3728"
+  },
+  "delegation": "委托你核验，通过后用于本地改造",
+  "reviewer": "Codex",
+  "accepted_fields": 134,
+  "isolated_fields": 16,
+  "models_with_summaries": 45,
+  "models_with_identity_gap": 5,
+  "not_tested": [
+    "physical touch",
+    "screen reader",
+    "live merchant stock or seller terms",
+    "production deployment",
+    "fresh semantic review of all legacy article claims"
+  ],
+  "blocked_retrieval": "An optional exact-ASIN Amazon check displayed a Continue shopping interstitial; product details were not retrieved or treated as verified. The additional four-query web request did not complete and was terminated; it supplies no evidence."
+}

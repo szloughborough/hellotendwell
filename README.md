@@ -7,6 +7,8 @@ US household-upkeep research site. Python standard library, no paid APIs require
 
 The current Affiliate Site Builder adoption is local work on `codex/affiliate-v2-adoption`, not a new release approval. See `reports/editorial-implementation-review.md` for the latest article changes and remaining gates. Run `python scripts/editorial_test.py` after building to check the new reading routes. Research candidates and article outlines in `research/` are review material, not automatic content inputs; `editorial_briefs.py` uses existing article advice only.
 
+For the separately delegated fact review, see `reports/delegated-fact-review.md`. After the normal build, run `python scripts/research_preview.py` then `python scripts/research_preview_test.py`. Serve `dist-research-preview/` on `127.0.0.1` only. This opt-in noindex output uses reviewed model fields and 45 authored summaries; five unresolved identities stay isolated. It must not be uploaded as production. New source/decision/summary input invalidates the bound review session and requires semantic re-review.
+
 ## Public release gate
 Do not set `public_release_approved` until content/keyword review, exact affiliate checks, operator/contact details, domain ownership and browser QA are complete. Fill real operator and contact details in `release.json`. This flag is an operational sign-off, not an automated factual validation.
 

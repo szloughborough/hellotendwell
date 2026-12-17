@@ -1,0 +1,51 @@
+asin	accepted_indices	review_note
+B0DHCJ571Z	0,1,2	Correct global Saros 10R page; accept global model features only. Old US redirect, US connectivity and package not approved.
+B0DLH247PS	0,1,2	US exact Saros 10; lowered height requires RetractSense retraction. Wi-Fi restriction explicitly stated.
+B0D81675BQ	0,1,2	Curv base section lists 18,500 Pa and AdaptiLift; shared DuoDivide description applies. Exclude CurvX height and pressure.
+B0CQ7JCN6Z	0,1,2	Model-level US MaxV features; Max+ full-battery laboratory condition retained. Catalog refurbished marker does not establish seller terms.
+B0FJLBTLZW	0,1,2	Manufacturer refurbished Pro page supports model mechanisms only. No new-condition, accessory or warranty inference.
+B0DBQNYQ5M	0,1,2	Exact US Slim feature list; brush-name conflict excluded from accepted fields.
+B0DM5J52GC	0,1,2	Exact US X50 Ultra text supports retraction and mop removal; 89 mm is with sensor lowered, not guaranteed furniture clearance.
+B0DZHNSL1H	0,1,2	Exact X40 US feature sections and carpet configuration support selected mechanisms; no stock inference.
+B0F3J6FR1H	0,1,2	L50 US headline, dock washing and tank-refill sections agree; suction laboratory condition retained.
+B0F32THV6T	0,1,2	L40s AE US specification block, not CE or L40s base column; battery and station tank values agree.
+B0F3BXY5M1	0,1,2	D20 Pro Plus specification block names the water tank and station dust bag separately.
+B0F9PHS282	0,1,2	Aqua10 Ultra Roller base mechanisms supported; Complete accessories remain unapproved.
+B0DR8NJMCJ	0,1,2	X8 PRO OMNI manufacturer key-points block supports roller, ZeroTangle 2.0 and TruEdge 2.0.
+B0DZXFNVQ2	0,1,2	X9 PRO OMNI primary feature sections support BLAST, roller and ZeroTangle 3.0; no pickup advantage inferred.
+B0DSB92P1N	0,1,2	Exact T50 PRO primary feature list; rating is manufacturer-listed, not independently measured.
+B0G4RK6QZX	0,1,2	M5 PRO pressure and hot-water washing explicitly separated from M5/MAX; shared separate-water-path mechanism applies.
+B0F138D56C	0,1,2	Catalog explicitly specifies heated H15 Pro; current exact-name US page agrees. Suppress unqualified 185F floor temperature; retain mode-dependent lab runtime.
+B0CXD5YDTF	0,1,2	Global H14 Pro only; accept global mechanical and tank specifications, no US electrical or bundle inference.
+B0FLJPZD5B	0,1,2	CarpetFlex primary feature block supports dual brushes and lie-flat configuration; carpet brush must not be described as wet shampooing.
+B0DK4QTRF5	0,1,2	Basic Combo 870 ml explicitly distinct from ACE 740 ml; shared dirty tank and 5-in-1 format supported.
+B0FHHRXJ56	0,1,2	F25 Ultra named cleaning modes and FlatReach feature only; no heat output or floor-surface temperature claim.
+B0DHTW17RR	0,1,2	Use XT key-features block. Replace FAQ-derived dual-scraper detail with named JawScrapers roller only; exclude ACE FAQ and app inference.
+B0BJ73MYQY	0,1,2	Exact MLH25N7BWW US page and capacity standard identified; availability is not approved.
+B0C7CGMHCZ	0,1,2	Exact MLTW37A1BWW page matches catalog model, agitator and load sensing; no inferred cycle count.
+B0C7CL53CS	0,1,2	Exact MLTE37N1BWW electric model matched; do not reuse gas installation specifications.
+B0CX518TCS		Catalog lacks model number and separate drying capacity. Candidate MLC27N3AWW identity requires stronger ASIN evidence before fact promotion.
+B0C7CJ8WJM	0,1,2	Exact MLTG37N1BWW gas model matched; sensor drying is listed, no electric connection inference.
+B08675L7TK	0,1,2	Official paired-model PDF explicitly names MLG gas; shared capacity and cycles apply. Contradictory web model table excluded.
+B0BJ6ZCHWX		Catalog lacks model number; MLE25 versus MLHE27 identity unresolved and official numeric table conflicts. Keep all new fields isolated.
+B0GJDQ59J1	0,1,2	Replace first OMNI Station match from customer review with primary Vortex Wash section; other named technologies supported by key points.
+B0G5XYX1VH	0,1,2	Exact W2S OMNI station and spray blocks; do not transfer W2S Pro configuration.
+B0DR8Y4VF9	0,1,2	Exact W2 PRO OMNI feature list supports portable station, three nozzles and WIN-SLAM 4.0.
+B0GR8TQHV9	0,1,2	3500 area selector and shared Pro cutting/obstacle-sensing specifications; not 5000 area rating.
+B0GTM1CG6X	0,1,2	Explicit A3 AWD 1000 area row; 7.9-inch width and obstacle sensors shared by non-Pro series.
+B0GTTMZTD7	0,1,2	Explicit A3 AWD 2000 area row; do not use Pro dual-disc width.
+B0H4QG6HD4	0,1,2	Exact O1000 LiDAR PRO key points; narrow mapping statement to automatic/remote mapping, not an unsupported app assertion.
+B0DRG2HMD2	0,1,2	Use O1000 model paragraphs within Care Kit page. Replace accidental accessory-45 match with automatic mapping; kit contents remain isolated.
+B0GGZQTY2N	0,1,2	Exact A2000 LiDAR PRO key points; mapping narrowed to automatic/remote, without unsupported app wording.
+B0GGYYQLXL	0,1	Exact A3000 primary navigation and integrated trimmer descriptions. Third item duplicates the trimmer mechanism and is not a separate feature.
+B0DRY1KR8Z	0,1,2	Exact A2500 RTK and dual-disc paragraphs; use explicit LELS RTK description. Conflicting acreage remains excluded.
+B0GS2BQBJ9	0,1,2	Sora 10 exact specification table supports basket, battery and front brush count; runtime not promoted.
+B0GS65PVHY	0,1,2	Sora 30 exact table supports basket, battery and bottom brushes; 3-micron filter is optional and excluded.
+B0DPMDQ2RD	0,1,2	Base AquaSense 2 primary feature list confirms floor/wall/waterline, dock and battery; excludes Ultra surface functions.
+B0GWF6FPPS	0,1,2	Base iSkim specification table and app section; not Ultra. Solar does not imply uninterrupted operation or supplied adapter.
+B0DPHGPLGM	0,1,2	Exact EcoSurfer S2 basket/filter and two optical sensor descriptions; adapter-dependent runtime not promoted.
+B0HF51H3FS		2026 generation not established; apparent track evidence is an X5 recommendation. Quarantine all three pending exact model documentation.
+B0GY8DDHTN	0,1,2	V3 primary AI, wireless power and MicroMesh sections match catalog configuration; no copied speed advantage claims.
+B0H3P677QR	0,1,2	V3 Ultra primary dual-camera, surface coverage and dual-brush text; no inferred charging arrangement or absolute best claim.
+B0F83L872B		Manufacturer SKU not tied to exact GarveeLife ASIN. Same capacity and appearance are insufficient identity evidence.
+B08JWZZ7QG		Archived HME030286N manual alone does not establish exact catalog ASIN model. Keep claims isolated pending identity corroboration.

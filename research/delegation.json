@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-17",
+  "user_confirmation": "委托你核验，通过后用于本地改造",
+  "question_context": "逐字段核对新资料的来源、型号与条件；通过后用于本地改造；争议字段继续隔离；最终上线单独确认",
+  "reviewer": "Codex",
+  "scope": "Semantic source and model-condition verification; only individually accepted fields may be used in local presentation",
+  "does_not_authorize": ["Publishing disputed facts", "Treating text matching as semantic review", "New production deployment", "Claiming user personally verified each fact"]
+}

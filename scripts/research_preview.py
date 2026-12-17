@@ -1,0 +1,56 @@
+"""Build an opt-in, noindex research preview; never changes dist or release flags."""
+import csv
+import hashlib
+import json
+import re
+import shutil
+import sys
+from functools import partial
+from pathlib import Path
+
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT))
+import build
+from reviewed_presentation import present_product,fact_list
+
+TARGET=ROOT/'dist-research-preview'
+assert TARGET.resolve().parent==ROOT.resolve() and TARGET.name=='dist-research-preview'
+library=json.loads((ROOT/'data/verified-product-facts.json').read_text(encoding='utf8'))
+session_path=ROOT/'research/field-review-session.json'
+assert hashlib.sha256(session_path.read_bytes()).hexdigest()==library['review_session_sha256'], 'Review session changed; do not reuse a stale fact library'
+for name,expected in json.loads(session_path.read_text(encoding='utf8'))['reviewed_inputs'].items():
+ assert hashlib.sha256((ROOT/'research'/name).read_bytes()).hexdigest()==expected, 'Reviewed input changed: '+name
+with (ROOT/'research/product-summaries.tsv').open(encoding='utf8',newline='') as f:rows=list(csv.DictReader(f,delimiter='\t'))
+summaries={r['asin']:r['summary'] for r in rows}
+assert len(summaries)==len(rows)==45
+assert all(45<=len(summary.split())<=65 for summary in summaries.values())
+assert set(summaries)=={asin for asin,p in library['products'].items() if p['facts']}
+shutil.copytree(ROOT/'dist',TARGET,dirs_exist_ok=True)
+build.DIST=TARGET
+build.P=[present_product(p,library['products'][p['asin']]) for p in build.P]
+build.BY={p['asin']:p for p in build.P}
+build.fact_list=partial(fact_list,limit=3)
+build.render_fact_list=fact_list
+build.hero_summary=lambda p,fallback:summaries.get(p['asin'],fallback)
+build.main()
+# Retain protected metadata/schema as historical contract, with indexing explicitly disabled.
+for path in TARGET.rglob('*.html'):
+ original=(ROOT/'dist'/path.relative_to(TARGET)).read_text(encoding='utf8')
+ head=re.search(r'<head>.*?</head>',original,re.S).group().replace('content="index,follow"','content="noindex,nofollow"')
+ text=re.sub(r'<head>.*?</head>',lambda _:head,path.read_text(encoding='utf8'),count=1,flags=re.S)
+ text=text.replace('<body>','<body><div class="research-preview-notice" role="status">Local research preview · pending final review · not for publication</div>',1)
+ # Candidate facts are deliberately not injected into JSON-LD or metadata.
+ path.write_text(text,encoding='utf8')
+(TARGET/'robots.txt').write_text('User-agent: *\nDisallow: /\n',encoding='utf8')
+(TARGET/'sitemap.xml').write_text('<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"/>',encoding='utf8')
+(TARGET/'_headers').write_text('/*\n  X-Robots-Tag: noindex, nofollow\n  X-Content-Type-Options: nosniff\n',encoding='utf8')
+(TARGET/'assets/analytics.js').write_text('/* Research preview: optional analytics disabled. */\nwindow.tendwellAnalyticsPreferences=()=>{};\n',encoding='utf8')
+for css in [TARGET/'assets/style.css']:
+ with css.open('a',encoding='utf8') as f:f.write('\n.research-preview-notice{padding:12px 20px;background:#17384a;color:#fff;font:600 14px/1.5 sans-serif;text-align:center}\n')
+inputs=['data/verified-product-facts.json','research/product-summaries.tsv','research/delegation.json','reviewed_presentation.py','scripts/research_preview.py']
+manifest={'purpose':'local research adaptation only','production_approval':False,'fields':134,'models_with_accepted_fields':45,
+ 'source_inputs':{p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in inputs}}
+out=ROOT/'reports/build/research-preview-manifest.json'
+out.parent.mkdir(parents=True,exist_ok=True)
+out.write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf8')
+print('Research preview only:',TARGET,'; 45 sourced summaries; 5 model identities isolated; dist unchanged')
