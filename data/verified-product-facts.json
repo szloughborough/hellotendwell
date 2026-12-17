@@ -6,9 +6,9 @@
   "delegation": "委托你核验，通过后用于本地改造",
   "delegation_sha256": "7a0476a673f8bf9eb762bd2c956b3ae1efc09617569075301b9327648b2f230a",
   "candidate_sha256": "77695af49440685056f5673eeedf4fb600878922e0a17f7f344423cdc496ea8c",
-  "decisions_sha256": "b7e289449558af33d8f55313b95a46f6e2020c1b572fb980d1d290efe6c1d548",
-  "overrides_sha256": "669516b77229561490fc91f9dd9476537f9ae46f1e75fd4f3a1cd98f79d024e4",
-  "review_session_sha256": "1748fe480c893dbd39bd02d32009f94f2002d8eefafbbae11ee092131c159197",
+  "decisions_sha256": "1c2df1daf621ff146f15860045339447f801fe7401ee93b47ff0b56a4fb43699",
+  "overrides_sha256": "207330fae08baca862dddcb340e642cb53762a2a10be645ad21016839dfb40f3",
+  "review_session_sha256": "b4b0c026247f3e2397b8602e009b46938798de8b69f3b1764aaeb97e00ceb059",
   "production_release_approved": false,
   "products": {
     "B0DHCJ571Z": {
@@ -2267,7 +2267,7 @@
       "name": "ECOVACS GOAT A3000 LiDAR PRO",
       "market": "US",
       "scope": "Model-level manufacturer description; exact seller package, stock and warranty not verified.",
-      "review_note": "Exact A3000 primary navigation and integrated trimmer descriptions. Third item duplicates the trimmer mechanism and is not a separate feature.",
+      "review_note": "Exact A3000 primary navigation and trimmer sections. On final QA, replaced the duplicate third candidate with independently documented automatic or remote mapping from the model-specific primary section.",
       "source_url": "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-a3000-lidar-pro",
       "source_kind": "manufacturer_page",
       "facts": [
@@ -2286,7 +2286,7 @@
           "review_status": "accepted_for_local",
           "publishable": false,
           "local_presentation_allowed": true,
-          "review_note": "Exact A3000 primary navigation and integrated trimmer descriptions. Third item duplicates the trimmer mechanism and is not a separate feature."
+          "review_note": "Exact A3000 primary navigation and trimmer sections. On final QA, replaced the duplicate third candidate with independently documented automatic or remote mapping from the model-specific primary section."
         },
         {
           "id": "B0GGYYQLXL:manufacturer:1",
@@ -2303,10 +2303,27 @@
           "review_status": "accepted_for_local",
           "publishable": false,
           "local_presentation_allowed": true,
-          "review_note": "Exact A3000 primary navigation and integrated trimmer descriptions. Third item duplicates the trimmer mechanism and is not a separate feature."
+          "review_note": "Exact A3000 primary navigation and trimmer sections. On final QA, replaced the duplicate third candidate with independently documented automatic or remote mapping from the model-specific primary section."
+        },
+        {
+          "id": "B0GGYYQLXL:manufacturer:2",
+          "statement": "Automatic or remote lawn mapping",
+          "source_quote": "Instant Setup & Automatic or Remote Mapping",
+          "additional_evidence": "GOAT A3000 LiDAR PRO can detect and remember",
+          "conditions": null,
+          "source_url": "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-a3000-lidar-pro",
+          "source_sha256": "21c6d745fc77d1c6c95affd046ad0878fd6d6c635e6ff7055a56364d1580540d",
+          "retrieved_at": "2026-12-17",
+          "market": "US",
+          "model_variant": "ECOVACS GOAT A3000 LiDAR PRO",
+          "reviewed_by": "Codex",
+          "review_status": "accepted_for_local",
+          "publishable": false,
+          "local_presentation_allowed": true,
+          "review_note": "Exact A3000 primary navigation and trimmer sections. On final QA, replaced the duplicate third candidate with independently documented automatic or remote mapping from the model-specific primary section."
         }
       ],
-      "quarantined_fields": 1
+      "quarantined_fields": 0
     },
     "B0DRY1KR8Z": {
       "name": "ECOVACS GOAT A2500 RTK",

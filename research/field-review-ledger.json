@@ -1966,7 +1966,7 @@
       "review_status": "accepted_for_local",
       "publishable": false,
       "local_presentation_allowed": true,
-      "review_note": "Exact A3000 primary navigation and integrated trimmer descriptions. Third item duplicates the trimmer mechanism and is not a separate feature."
+      "review_note": "Exact A3000 primary navigation and trimmer sections. On final QA, replaced the duplicate third candidate with independently documented automatic or remote mapping from the model-specific primary section."
     },
     {
       "id": "B0GGYYQLXL:manufacturer:1",
@@ -1983,13 +1983,13 @@
       "review_status": "accepted_for_local",
       "publishable": false,
       "local_presentation_allowed": true,
-      "review_note": "Exact A3000 primary navigation and integrated trimmer descriptions. Third item duplicates the trimmer mechanism and is not a separate feature."
+      "review_note": "Exact A3000 primary navigation and trimmer sections. On final QA, replaced the duplicate third candidate with independently documented automatic or remote mapping from the model-specific primary section."
     },
     {
       "id": "B0GGYYQLXL:manufacturer:2",
-      "statement": "TruEdge edge-management system",
-      "source_quote": "TrueEdge",
-      "additional_evidence": null,
+      "statement": "Automatic or remote lawn mapping",
+      "source_quote": "Instant Setup & Automatic or Remote Mapping",
+      "additional_evidence": "GOAT A3000 LiDAR PRO can detect and remember",
       "conditions": null,
       "source_url": "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-a3000-lidar-pro",
       "source_sha256": "21c6d745fc77d1c6c95affd046ad0878fd6d6c635e6ff7055a56364d1580540d",
@@ -1997,10 +1997,10 @@
       "market": "US",
       "model_variant": "ECOVACS GOAT A3000 LiDAR PRO",
       "reviewed_by": "Codex",
-      "review_status": "needs_review",
+      "review_status": "accepted_for_local",
       "publishable": false,
-      "local_presentation_allowed": false,
-      "review_note": "Exact A3000 primary navigation and integrated trimmer descriptions. Third item duplicates the trimmer mechanism and is not a separate feature."
+      "local_presentation_allowed": true,
+      "review_note": "Exact A3000 primary navigation and trimmer sections. On final QA, replaced the duplicate third candidate with independently documented automatic or remote mapping from the model-specific primary section."
     },
     {
       "id": "B0DRY1KR8Z:manufacturer:0",

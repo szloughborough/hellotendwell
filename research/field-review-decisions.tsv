@@ -37,7 +37,7 @@ B0GTTMZTD7	0,1,2	Explicit A3 AWD 2000 area row; do not use Pro dual-disc width.
 B0H4QG6HD4	0,1,2	Exact O1000 LiDAR PRO key points; narrow mapping statement to automatic/remote mapping, not an unsupported app assertion.
 B0DRG2HMD2	0,1,2	Use O1000 model paragraphs within Care Kit page. Replace accidental accessory-45 match with automatic mapping; kit contents remain isolated.
 B0GGZQTY2N	0,1,2	Exact A2000 LiDAR PRO key points; mapping narrowed to automatic/remote, without unsupported app wording.
-B0GGYYQLXL	0,1	Exact A3000 primary navigation and integrated trimmer descriptions. Third item duplicates the trimmer mechanism and is not a separate feature.
+B0GGYYQLXL	0,1,2	Exact A3000 primary navigation and trimmer sections. On final QA, replaced the duplicate third candidate with independently documented automatic or remote mapping from the model-specific primary section.
 B0DRY1KR8Z	0,1,2	Exact A2500 RTK and dual-disc paragraphs; use explicit LELS RTK description. Conflicting acreage remains excluded.
 B0GS2BQBJ9	0,1,2	Sora 10 exact specification table supports basket, battery and front brush count; runtime not promoted.
 B0GS65PVHY	0,1,2	Sora 30 exact table supports basket, battery and bottom brushes; 3-micron filter is optional and excluded.

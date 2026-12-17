@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-18",
+  "scope": "Targeted inspection of three small existing catalog assets, not full identity/rights clearance",
+  "files": [
+    {
+      "path": "public/products/B0GY8DDHTN.jpg",
+      "dimensions": [
+        60,
+        40
+      ],
+      "sha256": "fde2fa682cfa73aacdeca176a4a5e974df1e27ff41e1445500c65f6e8f7170b4",
+      "finding": "Text placeholder, not product photo"
+    },
+    {
+      "path": "public/products/B0F83L872B.jpg",
+      "dimensions": [
+        60,
+        60
+      ],
+      "sha256": "ba4f8b0808d94711b86490052c43f35708f2ab8ff2d2195774aef3816e5418e3",
+      "finding": "Low-resolution product image; exact identity/rights still unverified"
+    },
+    {
+      "path": "public/products/B08JWZZ7QG.jpg",
+      "dimensions": [
+        60,
+        60
+      ],
+      "sha256": "46a10b6cfd10d1d5e91267224c0ddb0e7afc852c11b99cf94aba48161b420467",
+      "finding": "Low-resolution product image; exact identity/rights still unverified"
+    }
+  ],
+  "shared_assets": [
+    [
+      "B0C7CJ8WJM",
+      "B0C7CL53CS"
+    ],
+    [
+      "B0GGYYQLXL",
+      "B0GGZQTY2N"
+    ],
+    [
+      "B0GTM1CG6X",
+      "B0GTTMZTD7"
+    ]
+  ],
+  "release_status": "Needs approved model-matched source material; no invented replacement"
+}

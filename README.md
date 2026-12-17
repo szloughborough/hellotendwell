@@ -10,6 +10,9 @@ The current Affiliate Site Builder adoption is local work on `codex/affiliate-v2
 For the separately delegated fact review, see `reports/delegated-fact-review.md`. After the normal build, run `python scripts/research_preview.py` then `python scripts/research_preview_test.py`. Serve `dist-research-preview/` on `127.0.0.1` only. This opt-in noindex output uses reviewed model fields and 45 authored summaries; five unresolved identities stay isolated. It must not be uploaded as production. New source/decision/summary input invalidates the bound review session and requires semantic re-review.
 
 ## Public release gate
+
+The full editorial iteration adds 50 rewritten articles, six directory FAQs and an implemented heading contract to the local research output. Use `npm run review:build`, `npm run review:test`, `npm run review:qa`, and `npm run review:start`. The QA command intentionally returns a nonzero status while release blockers remain. Only local Article `headline` and `citation` follow the new text; canonical, SEO title/description, schema entities and affiliate attributes remain protected. See `reports/FINAL-SITE-QA.md` for the current whole-site evidence and limitations. Original article/product data files remain untouched.
+
 Do not set `public_release_approved` until content/keyword review, exact affiliate checks, operator/contact details, domain ownership and browser QA are complete. Fill real operator and contact details in `release.json`. This flag is an operational sign-off, not an automated factual validation.
 
 ## Cloudflare Pages

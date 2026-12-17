@@ -279,6 +279,80 @@
         }
       ],
       "status": "implemented-awaiting-review"
+    },
+    "final-qa": {
+      "at": "2026-12-17T23:45:42.531549+00:00",
+      "command": "record",
+      "stage": "final-qa",
+      "evidence": "User requested full rewrites, directory FAQ and final whole-site QA. Completed 50 articles, six FAQs, 348 viewport renders and 12 interaction checks. See reports/FINAL-SITE-QA.md; known facts and media/assistive gaps remain. No QA approval or deployment claimed.",
+      "fingerprints": {
+        "artifact_sha256": "6218fde53d897f82fc2362d89c8f1921edfa5150d2067ff2b3238f189171103c",
+        "input_sha256": "e3845ed973f5cd28e895e66aa83d61749a08ce8e296472dd1f920087e7fcdcd9",
+        "config_sha256": "f4d8f50f688a338e975e4745b735c3b10cad49a65e5a7797d6ac0174c48afc46"
+      },
+      "outputs": [
+        "reports/product-research.md",
+        "reports/product-research-continuation.md",
+        "research/product-candidates.json",
+        "reports/keyword-url-map.csv",
+        "reports/visual-proposal.md",
+        "reports/content-qa-report.md",
+        "reports/website-update-report.md",
+        "reports/build/quality-audit.json",
+        "reports/build/browser-evidence.json",
+        "screenshots/affiliate-v2/README.md",
+        "reports/seo-planning-review.md",
+        "research/article-outlines.json",
+        "reports/editorial-implementation-review.md",
+        "reports/evidence/2026-12-17/editorial-reading.json",
+        "reports/delegated-fact-review.md",
+        "data/verified-product-facts.json",
+        "research/field-review-ledger.json",
+        "reports/evidence/2026-12-17/delegated-facts-preview.json"
+      ],
+      "pending": [
+        {
+          "rule": "CARD-FACT-COVERAGE",
+          "status": "failed"
+        },
+        {
+          "rule": "CONTEXTUAL-RELEVANCE",
+          "status": "not_tested"
+        },
+        {
+          "rule": "KEYWORD-HEADING-PLAN",
+          "status": "not_tested"
+        },
+        {
+          "rule": "PRODUCT-SUMMARY",
+          "status": "failed"
+        },
+        {
+          "rule": "DIRECTORY-FAQ-MODULE",
+          "status": "failed"
+        },
+        {
+          "rule": "DIRECTORY-FAQ-RESEARCH",
+          "status": "not_tested"
+        },
+        {
+          "rule": "MODEL-FAQ-SPECIFICITY",
+          "status": "advisory"
+        },
+        {
+          "rule": "MEDIA-RIGHTS",
+          "status": "not_tested"
+        },
+        {
+          "rule": "GALLERY-COVERAGE",
+          "status": "advisory"
+        },
+        {
+          "rule": "CURRENT-BROWSER-EVIDENCE",
+          "status": "failed"
+        }
+      ],
+      "status": "implemented-awaiting-review"
     }
   },
   "history": [
@@ -819,6 +893,79 @@
       "fingerprints": {
         "artifact_sha256": "6218fde53d897f82fc2362d89c8f1921edfa5150d2067ff2b3238f189171103c",
         "input_sha256": "991ba75a766df756126ad0f09959bb25811e1d5b389c0d63eefd82110d52168e",
+        "config_sha256": "f4d8f50f688a338e975e4745b735c3b10cad49a65e5a7797d6ac0174c48afc46"
+      },
+      "outputs": [
+        "reports/product-research.md",
+        "reports/product-research-continuation.md",
+        "research/product-candidates.json",
+        "reports/keyword-url-map.csv",
+        "reports/visual-proposal.md",
+        "reports/content-qa-report.md",
+        "reports/website-update-report.md",
+        "reports/build/quality-audit.json",
+        "reports/build/browser-evidence.json",
+        "screenshots/affiliate-v2/README.md",
+        "reports/seo-planning-review.md",
+        "research/article-outlines.json",
+        "reports/editorial-implementation-review.md",
+        "reports/evidence/2026-12-17/editorial-reading.json",
+        "reports/delegated-fact-review.md",
+        "data/verified-product-facts.json",
+        "research/field-review-ledger.json",
+        "reports/evidence/2026-12-17/delegated-facts-preview.json"
+      ],
+      "pending": [
+        {
+          "rule": "CARD-FACT-COVERAGE",
+          "status": "failed"
+        },
+        {
+          "rule": "CONTEXTUAL-RELEVANCE",
+          "status": "not_tested"
+        },
+        {
+          "rule": "KEYWORD-HEADING-PLAN",
+          "status": "not_tested"
+        },
+        {
+          "rule": "PRODUCT-SUMMARY",
+          "status": "failed"
+        },
+        {
+          "rule": "DIRECTORY-FAQ-MODULE",
+          "status": "failed"
+        },
+        {
+          "rule": "DIRECTORY-FAQ-RESEARCH",
+          "status": "not_tested"
+        },
+        {
+          "rule": "MODEL-FAQ-SPECIFICITY",
+          "status": "advisory"
+        },
+        {
+          "rule": "MEDIA-RIGHTS",
+          "status": "not_tested"
+        },
+        {
+          "rule": "GALLERY-COVERAGE",
+          "status": "advisory"
+        },
+        {
+          "rule": "CURRENT-BROWSER-EVIDENCE",
+          "status": "failed"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T23:45:42.531549+00:00",
+      "command": "record",
+      "stage": "final-qa",
+      "evidence": "User requested full rewrites, directory FAQ and final whole-site QA. Completed 50 articles, six FAQs, 348 viewport renders and 12 interaction checks. See reports/FINAL-SITE-QA.md; known facts and media/assistive gaps remain. No QA approval or deployment claimed.",
+      "fingerprints": {
+        "artifact_sha256": "6218fde53d897f82fc2362d89c8f1921edfa5150d2067ff2b3238f189171103c",
+        "input_sha256": "e3845ed973f5cd28e895e66aa83d61749a08ce8e296472dd1f920087e7fcdcd9",
         "config_sha256": "f4d8f50f688a338e975e4745b735c3b10cad49a65e5a7797d6ac0174c48afc46"
       },
       "outputs": [

@@ -20,7 +20,7 @@ class ResearchPreview(unittest.TestCase):
 
  def test_quarantine_and_identity_scope(self):
   self.assertEqual(len(self.library['products']),50)
-  self.assertEqual(len(self.accepted),134)
+  self.assertEqual(len(self.accepted),135)
   self.assertEqual(sum(not p['facts'] for p in self.library['products'].values()),5)
   for field in self.accepted.values():
    self.assertFalse(field['publishable'])
@@ -55,7 +55,16 @@ class ResearchPreview(unittest.TestCase):
    # Heads differ only in robots; JSON-LD and affiliate tracking attributes remain original.
    h1=re.search(r'<head>.*?</head>',originals[name].read_text(encoding='utf8'),re.S).group().replace('content="index,follow"','content="noindex,nofollow"')
    h2=re.search(r'<head>.*?</head>',path.read_text(encoding='utf8'),re.S).group()
-   self.assertEqual(h1,h2,name)
+   strip_schema=lambda s:re.sub(r'<script type="application/ld\+json">.*?</script>','',s,flags=re.S)
+   self.assertEqual(strip_schema(h1),strip_schema(h2),name)
+   original_schema=[json.loads(s) for s in re.findall(r'<script type="application/ld\+json">(.*?)</script>',h1,re.S)]
+   actual_schema=[json.loads(s) for s in re.findall(r'<script type="application/ld\+json">(.*?)</script>',h2,re.S)]
+   def remove_article_copy(node):
+    if isinstance(node,dict):
+     return {key:remove_article_copy(value) for key,value in node.items() if not (node.get('@type')=='Article' and key in ['headline','citation'])}
+    if isinstance(node,list):return [remove_article_copy(value) for value in node]
+    return node
+   self.assertEqual(remove_article_copy(original_schema),remove_article_copy(actual_schema),name)
   self.assertNotIn('<loc>',(self.target/'sitemap.xml').read_text())
   self.assertIn('Disallow: /',(self.target/'robots.txt').read_text())
   self.assertNotIn('G-952F72ZS1J',(self.target/'assets/analytics.js').read_text())
