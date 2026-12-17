@@ -1,0 +1,16 @@
+{
+  "status": "user_confirmed_scope_not_fact_approval",
+  "date": "2026-12-17",
+  "confirmation": "保留全部型号、隔离争议字段",
+  "model_scope": "All 50 existing products; no removals or new product URLs",
+  "candidate_default": "needs_review",
+  "publishable_default": false,
+  "quarantine": [
+    "Conflicting capacity, dimensions, electrical specifications and coverage claims",
+    "Specifications attributed only to another model, generation or region",
+    "Unmatched ASIN-to-SKU identities, offer condition, accessories and warranty",
+    "Unconfirmed stock, current prices, image rights and customer-review conclusions"
+  ],
+  "integration": "Research remains separate from data/products.json and the production build. Text-match success never promotes a field. Previously published facts remain historical and are not represented as newly verified.",
+  "pending": "Semantic source review, exact variant attribution and explicit fact promotion before use in page content or schema"
+}

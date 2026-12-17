@@ -5,8 +5,8 @@ from pathlib import Path
 from quality_audit import ROOT,fingerprints,load
 FILE=ROOT/'workflow-state.json'
 def scope_hash(stage):
- paths={'research':['data/products.json','data/media-manifest.json','research/decision-context.json','research/claim-plan.json','research/product-candidates.json'],
-        'planning':['data/page-contract.json','reports/keyword-url-map.csv'],
+ paths={'research':['data/products.json','data/media-manifest.json','research/decision-context.json','research/claim-plan.json','research/product-candidates.json','research/field-isolation-policy.json'],
+        'planning':['data/page-contract.json','reports/keyword-url-map.csv','research/seo-seeds.json','research/heading-plan-draft.json','research/sitemap-plan.txt'],
         'visual':['build.py','src/style.css','product_presentation.py','DESIGN.md']}
  if stage=='qa':return hashlib.sha256(json.dumps(fingerprints(),sort_keys=True).encode()).hexdigest()
  h=hashlib.sha256()

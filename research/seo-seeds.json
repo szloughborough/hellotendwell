@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-17",
+  "market": "US",
+  "method": "Public web discovery and editorial intent mapping; not a geolocated Google ranking capture or Ahrefs query",
+  "metrics": {"volume": null, "difficulty": null, "parent_topic": null},
+  "ahrefs_status": "No Ahrefs questions tool or export available in this session; not queried",
+  "clusters": {
+    "robots": {"seed": "robot vacuum buying guide threshold clearance dock maintenance", "source": "https://blog.bestbuy.ca/wp-content/uploads/2024/08/Robot-Vacuum-Buying-Guide-Quick-Reference-Handout.pdf", "observation": "Space and dock maintenance are distinct buying questions."},
+    "floors": {"seed": "wet dry vacuum vs carpet cleaner hard floors buying guide", "source": "https://www.dyson.com/discover/insights/cleaning/tips/wet-and-dry-vacuum-or-a-wet-cleaner", "observation": "Floor washing and carpet extraction need separate intent treatment; exact model instructions govern compatibility."},
+    "pools": {"seed": "pool robot cleaner vs pool skimmer buying guide", "source": "https://beatbot.com/products/aquasense-2", "observation": "Existing model-source research distinguishes submerged cleaning from surface-skimming functions."},
+    "lawns": {"seed": "site.husqvarna.com us robotic lawn mower satellite trees EPOS requirements", "source": "https://www.husqvarna.com/us/learn-and-discover/epos/", "observation": "Navigation and installation deserve separate coverage from area and slope capacity."},
+    "laundry": {"seed": "site.energystar.gov clothes washer dryer buying guide heat pump ventless capacity", "source": "https://basc.pnnl.gov/diy-guides/install-ventless-clothes-dryer-or-combo-washer-dryer", "observation": "Ventless installation, heat-pump technology and combined washing/drying are different questions."},
+    "windows": {"seed": "site.ecovacs.com us winbot window cleaner frameless buying guide", "source": "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot", "observation": "Glass compatibility, station variants and setup should not be collapsed into a generic best-product claim."},
+    "dishes": {"seed": "site.homelabs.com countertop dishwasher water tank built in dishwasher installation", "source": "https://www.garvee.com/products/garvee-portable-dishwasher-dishwasher-countertop-with-pho-15i7w1kj", "observation": "Brand search did not resolve exact hOmeLabs identity; tank/faucet versus built-in installation remains an editorial distinction, not verified ASIN specifications."}
+  },
+  "faq_policy": "No FAQ selected or ranked from Ahrefs. No reputation/legitimacy questions. Future editorial FAQ must have answer evidence and be labelled editorial, not popular-search questions."
+}

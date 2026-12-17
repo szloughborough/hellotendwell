@@ -1,0 +1,1584 @@
+{
+  "status": "draft_not_render_input",
+  "market": "US",
+  "research_method": "Public web discovery and editorial intent mapping; not a geolocated Google ranking capture or Ahrefs query",
+  "metrics_available": false,
+  "note": "Not a completed heading deployment contract. Existing H2 coverage and article outlines remain pending. Model names are entity terms, not measured search demand.",
+  "pages": {
+    "/blog/best-robot-vacuum/": {
+      "cluster": "robots",
+      "keyword": "robot vacuum buying guide",
+      "intent_question": "Choose a robot vacuum for the whole home",
+      "page_type": "article",
+      "proposed_h1": "Robot vacuum buying guide",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://blog.bestbuy.ca/wp-content/uploads/2024/08/Robot-Vacuum-Buying-Guide-Quick-Reference-Handout.pdf",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/best-robot-vacuum-and-mop/": {
+      "cluster": "robots",
+      "keyword": "robot vacuum and mop",
+      "intent_question": "Evaluate combined vacuuming and mopping",
+      "page_type": "article",
+      "proposed_h1": "Robot vacuum and mop",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://blog.bestbuy.ca/wp-content/uploads/2024/08/Robot-Vacuum-Buying-Guide-Quick-Reference-Handout.pdf",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/best-robot-vacuum-for-pet-hair/": {
+      "cluster": "robots",
+      "keyword": "robot vacuum for pet hair",
+      "intent_question": "Plan for fur, brush cleaning and pet-related obstacles",
+      "page_type": "article",
+      "proposed_h1": "Robot vacuum for pet hair",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://blog.bestbuy.ca/wp-content/uploads/2024/08/Robot-Vacuum-Buying-Guide-Quick-Reference-Handout.pdf",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/best-robot-vacuum-for-carpet/": {
+      "cluster": "robots",
+      "keyword": "robot vacuum for carpet",
+      "intent_question": "Evaluate rugs, pile and mop separation",
+      "page_type": "article",
+      "proposed_h1": "Robot vacuum for carpet",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://blog.bestbuy.ca/wp-content/uploads/2024/08/Robot-Vacuum-Buying-Guide-Quick-Reference-Handout.pdf",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/best-robot-vacuum-for-hardwood-floors/": {
+      "cluster": "robots",
+      "keyword": "robot vacuum for hardwood floors",
+      "intent_question": "Evaluate water control and floor-care compatibility",
+      "page_type": "article",
+      "proposed_h1": "Robot vacuum for hardwood floors",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://blog.bestbuy.ca/wp-content/uploads/2024/08/Robot-Vacuum-Buying-Guide-Quick-Reference-Handout.pdf",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/robot-vacuum-self-emptying/": {
+      "cluster": "robots",
+      "keyword": "self emptying robot vacuum",
+      "intent_question": "Understand dock automation and remaining chores",
+      "page_type": "article",
+      "proposed_h1": "Self emptying robot vacuum",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://blog.bestbuy.ca/wp-content/uploads/2024/08/Robot-Vacuum-Buying-Guide-Quick-Reference-Handout.pdf",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/robot-vacuum-with-obstacle-avoidance/": {
+      "cluster": "robots",
+      "keyword": "robot vacuum obstacle avoidance",
+      "intent_question": "Understand obstacle claims and limitations",
+      "page_type": "article",
+      "proposed_h1": "Robot vacuum obstacle avoidance",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://blog.bestbuy.ca/wp-content/uploads/2024/08/Robot-Vacuum-Buying-Guide-Quick-Reference-Handout.pdf",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/roborock-vs-dreame/": {
+      "cluster": "robots",
+      "keyword": "Roborock vs Dreame",
+      "intent_question": "Compare brand ranges using specific model evidence",
+      "page_type": "article",
+      "proposed_h1": "Roborock vs Dreame",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://blog.bestbuy.ca/wp-content/uploads/2024/08/Robot-Vacuum-Buying-Guide-Quick-Reference-Handout.pdf",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/roborock-vs-ecovacs/": {
+      "cluster": "robots",
+      "keyword": "Roborock vs ECOVACS",
+      "intent_question": "Compare model approaches rather than declare a brand winner",
+      "page_type": "article",
+      "proposed_h1": "Roborock vs ECOVACS",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://blog.bestbuy.ca/wp-content/uploads/2024/08/Robot-Vacuum-Buying-Guide-Quick-Reference-Handout.pdf",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/roborock-saros-10r-robot-vacuum/": {
+      "cluster": "robots",
+      "keyword": "Roborock Saros 10R clearance",
+      "intent_question": "Plan furniture access and dock placement, not duplicate the product profile",
+      "page_type": "article",
+      "proposed_h1": "Roborock Saros 10R clearance",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://blog.bestbuy.ca/wp-content/uploads/2024/08/Robot-Vacuum-Buying-Guide-Quick-Reference-Handout.pdf",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/dreame-x50-ultra-robot-vacuum/": {
+      "cluster": "robots",
+      "keyword": "Dreame X50 Ultra maintenance",
+      "intent_question": "Understand ownership tasks, not duplicate the product profile",
+      "page_type": "article",
+      "proposed_h1": "Dreame X50 Ultra maintenance",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://blog.bestbuy.ca/wp-content/uploads/2024/08/Robot-Vacuum-Buying-Guide-Quick-Reference-Handout.pdf",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/robot-vacuum-not-charging/": {
+      "cluster": "robots",
+      "keyword": "robot vacuum not charging",
+      "intent_question": "Troubleshoot charging before replacing equipment",
+      "page_type": "article",
+      "proposed_h1": "Robot vacuum not charging",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://blog.bestbuy.ca/wp-content/uploads/2024/08/Robot-Vacuum-Buying-Guide-Quick-Reference-Handout.pdf",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/best-robot-lawn-mower/": {
+      "cluster": "lawns",
+      "keyword": "robot lawn mower buying guide",
+      "intent_question": "Choose navigation and capacity for the actual yard",
+      "page_type": "article",
+      "proposed_h1": "Robot lawn mower buying guide",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.husqvarna.com/us/learn-and-discover/epos/",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/best-robot-lawn-mower-for-1-acre/": {
+      "cluster": "lawns",
+      "keyword": "robot lawn mower for 1 acre",
+      "intent_question": "Assess usable coverage and operating schedule",
+      "page_type": "article",
+      "proposed_h1": "Robot lawn mower for 1 acre",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.husqvarna.com/us/learn-and-discover/epos/",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/robotic-lawn-mower-for-small-yards/": {
+      "cluster": "lawns",
+      "keyword": "robot lawn mower for small yards",
+      "intent_question": "Assess narrow spaces and installation burden",
+      "page_type": "article",
+      "proposed_h1": "Robot lawn mower for small yards",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.husqvarna.com/us/learn-and-discover/epos/",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/best-robot-lawn-mower-for-hills/": {
+      "cluster": "lawns",
+      "keyword": "robot lawn mower for hills",
+      "intent_question": "Interpret slopes and boundary limitations",
+      "page_type": "article",
+      "proposed_h1": "Robot lawn mower for hills",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.husqvarna.com/us/learn-and-discover/epos/",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/best-robot-lawn-mower-without-perimeter-wire/": {
+      "cluster": "lawns",
+      "keyword": "robot lawn mower without perimeter wire",
+      "intent_question": "Compare RTK, LiDAR and vision setup needs",
+      "page_type": "article",
+      "proposed_h1": "Robot lawn mower without perimeter wire",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.husqvarna.com/us/learn-and-discover/epos/",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/goat-o1000-rtk-robot-lawn-mower-garage/": {
+      "cluster": "lawns",
+      "keyword": "GOAT O1000 RTK garage compatibility",
+      "intent_question": "Separate mower specifications from garage bundle contents",
+      "page_type": "article",
+      "proposed_h1": "GOAT O1000 RTK garage compatibility",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.husqvarna.com/us/learn-and-discover/epos/",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/dreame-a3-awd-pro-robot-lawn-mower/": {
+      "cluster": "lawns",
+      "keyword": "Dreame A3 AWD Pro capacity versions",
+      "intent_question": "Choose between explicitly identified capacity variants",
+      "page_type": "article",
+      "proposed_h1": "Dreame A3 AWD Pro capacity versions",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.husqvarna.com/us/learn-and-discover/epos/",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/mammotion-luba-3-awd-robotic-lawn-mower/": {
+      "cluster": "lawns",
+      "keyword": "Mammotion LUBA 3 AWD buying guide",
+      "intent_question": "Evaluate this external model with separately sourced documentation",
+      "page_type": "article",
+      "proposed_h1": "Mammotion LUBA 3 AWD buying guide",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.husqvarna.com/us/learn-and-discover/epos/",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/best-robotic-pool-cleaner/": {
+      "cluster": "pools",
+      "keyword": "robotic pool cleaner buying guide",
+      "intent_question": "Choose coverage, filtration and retrieval for a pool",
+      "page_type": "article",
+      "proposed_h1": "Robotic pool cleaner buying guide",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://beatbot.com/products/aquasense-2",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/cordless-robotic-pool-cleaner/": {
+      "cluster": "pools",
+      "keyword": "cordless robotic pool cleaner",
+      "intent_question": "Evaluate charging and retrieval tradeoffs",
+      "page_type": "article",
+      "proposed_h1": "Cordless robotic pool cleaner",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://beatbot.com/products/aquasense-2",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/robotic-pool-cleaners-for-inground-pools/": {
+      "cluster": "pools",
+      "keyword": "robotic pool cleaner for inground pools",
+      "intent_question": "Match pool finish, shape and cleaning coverage",
+      "page_type": "article",
+      "proposed_h1": "Robotic pool cleaner for inground pools",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://beatbot.com/products/aquasense-2",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/robotic-pool-cleaners-for-above-ground-pools/": {
+      "cluster": "pools",
+      "keyword": "robotic pool cleaner for above ground pools",
+      "intent_question": "Check liner and wall compatibility before selection",
+      "page_type": "article",
+      "proposed_h1": "Robotic pool cleaner for above ground pools",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://beatbot.com/products/aquasense-2",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/robotic-pool-skimmer/": {
+      "cluster": "pools",
+      "keyword": "robotic pool skimmer",
+      "intent_question": "Distinguish floating debris removal from submerged cleaning",
+      "page_type": "article",
+      "proposed_h1": "Robotic pool skimmer",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://beatbot.com/products/aquasense-2",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/beatbot-vs-aiper/": {
+      "cluster": "pools",
+      "keyword": "Beatbot vs Aiper",
+      "intent_question": "Compare models performing the same pool-cleaning task",
+      "page_type": "article",
+      "proposed_h1": "Beatbot vs Aiper",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://beatbot.com/products/aquasense-2",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/beatbot-vs-dolphin/": {
+      "cluster": "pools",
+      "keyword": "Beatbot vs Dolphin",
+      "intent_question": "Compare cordless and corded ownership approaches",
+      "page_type": "article",
+      "proposed_h1": "Beatbot vs Dolphin",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://beatbot.com/products/aquasense-2",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/pool-robot-vs-suction-cleaner/": {
+      "cluster": "pools",
+      "keyword": "robotic pool cleaner vs suction cleaner",
+      "intent_question": "Compare installation and operating dependencies",
+      "page_type": "article",
+      "proposed_h1": "Robotic pool cleaner vs suction cleaner",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://beatbot.com/products/aquasense-2",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/best-washer-dryer-combo/": {
+      "cluster": "laundry",
+      "keyword": "washer dryer combo buying guide",
+      "intent_question": "Choose a combined washer/dryer for household loads",
+      "page_type": "article",
+      "proposed_h1": "Washer dryer combo buying guide",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://basc.pnnl.gov/diy-guides/install-ventless-clothes-dryer-or-combo-washer-dryer",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/ventless-washer-dryer-combo/": {
+      "cluster": "laundry",
+      "keyword": "ventless washer dryer combo",
+      "intent_question": "Understand installation and drying requirements",
+      "page_type": "article",
+      "proposed_h1": "Ventless washer dryer combo",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://basc.pnnl.gov/diy-guides/install-ventless-clothes-dryer-or-combo-washer-dryer",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/heat-pump-dryer/": {
+      "cluster": "laundry",
+      "keyword": "heat pump dryer",
+      "intent_question": "Understand technology and maintenance independently of combo machines",
+      "page_type": "article",
+      "proposed_h1": "Heat pump dryer",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://basc.pnnl.gov/diy-guides/install-ventless-clothes-dryer-or-combo-washer-dryer",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/compact-washer-and-dryer/": {
+      "cluster": "laundry",
+      "keyword": "compact washer and dryer",
+      "intent_question": "Plan a separate compact pair and stacking space",
+      "page_type": "article",
+      "proposed_h1": "Compact washer and dryer",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://basc.pnnl.gov/diy-guides/install-ventless-clothes-dryer-or-combo-washer-dryer",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/washer-dryer-combo-for-apartment/": {
+      "cluster": "laundry",
+      "keyword": "washer dryer combo for apartment",
+      "intent_question": "Check tenancy, connections and installation constraints",
+      "page_type": "article",
+      "proposed_h1": "Washer dryer combo for apartment",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://basc.pnnl.gov/diy-guides/install-ventless-clothes-dryer-or-combo-washer-dryer",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/washer-dryer-combo-vs-separate/": {
+      "cluster": "laundry",
+      "keyword": "washer dryer combo vs separate",
+      "intent_question": "Compare throughput, space and household routines",
+      "page_type": "article",
+      "proposed_h1": "Washer dryer combo vs separate",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://basc.pnnl.gov/diy-guides/install-ventless-clothes-dryer-or-combo-washer-dryer",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/heat-pump-dryer-vs-vented-dryer/": {
+      "cluster": "laundry",
+      "keyword": "heat pump dryer vs vented dryer",
+      "intent_question": "Compare ventilation and ownership tradeoffs",
+      "page_type": "article",
+      "proposed_h1": "Heat pump dryer vs vented dryer",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://basc.pnnl.gov/diy-guides/install-ventless-clothes-dryer-or-combo-washer-dryer",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/midea-washer-dryer-combo/": {
+      "cluster": "laundry",
+      "keyword": "Midea washer dryer combo models",
+      "intent_question": "Distinguish the brand model range and installation requirements",
+      "page_type": "article",
+      "proposed_h1": "Midea washer dryer combo models",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://basc.pnnl.gov/diy-guides/install-ventless-clothes-dryer-or-combo-washer-dryer",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/vacuum-mop-combo/": {
+      "cluster": "floors",
+      "keyword": "vacuum mop combo",
+      "intent_question": "Choose a hard-floor washing format",
+      "page_type": "article",
+      "proposed_h1": "Vacuum mop combo",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.dyson.com/discover/insights/cleaning/tips/wet-and-dry-vacuum-or-a-wet-cleaner",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/cordless-wet-dry-vacuum/": {
+      "cluster": "floors",
+      "keyword": "cordless wet dry vacuum",
+      "intent_question": "Distinguish floor washers from utility wet/dry vacuums",
+      "page_type": "article",
+      "proposed_h1": "Cordless wet dry vacuum",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.dyson.com/discover/insights/cleaning/tips/wet-and-dry-vacuum-or-a-wet-cleaner",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/steam-vacuum-cleaner/": {
+      "cluster": "floors",
+      "keyword": "steam vacuum cleaner",
+      "intent_question": "Clarify steam washing versus suction and extraction",
+      "page_type": "article",
+      "proposed_h1": "Steam vacuum cleaner",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.dyson.com/discover/insights/cleaning/tips/wet-and-dry-vacuum-or-a-wet-cleaner",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/best-carpet-cleaner-machine/": {
+      "cluster": "floors",
+      "keyword": "carpet cleaner machine buying guide",
+      "intent_question": "Choose carpet extraction equipment, separate from floor washers",
+      "page_type": "article",
+      "proposed_h1": "Carpet cleaner machine buying guide",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.dyson.com/discover/insights/cleaning/tips/wet-and-dry-vacuum-or-a-wet-cleaner",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/best-carpet-cleaner-for-pets/": {
+      "cluster": "floors",
+      "keyword": "carpet cleaner for pets",
+      "intent_question": "Plan pet-stain extraction and after-use cleaning",
+      "page_type": "article",
+      "proposed_h1": "Carpet cleaner for pets",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.dyson.com/discover/insights/cleaning/tips/wet-and-dry-vacuum-or-a-wet-cleaner",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/tineco-vacuum-mop-reviews/": {
+      "cluster": "floors",
+      "keyword": "Tineco vacuum mop models",
+      "intent_question": "Compare exact models from separate manufacturer research",
+      "page_type": "article",
+      "proposed_h1": "Tineco vacuum mop models",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.dyson.com/discover/insights/cleaning/tips/wet-and-dry-vacuum-or-a-wet-cleaner",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/wet-dry-vacuum-vs-steam-mop/": {
+      "cluster": "floors",
+      "keyword": "wet dry vacuum vs steam mop",
+      "intent_question": "Choose a cleaning method for the floor-care instructions",
+      "page_type": "article",
+      "proposed_h1": "Wet dry vacuum vs steam mop",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.dyson.com/discover/insights/cleaning/tips/wet-and-dry-vacuum-or-a-wet-cleaner",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/best-window-cleaning-robot/": {
+      "cluster": "windows",
+      "keyword": "window cleaning robot buying guide",
+      "intent_question": "Check glass layout, access and setup requirements",
+      "page_type": "article",
+      "proposed_h1": "Window cleaning robot buying guide",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/ecovacs-winbot-w3-omni-robot-window/": {
+      "cluster": "windows",
+      "keyword": "WINBOT W3 OMNI setup",
+      "intent_question": "Plan placement and pad care, separate from the model profile",
+      "page_type": "article",
+      "proposed_h1": "WINBOT W3 OMNI setup",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/ecovacs-winbot-w2s-robot-window/": {
+      "cluster": "windows",
+      "keyword": "WINBOT W2S station differences",
+      "intent_question": "Identify the exact station variant before comparing",
+      "page_type": "article",
+      "proposed_h1": "WINBOT W2S station differences",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/portable-dishwasher/": {
+      "cluster": "dishes",
+      "keyword": "portable dishwasher",
+      "intent_question": "Compare movable formats and connection requirements",
+      "page_type": "article",
+      "proposed_h1": "Portable dishwasher",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.garvee.com/products/garvee-portable-dishwasher-dishwasher-countertop-with-pho-15i7w1kj",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/countertop-dishwasher/": {
+      "cluster": "dishes",
+      "keyword": "countertop dishwasher",
+      "intent_question": "Choose tank or faucet installation on a counter",
+      "page_type": "article",
+      "proposed_h1": "Countertop dishwasher",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.garvee.com/products/garvee-portable-dishwasher-dishwasher-countertop-with-pho-15i7w1kj",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/drawer-dishwasher/": {
+      "cluster": "dishes",
+      "keyword": "drawer dishwasher",
+      "intent_question": "Assess drawer layout and cabinet installation",
+      "page_type": "article",
+      "proposed_h1": "Drawer dishwasher",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.garvee.com/products/garvee-portable-dishwasher-dishwasher-countertop-with-pho-15i7w1kj",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/blog/built-in-dishwasher/": {
+      "cluster": "dishes",
+      "keyword": "built in dishwasher buying guide",
+      "intent_question": "Plan fixed cabinet fit and installation scope",
+      "page_type": "article",
+      "proposed_h1": "Built in dishwasher buying guide",
+      "h2": {},
+      "content_action": "Rewrite only after approved outline and source review; preserve URL and metadata",
+      "source": "https://www.garvee.com/products/garvee-portable-dishwasher-dishwasher-countertop-with-pho-15i7w1kj",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/products/roborock-saros-10r/": {
+      "cluster": "robots",
+      "keyword": "Roborock Saros 10R",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Roborock Saros 10R",
+      "h2": {
+        "fit": "Is Roborock Saros 10R suited to your home?",
+        "specifications": "Roborock Saros 10R specifications and conditions",
+        "maintenance": "Using and maintaining Roborock Saros 10R",
+        "alternatives": "Alternatives to Roborock Saros 10R",
+        "purchase": "Check the Roborock Saros 10R configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0DHCJ571Z",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/roborock-saros-10/": {
+      "cluster": "robots",
+      "keyword": "Roborock Saros 10",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Roborock Saros 10",
+      "h2": {
+        "fit": "Is Roborock Saros 10 suited to your home?",
+        "specifications": "Roborock Saros 10 specifications and conditions",
+        "maintenance": "Using and maintaining Roborock Saros 10",
+        "alternatives": "Alternatives to Roborock Saros 10",
+        "purchase": "Check the Roborock Saros 10 configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0DLH247PS",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/roborock-qrevo-curv/": {
+      "cluster": "robots",
+      "keyword": "Roborock Qrevo Curv",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Roborock Qrevo Curv",
+      "h2": {
+        "fit": "Is Roborock Qrevo Curv suited to your home?",
+        "specifications": "Roborock Qrevo Curv specifications and conditions",
+        "maintenance": "Using and maintaining Roborock Qrevo Curv",
+        "alternatives": "Alternatives to Roborock Qrevo Curv",
+        "purchase": "Check the Roborock Qrevo Curv configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0D81675BQ",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/roborock-qrevo-maxv/": {
+      "cluster": "robots",
+      "keyword": "Roborock Qrevo MaxV",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Roborock Qrevo MaxV",
+      "h2": {
+        "fit": "Is Roborock Qrevo MaxV suited to your home?",
+        "specifications": "Roborock Qrevo MaxV specifications and conditions",
+        "maintenance": "Using and maintaining Roborock Qrevo MaxV",
+        "alternatives": "Alternatives to Roborock Qrevo MaxV",
+        "purchase": "Check the Roborock Qrevo MaxV configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0CQ7JCN6Z",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/roborock-qrevo-pro/": {
+      "cluster": "robots",
+      "keyword": "Roborock Qrevo Pro",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Roborock Qrevo Pro",
+      "h2": {
+        "fit": "Is Roborock Qrevo Pro suited to your home?",
+        "specifications": "Roborock Qrevo Pro specifications and conditions",
+        "maintenance": "Using and maintaining Roborock Qrevo Pro",
+        "alternatives": "Alternatives to Roborock Qrevo Pro",
+        "purchase": "Check the Roborock Qrevo Pro configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0FJLBTLZW",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/roborock-qrevo-slim/": {
+      "cluster": "robots",
+      "keyword": "Roborock Qrevo Slim",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Roborock Qrevo Slim",
+      "h2": {
+        "fit": "Is Roborock Qrevo Slim suited to your home?",
+        "specifications": "Roborock Qrevo Slim specifications and conditions",
+        "maintenance": "Using and maintaining Roborock Qrevo Slim",
+        "alternatives": "Alternatives to Roborock Qrevo Slim",
+        "purchase": "Check the Roborock Qrevo Slim configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0DBQNYQ5M",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/dreame-x50-ultra/": {
+      "cluster": "robots",
+      "keyword": "Dreame X50 Ultra",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Dreame X50 Ultra",
+      "h2": {
+        "fit": "Is Dreame X50 Ultra suited to your home?",
+        "specifications": "Dreame X50 Ultra specifications and conditions",
+        "maintenance": "Using and maintaining Dreame X50 Ultra",
+        "alternatives": "Alternatives to Dreame X50 Ultra",
+        "purchase": "Check the Dreame X50 Ultra configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0DM5J52GC",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/dreame-x40-ultra/": {
+      "cluster": "robots",
+      "keyword": "Dreame X40 Ultra",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Dreame X40 Ultra",
+      "h2": {
+        "fit": "Is Dreame X40 Ultra suited to your home?",
+        "specifications": "Dreame X40 Ultra specifications and conditions",
+        "maintenance": "Using and maintaining Dreame X40 Ultra",
+        "alternatives": "Alternatives to Dreame X40 Ultra",
+        "purchase": "Check the Dreame X40 Ultra configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0DZHNSL1H",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/dreame-l50-ultra/": {
+      "cluster": "robots",
+      "keyword": "Dreame L50 Ultra",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Dreame L50 Ultra",
+      "h2": {
+        "fit": "Is Dreame L50 Ultra suited to your home?",
+        "specifications": "Dreame L50 Ultra specifications and conditions",
+        "maintenance": "Using and maintaining Dreame L50 Ultra",
+        "alternatives": "Alternatives to Dreame L50 Ultra",
+        "purchase": "Check the Dreame L50 Ultra configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0F3J6FR1H",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/dreame-l40s-ultra-ae/": {
+      "cluster": "robots",
+      "keyword": "Dreame L40s Ultra AE",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Dreame L40s Ultra AE",
+      "h2": {
+        "fit": "Is Dreame L40s Ultra AE suited to your home?",
+        "specifications": "Dreame L40s Ultra AE specifications and conditions",
+        "maintenance": "Using and maintaining Dreame L40s Ultra AE",
+        "alternatives": "Alternatives to Dreame L40s Ultra AE",
+        "purchase": "Check the Dreame L40s Ultra AE configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0F32THV6T",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/dreame-d20-pro-plus/": {
+      "cluster": "robots",
+      "keyword": "Dreame D20 Pro Plus",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Dreame D20 Pro Plus",
+      "h2": {
+        "fit": "Is Dreame D20 Pro Plus suited to your home?",
+        "specifications": "Dreame D20 Pro Plus specifications and conditions",
+        "maintenance": "Using and maintaining Dreame D20 Pro Plus",
+        "alternatives": "Alternatives to Dreame D20 Pro Plus",
+        "purchase": "Check the Dreame D20 Pro Plus configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0F3BXY5M1",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/dreame-aqua10-ultra-roller-complete/": {
+      "cluster": "robots",
+      "keyword": "Dreame Aqua10 Ultra Roller Complete",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Dreame Aqua10 Ultra Roller Complete",
+      "h2": {
+        "fit": "Is Dreame Aqua10 Ultra Roller Complete suited to your home?",
+        "specifications": "Dreame Aqua10 Ultra Roller Complete specifications and conditions",
+        "maintenance": "Using and maintaining Dreame Aqua10 Ultra Roller Complete",
+        "alternatives": "Alternatives to Dreame Aqua10 Ultra Roller Complete",
+        "purchase": "Check the Dreame Aqua10 Ultra Roller Complete configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0F9PHS282",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/ecovacs-deebot-x8-pro-omni/": {
+      "cluster": "robots",
+      "keyword": "ECOVACS DEEBOT X8 PRO OMNI",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "ECOVACS DEEBOT X8 PRO OMNI",
+      "h2": {
+        "fit": "Is ECOVACS DEEBOT X8 PRO OMNI suited to your home?",
+        "specifications": "ECOVACS DEEBOT X8 PRO OMNI specifications and conditions",
+        "maintenance": "Using and maintaining ECOVACS DEEBOT X8 PRO OMNI",
+        "alternatives": "Alternatives to ECOVACS DEEBOT X8 PRO OMNI",
+        "purchase": "Check the ECOVACS DEEBOT X8 PRO OMNI configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0DR8NJMCJ",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/ecovacs-deebot-x9-pro-omni/": {
+      "cluster": "robots",
+      "keyword": "ECOVACS DEEBOT X9 PRO OMNI",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "ECOVACS DEEBOT X9 PRO OMNI",
+      "h2": {
+        "fit": "Is ECOVACS DEEBOT X9 PRO OMNI suited to your home?",
+        "specifications": "ECOVACS DEEBOT X9 PRO OMNI specifications and conditions",
+        "maintenance": "Using and maintaining ECOVACS DEEBOT X9 PRO OMNI",
+        "alternatives": "Alternatives to ECOVACS DEEBOT X9 PRO OMNI",
+        "purchase": "Check the ECOVACS DEEBOT X9 PRO OMNI configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0DZXFNVQ2",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/ecovacs-deebot-t50-pro-omni/": {
+      "cluster": "robots",
+      "keyword": "ECOVACS DEEBOT T50 PRO OMNI",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "ECOVACS DEEBOT T50 PRO OMNI",
+      "h2": {
+        "fit": "Is ECOVACS DEEBOT T50 PRO OMNI suited to your home?",
+        "specifications": "ECOVACS DEEBOT T50 PRO OMNI specifications and conditions",
+        "maintenance": "Using and maintaining ECOVACS DEEBOT T50 PRO OMNI",
+        "alternatives": "Alternatives to ECOVACS DEEBOT T50 PRO OMNI",
+        "purchase": "Check the ECOVACS DEEBOT T50 PRO OMNI configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0DSB92P1N",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/lefant-m5-pro/": {
+      "cluster": "robots",
+      "keyword": "Lefant M5 Pro",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Lefant M5 Pro",
+      "h2": {
+        "fit": "Is Lefant M5 Pro suited to your home?",
+        "specifications": "Lefant M5 Pro specifications and conditions",
+        "maintenance": "Using and maintaining Lefant M5 Pro",
+        "alternatives": "Alternatives to Lefant M5 Pro",
+        "purchase": "Check the Lefant M5 Pro configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0G4RK6QZX",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/dreame-h15-pro/": {
+      "cluster": "floors",
+      "keyword": "Dreame H15 Pro",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Dreame H15 Pro",
+      "h2": {
+        "fit": "Is Dreame H15 Pro suited to your home?",
+        "specifications": "Dreame H15 Pro specifications and conditions",
+        "maintenance": "Using and maintaining Dreame H15 Pro",
+        "alternatives": "Alternatives to Dreame H15 Pro",
+        "purchase": "Check the Dreame H15 Pro configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0F138D56C",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/dreame-h14-pro/": {
+      "cluster": "floors",
+      "keyword": "Dreame H14 Pro",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Dreame H14 Pro",
+      "h2": {
+        "fit": "Is Dreame H14 Pro suited to your home?",
+        "specifications": "Dreame H14 Pro specifications and conditions",
+        "maintenance": "Using and maintaining Dreame H14 Pro",
+        "alternatives": "Alternatives to Dreame H14 Pro",
+        "purchase": "Check the Dreame H14 Pro configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0CXD5YDTF",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/dreame-h15-pro-carpetflex/": {
+      "cluster": "floors",
+      "keyword": "Dreame H15 Pro CarpetFlex",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Dreame H15 Pro CarpetFlex",
+      "h2": {
+        "fit": "Is Dreame H15 Pro CarpetFlex suited to your home?",
+        "specifications": "Dreame H15 Pro CarpetFlex specifications and conditions",
+        "maintenance": "Using and maintaining Dreame H15 Pro CarpetFlex",
+        "alternatives": "Alternatives to Dreame H15 Pro CarpetFlex",
+        "purchase": "Check the Dreame H15 Pro CarpetFlex configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0FLJPZD5B",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/roborock-f25-combo/": {
+      "cluster": "floors",
+      "keyword": "Roborock F25 Combo",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Roborock F25 Combo",
+      "h2": {
+        "fit": "Is Roborock F25 Combo suited to your home?",
+        "specifications": "Roborock F25 Combo specifications and conditions",
+        "maintenance": "Using and maintaining Roborock F25 Combo",
+        "alternatives": "Alternatives to Roborock F25 Combo",
+        "purchase": "Check the Roborock F25 Combo configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0DK4QTRF5",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/roborock-f25-ultra/": {
+      "cluster": "floors",
+      "keyword": "Roborock F25 Ultra",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Roborock F25 Ultra",
+      "h2": {
+        "fit": "Is Roborock F25 Ultra suited to your home?",
+        "specifications": "Roborock F25 Ultra specifications and conditions",
+        "maintenance": "Using and maintaining Roborock F25 Ultra",
+        "alternatives": "Alternatives to Roborock F25 Ultra",
+        "purchase": "Check the Roborock F25 Ultra configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0FHHRXJ56",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/roborock-f25-xt/": {
+      "cluster": "floors",
+      "keyword": "Roborock F25 XT",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Roborock F25 XT",
+      "h2": {
+        "fit": "Is Roborock F25 XT suited to your home?",
+        "specifications": "Roborock F25 XT specifications and conditions",
+        "maintenance": "Using and maintaining Roborock F25 XT",
+        "alternatives": "Alternatives to Roborock F25 XT",
+        "purchase": "Check the Roborock F25 XT configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0DHTW17RR",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/midea-mlh25n7bww-washer/": {
+      "cluster": "laundry",
+      "keyword": "Midea MLH25N7BWW Washer",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Midea MLH25N7BWW Washer",
+      "h2": {
+        "fit": "Is Midea MLH25N7BWW Washer suited to your home?",
+        "specifications": "Midea MLH25N7BWW Washer specifications and conditions",
+        "maintenance": "Using and maintaining Midea MLH25N7BWW Washer",
+        "alternatives": "Alternatives to Midea MLH25N7BWW Washer",
+        "purchase": "Check the Midea MLH25N7BWW Washer configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0BJ73MYQY",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/midea-mltw37a1bww-washer/": {
+      "cluster": "laundry",
+      "keyword": "Midea MLTW37A1BWW Washer",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Midea MLTW37A1BWW Washer",
+      "h2": {
+        "fit": "Is Midea MLTW37A1BWW Washer suited to your home?",
+        "specifications": "Midea MLTW37A1BWW Washer specifications and conditions",
+        "maintenance": "Using and maintaining Midea MLTW37A1BWW Washer",
+        "alternatives": "Alternatives to Midea MLTW37A1BWW Washer",
+        "purchase": "Check the Midea MLTW37A1BWW Washer configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0C7CGMHCZ",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/midea-mlte37n1bww-electric-dryer/": {
+      "cluster": "laundry",
+      "keyword": "Midea MLTE37N1BWW Electric Dryer",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Midea MLTE37N1BWW Electric Dryer",
+      "h2": {
+        "fit": "Is Midea MLTE37N1BWW Electric Dryer suited to your home?",
+        "specifications": "Midea MLTE37N1BWW Electric Dryer specifications and conditions",
+        "maintenance": "Using and maintaining Midea MLTE37N1BWW Electric Dryer",
+        "alternatives": "Alternatives to Midea MLTE37N1BWW Electric Dryer",
+        "purchase": "Check the Midea MLTE37N1BWW Electric Dryer configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0C7CL53CS",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/midea-2-7-cu-ft-washer-dryer-combo/": {
+      "cluster": "laundry",
+      "keyword": "Midea 2.7 cu. ft. Washer Dryer Combo",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Midea 2.7 cu. ft. Washer Dryer Combo",
+      "h2": {
+        "fit": "Is Midea 2.7 cu. ft. Washer Dryer Combo suited to your home?",
+        "specifications": "Midea 2.7 cu. ft. Washer Dryer Combo specifications and conditions",
+        "maintenance": "Using and maintaining Midea 2.7 cu. ft. Washer Dryer Combo",
+        "alternatives": "Alternatives to Midea 2.7 cu. ft. Washer Dryer Combo",
+        "purchase": "Check the Midea 2.7 cu. ft. Washer Dryer Combo configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0CX518TCS",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/midea-mltg37n1bww-gas-dryer/": {
+      "cluster": "laundry",
+      "keyword": "Midea MLTG37N1BWW Gas Dryer",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Midea MLTG37N1BWW Gas Dryer",
+      "h2": {
+        "fit": "Is Midea MLTG37N1BWW Gas Dryer suited to your home?",
+        "specifications": "Midea MLTG37N1BWW Gas Dryer specifications and conditions",
+        "maintenance": "Using and maintaining Midea MLTG37N1BWW Gas Dryer",
+        "alternatives": "Alternatives to Midea MLTG37N1BWW Gas Dryer",
+        "purchase": "Check the Midea MLTG37N1BWW Gas Dryer configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0C7CJ8WJM",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/midea-mlg45n1aww-gas-dryer/": {
+      "cluster": "laundry",
+      "keyword": "Midea MLG45N1AWW Gas Dryer",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Midea MLG45N1AWW Gas Dryer",
+      "h2": {
+        "fit": "Is Midea MLG45N1AWW Gas Dryer suited to your home?",
+        "specifications": "Midea MLG45N1AWW Gas Dryer specifications and conditions",
+        "maintenance": "Using and maintaining Midea MLG45N1AWW Gas Dryer",
+        "alternatives": "Alternatives to Midea MLG45N1AWW Gas Dryer",
+        "purchase": "Check the Midea MLG45N1AWW Gas Dryer configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B08675L7TK",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/midea-4-4-cu-ft-heat-pump-dryer/": {
+      "cluster": "laundry",
+      "keyword": "Midea 4.4 cu. ft. Heat Pump Dryer",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Midea 4.4 cu. ft. Heat Pump Dryer",
+      "h2": {
+        "fit": "Is Midea 4.4 cu. ft. Heat Pump Dryer suited to your home?",
+        "specifications": "Midea 4.4 cu. ft. Heat Pump Dryer specifications and conditions",
+        "maintenance": "Using and maintaining Midea 4.4 cu. ft. Heat Pump Dryer",
+        "alternatives": "Alternatives to Midea 4.4 cu. ft. Heat Pump Dryer",
+        "purchase": "Check the Midea 4.4 cu. ft. Heat Pump Dryer configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0BJ6ZCHWX",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/ecovacs-winbot-w3-omni/": {
+      "cluster": "windows",
+      "keyword": "ECOVACS WINBOT W3 OMNI",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "ECOVACS WINBOT W3 OMNI",
+      "h2": {
+        "fit": "Is ECOVACS WINBOT W3 OMNI suited to your home?",
+        "specifications": "ECOVACS WINBOT W3 OMNI specifications and conditions",
+        "maintenance": "Using and maintaining ECOVACS WINBOT W3 OMNI",
+        "alternatives": "Alternatives to ECOVACS WINBOT W3 OMNI",
+        "purchase": "Check the ECOVACS WINBOT W3 OMNI configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0GJDQ59J1",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/ecovacs-winbot-w2s-omni/": {
+      "cluster": "windows",
+      "keyword": "ECOVACS WINBOT W2S OMNI",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "ECOVACS WINBOT W2S OMNI",
+      "h2": {
+        "fit": "Is ECOVACS WINBOT W2S OMNI suited to your home?",
+        "specifications": "ECOVACS WINBOT W2S OMNI specifications and conditions",
+        "maintenance": "Using and maintaining ECOVACS WINBOT W2S OMNI",
+        "alternatives": "Alternatives to ECOVACS WINBOT W2S OMNI",
+        "purchase": "Check the ECOVACS WINBOT W2S OMNI configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0G5XYX1VH",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/ecovacs-winbot-w2-pro-omni/": {
+      "cluster": "windows",
+      "keyword": "ECOVACS WINBOT W2 PRO OMNI",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "ECOVACS WINBOT W2 PRO OMNI",
+      "h2": {
+        "fit": "Is ECOVACS WINBOT W2 PRO OMNI suited to your home?",
+        "specifications": "ECOVACS WINBOT W2 PRO OMNI specifications and conditions",
+        "maintenance": "Using and maintaining ECOVACS WINBOT W2 PRO OMNI",
+        "alternatives": "Alternatives to ECOVACS WINBOT W2 PRO OMNI",
+        "purchase": "Check the ECOVACS WINBOT W2 PRO OMNI configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0DR8Y4VF9",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/dreame-a3-awd-pro-3500/": {
+      "cluster": "lawns",
+      "keyword": "Dreame A3 AWD Pro 3500",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Dreame A3 AWD Pro 3500",
+      "h2": {
+        "fit": "Is Dreame A3 AWD Pro 3500 suited to your home?",
+        "specifications": "Dreame A3 AWD Pro 3500 specifications and conditions",
+        "maintenance": "Using and maintaining Dreame A3 AWD Pro 3500",
+        "alternatives": "Alternatives to Dreame A3 AWD Pro 3500",
+        "purchase": "Check the Dreame A3 AWD Pro 3500 configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0GR8TQHV9",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/dreame-a3-awd-1000/": {
+      "cluster": "lawns",
+      "keyword": "Dreame A3 AWD 1000",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Dreame A3 AWD 1000",
+      "h2": {
+        "fit": "Is Dreame A3 AWD 1000 suited to your home?",
+        "specifications": "Dreame A3 AWD 1000 specifications and conditions",
+        "maintenance": "Using and maintaining Dreame A3 AWD 1000",
+        "alternatives": "Alternatives to Dreame A3 AWD 1000",
+        "purchase": "Check the Dreame A3 AWD 1000 configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0GTM1CG6X",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/dreame-a3-awd-2000/": {
+      "cluster": "lawns",
+      "keyword": "Dreame A3 AWD 2000",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Dreame A3 AWD 2000",
+      "h2": {
+        "fit": "Is Dreame A3 AWD 2000 suited to your home?",
+        "specifications": "Dreame A3 AWD 2000 specifications and conditions",
+        "maintenance": "Using and maintaining Dreame A3 AWD 2000",
+        "alternatives": "Alternatives to Dreame A3 AWD 2000",
+        "purchase": "Check the Dreame A3 AWD 2000 configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0GTTMZTD7",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/ecovacs-goat-o1000-lidar-pro/": {
+      "cluster": "lawns",
+      "keyword": "ECOVACS GOAT O1000 LiDAR PRO",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "ECOVACS GOAT O1000 LiDAR PRO",
+      "h2": {
+        "fit": "Is ECOVACS GOAT O1000 LiDAR PRO suited to your home?",
+        "specifications": "ECOVACS GOAT O1000 LiDAR PRO specifications and conditions",
+        "maintenance": "Using and maintaining ECOVACS GOAT O1000 LiDAR PRO",
+        "alternatives": "Alternatives to ECOVACS GOAT O1000 LiDAR PRO",
+        "purchase": "Check the ECOVACS GOAT O1000 LiDAR PRO configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0H4QG6HD4",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/ecovacs-goat-o1000-rtk/": {
+      "cluster": "lawns",
+      "keyword": "ECOVACS GOAT O1000 RTK",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "ECOVACS GOAT O1000 RTK",
+      "h2": {
+        "fit": "Is ECOVACS GOAT O1000 RTK suited to your home?",
+        "specifications": "ECOVACS GOAT O1000 RTK specifications and conditions",
+        "maintenance": "Using and maintaining ECOVACS GOAT O1000 RTK",
+        "alternatives": "Alternatives to ECOVACS GOAT O1000 RTK",
+        "purchase": "Check the ECOVACS GOAT O1000 RTK configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0DRG2HMD2",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/ecovacs-goat-a2000-lidar-pro/": {
+      "cluster": "lawns",
+      "keyword": "ECOVACS GOAT A2000 LiDAR PRO",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "ECOVACS GOAT A2000 LiDAR PRO",
+      "h2": {
+        "fit": "Is ECOVACS GOAT A2000 LiDAR PRO suited to your home?",
+        "specifications": "ECOVACS GOAT A2000 LiDAR PRO specifications and conditions",
+        "maintenance": "Using and maintaining ECOVACS GOAT A2000 LiDAR PRO",
+        "alternatives": "Alternatives to ECOVACS GOAT A2000 LiDAR PRO",
+        "purchase": "Check the ECOVACS GOAT A2000 LiDAR PRO configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0GGZQTY2N",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/ecovacs-goat-a3000-lidar-pro/": {
+      "cluster": "lawns",
+      "keyword": "ECOVACS GOAT A3000 LiDAR PRO",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "ECOVACS GOAT A3000 LiDAR PRO",
+      "h2": {
+        "fit": "Is ECOVACS GOAT A3000 LiDAR PRO suited to your home?",
+        "specifications": "ECOVACS GOAT A3000 LiDAR PRO specifications and conditions",
+        "maintenance": "Using and maintaining ECOVACS GOAT A3000 LiDAR PRO",
+        "alternatives": "Alternatives to ECOVACS GOAT A3000 LiDAR PRO",
+        "purchase": "Check the ECOVACS GOAT A3000 LiDAR PRO configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0GGYYQLXL",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/ecovacs-goat-a2500-rtk/": {
+      "cluster": "lawns",
+      "keyword": "ECOVACS GOAT A2500 RTK",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "ECOVACS GOAT A2500 RTK",
+      "h2": {
+        "fit": "Is ECOVACS GOAT A2500 RTK suited to your home?",
+        "specifications": "ECOVACS GOAT A2500 RTK specifications and conditions",
+        "maintenance": "Using and maintaining ECOVACS GOAT A2500 RTK",
+        "alternatives": "Alternatives to ECOVACS GOAT A2500 RTK",
+        "purchase": "Check the ECOVACS GOAT A2500 RTK configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0DRY1KR8Z",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/beatbot-sora-10/": {
+      "cluster": "pools",
+      "keyword": "Beatbot Sora 10",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Beatbot Sora 10",
+      "h2": {
+        "fit": "Is Beatbot Sora 10 suited to your home?",
+        "specifications": "Beatbot Sora 10 specifications and conditions",
+        "maintenance": "Using and maintaining Beatbot Sora 10",
+        "alternatives": "Alternatives to Beatbot Sora 10",
+        "purchase": "Check the Beatbot Sora 10 configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0GS2BQBJ9",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/beatbot-sora-30/": {
+      "cluster": "pools",
+      "keyword": "Beatbot Sora 30",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Beatbot Sora 30",
+      "h2": {
+        "fit": "Is Beatbot Sora 30 suited to your home?",
+        "specifications": "Beatbot Sora 30 specifications and conditions",
+        "maintenance": "Using and maintaining Beatbot Sora 30",
+        "alternatives": "Alternatives to Beatbot Sora 30",
+        "purchase": "Check the Beatbot Sora 30 configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0GS65PVHY",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/beatbot-aquasense-2/": {
+      "cluster": "pools",
+      "keyword": "Beatbot AquaSense 2",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Beatbot AquaSense 2",
+      "h2": {
+        "fit": "Is Beatbot AquaSense 2 suited to your home?",
+        "specifications": "Beatbot AquaSense 2 specifications and conditions",
+        "maintenance": "Using and maintaining Beatbot AquaSense 2",
+        "alternatives": "Alternatives to Beatbot AquaSense 2",
+        "purchase": "Check the Beatbot AquaSense 2 configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0DPMDQ2RD",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/beatbot-iskim/": {
+      "cluster": "pools",
+      "keyword": "Beatbot iSkim",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Beatbot iSkim",
+      "h2": {
+        "fit": "Is Beatbot iSkim suited to your home?",
+        "specifications": "Beatbot iSkim specifications and conditions",
+        "maintenance": "Using and maintaining Beatbot iSkim",
+        "alternatives": "Alternatives to Beatbot iSkim",
+        "purchase": "Check the Beatbot iSkim configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0GWF6FPPS",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/aiper-ecosurfer-s2/": {
+      "cluster": "pools",
+      "keyword": "Aiper EcoSurfer S2",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Aiper EcoSurfer S2",
+      "h2": {
+        "fit": "Is Aiper EcoSurfer S2 suited to your home?",
+        "specifications": "Aiper EcoSurfer S2 specifications and conditions",
+        "maintenance": "Using and maintaining Aiper EcoSurfer S2",
+        "alternatives": "Alternatives to Aiper EcoSurfer S2",
+        "purchase": "Check the Aiper EcoSurfer S2 configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0DPHGPLGM",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/aiper-scuba-s1-2026/": {
+      "cluster": "pools",
+      "keyword": "Aiper Scuba S1 2026",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Aiper Scuba S1 2026",
+      "h2": {
+        "fit": "Is Aiper Scuba S1 2026 suited to your home?",
+        "specifications": "Aiper Scuba S1 2026 specifications and conditions",
+        "maintenance": "Using and maintaining Aiper Scuba S1 2026",
+        "alternatives": "Alternatives to Aiper Scuba S1 2026",
+        "purchase": "Check the Aiper Scuba S1 2026 configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0HF51H3FS",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/aiper-scuba-v3/": {
+      "cluster": "pools",
+      "keyword": "Aiper Scuba V3",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Aiper Scuba V3",
+      "h2": {
+        "fit": "Is Aiper Scuba V3 suited to your home?",
+        "specifications": "Aiper Scuba V3 specifications and conditions",
+        "maintenance": "Using and maintaining Aiper Scuba V3",
+        "alternatives": "Alternatives to Aiper Scuba V3",
+        "purchase": "Check the Aiper Scuba V3 configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0GY8DDHTN",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/aiper-scuba-v3-ultra/": {
+      "cluster": "pools",
+      "keyword": "Aiper Scuba V3 Ultra",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "Aiper Scuba V3 Ultra",
+      "h2": {
+        "fit": "Is Aiper Scuba V3 Ultra suited to your home?",
+        "specifications": "Aiper Scuba V3 Ultra specifications and conditions",
+        "maintenance": "Using and maintaining Aiper Scuba V3 Ultra",
+        "alternatives": "Alternatives to Aiper Scuba V3 Ultra",
+        "purchase": "Check the Aiper Scuba V3 Ultra configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0H3P677QR",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/garveelife-5l-countertop-dishwasher/": {
+      "cluster": "dishes",
+      "keyword": "GarveeLife 5L Countertop Dishwasher",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "GarveeLife 5L Countertop Dishwasher",
+      "h2": {
+        "fit": "Is GarveeLife 5L Countertop Dishwasher suited to your home?",
+        "specifications": "GarveeLife 5L Countertop Dishwasher specifications and conditions",
+        "maintenance": "Using and maintaining GarveeLife 5L Countertop Dishwasher",
+        "alternatives": "Alternatives to GarveeLife 5L Countertop Dishwasher",
+        "purchase": "Check the GarveeLife 5L Countertop Dishwasher configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B0F83L872B",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/products/homelabs-18-inch-built-in-dishwasher/": {
+      "cluster": "dishes",
+      "keyword": "hOmeLabs 18-inch Built-in Dishwasher",
+      "intent_question": "Assess exact model specifications, compatibility and alternatives",
+      "page_type": "product",
+      "proposed_h1": "hOmeLabs 18-inch Built-in Dishwasher",
+      "h2": {
+        "fit": "Is hOmeLabs 18-inch Built-in Dishwasher suited to your home?",
+        "specifications": "hOmeLabs 18-inch Built-in Dishwasher specifications and conditions",
+        "maintenance": "Using and maintaining hOmeLabs 18-inch Built-in Dishwasher",
+        "alternatives": "Alternatives to hOmeLabs 18-inch Built-in Dishwasher",
+        "purchase": "Check the hOmeLabs 18-inch Built-in Dishwasher configuration before buying"
+      },
+      "content_action": "Use only approved non-conflicting facts; no inventory, rating or hands-on claims",
+      "source": "research/product-candidates.json#B08JWZZ7QG",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/categories/robots/": {
+      "cluster": "robots",
+      "keyword": "robot vacuum guides",
+      "intent_question": "Find relevant reading and model profiles within this category",
+      "page_type": "category",
+      "proposed_h1": "Robot vacuum guides",
+      "h2": {
+        "reading": "Robot vacuum buying questions",
+        "profiles": "Robot vacuum model profiles"
+      },
+      "source": "https://blog.bestbuy.ca/wp-content/uploads/2024/08/Robot-Vacuum-Buying-Guide-Quick-Reference-Handout.pdf",
+      "content_action": "Category hub; guide article owns the detailed selection question",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/categories/floors/": {
+      "cluster": "floors",
+      "keyword": "wet dry vacuum guides",
+      "intent_question": "Find relevant reading and model profiles within this category",
+      "page_type": "category",
+      "proposed_h1": "Wet dry vacuum guides",
+      "h2": {
+        "reading": "Wet dry vacuum buying questions",
+        "profiles": "Wet dry vacuum model profiles"
+      },
+      "source": "https://www.dyson.com/discover/insights/cleaning/tips/wet-and-dry-vacuum-or-a-wet-cleaner",
+      "content_action": "Category hub; guide article owns the detailed selection question",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/categories/pools/": {
+      "cluster": "pools",
+      "keyword": "robotic pool cleaner guides",
+      "intent_question": "Find relevant reading and model profiles within this category",
+      "page_type": "category",
+      "proposed_h1": "Robotic pool cleaner guides",
+      "h2": {
+        "reading": "Robotic pool cleaner buying questions",
+        "profiles": "Robotic pool cleaner model profiles"
+      },
+      "source": "https://beatbot.com/products/aquasense-2",
+      "content_action": "Category hub; guide article owns the detailed selection question",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/categories/lawns/": {
+      "cluster": "lawns",
+      "keyword": "robot lawn mower guides",
+      "intent_question": "Find relevant reading and model profiles within this category",
+      "page_type": "category",
+      "proposed_h1": "Robot lawn mower guides",
+      "h2": {
+        "reading": "Robot lawn mower buying questions",
+        "profiles": "Robot lawn mower model profiles"
+      },
+      "source": "https://www.husqvarna.com/us/learn-and-discover/epos/",
+      "content_action": "Category hub; guide article owns the detailed selection question",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/categories/laundry/": {
+      "cluster": "laundry",
+      "keyword": "washer and dryer guides",
+      "intent_question": "Find relevant reading and model profiles within this category",
+      "page_type": "category",
+      "proposed_h1": "Washer and dryer guides",
+      "h2": {
+        "reading": "Washer and dryer buying questions",
+        "profiles": "Washer and dryer model profiles"
+      },
+      "source": "https://basc.pnnl.gov/diy-guides/install-ventless-clothes-dryer-or-combo-washer-dryer",
+      "content_action": "Category hub; guide article owns the detailed selection question",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/categories/windows/": {
+      "cluster": "windows",
+      "keyword": "window cleaning robot guides",
+      "intent_question": "Find relevant reading and model profiles within this category",
+      "page_type": "category",
+      "proposed_h1": "Window cleaning robot guides",
+      "h2": {
+        "reading": "Window cleaning robot buying questions",
+        "profiles": "Window cleaning robot model profiles"
+      },
+      "source": "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot",
+      "content_action": "Category hub; guide article owns the detailed selection question",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/categories/dishes/": {
+      "cluster": "dishes",
+      "keyword": "dishwasher guides",
+      "intent_question": "Find relevant reading and model profiles within this category",
+      "page_type": "category",
+      "proposed_h1": "Dishwasher guides",
+      "h2": {
+        "reading": "Dishwasher buying questions",
+        "profiles": "Dishwasher model profiles"
+      },
+      "source": "https://www.garvee.com/products/garvee-portable-dishwasher-dishwasher-countertop-with-pho-15i7w1kj",
+      "content_action": "Category hub; guide article owns the detailed selection question",
+      "outline_status": "draft_module_proposal_not_complete_render_contract"
+    },
+    "/": {
+      "cluster": "site",
+      "keyword": "home-care equipment guides",
+      "intent_question": "Find a home-care topic and continue reading",
+      "page_type": "home",
+      "proposed_h1": null,
+      "h2": {},
+      "source": "site-brief.yaml",
+      "content_action": "Preserve legal intent and current tracking; commercial wording requires approval",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/products/": {
+      "cluster": "site",
+      "keyword": "home-care equipment directory",
+      "intent_question": "Find an exact model profile",
+      "page_type": "directory",
+      "proposed_h1": null,
+      "h2": {},
+      "source": "site-brief.yaml",
+      "content_action": "Preserve legal intent and current tracking; commercial wording requires approval",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/guides/": {
+      "cluster": "site",
+      "keyword": "home-care buying guides",
+      "intent_question": "Browse guides by task and topic",
+      "page_type": "guides",
+      "proposed_h1": null,
+      "h2": {},
+      "source": "site-brief.yaml",
+      "content_action": "Preserve legal intent and current tracking; commercial wording requires approval",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/compare/": {
+      "cluster": "site",
+      "keyword": "compare home-care equipment",
+      "intent_question": "Compare user-selected existing models",
+      "page_type": "interactive_comparison",
+      "proposed_h1": null,
+      "h2": {},
+      "source": "site-brief.yaml",
+      "content_action": "Preserve legal intent and current tracking; commercial wording requires approval",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/method/": {
+      "cluster": "site",
+      "keyword": "research approach",
+      "intent_question": "Understand the documentation-based editorial method",
+      "page_type": "trust",
+      "proposed_h1": null,
+      "h2": {},
+      "source": "site-brief.yaml",
+      "content_action": "Preserve legal intent and current tracking; commercial wording requires approval",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/privacy/": {
+      "cluster": "site",
+      "keyword": "privacy",
+      "intent_question": "Understand existing privacy terms",
+      "page_type": "legal",
+      "proposed_h1": null,
+      "h2": {},
+      "source": "site-brief.yaml",
+      "content_action": "Preserve legal intent and current tracking; commercial wording requires approval",
+      "outline_status": "needs_individual_editorial_outline"
+    },
+    "/disclosure/": {
+      "cluster": "site",
+      "keyword": "affiliate disclosure",
+      "intent_question": "Understand the existing affiliate relationship",
+      "page_type": "legal",
+      "proposed_h1": null,
+      "h2": {},
+      "source": "site-brief.yaml",
+      "content_action": "Preserve legal intent and current tracking; commercial wording requires approval",
+      "outline_status": "needs_individual_editorial_outline"
+    }
+  }
+}
