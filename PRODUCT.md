@@ -1,5 +1,11 @@
 # Tendwell — Product Context
 
+## Current maintenance scope — 2026-12-17
+
+上一轮改造已获用户授权，于2026-12-14发布到GitHub与Cloudflare，生产源提交01c26c7。下文Phase 1/2的“禁止部署”和86ed249对比为当时阶段记录，不是当前上线状态。
+
+本轮用户要求安装affiliate-site-builder 2.0.0并按其原则改造。已在codex/affiliate-v2-adoption分支适配证据卡片、两款详情摘要、目录引导、集中质量契约、来源/素材盘点、哈希绑定QA和导出守卫。保留现有Python/Cloudflare、7品类、已发布URL、SEO元数据、原始事实、联盟/追踪和A方向；具体例外见quality.config.json。完整内容门槛尚未通过，没有把技能默认单品类Astro/Hostinger或新审批当作当前用户决策。此轮仅本地预览，正式站仍为01c26c7。
+
 <!-- impeccable:product-schema 1 -->
 
 ## Platform

@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "adapter": "tendwell-python",
+  "approvals": {},
+  "stages": {
+    "adoption": {
+      "at": "2026-12-17T12:31:08.271756+00:00",
+      "command": "record",
+      "stage": "adoption",
+      "evidence": null,
+      "fingerprints": {
+        "artifact_sha256": "f081b3d16229dc306c1e37f12618ea89e0b36dffa13dbea3aad24db12a915c3b",
+        "input_sha256": "2c705bea42317063e85f331c1bb0c73c069edfe04d8b39bbfd14e7e087afe4da",
+        "config_sha256": "f4d8f50f688a338e975e4745b735c3b10cad49a65e5a7797d6ac0174c48afc46"
+      },
+      "outputs": [
+        "reports/product-research.md",
+        "reports/keyword-url-map.csv",
+        "reports/visual-proposal.md",
+        "reports/content-qa-report.md",
+        "reports/website-update-report.md",
+        "reports/build/quality-audit.json",
+        "reports/build/browser-evidence.json",
+        "screenshots/affiliate-v2/README.md"
+      ],
+      "pending": [
+        {
+          "rule": "CARD-FACT-COVERAGE",
+          "status": "failed"
+        },
+        {
+          "rule": "CONTEXTUAL-RELEVANCE",
+          "status": "not_tested"
+        },
+        {
+          "rule": "KEYWORD-HEADING-PLAN",
+          "status": "not_tested"
+        },
+        {
+          "rule": "PRODUCT-SUMMARY",
+          "status": "failed"
+        },
+        {
+          "rule": "DIRECTORY-FAQ-MODULE",
+          "status": "failed"
+        },
+        {
+          "rule": "DIRECTORY-FAQ-RESEARCH",
+          "status": "not_tested"
+        },
+        {
+          "rule": "MODEL-FAQ-SPECIFICITY",
+          "status": "advisory"
+        },
+        {
+          "rule": "MEDIA-RIGHTS",
+          "status": "not_tested"
+        },
+        {
+          "rule": "GALLERY-COVERAGE",
+          "status": "advisory"
+        }
+      ],
+      "status": "implemented-awaiting-review"
+    }
+  },
+  "history": [
+    {
+      "at": "2026-12-17T12:13:17.419465+00:00",
+      "command": "record",
+      "stage": "adoption",
+      "evidence": null,
+      "fingerprints": {
+        "artifact_sha256": "50865898713504c8919358d9995b3269d64bc5f6370d611a7e3a240f992daf9f",
+        "input_sha256": "814471cf2964250b213f4656d0f370e53674855a0722b9fdb33ae29355958d99",
+        "config_sha256": "f4d8f50f688a338e975e4745b735c3b10cad49a65e5a7797d6ac0174c48afc46"
+      }
+    },
+    {
+      "at": "2026-12-17T12:24:55.049553+00:00",
+      "command": "record",
+      "stage": "adoption",
+      "evidence": null,
+      "fingerprints": {
+        "artifact_sha256": "f081b3d16229dc306c1e37f12618ea89e0b36dffa13dbea3aad24db12a915c3b",
+        "input_sha256": "1bc4d57c6b47cdd7649cb9fdd949e9529228439aed077bf444faf9abf833ed6e",
+        "config_sha256": "f4d8f50f688a338e975e4745b735c3b10cad49a65e5a7797d6ac0174c48afc46"
+      }
+    },
+    {
+      "at": "2026-12-17T12:27:29.101549+00:00",
+      "command": "record",
+      "stage": "adoption",
+      "evidence": null,
+      "fingerprints": {
+        "artifact_sha256": "f081b3d16229dc306c1e37f12618ea89e0b36dffa13dbea3aad24db12a915c3b",
+        "input_sha256": "3c1c485184cedf2ba6ff789d83e8badccd2ca0502ce1736e94b316dbe04d01a1",
+        "config_sha256": "f4d8f50f688a338e975e4745b735c3b10cad49a65e5a7797d6ac0174c48afc46"
+      }
+    },
+    {
+      "at": "2026-12-17T12:29:00.518773+00:00",
+      "command": "record",
+      "stage": "adoption",
+      "evidence": null,
+      "fingerprints": {
+        "artifact_sha256": "f081b3d16229dc306c1e37f12618ea89e0b36dffa13dbea3aad24db12a915c3b",
+        "input_sha256": "fb4f6d67beb9a1e48af1c79966a31cd2a1ec3a758035fbd01a74150bf8d65558",
+        "config_sha256": "f4d8f50f688a338e975e4745b735c3b10cad49a65e5a7797d6ac0174c48afc46"
+      },
+      "outputs": [
+        "reports/product-research.md",
+        "reports/keyword-url-map.csv",
+        "reports/visual-proposal.md",
+        "reports/content-qa-report.md",
+        "reports/website-update-report.md",
+        "reports/build/quality-audit.json",
+        "reports/build/browser-evidence.json",
+        "screenshots/affiliate-v2/README.md"
+      ],
+      "pending": [
+        {
+          "rule": "CARD-FACT-COVERAGE",
+          "status": "failed"
+        },
+        {
+          "rule": "CONTEXTUAL-RELEVANCE",
+          "status": "not_tested"
+        },
+        {
+          "rule": "KEYWORD-HEADING-PLAN",
+          "status": "not_tested"
+        },
+        {
+          "rule": "PRODUCT-SUMMARY",
+          "status": "failed"
+        },
+        {
+          "rule": "DIRECTORY-FAQ-MODULE",
+          "status": "failed"
+        },
+        {
+          "rule": "DIRECTORY-FAQ-RESEARCH",
+          "status": "not_tested"
+        },
+        {
+          "rule": "MODEL-FAQ-SPECIFICITY",
+          "status": "advisory"
+        },
+        {
+          "rule": "MEDIA-RIGHTS",
+          "status": "not_tested"
+        },
+        {
+          "rule": "GALLERY-COVERAGE",
+          "status": "advisory"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T12:31:08.271756+00:00",
+      "command": "record",
+      "stage": "adoption",
+      "evidence": null,
+      "fingerprints": {
+        "artifact_sha256": "f081b3d16229dc306c1e37f12618ea89e0b36dffa13dbea3aad24db12a915c3b",
+        "input_sha256": "2c705bea42317063e85f331c1bb0c73c069edfe04d8b39bbfd14e7e087afe4da",
+        "config_sha256": "f4d8f50f688a338e975e4745b735c3b10cad49a65e5a7797d6ac0174c48afc46"
+      },
+      "outputs": [
+        "reports/product-research.md",
+        "reports/keyword-url-map.csv",
+        "reports/visual-proposal.md",
+        "reports/content-qa-report.md",
+        "reports/website-update-report.md",
+        "reports/build/quality-audit.json",
+        "reports/build/browser-evidence.json",
+        "screenshots/affiliate-v2/README.md"
+      ],
+      "pending": [
+        {
+          "rule": "CARD-FACT-COVERAGE",
+          "status": "failed"
+        },
+        {
+          "rule": "CONTEXTUAL-RELEVANCE",
+          "status": "not_tested"
+        },
+        {
+          "rule": "KEYWORD-HEADING-PLAN",
+          "status": "not_tested"
+        },
+        {
+          "rule": "PRODUCT-SUMMARY",
+          "status": "failed"
+        },
+        {
+          "rule": "DIRECTORY-FAQ-MODULE",
+          "status": "failed"
+        },
+        {
+          "rule": "DIRECTORY-FAQ-RESEARCH",
+          "status": "not_tested"
+        },
+        {
+          "rule": "MODEL-FAQ-SPECIFICITY",
+          "status": "advisory"
+        },
+        {
+          "rule": "MEDIA-RIGHTS",
+          "status": "not_tested"
+        },
+        {
+          "rule": "GALLERY-COVERAGE",
+          "status": "advisory"
+        }
+      ]
+    }
+  ]
+}

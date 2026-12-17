@@ -1,0 +1,2479 @@
+{
+  "source_commit": "01c26c715bab3e207d006b5e532d77752b800d7d",
+  "basis": "Previously user-authorized published routes, not a new keyword approval",
+  "pages": [
+    {
+      "file": "404/index.html",
+      "canonical": [],
+      "observed_h1": [
+        "This page isn’t here."
+      ],
+      "observed_h2": []
+    },
+    {
+      "file": "404.html",
+      "canonical": [],
+      "observed_h1": [
+        "This page isn’t here."
+      ],
+      "observed_h2": []
+    },
+    {
+      "file": "blog/beatbot-vs-aiper/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/beatbot-vs-aiper/"
+      ],
+      "observed_h1": [
+        "Beatbot vs Aiper: Compare by Pool Cleaning Task"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Replace the brand contest with a model comparison",
+        "Compare the work you care about most",
+        "Make retrieval and filters part of the price comparison",
+        "Where the evidence supports a decision",
+        "Sources & scope",
+        "Sun Belt: separate floating debris from submerged dirt",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/beatbot-vs-dolphin/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/beatbot-vs-dolphin/"
+      ],
+      "observed_h1": [
+        "Beatbot vs Dolphin: Cordless and Corded Tradeoffs"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Correct the starting assumption",
+        "Think through a corded routine",
+        "Think through a cordless routine",
+        "Choose on matched coverage and practical support",
+        "Sources & scope",
+        "Sun Belt: separate floating debris from submerged dirt",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/best-carpet-cleaner-for-pets/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/best-carpet-cleaner-for-pets/"
+      ],
+      "observed_h1": [
+        "Carpet Cleaners for Pet Messes: Limits and Upkeep"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Separate hair from stains",
+        "Follow fabric requirements",
+        "Prioritize cleanup access",
+        "Keep expectations proportionate",
+        "Choose between frequent spots and larger areas",
+        "Compare the after-use routine before attachments",
+        "Sources & scope",
+        "Northeast &amp; Great Lakes: the winter entryway",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/best-carpet-cleaner-machine/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/best-carpet-cleaner-machine/"
+      ],
+      "observed_h1": [
+        "Carpet Cleaning Machines: Choose for Your Household"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Spot cleanup or whole rooms",
+        "Check the carpet and tools",
+        "Plan drying and access",
+        "Compare ownership with alternatives",
+        "Use frequency to make the ownership decision",
+        "Check the route from storage to the carpet",
+        "Sources & scope",
+        "Northeast &amp; Great Lakes: the winter entryway",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/best-robot-lawn-mower/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/best-robot-lawn-mower/"
+      ],
+      "observed_h1": [
+        "Robot Lawn Mower Buying Guide by Yard Layout"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Draw the mowing area before setting a budget",
+        "Choose navigation for the difficult part of the yard",
+        "Buy enough working time, not only enough rated acreage",
+        "Account for the finishing jobs",
+        "Sources & scope",
+        "Southeast &amp; rolling suburbs: map the lawn first",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/best-robot-lawn-mower-for-1-acre/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/best-robot-lawn-mower-for-1-acre/"
+      ],
+      "observed_h1": [
+        "Robot Mowers for One Acre: Capacity Beyond the Headline"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Measure the grass you expect to automate",
+        "Leave room in the weekly schedule",
+        "Keep capacity versions separate",
+        "Compare ownership for a larger property",
+        "Sources & scope",
+        "Southeast &amp; rolling suburbs: map the lawn first",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/best-robot-lawn-mower-for-hills/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/best-robot-lawn-mower-for-hills/"
+      ],
+      "observed_h1": [
+        "Robot Mowers for Hills: Slope Ratings and Yard Limits"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Measure slope in a consistent unit",
+        "Separate the working area from the boundary",
+        "Evaluate terrain together with traction",
+        "Use a conservative shortlist",
+        "Sources & scope",
+        "Southeast &amp; rolling suburbs: map the lawn first",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/best-robot-lawn-mower-without-perimeter-wire/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/best-robot-lawn-mower-without-perimeter-wire/"
+      ],
+      "observed_h1": [
+        "Wire Free Robot Mowers: LiDAR, RTK and Vision"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Ask what wire free actually removes",
+        "Compare the weak spots in your own garden",
+        "Treat maps as something to maintain",
+        "Choose the installation you can support",
+        "Sources & scope",
+        "Southeast &amp; rolling suburbs: map the lawn first",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/best-robot-vacuum/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/best-robot-vacuum/"
+      ],
+      "observed_h1": [
+        "Robot Vacuum Buying Guide: Choose for Your Home"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Map the real cleaning route",
+        "Choose a maintenance level",
+        "Use specifications to eliminate poor fits",
+        "Keep a practical backup",
+        "Build a shortlist in three passes",
+        "Write your acceptance criteria before ordering",
+        "Sources & scope",
+        "Southwest: dry grit at the entryway",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/best-robot-vacuum-and-mop/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/best-robot-vacuum-and-mop/"
+      ],
+      "observed_h1": [
+        "Robot Vacuum and Mop Combos: What to Compare"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Choose a carpet strategy",
+        "Distinguish floor washing from pad washing",
+        "Let flooring instructions set the boundary",
+        "Design the sequence you need",
+        "Work through a mixed-floor example",
+        "Price the automation you will actually use",
+        "Sources & scope",
+        "Southwest: dry grit at the entryway",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/best-robot-vacuum-for-carpet/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/best-robot-vacuum-for-carpet/"
+      ],
+      "observed_h1": [
+        "Robot Vacuums for Carpet: Mop Handling, Rugs and Room Access"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Match the carpet problem to the evidence",
+        "Measure the entire rug",
+        "Make mop isolation explicit",
+        "Do not rank carpet cleaning by Pa",
+        "Test the difficult areas first",
+        "Separate access from pickup",
+        "Decide whether a mop dock adds value",
+        "Create a carpet map before comparing robots",
+        "Mop lifting, removal and avoidance are different choices",
+        "Evaluate the route during the return window",
+        "Why a carpet winner may not be your pet-hair winner",
+        "Sources & scope",
+        "Southwest: dry grit at the entryway",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/best-robot-vacuum-for-hardwood-floors/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/best-robot-vacuum-for-hardwood-floors/"
+      ],
+      "observed_h1": [
+        "Robot Vacuums for Hardwood Floors: Water and Brush Choices"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Identify the floor",
+        "Consider dry pickup separately",
+        "Water control is not permission",
+        "Check the route",
+        "Work through an open-plan layout",
+        "Evaluate the upgrade against your existing routine",
+        "Sources & scope",
+        "Southwest: dry grit at the entryway",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/best-robot-vacuum-for-pet-hair/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/best-robot-vacuum-for-pet-hair/"
+      ],
+      "observed_h1": [
+        "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "A pet-hair shortlist starts with the surface",
+        "Describe the hair problem",
+        "Inspect the parts you will clean",
+        "Keep accident handling separate",
+        "Evaluate a normal week",
+        "Choose priorities for your pet’s routine",
+        "Keep a simple maintenance record",
+        "Pet hair on hardwood floors: protect the finish first",
+        "Pet hair on carpet: check access and mop behavior",
+        "Self-emptying, long hair and vacuum-only choices",
+        "Start with the hair you actually clean",
+        "What a pet owner should compare before buying",
+        "Use a floor-preparation routine around pets",
+        "Use a return-window trial instead of trusting a pet-hair label",
+        "Sources & scope",
+        "Southwest: dry grit at the entryway",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/best-robotic-pool-cleaner/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/best-robotic-pool-cleaner/"
+      ],
+      "observed_h1": [
+        "Robotic Pool Cleaner Buying Guide"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Match the pool job before choosing a cleaner",
+        "Separate the jobs inside and above the water",
+        "Check the pool before checking premium features",
+        "Compare the complete cleaning cycle",
+        "Spend on the bottleneck in your routine",
+        "Compare a complete week, not only one runtime figure",
+        "Keep AquaSense 2 and AquaSense 2 Ultra separate",
+        "Sources & scope",
+        "Sun Belt: separate floating debris from submerged dirt",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/best-washer-dryer-combo/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/best-washer-dryer-combo/"
+      ],
+      "observed_h1": [
+        "All in One Washer Dryer Buying Guide"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Start with the laundry you actually do",
+        "Compare complete cycles and usable capacity",
+        "Price the installation before choosing",
+        "Choose convenience you can maintain",
+        "Sources & scope",
+        "Pacific Northwest: laundry after a wet commute",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/best-window-cleaning-robot/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/best-window-cleaning-robot/"
+      ],
+      "observed_h1": [
+        "Window Cleaning Robots: Glass Layout and Setup Guide"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Check every pane before buying a window robot",
+        "Map the glass you actually want cleaned",
+        "Plan placement and retrieval",
+        "Compare work around the cleaning pass",
+        "Choose a specific model, not a family name",
+        "Count placements, not just square feet of glass",
+        "Do not transfer specifications between WINBOT generations",
+        "Sources & scope",
+        "Coastal homes: access matters more than window count",
+        "Compare the fit before the promotion",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/built-in-dishwasher/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/built-in-dishwasher/"
+      ],
+      "observed_h1": [
+        "Built In Dishwasher Buying Checklist"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Document the existing opening",
+        "Confirm the full installation scope",
+        "Prioritize the loads you use every day",
+        "Check the purchase beyond checkout",
+        "Sources & scope",
+        "Northeast city apartments: fit the kitchen you have",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/compact-washer-and-dryer/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/compact-washer-and-dryer/"
+      ],
+      "observed_h1": [
+        "Compact Washer and Dryer Sets: Measure Before Buying"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Measure more than the installation opening",
+        "Verify that the pair is actually compatible",
+        "Choose a layout around daily use",
+        "Budget for the complete pair",
+        "Sources & scope",
+        "Pacific Northwest: laundry after a wet commute",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/cordless-robotic-pool-cleaner/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/cordless-robotic-pool-cleaner/"
+      ],
+      "observed_h1": [
+        "Cordless Pool Robots: Battery and Retrieval Tradeoffs"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Compare the task behind each runtime number",
+        "Give charging a place in the household routine",
+        "Study retrieval before you buy",
+        "When cordless makes sense",
+        "Sources & scope",
+        "Sun Belt: separate floating debris from submerged dirt",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/cordless-wet-dry-vacuum/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/cordless-wet-dry-vacuum/"
+      ],
+      "observed_h1": [
+        "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Identify the category",
+        "Match attachments to the job",
+        "Compare battery packages fairly",
+        "Respect pickup restrictions",
+        "Sort your shopping list by material",
+        "Check whether cordless solves the main inconvenience",
+        "Sources & scope",
+        "Northeast &amp; Great Lakes: the winter entryway",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/countertop-dishwasher/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/countertop-dishwasher/"
+      ],
+      "observed_h1": [
+        "Countertop Dishwashers: Tank and Faucet Options"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Choose how water reaches the appliance",
+        "Measure vertical and working clearance",
+        "Test the rack against your actual dishes",
+        "Compare the complete ownership routine",
+        "Sources & scope",
+        "Northeast city apartments: fit the kitchen you have",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/drawer-dishwasher/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/drawer-dishwasher/"
+      ],
+      "observed_h1": [
+        "Drawer Dishwashers: Installation and Daily Use"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Decide what the drawer format solves",
+        "Check cabinetry before selecting a finish",
+        "Compare your dishes with each drawer",
+        "Price installation and support together",
+        "Sources & scope",
+        "Northeast city apartments: fit the kitchen you have",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/dreame-a3-awd-pro-robot-lawn-mower/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/dreame-a3-awd-pro-robot-lawn-mower/"
+      ],
+      "observed_h1": [
+        "Dreame A3 AWD Pro: Compare Capacity Versions"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Read the complete version name",
+        "Resolve the acreage discrepancy before purchase",
+        "What the Pro feature set means for research",
+        "Separate useful accessories from bundle distractions",
+        "Sources & scope",
+        "Southeast &amp; rolling suburbs: map the lawn first",
+        "Compare the fit before the promotion",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/dreame-x50-ultra-robot-vacuum/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/dreame-x50-ultra-robot-vacuum/"
+      ],
+      "observed_h1": [
+        "Dreame X50 Ultra: A Research Based Buying Guide"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "X50 Ultra: check the reason for upgrading",
+        "Read crossing claims carefully",
+        "Check the lowered height",
+        "Distinguish the packages",
+        "Understand the evidence boundary",
+        "Match the upgrade to a specific obstruction",
+        "Value the Complete bundle item by item",
+        "Use three separate checks for a carpet-heavy home",
+        "Sources & scope",
+        "Southwest: dry grit at the entryway",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/ecovacs-winbot-w2s-robot-window/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/ecovacs-winbot-w2s-robot-window/"
+      ],
+      "observed_h1": [
+        "ECOVACS WINBOT W2S: Model and Station Differences"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Separate the three names",
+        "Choose power arrangements for your windows",
+        "Compare ownership tasks as carefully as features",
+        "Resolve the exact retailer offer",
+        "Sources & scope",
+        "Coastal homes: access matters more than window count",
+        "Compare the fit before the promotion",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/ecovacs-winbot-w3-omni-robot-window/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/ecovacs-winbot-w3-omni-robot-window/"
+      ],
+      "observed_h1": [
+        "ECOVACS WINBOT W3 OMNI: Fit, Setup and Upkeep"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Begin with the W3 model identity",
+        "Check each intended window",
+        "Evaluate the W3 pad-washing station",
+        "Buy with a practical evaluation plan",
+        "Sources & scope",
+        "Coastal homes: access matters more than window count",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/goat-o1000-rtk-robot-lawn-mower-garage/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/goat-o1000-rtk-robot-lawn-mower-garage/"
+      ],
+      "observed_h1": [
+        "ECOVACS GOAT O1000 RTK: Model and Garage Bundle Guide"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Identify the mower before comparing a bundle",
+        "Use the published limits as a fit check",
+        "Plan the RTK equipment and cutting routine",
+        "What would make this a sensible purchase",
+        "Sources & scope",
+        "Southeast &amp; rolling suburbs: map the lawn first",
+        "Compare the fit before the promotion",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/heat-pump-dryer/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/heat-pump-dryer/"
+      ],
+      "observed_h1": [
+        "Heat Pump Dryers: Space, Cycles and Maintenance"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Keep appliance types separate",
+        "Match the dryer to the loads",
+        "Verify the proposed location",
+        "Evaluate the maintenance you will repeat",
+        "Sources & scope",
+        "Pacific Northwest: laundry after a wet commute",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/heat-pump-dryer-vs-vented-dryer/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/heat-pump-dryer-vs-vented-dryer/"
+      ],
+      "observed_h1": [
+        "Heat Pump vs Vented Dryers: Installation and Tradeoffs"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Start with the available installation",
+        "Keep fuel and model differences visible",
+        "Compare the jobs the dryer must complete",
+        "Use realistic ownership costs",
+        "Sources & scope",
+        "Pacific Northwest: laundry after a wet commute",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/mammotion-luba-3-awd-robotic-lawn-mower/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/mammotion-luba-3-awd-robotic-lawn-mower/"
+      ],
+      "observed_h1": [
+        "Mammotion LUBA 3 AWD: Household Fit and Alternatives"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Begin with capacity and cutting configuration",
+        "Understand the positioning claim without overreading it",
+        "Make ownership part of the comparison",
+        "Compare alternatives on a shared set of requirements",
+        "Sources & scope",
+        "Southeast &amp; rolling suburbs: map the lawn first",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/midea-washer-dryer-combo/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/midea-washer-dryer-combo/"
+      ],
+      "observed_h1": [
+        "Midea Washer Dryer Combo: Models and Buying Checks"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Identify the exact appliance",
+        "Understand the current research limit",
+        "Check the information that changes the decision",
+        "Compare a verified alternative fairly",
+        "Sources & scope",
+        "Pacific Northwest: laundry after a wet commute",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/pool-robot-vs-suction-cleaner/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/pool-robot-vs-suction-cleaner/"
+      ],
+      "observed_h1": [
+        "Robotic vs Suction Pool Cleaners: Setup and Ownership"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Identify what the cleaner connects to",
+        "Compare where collected debris must be handled",
+        "Compare total cost without inventing savings",
+        "Match the route to your household",
+        "Sources & scope",
+        "Sun Belt: separate floating debris from submerged dirt",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/portable-dishwasher/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/portable-dishwasher/"
+      ],
+      "observed_h1": [
+        "Portable Dishwashers: Space, Hookups and Capacity"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Distinguish portable from countertop",
+        "Check the faucet connection before purchase",
+        "Plan the operating position and storage",
+        "Compare capacity using your dishes",
+        "Sources & scope",
+        "Northeast city apartments: fit the kitchen you have",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/roborock-saros-10r-robot-vacuum/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/roborock-saros-10r-robot-vacuum/"
+      ],
+      "observed_h1": [
+        "Will the Roborock Saros 10R Fit? Furniture and Dock Planning"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Saros 10R: reasons to shortlist or reconsider",
+        "What is documented",
+        "Where the design matters",
+        "Plan around the station",
+        "Buying limits",
+        "Who should put it on a shortlist",
+        "Plan a useful household evaluation",
+        "Measure the complete path under furniture",
+        "Plan how you will service the station",
+        "Check connectivity and the selected package",
+        "Decide what would justify replacing your current robot",
+        "Sources & scope",
+        "Southwest: dry grit at the entryway",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/roborock-vs-dreame/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/roborock-vs-dreame/"
+      ],
+      "observed_h1": [
+        "Roborock vs Dreame: Compare the Models That Fit Your Home"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Choose the model that clears your binding constraint",
+        "Choose an equivalent pair",
+        "Start with the bottleneck",
+        "Compare remaining work",
+        "Make a conditional choice",
+        "Use a decision sheet with pass-or-fail rows",
+        "Compare the same ownership period",
+        "A brand comparison needs a specific pair",
+        "Saros 10R and X50 Ultra: start with access",
+        "Let the practical trade-off decide",
+        "Compare the same jobs, then decide whether the price difference pays off",
+        "Sources & scope",
+        "Southwest: dry grit at the entryway",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/roborock-vs-ecovacs/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/roborock-vs-ecovacs/"
+      ],
+      "observed_h1": [
+        "Roborock vs ECOVACS: Which Features Fit Your Home"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Keep the comparison specific",
+        "Compare mop mechanisms",
+        "Use the layout as a filter",
+        "Verify support and evidence",
+        "Translate the mop difference into questions",
+        "Avoid a misleading price comparison",
+        "Sources & scope",
+        "Southwest: dry grit at the entryway",
+        "Compare the fit before the promotion",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/robot-vacuum-not-charging/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/robot-vacuum-not-charging/"
+      ],
+      "observed_h1": [
+        "Robot Vacuum Not Charging: Checks Before Replacement"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Record the symptom",
+        "Check the external connection",
+        "Keep the instructions model-specific",
+        "Escalate with useful information",
+        "Prepare a useful support report",
+        "Decide on repair only after identifying compatibility",
+        "Sources & scope",
+        "Southwest: dry grit at the entryway",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/robot-vacuum-self-emptying/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/robot-vacuum-self-emptying/"
+      ],
+      "observed_h1": [
+        "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Which dock work are you paying to remove?",
+        "Know what self-emptying includes",
+        "Measure the service envelope",
+        "Estimate consumables",
+        "Fit the schedule to the household",
+        "Compare a yearly cost range",
+        "Rehearse servicing before choosing a location",
+        "Separate dust automation from water automation",
+        "Measure the service envelope, not only the footprint",
+        "Compare the ownership routine alongside the purchase price",
+        "Build a two-year supplies worksheet",
+        "Sources & scope",
+        "Southwest: dry grit at the entryway",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/robot-vacuum-with-obstacle-avoidance/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/robot-vacuum-with-obstacle-avoidance/"
+      ],
+      "observed_h1": [
+        "Robot Vacuum Obstacle Avoidance: What Claims Really Mean"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Separate mapping from recognition",
+        "List realistic obstacles",
+        "Check the settings",
+        "Demand comparable evidence",
+        "Choose an observation plan, not an obstacle course",
+        "Ask what extra spending is meant to solve",
+        "Sources & scope",
+        "Southwest: dry grit at the entryway",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/robotic-lawn-mower-for-small-yards/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/robotic-lawn-mower-for-small-yards/"
+      ],
+      "observed_h1": [
+        "Robot Mowers for Small Yards: Narrow Spaces and Setup"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Find the bottleneck, not the biggest specification",
+        "Reserve a practical charging location",
+        "Calculate the border work you will retain",
+        "Match the purchase to the actual inconvenience",
+        "Sources & scope",
+        "Southeast &amp; rolling suburbs: map the lawn first",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/robotic-pool-cleaners-for-above-ground-pools/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/robotic-pool-cleaners-for-above-ground-pools/"
+      ],
+      "observed_h1": [
+        "Robotic Cleaners for Above Ground Pools"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Identify the exact pool construction",
+        "Decide whether floor cleaning is enough",
+        "Plan removal over the pool wall",
+        "Use price as a boundary, not proof of suitability",
+        "Sources & scope",
+        "Sun Belt: separate floating debris from submerged dirt",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/robotic-pool-cleaners-for-inground-pools/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/robotic-pool-cleaners-for-inground-pools/"
+      ],
+      "observed_h1": [
+        "Robotic Cleaners for Inground Pools"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Create a pool profile",
+        "Treat walls and waterline as distinct requirements",
+        "Match the filter to the debris problem",
+        "Build a shortlist around the hardest requirement",
+        "Sources & scope",
+        "Sun Belt: separate floating debris from submerged dirt",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/robotic-pool-skimmer/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/robotic-pool-skimmer/"
+      ],
+      "observed_h1": [
+        "Robotic Pool Skimmers: Surface Debris and Daily Upkeep"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Define the surface problem",
+        "Treat solar operation as a site question",
+        "Check basket access and the route around obstacles",
+        "Keep iSkim generations and bundles distinct",
+        "Sources & scope",
+        "Sun Belt: separate floating debris from submerged dirt",
+        "Compare the fit before the promotion",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/steam-vacuum-cleaner/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/steam-vacuum-cleaner/"
+      ],
+      "observed_h1": [
+        "Steam Vacuum Cleaners: What the Product Actually Does"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Decode the description",
+        "Use a concrete example",
+        "Check materials before temperature",
+        "Account for the whole task",
+        "Read the feature list as a process diagram",
+        "Choose a simpler tool when the extra function is unused",
+        "Sources & scope",
+        "Northeast &amp; Great Lakes: the winter entryway",
+        "Compare the fit before the promotion",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/tineco-vacuum-mop-reviews/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/tineco-vacuum-mop-reviews/"
+      ],
+      "observed_h1": [
+        "Tineco Vacuum Mops: Compare Models and Maintenance"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Treat suffixes as meaningful",
+        "Start with furniture layout",
+        "Compare daily servicing",
+        "Make the purchase conditional",
+        "Create a comparison without mixing variants",
+        "Choose around the chore you repeat",
+        "Sources & scope",
+        "Northeast &amp; Great Lakes: the winter entryway",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/vacuum-mop-combo/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/vacuum-mop-combo/"
+      ],
+      "observed_h1": [
+        "Vacuum Mop Combos for Hard Floors: A Buying Guide"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Choose the actual job",
+        "Consider full working weight",
+        "Evaluate furniture access",
+        "Count cleanup time",
+        "Compare two realistic households",
+        "Make a pre-purchase handling checklist",
+        "Sources & scope",
+        "Northeast &amp; Great Lakes: the winter entryway",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/ventless-washer-dryer-combo/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/ventless-washer-dryer-combo/"
+      ],
+      "observed_h1": [
+        "Ventless Washer Dryer Combos: Installation and Drying"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Identify the drying system",
+        "Draw the connection layout",
+        "Plan around full wash-and-dry loads",
+        "Compare ownership, not just the missing vent",
+        "Sources & scope",
+        "Pacific Northwest: laundry after a wet commute",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/washer-dryer-combo-for-apartment/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/washer-dryer-combo-for-apartment/"
+      ],
+      "observed_h1": [
+        "Washer Dryer Combos for Apartments: A Fit Checklist"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Confirm the apartment can accept the machine",
+        "Measure the route and living space",
+        "Match the cycle to your schedule",
+        "Resolve purchase details before delivery",
+        "Sources & scope",
+        "Pacific Northwest: laundry after a wet commute",
+        "Products to research further",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/washer-dryer-combo-vs-separate/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/washer-dryer-combo-vs-separate/"
+      ],
+      "observed_h1": [
+        "Washer Dryer Combo vs Separate Machines"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Compare a real laundry day",
+        "Decide which intervention you want to remove",
+        "Compare installation and usable space",
+        "Consider what happens when plans change",
+        "Sources & scope",
+        "Pacific Northwest: laundry after a wet commute",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "blog/wet-dry-vacuum-vs-steam-mop/index.html",
+      "canonical": [
+        "https://hellotendwell.com/blog/wet-dry-vacuum-vs-steam-mop/"
+      ],
+      "observed_h1": [
+        "Wet Dry Vacuum vs Steam Mop: Which Job Needs Which"
+      ],
+      "observed_h2": [
+        "The short answer",
+        "Compare where dirt goes",
+        "Let the surface decide",
+        "Choose for the recurring mess",
+        "Include servicing and storage",
+        "Run a side-by-side task worksheet",
+        "Make the purchase proportional to the routine",
+        "Sources & scope",
+        "Northeast &amp; Great Lakes: the winter entryway",
+        "Related reading"
+      ]
+    },
+    {
+      "file": "categories/dishes/index.html",
+      "canonical": [
+        "https://hellotendwell.com/categories/dishes/"
+      ],
+      "observed_h1": [
+        "Find a place for one less chore."
+      ],
+      "observed_h2": [
+        "Three checks worth making.",
+        "Read before you buy",
+        "What stays on your list?",
+        "Explore the products"
+      ]
+    },
+    {
+      "file": "categories/floors/index.html",
+      "canonical": [
+        "https://hellotendwell.com/categories/floors/"
+      ],
+      "observed_h1": [
+        "For the mess a robot misses."
+      ],
+      "observed_h2": [
+        "Three checks worth making.",
+        "Read before you buy",
+        "What stays on your list?",
+        "Explore the products"
+      ]
+    },
+    {
+      "file": "categories/laundry/index.html",
+      "canonical": [
+        "https://hellotendwell.com/categories/laundry/"
+      ],
+      "observed_h1": [
+        "Make room for a better routine."
+      ],
+      "observed_h2": [
+        "Three checks worth making.",
+        "Read before you buy",
+        "What stays on your list?",
+        "Explore the products"
+      ]
+    },
+    {
+      "file": "categories/lawns/index.html",
+      "canonical": [
+        "https://hellotendwell.com/categories/lawns/"
+      ],
+      "observed_h1": [
+        "Less mowing. More weekend."
+      ],
+      "observed_h2": [
+        "Three checks worth making.",
+        "Read before you buy",
+        "What stays on your list?",
+        "Explore the products"
+      ]
+    },
+    {
+      "file": "categories/pools/index.html",
+      "canonical": [
+        "https://hellotendwell.com/categories/pools/"
+      ],
+      "observed_h1": [
+        "A clearer path to pool time."
+      ],
+      "observed_h2": [
+        "Three checks worth making.",
+        "Read before you buy",
+        "What stays on your list?",
+        "Explore the products"
+      ]
+    },
+    {
+      "file": "categories/robots/index.html",
+      "canonical": [
+        "https://hellotendwell.com/categories/robots/"
+      ],
+      "observed_h1": [
+        "Everyday floors, handled."
+      ],
+      "observed_h2": [
+        "Three checks worth making.",
+        "Read before you buy",
+        "What stays on your list?",
+        "Explore the products"
+      ]
+    },
+    {
+      "file": "categories/windows/index.html",
+      "canonical": [
+        "https://hellotendwell.com/categories/windows/"
+      ],
+      "observed_h1": [
+        "Think beyond the glass."
+      ],
+      "observed_h2": [
+        "Three checks worth making.",
+        "Read before you buy",
+        "What stays on your list?",
+        "Explore the products"
+      ]
+    },
+    {
+      "file": "compare/index.html",
+      "canonical": [
+        "https://hellotendwell.com/compare/"
+      ],
+      "observed_h1": [
+        "Compare the fit."
+      ],
+      "observed_h2": []
+    },
+    {
+      "file": "disclosure/index.html",
+      "canonical": [
+        "https://hellotendwell.com/disclosure/"
+      ],
+      "observed_h1": [
+        "Affiliate disclosure"
+      ],
+      "observed_h2": [
+        "Our affiliate links",
+        "Your purchase",
+        "Our content"
+      ]
+    },
+    {
+      "file": "guides/index.html",
+      "canonical": [
+        "https://hellotendwell.com/guides/"
+      ],
+      "observed_h1": [
+        "A little research goes a long way."
+      ],
+      "observed_h2": [
+        "Robot vacuums",
+        "Floor care",
+        "Laundry",
+        "Lawn care",
+        "Pool care",
+        "Window care",
+        "Dishwashers"
+      ]
+    },
+    {
+      "file": "index.html",
+      "canonical": [
+        "https://hellotendwell.com/"
+      ],
+      "observed_h1": [
+        "Find the right help for your home."
+      ],
+      "observed_h2": [
+        "A good place to begin",
+        "What would you like off your list?",
+        "Buy for your life.",
+        "Which job needs<br>a little less you?",
+        "Product profiles, with context.",
+        "The Tendwell approach"
+      ]
+    },
+    {
+      "file": "method/index.html",
+      "canonical": [
+        "https://hellotendwell.com/method/"
+      ],
+      "observed_h1": [
+        "Our research approach"
+      ],
+      "observed_h2": [
+        "Start with the job",
+        "Separate facts from performance",
+        "Keep variants separate",
+        "Explain commercial relationships",
+        "Understand this edition",
+        "Sources and updates"
+      ]
+    },
+    {
+      "file": "privacy/index.html",
+      "canonical": [
+        "https://hellotendwell.com/privacy/"
+      ],
+      "observed_h1": [
+        "Privacy"
+      ],
+      "observed_h2": [
+        "Browsing this site",
+        "Your comparison list",
+        "External websites",
+        "Operator and contact"
+      ]
+    },
+    {
+      "file": "products/aiper-ecosurfer-s2/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/aiper-ecosurfer-s2/"
+      ],
+      "observed_h1": [
+        "Aiper EcoSurfer S2"
+      ],
+      "observed_h2": [
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/aiper-scuba-s1-2026/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/aiper-scuba-s1-2026/"
+      ],
+      "observed_h1": [
+        "Aiper Scuba S1 2026"
+      ],
+      "observed_h2": [
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/aiper-scuba-v3/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/aiper-scuba-v3/"
+      ],
+      "observed_h1": [
+        "Aiper Scuba V3"
+      ],
+      "observed_h2": [
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/aiper-scuba-v3-ultra/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/aiper-scuba-v3-ultra/"
+      ],
+      "observed_h1": [
+        "Aiper Scuba V3 Ultra"
+      ],
+      "observed_h2": [
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/beatbot-aquasense-2/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/beatbot-aquasense-2/"
+      ],
+      "observed_h1": [
+        "Beatbot AquaSense 2"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/beatbot-iskim/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/beatbot-iskim/"
+      ],
+      "observed_h1": [
+        "Beatbot iSkim"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/beatbot-sora-10/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/beatbot-sora-10/"
+      ],
+      "observed_h1": [
+        "Beatbot Sora 10"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/beatbot-sora-30/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/beatbot-sora-30/"
+      ],
+      "observed_h1": [
+        "Beatbot Sora 30"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/dreame-a3-awd-1000/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/dreame-a3-awd-1000/"
+      ],
+      "observed_h1": [
+        "Dreame A3 AWD 1000"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/dreame-a3-awd-2000/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/dreame-a3-awd-2000/"
+      ],
+      "observed_h1": [
+        "Dreame A3 AWD 2000"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/dreame-a3-awd-pro-3500/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/dreame-a3-awd-pro-3500/"
+      ],
+      "observed_h1": [
+        "Dreame A3 AWD Pro 3500"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/dreame-aqua10-ultra-roller-complete/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/dreame-aqua10-ultra-roller-complete/"
+      ],
+      "observed_h1": [
+        "Dreame Aqua10 Ultra Roller Complete"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/dreame-d20-pro-plus/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/dreame-d20-pro-plus/"
+      ],
+      "observed_h1": [
+        "Dreame D20 Pro Plus"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/dreame-h14-pro/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/dreame-h14-pro/"
+      ],
+      "observed_h1": [
+        "Dreame H14 Pro"
+      ],
+      "observed_h2": [
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/dreame-h15-pro/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/dreame-h15-pro/"
+      ],
+      "observed_h1": [
+        "Dreame H15 Pro"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/dreame-h15-pro-carpetflex/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/dreame-h15-pro-carpetflex/"
+      ],
+      "observed_h1": [
+        "Dreame H15 Pro CarpetFlex"
+      ],
+      "observed_h2": [
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/dreame-l40s-ultra-ae/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/dreame-l40s-ultra-ae/"
+      ],
+      "observed_h1": [
+        "Dreame L40s Ultra AE"
+      ],
+      "observed_h2": [
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/dreame-l50-ultra/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/dreame-l50-ultra/"
+      ],
+      "observed_h1": [
+        "Dreame L50 Ultra"
+      ],
+      "observed_h2": [
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/dreame-x40-ultra/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/dreame-x40-ultra/"
+      ],
+      "observed_h1": [
+        "Dreame X40 Ultra"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/dreame-x50-ultra/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/dreame-x50-ultra/"
+      ],
+      "observed_h1": [
+        "Dreame X50 Ultra"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Match this model to your home",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/ecovacs-deebot-t50-pro-omni/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/ecovacs-deebot-t50-pro-omni/"
+      ],
+      "observed_h1": [
+        "ECOVACS DEEBOT T50 PRO OMNI"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/ecovacs-deebot-x8-pro-omni/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/ecovacs-deebot-x8-pro-omni/"
+      ],
+      "observed_h1": [
+        "ECOVACS DEEBOT X8 PRO OMNI"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/ecovacs-deebot-x9-pro-omni/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/ecovacs-deebot-x9-pro-omni/"
+      ],
+      "observed_h1": [
+        "ECOVACS DEEBOT X9 PRO OMNI"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/ecovacs-goat-a2000-lidar-pro/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/ecovacs-goat-a2000-lidar-pro/"
+      ],
+      "observed_h1": [
+        "ECOVACS GOAT A2000 LiDAR PRO"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/ecovacs-goat-a2500-rtk/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/ecovacs-goat-a2500-rtk/"
+      ],
+      "observed_h1": [
+        "ECOVACS GOAT A2500 RTK"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/ecovacs-goat-a3000-lidar-pro/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/ecovacs-goat-a3000-lidar-pro/"
+      ],
+      "observed_h1": [
+        "ECOVACS GOAT A3000 LiDAR PRO"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/ecovacs-goat-o1000-lidar-pro/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/ecovacs-goat-o1000-lidar-pro/"
+      ],
+      "observed_h1": [
+        "ECOVACS GOAT O1000 LiDAR PRO"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/ecovacs-goat-o1000-rtk/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/ecovacs-goat-o1000-rtk/"
+      ],
+      "observed_h1": [
+        "ECOVACS GOAT O1000 RTK"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/ecovacs-winbot-w2-pro-omni/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/ecovacs-winbot-w2-pro-omni/"
+      ],
+      "observed_h1": [
+        "ECOVACS WINBOT W2 PRO OMNI"
+      ],
+      "observed_h2": [
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/ecovacs-winbot-w2s-omni/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/ecovacs-winbot-w2s-omni/"
+      ],
+      "observed_h1": [
+        "ECOVACS WINBOT W2S OMNI"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/ecovacs-winbot-w3-omni/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/ecovacs-winbot-w3-omni/"
+      ],
+      "observed_h1": [
+        "ECOVACS WINBOT W3 OMNI"
+      ],
+      "observed_h2": [
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/garveelife-5l-countertop-dishwasher/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/garveelife-5l-countertop-dishwasher/"
+      ],
+      "observed_h1": [
+        "GarveeLife 5L Countertop Dishwasher"
+      ],
+      "observed_h2": [
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/homelabs-18-inch-built-in-dishwasher/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/homelabs-18-inch-built-in-dishwasher/"
+      ],
+      "observed_h1": [
+        "hOmeLabs 18-inch Built-in Dishwasher"
+      ],
+      "observed_h2": [
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/"
+      ],
+      "observed_h1": [
+        "Choose your kind of help."
+      ],
+      "observed_h2": [
+        "Robot vacuums",
+        "Floor care",
+        "Laundry",
+        "Lawn care",
+        "Pool care",
+        "Window care",
+        "Dishwashers",
+        "Compare the fit before the promotion"
+      ]
+    },
+    {
+      "file": "products/lefant-m5-pro/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/lefant-m5-pro/"
+      ],
+      "observed_h1": [
+        "Lefant M5 Pro"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/midea-2-7-cu-ft-washer-dryer-combo/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/midea-2-7-cu-ft-washer-dryer-combo/"
+      ],
+      "observed_h1": [
+        "Midea 2.7 cu. ft. Washer Dryer Combo"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/midea-4-4-cu-ft-heat-pump-dryer/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/midea-4-4-cu-ft-heat-pump-dryer/"
+      ],
+      "observed_h1": [
+        "Midea 4.4 cu. ft. Heat Pump Dryer"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/midea-mlg45n1aww-gas-dryer/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/midea-mlg45n1aww-gas-dryer/"
+      ],
+      "observed_h1": [
+        "Midea MLG45N1AWW Gas Dryer"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/midea-mlh25n7bww-washer/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/midea-mlh25n7bww-washer/"
+      ],
+      "observed_h1": [
+        "Midea MLH25N7BWW Washer"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/midea-mlte37n1bww-electric-dryer/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/midea-mlte37n1bww-electric-dryer/"
+      ],
+      "observed_h1": [
+        "Midea MLTE37N1BWW Electric Dryer"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/midea-mltg37n1bww-gas-dryer/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/midea-mltg37n1bww-gas-dryer/"
+      ],
+      "observed_h1": [
+        "Midea MLTG37N1BWW Gas Dryer"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/midea-mltw37a1bww-washer/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/midea-mltw37a1bww-washer/"
+      ],
+      "observed_h1": [
+        "Midea MLTW37A1BWW Washer"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/roborock-f25-combo/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/roborock-f25-combo/"
+      ],
+      "observed_h1": [
+        "Roborock F25 Combo"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/roborock-f25-ultra/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/roborock-f25-ultra/"
+      ],
+      "observed_h1": [
+        "Roborock F25 Ultra"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/roborock-f25-xt/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/roborock-f25-xt/"
+      ],
+      "observed_h1": [
+        "Roborock F25 XT"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/roborock-qrevo-curv/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/roborock-qrevo-curv/"
+      ],
+      "observed_h1": [
+        "Roborock Qrevo Curv"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/roborock-qrevo-maxv/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/roborock-qrevo-maxv/"
+      ],
+      "observed_h1": [
+        "Roborock Qrevo MaxV"
+      ],
+      "observed_h2": [
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/roborock-qrevo-pro/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/roborock-qrevo-pro/"
+      ],
+      "observed_h1": [
+        "Roborock Qrevo Pro"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/roborock-qrevo-slim/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/roborock-qrevo-slim/"
+      ],
+      "observed_h1": [
+        "Roborock Qrevo Slim"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/roborock-saros-10/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/roborock-saros-10/"
+      ],
+      "observed_h1": [
+        "Roborock Saros 10"
+      ],
+      "observed_h2": [
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    },
+    {
+      "file": "products/roborock-saros-10r/index.html",
+      "canonical": [
+        "https://hellotendwell.com/products/roborock-saros-10r/"
+      ],
+      "observed_h1": [
+        "Roborock Saros 10R"
+      ],
+      "observed_h2": [
+        "A dated reference for your budget",
+        "Is the Saros 10R a fit for your home?",
+        "Match this model to your home",
+        "Key benefits to evaluate",
+        "Key specifications",
+        "Product features",
+        "Application & usage scenarios",
+        "Product details & version checks",
+        "What’s included",
+        "Customer reviews",
+        "Frequently asked questions",
+        "Read this profile with context",
+        "Related products to compare",
+        "Guides for your decision",
+        "Check the exact offer before you buy"
+      ]
+    }
+  ]
+}

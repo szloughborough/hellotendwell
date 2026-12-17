@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "affiliate-site-builder@2.0.0",
+  "route_contract": "data/page-contract.json",
+  "primary_market": "US",
+  "exceptions": [
+    {"rule": "single_category", "basis": "Existing user-approved seven-category site; do not remove published content."},
+    {"rule": "astro_hostinger", "basis": "Existing Python SSG and Cloudflare Pages; this task authorizes principles adoption, not platform migration."},
+    {"rule": "no_search_or_interactive_comparison", "basis": "Preserve existing user-approved search, filters and three-product comparison."},
+    {"rule": "new_default_routes", "basis": "Protect the published URL set; /guides/ and existing legal routes remain. /compare/ is an interactive shortlist, not a guide index."},
+    {"rule": "new_tracking_defaults", "basis": "Retain existing owner-authorized consent, tracking and verification identifiers; do not add services."},
+    {"rule": "homepage_module_order", "basis": "Keep previously approved A / Evidence Atlas and SEO/article-reading priority."}
+  ],
+  "product_cards": {"minimum_sourced_facts": 2, "maximum_sourced_facts": 3, "show_price": false},
+  "product_summary": {"minimum_words": 45, "maximum_words": 65},
+  "product_directory": {"url": "/products/", "introduction_minimum_words": 80, "introduction_maximum_words": 100, "faq_minimum": 5, "faq_maximum": 6},
+  "tracking": {"ga4": "G-952F72ZS1J", "clarity": "z4kitwgybe", "verification_tag": "google-site-verification", "script_paths": ["/assets/analytics.js", "/assets/app.js"]},
+  "browser_evidence": "reports/build/browser-evidence.json"
+}

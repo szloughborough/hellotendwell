@@ -1,1 +1,19 @@
-{"name":"hellotendwell","private":true,"version":"1.0.0","devDependencies":{"wrangler":"4.172.1"}}
+{
+  "name": "hellotendwell",
+  "private": true,
+  "version": "1.0.0",
+  "devDependencies": {
+    "wrangler": "4.172.1"
+  },
+  "scripts": {
+    "build": "python release_build.py",
+    "verify": "python release_build.py && python regression_check.py && python scripts/quality_audit.py",
+    "quality:audit": "python scripts/quality_audit.py",
+    "quality:test": "python scripts/quality_test.py",
+    "workflow": "python scripts/workflow.py",
+    "preview:build": "python scripts/preview_build.py",
+    "preview:start": "python -m http.server 8765 --bind 127.0.0.1 --directory dist-preview",
+    "release-check": "python scripts/quality_audit.py && python scripts/package_release.py",
+    "package": "python scripts/package_release.py"
+  }
+}

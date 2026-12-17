@@ -1,0 +1,120 @@
+{
+  "artifact_sha256": "f081b3d16229dc306c1e37f12618ea89e0b36dffa13dbea3aad24db12a915c3b",
+  "input_sha256": "2c705bea42317063e85f331c1bb0c73c069edfe04d8b39bbfd14e7e087afe4da",
+  "config_sha256": "f4d8f50f688a338e975e4745b735c3b10cad49a65e5a7797d6ac0174c48afc46",
+  "passed": true,
+  "scope": {
+    "templates": 4,
+    "viewport_states": 16,
+    "viewports": [
+      1440,
+      768,
+      390,
+      320
+    ],
+    "input_methods": [
+      "keyboard",
+      "mouse"
+    ],
+    "not_tested": [
+      "physical touch",
+      "screen reader",
+      "native browser zoom",
+      "live field performance",
+      "production deployment"
+    ]
+  },
+  "preview_artifact_sha256": "1b4140915f7f1f999bdd01ef07829dcf7d07a2ff2646e36b806f3284059a6da2",
+  "preview_differences": [
+    "noindex HTML",
+    "empty sitemap",
+    "robots disallow",
+    "optional analytics disabled"
+  ],
+  "screenshots": [
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/directory-1440.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/directory-768.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/directory-390.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/saros-1440.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/saros-768.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/saros-390.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/catalog-only-1440.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/catalog-only-768.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/catalog-only-390.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/article-1440.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/article-768.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/article-390.png",
+      "method": "native",
+      "success": true
+    }
+  ],
+  "manually_viewed": [
+    "card-1440.png",
+    "card-390.png",
+    "directory-1440.png",
+    "saros-390.png",
+    "image-focus-390.png"
+  ],
+  "screenshot_sha256": {
+    "screenshots/affiliate-v2/article-1440.png": "906772da1bca73acec6a472e11b36bdf5f40c270bb76811f88407d924c714b52",
+    "screenshots/affiliate-v2/article-390.png": "da31c6d3b8d1e42343cef248050798cf75796501eae42e1b318986e67386cd1e",
+    "screenshots/affiliate-v2/article-768.png": "31f33dab7edbc05b8ba03da20b86a9890f4dbeb61d1eb3d9d2bb1fbb0b44dd6b",
+    "screenshots/affiliate-v2/card-1440.png": "432664d956e4a4ee5ef9847d8ffb207302a9d0c5af7843ecfaa8939241cb3070",
+    "screenshots/affiliate-v2/card-390.png": "e7458384d48c7eb11d1a80c7146bb2c21118ba89af59aa8c3fc0b8adb8ccf205",
+    "screenshots/affiliate-v2/catalog-only-1440.png": "4291a7816413725f69d1bca3d9a1c016316e5f9e913ed5c7a4617caf6830d894",
+    "screenshots/affiliate-v2/catalog-only-390.png": "9f68aab4400d9ba72bd1a5b94fb90e2f8e592aa9f04dee31d3914f76dff8bffc",
+    "screenshots/affiliate-v2/catalog-only-768.png": "116ba4586fca089713d85c8f3691cc686326de17045a83135d4e16267782897f",
+    "screenshots/affiliate-v2/directory-1440.png": "5d923c72981a21751a781acd3ac5dd707c82784be9ca65a8830195a7ee321309",
+    "screenshots/affiliate-v2/directory-390.png": "7337eb9e09ec84e84903891196ebff5ff54b57fd96cef308f93b5b00a3d52bf0",
+    "screenshots/affiliate-v2/directory-768.png": "82e73f685c6d909949b12b8f6086300044d0226214c502db3f1a4cd7ce0182b8",
+    "screenshots/affiliate-v2/image-focus-390.png": "e5af406f3484f1968ec4a4439380189b522420d3ae8d79bb26def6bb9891f29a",
+    "screenshots/affiliate-v2/saros-1440.png": "82cce7b1949c8f9bc8ab9a0a540b45d08d48d966a7666dfdbefd5eeeddb77e1e",
+    "screenshots/affiliate-v2/saros-390.png": "591488c044903de4767e9e5c04de4d0f3457b5d14b97500a3a72c1e53f10cc7a",
+    "screenshots/affiliate-v2/saros-768.png": "2ffeb6ce907f8100752bd12b3d62fa632ee3dbf41f464450dcea1eb9dc117dbf"
+  }
+}

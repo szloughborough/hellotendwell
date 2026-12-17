@@ -1,0 +1,302 @@
+{
+  "states": [
+    {
+      "name": "directory",
+      "width": 1440,
+      "path": "/products/",
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "robots": "noindex,nofollow",
+      "factItems": 0,
+      "singleImage": false,
+      "broken": 0,
+      "optionalAnalytics": false
+    },
+    {
+      "name": "directory",
+      "width": 768,
+      "path": "/products/",
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "robots": "noindex,nofollow",
+      "factItems": 0,
+      "singleImage": false,
+      "broken": 0,
+      "optionalAnalytics": false
+    },
+    {
+      "name": "directory",
+      "width": 390,
+      "path": "/products/",
+      "client": 375,
+      "scroll": 375,
+      "h1": 1,
+      "robots": "noindex,nofollow",
+      "factItems": 0,
+      "singleImage": false,
+      "broken": 0,
+      "optionalAnalytics": false
+    },
+    {
+      "name": "directory",
+      "width": 320,
+      "path": "/products/",
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "robots": "noindex,nofollow",
+      "factItems": 0,
+      "singleImage": false,
+      "broken": 0,
+      "optionalAnalytics": false
+    },
+    {
+      "name": "saros",
+      "width": 1440,
+      "path": "/products/roborock-saros-10r/",
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "robots": "noindex,nofollow",
+      "summaryWords": 54,
+      "factItems": 5,
+      "singleImage": true,
+      "broken": 0,
+      "optionalAnalytics": false
+    },
+    {
+      "name": "saros",
+      "width": 768,
+      "path": "/products/roborock-saros-10r/",
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "robots": "noindex,nofollow",
+      "summaryWords": 54,
+      "factItems": 5,
+      "singleImage": true,
+      "broken": 0,
+      "optionalAnalytics": false
+    },
+    {
+      "name": "saros",
+      "width": 390,
+      "path": "/products/roborock-saros-10r/",
+      "client": 375,
+      "scroll": 375,
+      "h1": 1,
+      "robots": "noindex,nofollow",
+      "summaryWords": 54,
+      "factItems": 5,
+      "singleImage": true,
+      "broken": 0,
+      "optionalAnalytics": false
+    },
+    {
+      "name": "saros",
+      "width": 320,
+      "path": "/products/roborock-saros-10r/",
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "robots": "noindex,nofollow",
+      "summaryWords": 54,
+      "factItems": 5,
+      "singleImage": true,
+      "broken": 0,
+      "optionalAnalytics": false
+    },
+    {
+      "name": "catalog-only",
+      "width": 1440,
+      "path": "/products/roborock-saros-10/",
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "robots": "noindex,nofollow",
+      "summaryWords": 5,
+      "factItems": 0,
+      "singleImage": true,
+      "broken": 0,
+      "optionalAnalytics": false
+    },
+    {
+      "name": "catalog-only",
+      "width": 768,
+      "path": "/products/roborock-saros-10/",
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "robots": "noindex,nofollow",
+      "summaryWords": 5,
+      "factItems": 0,
+      "singleImage": true,
+      "broken": 0,
+      "optionalAnalytics": false
+    },
+    {
+      "name": "catalog-only",
+      "width": 390,
+      "path": "/products/roborock-saros-10/",
+      "client": 375,
+      "scroll": 375,
+      "h1": 1,
+      "robots": "noindex,nofollow",
+      "summaryWords": 5,
+      "factItems": 0,
+      "singleImage": true,
+      "broken": 0,
+      "optionalAnalytics": false
+    },
+    {
+      "name": "catalog-only",
+      "width": 320,
+      "path": "/products/roborock-saros-10/",
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "robots": "noindex,nofollow",
+      "summaryWords": 5,
+      "factItems": 0,
+      "singleImage": true,
+      "broken": 0,
+      "optionalAnalytics": false
+    },
+    {
+      "name": "article",
+      "width": 1440,
+      "path": "/blog/best-robot-vacuum-for-pet-hair/",
+      "client": 1425,
+      "scroll": 1425,
+      "h1": 1,
+      "robots": "noindex,nofollow",
+      "factItems": 0,
+      "singleImage": false,
+      "broken": 0,
+      "optionalAnalytics": false
+    },
+    {
+      "name": "article",
+      "width": 768,
+      "path": "/blog/best-robot-vacuum-for-pet-hair/",
+      "client": 753,
+      "scroll": 753,
+      "h1": 1,
+      "robots": "noindex,nofollow",
+      "factItems": 0,
+      "singleImage": false,
+      "broken": 0,
+      "optionalAnalytics": false
+    },
+    {
+      "name": "article",
+      "width": 390,
+      "path": "/blog/best-robot-vacuum-for-pet-hair/",
+      "client": 375,
+      "scroll": 375,
+      "h1": 1,
+      "robots": "noindex,nofollow",
+      "factItems": 0,
+      "singleImage": false,
+      "broken": 0,
+      "optionalAnalytics": false
+    },
+    {
+      "name": "article",
+      "width": 320,
+      "path": "/blog/best-robot-vacuum-for-pet-hair/",
+      "client": 305,
+      "scroll": 305,
+      "h1": 1,
+      "robots": "noindex,nofollow",
+      "factItems": 0,
+      "singleImage": false,
+      "broken": 0,
+      "optionalAnalytics": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "Empty state",
+      "pass": true
+    },
+    {
+      "name": "No card price or purchase links",
+      "pass": true
+    },
+    {
+      "name": "Menu Escape returns focus",
+      "pass": true
+    },
+    {
+      "name": "Full image link keyboard focus",
+      "pass": true
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/directory-1440.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/directory-768.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/directory-390.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/saros-1440.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/saros-768.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/saros-390.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/catalog-only-1440.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/catalog-only-768.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/catalog-only-390.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/article-1440.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/article-768.png",
+      "method": "native",
+      "success": true
+    },
+    {
+      "file": "H:/codex/hellotendwell/screenshots/affiliate-v2/article-390.png",
+      "method": "native",
+      "success": true
+    }
+  ],
+  "engine": "Windows Ego Chromium; viewport emulation, no physical-device or screen-reader claim",
+  "preview": "noindex copy with optional analytics disabled; consent behavior is outside this pass"
+}

@@ -1,0 +1,17 @@
+const task=await useTaskSpace('Tendwell affiliate v2 local review'),p=task.page('p1'),fs=await import('node:fs/promises');const root='H:/codex/hellotendwell';await fs.mkdir(root+'/screenshots/affiliate-v2',{recursive:true});
+await p.cdp('Network.enable');await p.cdp('Network.setCacheDisabled',{cacheDisabled:true});let states=[],screenshots=[],checks=[];
+for(const [name,path] of [['directory','/products/'],['saros','/products/roborock-saros-10r/'],['catalog-only','/products/roborock-saros-10/'],['article','/blog/best-robot-vacuum-for-pet-hair/']]){
+ for(const width of [1440,768,390,320]){
+  await p.cdp('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:false});await p.goto('http://127.0.0.1:8765'+path);await p.evaluate(()=>document.fonts.ready);
+  states.push({name,width,...await p.evaluate(()=>({path:location.pathname,client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth,h1:document.querySelectorAll('h1').length,robots:document.querySelector('meta[name="robots"]').content,summaryWords:document.querySelector('.product-fit-intro')?.textContent.trim().split(/\s+/).length,factItems:document.querySelector('.detail-summary .listed-facts')?.querySelectorAll('li').length||0,singleImage:!!document.querySelector('.single-product-image'),broken:[...document.images].filter(i=>i.complete&&!i.naturalWidth).length,optionalAnalytics:[...document.scripts].some(s=>/googletagmanager|clarity\.ms/.test(s.src))}))});
+  if(width!==320){
+   const file=`${root}/screenshots/affiliate-v2/${name}-${width}.png`;
+   try{await p.screenshot({path:file});screenshots.push({file,method:'native',success:true});}catch(e){screenshots.push({file,method:'native',success:false,error:String(e)});}
+  }
+ }
+}
+await p.goto('http://127.0.0.1:8765/products/');await p.fill('#search','not-a-real-product-xyz');checks.push({name:'Empty state',pass:await p.evaluate(()=>!document.querySelector('#empty-state').hidden)});await p.click('button[type="reset"]');await p.waitForFunction(()=>document.querySelector('#result-count').textContent.startsWith('50'));
+checks.push({name:'No card price or purchase links',pass:await p.evaluate(()=>document.querySelectorAll('.product-card .budget,.product-card a[rel~="sponsored"]').length===0)});
+await p.focus('.menu-toggle');await p.keyboard.press('Enter');await p.keyboard.press('Tab');await p.keyboard.press('Escape');checks.push({name:'Menu Escape returns focus',pass:await p.evaluate(()=>document.activeElement.classList.contains('menu-toggle')&&document.querySelector('.menu-toggle').getAttribute('aria-expanded')==='false')});
+await p.goto('http://127.0.0.1:8765/products/roborock-saros-10r/');await p.focus('.single-product-image');checks.push({name:'Full image link keyboard focus',pass:await p.evaluate(()=>document.activeElement.classList.contains('single-product-image')&&getComputedStyle(document.activeElement).outlineStyle!=='none')});
+const result={states,checks,screenshots,engine:'Windows Ego Chromium; viewport emulation, no physical-device or screen-reader claim',preview:'noindex copy with optional analytics disabled; consent behavior is outside this pass'};await fs.writeFile(root+'/reports/build/browser-raw.json',JSON.stringify(result,null,2));console.log({states:states.length,overflow:states.filter(x=>x.scroll>x.client),failedChecks:checks.filter(x=>!x.pass),captures:screenshots.filter(s=>s.success).length,captureFailures:screenshots.filter(s=>!s.success)});

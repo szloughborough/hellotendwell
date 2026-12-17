@@ -429,6 +429,13 @@
       "description": "Consent choice — current Evidence Atlas component anatomy.",
       "html": "<section class=\"ds-consent\"><strong>Help us improve Tendwell?</strong><p>Optional analytics stays off until you accept.</p><div><button>Accept analytics</button><button>Reject analytics</button></div></section>",
       "css": ".ds-consent{font-family:'Source Sans 3',Arial,Helvetica,sans-serif;color:#202d33;font-size:18px;line-height:1.6;padding:24px;background:#e8eff2;border-top:1px solid #cbd6dc;font-size:16px}.ds-consent p{font-size:15px}.ds-consent div{display:flex;gap:12px;flex-wrap:wrap}.ds-consent button{font:16px Arial,sans-serif;min-height:48px;padding:10px 16px;border:1px solid #17384a;background:white;color:#202d33;border-radius:4px;cursor:pointer}.ds-consent button:hover,.ds-consent button:active{border-color:#17384a}.ds-consent button:focus-visible{outline:3px solid #255da2;outline-offset:4px}"
+    },
+    {
+      "name": "Manufacturer fact list",
+      "kind": "content",
+      "description": "At most 3 sourced card facts or 5 detail facts; missing evidence remains explicit. Literal excerpts retain the full source quote in markup.",
+      "html": "<div class=\"listed-facts\"><p>Manufacturer-listed details</p><ul><li>Source-backed specification</li></ul></div>",
+      "css": ".listed-facts{font-size:16px;line-height:1.55;color:var(--ink)}.listed-facts>p{font-size:14px;color:var(--muted)}"
     }
   ],
   "narrative": {

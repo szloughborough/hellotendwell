@@ -1,0 +1,16 @@
+domain: hellotendwell.com
+primary_market: US
+language: en-US
+category: household-upkeep equipment
+category_strategy: preserve-existing-seven-category-site
+primary_goal: SEO traffic and article reading
+business_model: affiliate research publication
+framework: existing Python static generator
+deployment: existing Cloudflare Pages project
+design_direction: previously approved Evidence Atlas A
+release_scope: local review only
+protected_routes: data/page-contract.json
+product_source: data/products.json
+article_source: data/articles.json
+tracking_source: existing src/analytics.js; no new services
+approval_policy: record actual decisions; never synthesize skill-stage approval

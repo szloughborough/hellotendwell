@@ -7,3 +7,6 @@ dist/
 .openai/
 .wrangler/
 .deployment-check/release-*.json
+dist-preview/
+reports/build/
+releases/

@@ -197,3 +197,9 @@ Source Sans 3 用于正文、导航、表格及操作；Source Serif 4 用于 h1
 - **Don't** 将来源链接或目录快照包装为亲测、评分或性能核验。
 - **Don't** 恢复圆顶商品 hero、重复装饰缩略图或覆盖正文的比较浮条。
 - **Don't** 将本地实现记录表述为 WCAG 认证、线上性能结果或 SEO 效果证明。
+
+## Affiliate Site Builder adaptation — 2026-12-17
+
+继续使用 A / Evidence Atlas。产品卡片先展示至多3条已有厂商事实，保留完整来源摘录用于核对；不足时明确资料缺口。卡片不显示价格或直接购买动作，历史价格与全部联盟placement仍在详情。详情以约50词摘要加3–5条可验证要点为目标；目前只完成资料较完整的两个样例，不给其他型号拼凑摘要。单图仍为单图，允许键盘打开原图，不复制成虚假图库。手机原图入口固定120px宽、object-fit contain、3px focus ring。
+
+事实列表沿用body字体16px/1.55，说明文字14px，全部使用现有ink/muted/line token。该改造不表示新的视觉方向或全站内容已批准。截图及范围见screenshots/affiliate-v2/README.md。

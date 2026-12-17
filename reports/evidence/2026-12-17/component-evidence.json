@@ -1,0 +1,14 @@
+{
+  "pictures": [
+    {
+      "component": "product-card",
+      "width": 1440
+    },
+    {
+      "component": "product-card",
+      "width": 390
+    }
+  ],
+  "image_link": "http://127.0.0.1:8765/assets/products/B0DHCJ571Z.jpg",
+  "keyboard_popup": true
+}

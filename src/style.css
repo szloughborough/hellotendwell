@@ -41,4 +41,6 @@
 @media print{header,.topline,.subject-nav,footer,.toc,#compare-tray,.filters,.actions,.mobile-toc,#analytics-choice{display:none!important}.wrap{width:100%;max-width:none}.article-layout,.detail-body{display:block}.article-head h1{font-size:32px}.prose{max-width:none}body{background:white;color:black}.prose section{break-inside:avoid-page}}
 
 /* Standalone editorial titles have a comfortable target; inline prose links retain text flow. */
+.listed-facts{font-size:16px;line-height:1.55;color:var(--ink)}.listed-facts>p{font-size:14px;color:var(--muted);margin:0 0 8px}.listed-facts ul{margin:0;padding-left:20px}.listed-facts li+li{margin-top:8px}.evidence-gap{font-size:16px;line-height:1.55;color:var(--muted);margin:0}.single-product-image{display:block}.single-product-image img{width:100%;object-fit:contain}.detail-summary .listed-facts{border-block:1px solid var(--line);padding-block:16px;margin-block:20px}.directory-reading .topic-index a{min-height:100px}
 .guide-card h2 a,.guide-card h3 a,.card-body h2 a,.card-body h3 a{display:flex;align-items:center;min-height:44px}
+@media(max-width:700px){.single-product-image{width:120px;flex-shrink:0}.detail-art p{flex:1;min-width:0}}

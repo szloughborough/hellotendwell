@@ -3,7 +3,7 @@
 US household-upkeep research site. Python standard library, no paid APIs required to build.
 
 ## Build
-`python release_build.py` creates `dist/`. Default is a noindex release candidate.
+`python release_build.py` creates `dist/` according to the existing `release.json` sign-off. For local review, run `npm run preview:build` after building, then `npm run preview:start`: `dist-preview/` has noindex HTML, an empty sitemap and disabled optional analytics.
 
 ## Public release gate
 Do not set `public_release_approved` until content/keyword review, exact affiliate checks, operator/contact details, domain ownership and browser QA are complete. Fill real operator and contact details in `release.json`. This flag is an operational sign-off, not an automated factual validation.
@@ -15,4 +15,12 @@ Before the Evidence Atlas release, the production deployment was `83cf623a-f8b9-
 
 Build output is `dist`. Do not enable public release before the gate above passes. Manage custom domains through the account-provided DNS records; do not invent DNS targets.
 
-Preview branches must leave public_release_approved false. No secrets, raw research, API credentials or Sites hosting identity belong in this repository. Product images are catalog assets already used by the site; their continued usage permissions remain those of their source programs.
+Never upload `dist-preview/` as production. The established release flag is preserved for regression comparison; it is not approval of the new Affiliate Site Builder adoption. New final QA is required. No secrets, API credentials or Sites hosting identity belong in this repository. Product images are catalog assets already used by the site; their continued usage permissions remain those of their source programs.
+
+## Affiliate Site Builder v2 adaptation
+
+This existing Python/Cloudflare site selectively adopts the installed `affiliate-site-builder` 2.0.0 principles. `quality.config.json` records the established multi-category, URL, interaction, tracking and A-direction exceptions. It is not an Astro template migration. `template-version.json` records the source ZIP hash. The installed skill is not a runtime dependency.
+
+Run `npm run quality:audit` for the current hash-bound report and `npm run quality:test` for negative guards. `npm run verify` combines build, the previous production-contract regression and the new audit; it intentionally fails while research/content requirements are unmet. `npm run workflow -- status` reports actual approval state. No prior decision is fabricated as a new skill-stage approval. `npm run package` refuses stale reports, unmet checks or missing current approvals, and verifies static ZIP membership and extracted bytes when export is allowed.
+
+Read [reports/website-update-report.md](reports/website-update-report.md) for implemented changes and remaining research. The URL CSV is an inventory with blank unverified keyword metrics, not an approved keyword plan. Manufacturer facts are preserved or rendered as literal excerpts with their full source quote; unknown specifications stay unknown. The public data and affiliate targets remain protected.

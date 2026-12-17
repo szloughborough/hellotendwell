@@ -1,0 +1,4597 @@
+{
+  "skill": "affiliate-site-builder@2.0.0",
+  "fingerprints": {
+    "artifact_sha256": "f081b3d16229dc306c1e37f12618ea89e0b36dffa13dbea3aad24db12a915c3b",
+    "input_sha256": "2c705bea42317063e85f331c1bb0c73c069edfe04d8b39bbfd14e7e087afe4da",
+    "config_sha256": "f4d8f50f688a338e975e4745b735c3b10cad49a65e5a7797d6ac0174c48afc46"
+  },
+  "exceptions": [
+    {
+      "rule": "single_category",
+      "basis": "Existing user-approved seven-category site; do not remove published content."
+    },
+    {
+      "rule": "astro_hostinger",
+      "basis": "Existing Python SSG and Cloudflare Pages; this task authorizes principles adoption, not platform migration."
+    },
+    {
+      "rule": "no_search_or_interactive_comparison",
+      "basis": "Preserve existing user-approved search, filters and three-product comparison."
+    },
+    {
+      "rule": "new_default_routes",
+      "basis": "Protect the published URL set; /guides/ and existing legal routes remain. /compare/ is an interactive shortlist, not a guide index."
+    },
+    {
+      "rule": "new_tracking_defaults",
+      "basis": "Retain existing owner-authorized consent, tracking and verification identifiers; do not add services."
+    },
+    {
+      "rule": "homepage_module_order",
+      "basis": "Keep previously approved A / Evidence Atlas and SEO/article-reading priority."
+    }
+  ],
+  "status": "blocked",
+  "counts": {
+    "passed": 11,
+    "failed": 3,
+    "not_tested": 4,
+    "advisory": 2
+  },
+  "checks": [
+    {
+      "rule": "URL-EXACT",
+      "status": "passed",
+      "detail": {
+        "missing": [],
+        "unexpected": [],
+        "duplicates": []
+      }
+    },
+    {
+      "rule": "SITEMAP-EXACT",
+      "status": "passed",
+      "detail": {
+        "missing": [],
+        "unexpected": [],
+        "duplicates": []
+      }
+    },
+    {
+      "rule": "CARD-FACT-IDENTITY",
+      "status": "passed",
+      "detail": []
+    },
+    {
+      "rule": "FAQ-TOPIC-EXCLUSIONS",
+      "status": "passed",
+      "detail": []
+    },
+    {
+      "rule": "SCHEMA-PARSE-AND-FAQ-VISIBILITY",
+      "status": "passed",
+      "detail": []
+    },
+    {
+      "rule": "CARD-FACT-COVERAGE",
+      "status": "failed",
+      "detail": [
+        {
+          "product_id": "B0DLH247PS",
+          "model": "Roborock Saros 10",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0D81675BQ",
+          "model": "Roborock Qrevo Curv",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0CQ7JCN6Z",
+          "model": "Roborock Qrevo MaxV",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0FJLBTLZW",
+          "model": "Roborock Qrevo Pro",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0DBQNYQ5M",
+          "model": "Roborock Qrevo Slim",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0DZHNSL1H",
+          "model": "Dreame X40 Ultra",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0F3J6FR1H",
+          "model": "Dreame L50 Ultra",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0F32THV6T",
+          "model": "Dreame L40s Ultra AE",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0F3BXY5M1",
+          "model": "Dreame D20 Pro Plus",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0F9PHS282",
+          "model": "Dreame Aqua10 Ultra Roller Complete",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0DR8NJMCJ",
+          "model": "ECOVACS DEEBOT X8 PRO OMNI",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0DZXFNVQ2",
+          "model": "ECOVACS DEEBOT X9 PRO OMNI",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0DSB92P1N",
+          "model": "ECOVACS DEEBOT T50 PRO OMNI",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0G4RK6QZX",
+          "model": "Lefant M5 Pro",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0F138D56C",
+          "model": "Dreame H15 Pro",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0CXD5YDTF",
+          "model": "Dreame H14 Pro",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0FLJPZD5B",
+          "model": "Dreame H15 Pro CarpetFlex",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0DK4QTRF5",
+          "model": "Roborock F25 Combo",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0FHHRXJ56",
+          "model": "Roborock F25 Ultra",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0DHTW17RR",
+          "model": "Roborock F25 XT",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0BJ73MYQY",
+          "model": "Midea MLH25N7BWW Washer",
+          "rendered_facts": 1,
+          "required": 2
+        },
+        {
+          "product_id": "B0C7CGMHCZ",
+          "model": "Midea MLTW37A1BWW Washer",
+          "rendered_facts": 1,
+          "required": 2
+        },
+        {
+          "product_id": "B0C7CL53CS",
+          "model": "Midea MLTE37N1BWW Electric Dryer",
+          "rendered_facts": 1,
+          "required": 2
+        },
+        {
+          "product_id": "B0CX518TCS",
+          "model": "Midea 2.7 cu. ft. Washer Dryer Combo",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0C7CJ8WJM",
+          "model": "Midea MLTG37N1BWW Gas Dryer",
+          "rendered_facts": 1,
+          "required": 2
+        },
+        {
+          "product_id": "B08675L7TK",
+          "model": "Midea MLG45N1AWW Gas Dryer",
+          "rendered_facts": 1,
+          "required": 2
+        },
+        {
+          "product_id": "B0BJ6ZCHWX",
+          "model": "Midea 4.4 cu. ft. Heat Pump Dryer",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0GJDQ59J1",
+          "model": "ECOVACS WINBOT W3 OMNI",
+          "rendered_facts": 1,
+          "required": 2
+        },
+        {
+          "product_id": "B0G5XYX1VH",
+          "model": "ECOVACS WINBOT W2S OMNI",
+          "rendered_facts": 1,
+          "required": 2
+        },
+        {
+          "product_id": "B0DR8Y4VF9",
+          "model": "ECOVACS WINBOT W2 PRO OMNI",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0GTM1CG6X",
+          "model": "Dreame A3 AWD 1000",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0GTTMZTD7",
+          "model": "Dreame A3 AWD 2000",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0H4QG6HD4",
+          "model": "ECOVACS GOAT O1000 LiDAR PRO",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0GGZQTY2N",
+          "model": "ECOVACS GOAT A2000 LiDAR PRO",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0GGYYQLXL",
+          "model": "ECOVACS GOAT A3000 LiDAR PRO",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0DRY1KR8Z",
+          "model": "ECOVACS GOAT A2500 RTK",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0GS2BQBJ9",
+          "model": "Beatbot Sora 10",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0GS65PVHY",
+          "model": "Beatbot Sora 30",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0GWF6FPPS",
+          "model": "Beatbot iSkim",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0DPHGPLGM",
+          "model": "Aiper EcoSurfer S2",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0HF51H3FS",
+          "model": "Aiper Scuba S1 2026",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0GY8DDHTN",
+          "model": "Aiper Scuba V3",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0H3P677QR",
+          "model": "Aiper Scuba V3 Ultra",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B0F83L872B",
+          "model": "GarveeLife 5L Countertop Dishwasher",
+          "rendered_facts": 0,
+          "required": 2
+        },
+        {
+          "product_id": "B08JWZZ7QG",
+          "model": "hOmeLabs 18-inch Built-in Dishwasher",
+          "rendered_facts": 0,
+          "required": 2
+        }
+      ]
+    },
+    {
+      "rule": "CARD-PRICE-POLICY",
+      "status": "passed",
+      "detail": []
+    },
+    {
+      "rule": "ONE-H1",
+      "status": "passed",
+      "detail": []
+    },
+    {
+      "rule": "UNIQUE-METADATA",
+      "status": "passed",
+      "detail": {
+        "titles": [],
+        "descriptions": []
+      }
+    },
+    {
+      "rule": "HOME-REACHABILITY",
+      "status": "passed",
+      "detail": {
+        "orphans": [],
+        "maximum_depth": 2
+      }
+    },
+    {
+      "rule": "CONTEXTUAL-RELEVANCE",
+      "status": "not_tested",
+      "detail": "Global navigation reachability is measured separately; semantic relevance needs editorial review."
+    },
+    {
+      "rule": "KEYWORD-HEADING-PLAN",
+      "status": "not_tested",
+      "detail": "No approved keyword dataset found. reports/keyword-url-map.csv is a URL inventory, not inferred keyword approval. Existing headings preserved."
+    },
+    {
+      "rule": "PRODUCT-SUMMARY",
+      "status": "failed",
+      "detail": [
+        {
+          "product_id": "B0DLH247PS",
+          "model": "Roborock Saros 10",
+          "words": 5
+        },
+        {
+          "product_id": "B0D81675BQ",
+          "model": "Roborock Qrevo Curv",
+          "words": 5
+        },
+        {
+          "product_id": "B0CQ7JCN6Z",
+          "model": "Roborock Qrevo MaxV",
+          "words": 5
+        },
+        {
+          "product_id": "B0FJLBTLZW",
+          "model": "Roborock Qrevo Pro",
+          "words": 5
+        },
+        {
+          "product_id": "B0DBQNYQ5M",
+          "model": "Roborock Qrevo Slim",
+          "words": 5
+        },
+        {
+          "product_id": "B0DZHNSL1H",
+          "model": "Dreame X40 Ultra",
+          "words": 5
+        },
+        {
+          "product_id": "B0F3J6FR1H",
+          "model": "Dreame L50 Ultra",
+          "words": 5
+        },
+        {
+          "product_id": "B0F32THV6T",
+          "model": "Dreame L40s Ultra AE",
+          "words": 5
+        },
+        {
+          "product_id": "B0F3BXY5M1",
+          "model": "Dreame D20 Pro Plus",
+          "words": 5
+        },
+        {
+          "product_id": "B0F9PHS282",
+          "model": "Dreame Aqua10 Ultra Roller Complete",
+          "words": 5
+        },
+        {
+          "product_id": "B0DR8NJMCJ",
+          "model": "ECOVACS DEEBOT X8 PRO OMNI",
+          "words": 5
+        },
+        {
+          "product_id": "B0DZXFNVQ2",
+          "model": "ECOVACS DEEBOT X9 PRO OMNI",
+          "words": 5
+        },
+        {
+          "product_id": "B0DSB92P1N",
+          "model": "ECOVACS DEEBOT T50 PRO OMNI",
+          "words": 5
+        },
+        {
+          "product_id": "B0G4RK6QZX",
+          "model": "Lefant M5 Pro",
+          "words": 5
+        },
+        {
+          "product_id": "B0F138D56C",
+          "model": "Dreame H15 Pro",
+          "words": 8
+        },
+        {
+          "product_id": "B0CXD5YDTF",
+          "model": "Dreame H14 Pro",
+          "words": 8
+        },
+        {
+          "product_id": "B0FLJPZD5B",
+          "model": "Dreame H15 Pro CarpetFlex",
+          "words": 8
+        },
+        {
+          "product_id": "B0DK4QTRF5",
+          "model": "Roborock F25 Combo",
+          "words": 8
+        },
+        {
+          "product_id": "B0FHHRXJ56",
+          "model": "Roborock F25 Ultra",
+          "words": 8
+        },
+        {
+          "product_id": "B0DHTW17RR",
+          "model": "Roborock F25 XT",
+          "words": 8
+        },
+        {
+          "product_id": "B0BJ73MYQY",
+          "model": "Midea MLH25N7BWW Washer",
+          "words": 9
+        },
+        {
+          "product_id": "B0C7CGMHCZ",
+          "model": "Midea MLTW37A1BWW Washer",
+          "words": 12
+        },
+        {
+          "product_id": "B0C7CL53CS",
+          "model": "Midea MLTE37N1BWW Electric Dryer",
+          "words": 12
+        },
+        {
+          "product_id": "B0CX518TCS",
+          "model": "Midea 2.7 cu. ft. Washer Dryer Combo",
+          "words": 10
+        },
+        {
+          "product_id": "B0C7CJ8WJM",
+          "model": "Midea MLTG37N1BWW Gas Dryer",
+          "words": 11
+        },
+        {
+          "product_id": "B08675L7TK",
+          "model": "Midea MLG45N1AWW Gas Dryer",
+          "words": 7
+        },
+        {
+          "product_id": "B0BJ6ZCHWX",
+          "model": "Midea 4.4 cu. ft. Heat Pump Dryer",
+          "words": 10
+        },
+        {
+          "product_id": "B0GJDQ59J1",
+          "model": "ECOVACS WINBOT W3 OMNI",
+          "words": 18
+        },
+        {
+          "product_id": "B0G5XYX1VH",
+          "model": "ECOVACS WINBOT W2S OMNI",
+          "words": 12
+        },
+        {
+          "product_id": "B0DR8Y4VF9",
+          "model": "ECOVACS WINBOT W2 PRO OMNI",
+          "words": 8
+        },
+        {
+          "product_id": "B0GR8TQHV9",
+          "model": "Dreame A3 AWD Pro 3500",
+          "words": 9
+        },
+        {
+          "product_id": "B0GTM1CG6X",
+          "model": "Dreame A3 AWD 1000",
+          "words": 8
+        },
+        {
+          "product_id": "B0GTTMZTD7",
+          "model": "Dreame A3 AWD 2000",
+          "words": 8
+        },
+        {
+          "product_id": "B0H4QG6HD4",
+          "model": "ECOVACS GOAT O1000 LiDAR PRO",
+          "words": 8
+        },
+        {
+          "product_id": "B0DRG2HMD2",
+          "model": "ECOVACS GOAT O1000 RTK",
+          "words": 11
+        },
+        {
+          "product_id": "B0GGZQTY2N",
+          "model": "ECOVACS GOAT A2000 LiDAR PRO",
+          "words": 8
+        },
+        {
+          "product_id": "B0GGYYQLXL",
+          "model": "ECOVACS GOAT A3000 LiDAR PRO",
+          "words": 8
+        },
+        {
+          "product_id": "B0DRY1KR8Z",
+          "model": "ECOVACS GOAT A2500 RTK",
+          "words": 8
+        },
+        {
+          "product_id": "B0GS2BQBJ9",
+          "model": "Beatbot Sora 10",
+          "words": 7
+        },
+        {
+          "product_id": "B0GS65PVHY",
+          "model": "Beatbot Sora 30",
+          "words": 7
+        },
+        {
+          "product_id": "B0DPMDQ2RD",
+          "model": "Beatbot AquaSense 2",
+          "words": 8
+        },
+        {
+          "product_id": "B0GWF6FPPS",
+          "model": "Beatbot iSkim",
+          "words": 7
+        },
+        {
+          "product_id": "B0DPHGPLGM",
+          "model": "Aiper EcoSurfer S2",
+          "words": 7
+        },
+        {
+          "product_id": "B0HF51H3FS",
+          "model": "Aiper Scuba S1 2026",
+          "words": 7
+        },
+        {
+          "product_id": "B0GY8DDHTN",
+          "model": "Aiper Scuba V3",
+          "words": 7
+        },
+        {
+          "product_id": "B0H3P677QR",
+          "model": "Aiper Scuba V3 Ultra",
+          "words": 7
+        },
+        {
+          "product_id": "B0F83L872B",
+          "model": "GarveeLife 5L Countertop Dishwasher",
+          "words": 8
+        },
+        {
+          "product_id": "B08JWZZ7QG",
+          "model": "hOmeLabs 18-inch Built-in Dishwasher",
+          "words": 8
+        }
+      ]
+    },
+    {
+      "rule": "DIRECTORY-INTRO",
+      "status": "passed",
+      "detail": {
+        "words": 87
+      }
+    },
+    {
+      "rule": "DIRECTORY-FAQ-MODULE",
+      "status": "failed",
+      "detail": {
+        "actual": 0,
+        "required": [
+          5,
+          6
+        ],
+        "reason": "Research and content approval are missing; do not manufacture questions to satisfy a count."
+      }
+    },
+    {
+      "rule": "DIRECTORY-FAQ-RESEARCH",
+      "status": "not_tested",
+      "detail": "No approved question research found; no filler FAQs or schema were added."
+    },
+    {
+      "rule": "MODEL-FAQ-SPECIFICITY",
+      "status": "advisory",
+      "detail": [
+        {
+          "question": "How do I avoid buying the wrong version?",
+          "pages": 50
+        },
+        {
+          "question": "Is this a hands-on review?",
+          "pages": 50
+        },
+        {
+          "question": "What should I check before ordering?",
+          "pages": 50
+        },
+        {
+          "question": "Where can I check the current price and rating?",
+          "pages": 50
+        }
+      ]
+    },
+    {
+      "rule": "MEDIA-RIGHTS",
+      "status": "not_tested",
+      "detail": {
+        "unverified": 50,
+        "basis": "Existing source/model associations inventoried; no new usage-rights claim."
+      }
+    },
+    {
+      "rule": "GALLERY-COVERAGE",
+      "status": "advisory",
+      "detail": {
+        "single_image_products": 50,
+        "basis": "One existing image per product; no duplicate or invented extra views."
+      }
+    },
+    {
+      "rule": "CURRENT-BROWSER-EVIDENCE",
+      "status": "passed",
+      "detail": {
+        "path": "reports/build/browser-evidence.json",
+        "current": true,
+        "screenshots_current": true,
+        "scope": {
+          "templates": 4,
+          "viewport_states": 16,
+          "viewports": [
+            1440,
+            768,
+            390,
+            320
+          ],
+          "input_methods": [
+            "keyboard",
+            "mouse"
+          ],
+          "not_tested": [
+            "physical touch",
+            "screen reader",
+            "native browser zoom",
+            "live field performance",
+            "production deployment"
+          ]
+        }
+      }
+    }
+  ],
+  "pages": [
+    {
+      "file": "404.html",
+      "url": null,
+      "headings": {
+        "h1": [
+          "This page isn’t here."
+        ],
+        "h2": [],
+        "h3": []
+      },
+      "description_length": 14,
+      "title_length": 25,
+      "h1_count": 1
+    },
+    {
+      "file": "index.html",
+      "url": "https://hellotendwell.com/",
+      "headings": {
+        "h1": [
+          "Find the right help for your home."
+        ],
+        "h2": [
+          "A good place to begin",
+          "What would you like off your list?",
+          "Buy for your life.",
+          "Which job needs  a little less you?",
+          "Product profiles, with context.",
+          "The Tendwell approach"
+        ],
+        "h3": [
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep",
+          "Robot Mowers for One Acre: Capacity Beyond the Headline",
+          "Washer Dryer Combo vs Separate Machines",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep",
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Hardwood Floors: Water and Brush Choices",
+          "Vacuum Mop Combos for Hard Floors: A Buying Guide",
+          "Carpet Cleaners for Pet Messes: Limits and Upkeep",
+          "Wet Dry Vacuum vs Steam Mop: Which Job Needs Which",
+          "Robot Mowers for Small Yards: Narrow Spaces and Setup",
+          "Robot Mowers for One Acre: Capacity Beyond the Headline",
+          "Robot Mowers for Hills: Slope Ratings and Yard Limits",
+          "Robotic Cleaners for Inground Pools",
+          "Robotic Cleaners for Above Ground Pools",
+          "Robotic Pool Skimmers: Surface Debris and Daily Upkeep",
+          "Washer Dryer Combos for Apartments: A Fit Checklist",
+          "Compact Washer and Dryer Sets: Measure Before Buying",
+          "Washer Dryer Combo vs Separate Machines",
+          "Window Cleaning Robots: Glass Layout and Setup Guide",
+          "ECOVACS WINBOT W3 OMNI: Fit, Setup and Upkeep",
+          "ECOVACS WINBOT W2S: Model and Station Differences",
+          "Countertop Dishwashers: Tank and Faucet Options",
+          "Portable Dishwashers: Space, Hookups and Capacity",
+          "Built In Dishwasher Buying Checklist",
+          "Roborock Saros 10R",
+          "Beatbot AquaSense 2",
+          "ECOVACS WINBOT W3 OMNI"
+        ]
+      },
+      "description_length": 152,
+      "title_length": 56,
+      "h1_count": 1
+    },
+    {
+      "file": "404/index.html",
+      "url": null,
+      "headings": {
+        "h1": [
+          "This page isn’t here."
+        ],
+        "h2": [],
+        "h3": []
+      },
+      "description_length": 14,
+      "title_length": 25,
+      "h1_count": 1
+    },
+    {
+      "file": "compare/index.html",
+      "url": "https://hellotendwell.com/compare/",
+      "headings": {
+        "h1": [
+          "Compare the fit."
+        ],
+        "h2": [],
+        "h3": []
+      },
+      "description_length": 32,
+      "title_length": 43,
+      "h1_count": 1
+    },
+    {
+      "file": "disclosure/index.html",
+      "url": "https://hellotendwell.com/disclosure/",
+      "headings": {
+        "h1": [
+          "Affiliate disclosure"
+        ],
+        "h2": [
+          "Our affiliate links",
+          "Your purchase",
+          "Our content"
+        ],
+        "h3": []
+      },
+      "description_length": 20,
+      "title_length": 31,
+      "h1_count": 1
+    },
+    {
+      "file": "guides/index.html",
+      "url": "https://hellotendwell.com/guides/",
+      "headings": {
+        "h1": [
+          "A little research goes a long way."
+        ],
+        "h2": [
+          "Robot vacuums",
+          "Floor care",
+          "Laundry",
+          "Lawn care",
+          "Pool care",
+          "Window care",
+          "Dishwashers"
+        ],
+        "h3": [
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep",
+          "Robot Vacuums for Carpet: Mop Handling, Rugs and Room Access",
+          "Robot Vacuums for Hardwood Floors: Water and Brush Choices",
+          "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do",
+          "Robot Vacuum Obstacle Avoidance: What Claims Really Mean",
+          "Roborock vs Dreame: Compare the Models That Fit Your Home",
+          "Roborock vs ECOVACS: Which Features Fit Your Home",
+          "Will the Roborock Saros 10R Fit? Furniture and Dock Planning",
+          "Dreame X50 Ultra: A Research Based Buying Guide",
+          "Robot Vacuum Not Charging: Checks Before Replacement",
+          "Vacuum Mop Combos for Hard Floors: A Buying Guide",
+          "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs",
+          "Steam Vacuum Cleaners: What the Product Actually Does",
+          "Carpet Cleaning Machines: Choose for Your Household",
+          "Carpet Cleaners for Pet Messes: Limits and Upkeep",
+          "Tineco Vacuum Mops: Compare Models and Maintenance",
+          "Wet Dry Vacuum vs Steam Mop: Which Job Needs Which",
+          "All in One Washer Dryer Buying Guide",
+          "Ventless Washer Dryer Combos: Installation and Drying",
+          "Heat Pump Dryers: Space, Cycles and Maintenance",
+          "Compact Washer and Dryer Sets: Measure Before Buying",
+          "Washer Dryer Combos for Apartments: A Fit Checklist",
+          "Washer Dryer Combo vs Separate Machines",
+          "Heat Pump vs Vented Dryers: Installation and Tradeoffs",
+          "Midea Washer Dryer Combo: Models and Buying Checks",
+          "Robot Lawn Mower Buying Guide by Yard Layout",
+          "Robot Mowers for One Acre: Capacity Beyond the Headline",
+          "Robot Mowers for Small Yards: Narrow Spaces and Setup",
+          "Robot Mowers for Hills: Slope Ratings and Yard Limits",
+          "Wire Free Robot Mowers: LiDAR, RTK and Vision",
+          "ECOVACS GOAT O1000 RTK: Model and Garage Bundle Guide",
+          "Dreame A3 AWD Pro: Compare Capacity Versions",
+          "Mammotion LUBA 3 AWD: Household Fit and Alternatives",
+          "Robotic Pool Cleaner Buying Guide",
+          "Cordless Pool Robots: Battery and Retrieval Tradeoffs",
+          "Robotic Cleaners for Inground Pools",
+          "Robotic Cleaners for Above Ground Pools",
+          "Robotic Pool Skimmers: Surface Debris and Daily Upkeep",
+          "Beatbot vs Aiper: Compare by Pool Cleaning Task",
+          "Beatbot vs Dolphin: Cordless and Corded Tradeoffs",
+          "Robotic vs Suction Pool Cleaners: Setup and Ownership",
+          "Window Cleaning Robots: Glass Layout and Setup Guide",
+          "ECOVACS WINBOT W3 OMNI: Fit, Setup and Upkeep",
+          "ECOVACS WINBOT W2S: Model and Station Differences",
+          "Portable Dishwashers: Space, Hookups and Capacity",
+          "Countertop Dishwashers: Tank and Faucet Options",
+          "Drawer Dishwashers: Installation and Daily Use",
+          "Built In Dishwasher Buying Checklist"
+        ]
+      },
+      "description_length": 150,
+      "title_length": 34,
+      "h1_count": 1
+    },
+    {
+      "file": "method/index.html",
+      "url": "https://hellotendwell.com/method/",
+      "headings": {
+        "h1": [
+          "Our research approach"
+        ],
+        "h2": [
+          "Start with the job",
+          "Separate facts from performance",
+          "Keep variants separate",
+          "Explain commercial relationships",
+          "Understand this edition",
+          "Sources and updates"
+        ],
+        "h3": []
+      },
+      "description_length": 161,
+      "title_length": 32,
+      "h1_count": 1
+    },
+    {
+      "file": "privacy/index.html",
+      "url": "https://hellotendwell.com/privacy/",
+      "headings": {
+        "h1": [
+          "Privacy"
+        ],
+        "h2": [
+          "Browsing this site",
+          "Your comparison list",
+          "External websites",
+          "Operator and contact"
+        ],
+        "h3": []
+      },
+      "description_length": 7,
+      "title_length": 18,
+      "h1_count": 1
+    },
+    {
+      "file": "products/index.html",
+      "url": "https://hellotendwell.com/products/",
+      "headings": {
+        "h1": [
+          "Choose your kind of help."
+        ],
+        "h2": [
+          "Robot vacuums",
+          "Floor care",
+          "Laundry",
+          "Lawn care",
+          "Pool care",
+          "Window care",
+          "Dishwashers",
+          "Find a guide for your next decision",
+          "Compare the fit before the promotion"
+        ],
+        "h3": [
+          "Roborock Saros 10R",
+          "Roborock Saros 10",
+          "Roborock Qrevo Curv",
+          "Roborock Qrevo MaxV",
+          "Roborock Qrevo Pro",
+          "Roborock Qrevo Slim",
+          "Dreame X50 Ultra",
+          "Dreame X40 Ultra",
+          "Dreame L50 Ultra",
+          "Dreame L40s Ultra AE",
+          "Dreame D20 Pro Plus",
+          "Dreame Aqua10 Ultra Roller Complete",
+          "ECOVACS DEEBOT X8 PRO OMNI",
+          "ECOVACS DEEBOT X9 PRO OMNI",
+          "ECOVACS DEEBOT T50 PRO OMNI",
+          "Lefant M5 Pro",
+          "Dreame H15 Pro",
+          "Dreame H14 Pro",
+          "Dreame H15 Pro CarpetFlex",
+          "Roborock F25 Combo",
+          "Roborock F25 Ultra",
+          "Roborock F25 XT",
+          "Midea MLH25N7BWW Washer",
+          "Midea MLTW37A1BWW Washer",
+          "Midea MLTE37N1BWW Electric Dryer",
+          "Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Midea MLTG37N1BWW Gas Dryer",
+          "Midea MLG45N1AWW Gas Dryer",
+          "Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Dreame A3 AWD Pro 3500",
+          "Dreame A3 AWD 1000",
+          "Dreame A3 AWD 2000",
+          "ECOVACS GOAT O1000 LiDAR PRO",
+          "ECOVACS GOAT O1000 RTK",
+          "ECOVACS GOAT A2000 LiDAR PRO",
+          "ECOVACS GOAT A3000 LiDAR PRO",
+          "ECOVACS GOAT A2500 RTK",
+          "Beatbot Sora 10",
+          "Beatbot Sora 30",
+          "Beatbot AquaSense 2",
+          "Beatbot iSkim",
+          "Aiper EcoSurfer S2",
+          "Aiper Scuba S1 2026",
+          "Aiper Scuba V3",
+          "Aiper Scuba V3 Ultra",
+          "ECOVACS WINBOT W3 OMNI",
+          "ECOVACS WINBOT W2S OMNI",
+          "ECOVACS WINBOT W2 PRO OMNI",
+          "GarveeLife 5L Countertop Dishwasher",
+          "hOmeLabs 18-inch Built-in Dishwasher"
+        ]
+      },
+      "description_length": 152,
+      "title_length": 37,
+      "h1_count": 1
+    },
+    {
+      "file": "products/aiper-ecosurfer-s2/index.html",
+      "url": "https://hellotendwell.com/products/aiper-ecosurfer-s2/",
+      "headings": {
+        "h1": [
+          "Aiper EcoSurfer S2"
+        ],
+        "h2": [
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Beatbot iSkim",
+          "Beatbot Sora 10",
+          "Aiper Scuba S1 2026",
+          "Robotic Pool Skimmers: Surface Debris and Daily Upkeep",
+          "Robotic Pool Cleaner Buying Guide",
+          "Cordless Pool Robots: Battery and Retrieval Tradeoffs"
+        ]
+      },
+      "description_length": 159,
+      "title_length": 42,
+      "h1_count": 1
+    },
+    {
+      "file": "products/aiper-scuba-s1-2026/index.html",
+      "url": "https://hellotendwell.com/products/aiper-scuba-s1-2026/",
+      "headings": {
+        "h1": [
+          "Aiper Scuba S1 2026"
+        ],
+        "h2": [
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Beatbot Sora 10",
+          "Beatbot Sora 30",
+          "Aiper EcoSurfer S2",
+          "Robotic Pool Cleaner Buying Guide",
+          "Cordless Pool Robots: Battery and Retrieval Tradeoffs",
+          "Robotic Cleaners for Inground Pools"
+        ]
+      },
+      "description_length": 160,
+      "title_length": 43,
+      "h1_count": 1
+    },
+    {
+      "file": "products/aiper-scuba-v3/index.html",
+      "url": "https://hellotendwell.com/products/aiper-scuba-v3/",
+      "headings": {
+        "h1": [
+          "Aiper Scuba V3"
+        ],
+        "h2": [
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Beatbot AquaSense 2",
+          "Beatbot Sora 30",
+          "Aiper Scuba S1 2026",
+          "Beatbot vs Aiper: Compare by Pool Cleaning Task",
+          "Robotic Pool Cleaner Buying Guide",
+          "Cordless Pool Robots: Battery and Retrieval Tradeoffs"
+        ]
+      },
+      "description_length": 155,
+      "title_length": 38,
+      "h1_count": 1
+    },
+    {
+      "file": "products/aiper-scuba-v3-ultra/index.html",
+      "url": "https://hellotendwell.com/products/aiper-scuba-v3-ultra/",
+      "headings": {
+        "h1": [
+          "Aiper Scuba V3 Ultra"
+        ],
+        "h2": [
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Aiper Scuba V3",
+          "Beatbot AquaSense 2",
+          "Beatbot Sora 30",
+          "Robotic Pool Cleaner Buying Guide",
+          "Cordless Pool Robots: Battery and Retrieval Tradeoffs",
+          "Robotic Cleaners for Inground Pools"
+        ]
+      },
+      "description_length": 161,
+      "title_length": 44,
+      "h1_count": 1
+    },
+    {
+      "file": "products/beatbot-aquasense-2/index.html",
+      "url": "https://hellotendwell.com/products/beatbot-aquasense-2/",
+      "headings": {
+        "h1": [
+          "Beatbot AquaSense 2"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Aiper Scuba V3",
+          "Beatbot Sora 30",
+          "Aiper Scuba S1 2026",
+          "Robotic Pool Cleaner Buying Guide",
+          "Cordless Pool Robots: Battery and Retrieval Tradeoffs",
+          "Robotic Cleaners for Inground Pools"
+        ]
+      },
+      "description_length": 160,
+      "title_length": 43,
+      "h1_count": 1
+    },
+    {
+      "file": "products/beatbot-iskim/index.html",
+      "url": "https://hellotendwell.com/products/beatbot-iskim/",
+      "headings": {
+        "h1": [
+          "Beatbot iSkim"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Aiper EcoSurfer S2",
+          "Beatbot Sora 10",
+          "Aiper Scuba S1 2026",
+          "Robotic Pool Skimmers: Surface Debris and Daily Upkeep",
+          "Robotic Pool Cleaner Buying Guide",
+          "Cordless Pool Robots: Battery and Retrieval Tradeoffs"
+        ]
+      },
+      "description_length": 154,
+      "title_length": 37,
+      "h1_count": 1
+    },
+    {
+      "file": "products/beatbot-sora-10/index.html",
+      "url": "https://hellotendwell.com/products/beatbot-sora-10/",
+      "headings": {
+        "h1": [
+          "Beatbot Sora 10"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Aiper Scuba S1 2026",
+          "Aiper EcoSurfer S2",
+          "Beatbot iSkim",
+          "Robotic Pool Cleaner Buying Guide",
+          "Cordless Pool Robots: Battery and Retrieval Tradeoffs",
+          "Robotic Cleaners for Inground Pools"
+        ]
+      },
+      "description_length": 156,
+      "title_length": 39,
+      "h1_count": 1
+    },
+    {
+      "file": "products/beatbot-sora-30/index.html",
+      "url": "https://hellotendwell.com/products/beatbot-sora-30/",
+      "headings": {
+        "h1": [
+          "Beatbot Sora 30"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Beatbot AquaSense 2",
+          "Aiper Scuba V3",
+          "Aiper Scuba S1 2026",
+          "Robotic Pool Cleaner Buying Guide",
+          "Cordless Pool Robots: Battery and Retrieval Tradeoffs",
+          "Robotic Cleaners for Inground Pools"
+        ]
+      },
+      "description_length": 156,
+      "title_length": 39,
+      "h1_count": 1
+    },
+    {
+      "file": "products/dreame-a3-awd-1000/index.html",
+      "url": "https://hellotendwell.com/products/dreame-a3-awd-1000/",
+      "headings": {
+        "h1": [
+          "Dreame A3 AWD 1000"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "ECOVACS GOAT A2000 LiDAR PRO",
+          "ECOVACS GOAT A2500 RTK",
+          "Dreame A3 AWD Pro 3500",
+          "Robot Lawn Mower Buying Guide by Yard Layout",
+          "Robot Mowers for One Acre: Capacity Beyond the Headline",
+          "Robot Mowers for Small Yards: Narrow Spaces and Setup"
+        ]
+      },
+      "description_length": 159,
+      "title_length": 42,
+      "h1_count": 1
+    },
+    {
+      "file": "products/dreame-a3-awd-2000/index.html",
+      "url": "https://hellotendwell.com/products/dreame-a3-awd-2000/",
+      "headings": {
+        "h1": [
+          "Dreame A3 AWD 2000"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "ECOVACS GOAT A3000 LiDAR PRO",
+          "Dreame A3 AWD Pro 3500",
+          "Dreame A3 AWD 1000",
+          "Robot Lawn Mower Buying Guide by Yard Layout",
+          "Robot Mowers for One Acre: Capacity Beyond the Headline",
+          "Robot Mowers for Small Yards: Narrow Spaces and Setup"
+        ]
+      },
+      "description_length": 159,
+      "title_length": 42,
+      "h1_count": 1
+    },
+    {
+      "file": "products/dreame-a3-awd-pro-3500/index.html",
+      "url": "https://hellotendwell.com/products/dreame-a3-awd-pro-3500/",
+      "headings": {
+        "h1": [
+          "Dreame A3 AWD Pro 3500"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "ECOVACS GOAT A3000 LiDAR PRO",
+          "Dreame A3 AWD 2000",
+          "Dreame A3 AWD 1000",
+          "Dreame A3 AWD Pro: Compare Capacity Versions",
+          "Robot Lawn Mower Buying Guide by Yard Layout",
+          "Robot Mowers for One Acre: Capacity Beyond the Headline"
+        ]
+      },
+      "description_length": 163,
+      "title_length": 46,
+      "h1_count": 1
+    },
+    {
+      "file": "products/dreame-aqua10-ultra-roller-complete/index.html",
+      "url": "https://hellotendwell.com/products/dreame-aqua10-ultra-roller-complete/",
+      "headings": {
+        "h1": [
+          "Dreame Aqua10 Ultra Roller Complete"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Roborock Saros 10",
+          "ECOVACS DEEBOT X9 PRO OMNI",
+          "Roborock Saros 10R",
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+        ]
+      },
+      "description_length": 176,
+      "title_length": 59,
+      "h1_count": 1
+    },
+    {
+      "file": "products/dreame-d20-pro-plus/index.html",
+      "url": "https://hellotendwell.com/products/dreame-d20-pro-plus/",
+      "headings": {
+        "h1": [
+          "Dreame D20 Pro Plus"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Roborock Qrevo MaxV",
+          "Roborock Qrevo Pro",
+          "ECOVACS DEEBOT T50 PRO OMNI",
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+        ]
+      },
+      "description_length": 160,
+      "title_length": 43,
+      "h1_count": 1
+    },
+    {
+      "file": "products/dreame-h14-pro/index.html",
+      "url": "https://hellotendwell.com/products/dreame-h14-pro/",
+      "headings": {
+        "h1": [
+          "Dreame H14 Pro"
+        ],
+        "h2": [
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Dreame H15 Pro CarpetFlex",
+          "Dreame H15 Pro",
+          "Roborock F25 XT",
+          "Vacuum Mop Combos for Hard Floors: A Buying Guide",
+          "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs",
+          "Steam Vacuum Cleaners: What the Product Actually Does"
+        ]
+      },
+      "description_length": 155,
+      "title_length": 38,
+      "h1_count": 1
+    },
+    {
+      "file": "products/dreame-h15-pro/index.html",
+      "url": "https://hellotendwell.com/products/dreame-h15-pro/",
+      "headings": {
+        "h1": [
+          "Dreame H15 Pro"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Roborock F25 XT",
+          "Dreame H14 Pro",
+          "Dreame H15 Pro CarpetFlex",
+          "Vacuum Mop Combos for Hard Floors: A Buying Guide",
+          "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs",
+          "Steam Vacuum Cleaners: What the Product Actually Does"
+        ]
+      },
+      "description_length": 155,
+      "title_length": 38,
+      "h1_count": 1
+    },
+    {
+      "file": "products/dreame-h15-pro-carpetflex/index.html",
+      "url": "https://hellotendwell.com/products/dreame-h15-pro-carpetflex/",
+      "headings": {
+        "h1": [
+          "Dreame H15 Pro CarpetFlex"
+        ],
+        "h2": [
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Dreame H14 Pro",
+          "Dreame H15 Pro",
+          "Roborock F25 Combo",
+          "Vacuum Mop Combos for Hard Floors: A Buying Guide",
+          "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs",
+          "Steam Vacuum Cleaners: What the Product Actually Does"
+        ]
+      },
+      "description_length": 166,
+      "title_length": 49,
+      "h1_count": 1
+    },
+    {
+      "file": "products/dreame-l40s-ultra-ae/index.html",
+      "url": "https://hellotendwell.com/products/dreame-l40s-ultra-ae/",
+      "headings": {
+        "h1": [
+          "Dreame L40s Ultra AE"
+        ],
+        "h2": [
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "ECOVACS DEEBOT X8 PRO OMNI",
+          "Roborock Qrevo Curv",
+          "Lefant M5 Pro",
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+        ]
+      },
+      "description_length": 161,
+      "title_length": 44,
+      "h1_count": 1
+    },
+    {
+      "file": "products/dreame-l50-ultra/index.html",
+      "url": "https://hellotendwell.com/products/dreame-l50-ultra/",
+      "headings": {
+        "h1": [
+          "Dreame L50 Ultra"
+        ],
+        "h2": [
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Roborock Saros 10R",
+          "Roborock Saros 10",
+          "Dreame X50 Ultra",
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+        ]
+      },
+      "description_length": 157,
+      "title_length": 40,
+      "h1_count": 1
+    },
+    {
+      "file": "products/dreame-x40-ultra/index.html",
+      "url": "https://hellotendwell.com/products/dreame-x40-ultra/",
+      "headings": {
+        "h1": [
+          "Dreame X40 Ultra"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Roborock Qrevo Curv",
+          "Lefant M5 Pro",
+          "ECOVACS DEEBOT X8 PRO OMNI",
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+        ]
+      },
+      "description_length": 157,
+      "title_length": 40,
+      "h1_count": 1
+    },
+    {
+      "file": "products/dreame-x50-ultra/index.html",
+      "url": "https://hellotendwell.com/products/dreame-x50-ultra/",
+      "headings": {
+        "h1": [
+          "Dreame X50 Ultra"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Match this model to your home",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Dreame L50 Ultra",
+          "Roborock Saros 10R",
+          "Roborock Saros 10",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep",
+          "Robot Vacuums for Carpet: Mop Handling, Rugs and Room Access",
+          "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do"
+        ]
+      },
+      "description_length": 157,
+      "title_length": 40,
+      "h1_count": 1
+    },
+    {
+      "file": "products/ecovacs-deebot-t50-pro-omni/index.html",
+      "url": "https://hellotendwell.com/products/ecovacs-deebot-t50-pro-omni/",
+      "headings": {
+        "h1": [
+          "ECOVACS DEEBOT T50 PRO OMNI"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Roborock Qrevo Pro",
+          "Roborock Qrevo MaxV",
+          "Dreame D20 Pro Plus",
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+        ]
+      },
+      "description_length": 168,
+      "title_length": 51,
+      "h1_count": 1
+    },
+    {
+      "file": "products/ecovacs-deebot-x8-pro-omni/index.html",
+      "url": "https://hellotendwell.com/products/ecovacs-deebot-x8-pro-omni/",
+      "headings": {
+        "h1": [
+          "ECOVACS DEEBOT X8 PRO OMNI"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Roborock Qrevo Curv",
+          "Lefant M5 Pro",
+          "Dreame X40 Ultra",
+          "Roborock vs ECOVACS: Which Features Fit Your Home",
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuum and Mop Combos: What to Compare"
+        ]
+      },
+      "description_length": 167,
+      "title_length": 50,
+      "h1_count": 1
+    },
+    {
+      "file": "products/ecovacs-deebot-x9-pro-omni/index.html",
+      "url": "https://hellotendwell.com/products/ecovacs-deebot-x9-pro-omni/",
+      "headings": {
+        "h1": [
+          "ECOVACS DEEBOT X9 PRO OMNI"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Roborock Saros 10",
+          "Dreame Aqua10 Ultra Roller Complete",
+          "Roborock Saros 10R",
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+        ]
+      },
+      "description_length": 167,
+      "title_length": 50,
+      "h1_count": 1
+    },
+    {
+      "file": "products/ecovacs-goat-a2000-lidar-pro/index.html",
+      "url": "https://hellotendwell.com/products/ecovacs-goat-a2000-lidar-pro/",
+      "headings": {
+        "h1": [
+          "ECOVACS GOAT A2000 LiDAR PRO"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Dreame A3 AWD 1000",
+          "ECOVACS GOAT A2500 RTK",
+          "Dreame A3 AWD Pro 3500",
+          "Robot Lawn Mower Buying Guide by Yard Layout",
+          "Robot Mowers for One Acre: Capacity Beyond the Headline",
+          "Robot Mowers for Small Yards: Narrow Spaces and Setup"
+        ]
+      },
+      "description_length": 169,
+      "title_length": 52,
+      "h1_count": 1
+    },
+    {
+      "file": "products/ecovacs-goat-a2500-rtk/index.html",
+      "url": "https://hellotendwell.com/products/ecovacs-goat-a2500-rtk/",
+      "headings": {
+        "h1": [
+          "ECOVACS GOAT A2500 RTK"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Dreame A3 AWD 1000",
+          "ECOVACS GOAT A2000 LiDAR PRO",
+          "Dreame A3 AWD Pro 3500",
+          "Robot Lawn Mower Buying Guide by Yard Layout",
+          "Robot Mowers for One Acre: Capacity Beyond the Headline",
+          "Robot Mowers for Small Yards: Narrow Spaces and Setup"
+        ]
+      },
+      "description_length": 163,
+      "title_length": 46,
+      "h1_count": 1
+    },
+    {
+      "file": "products/ecovacs-goat-a3000-lidar-pro/index.html",
+      "url": "https://hellotendwell.com/products/ecovacs-goat-a3000-lidar-pro/",
+      "headings": {
+        "h1": [
+          "ECOVACS GOAT A3000 LiDAR PRO"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Dreame A3 AWD Pro 3500",
+          "Dreame A3 AWD 2000",
+          "Dreame A3 AWD 1000",
+          "Robot Lawn Mower Buying Guide by Yard Layout",
+          "Robot Mowers for One Acre: Capacity Beyond the Headline",
+          "Robot Mowers for Small Yards: Narrow Spaces and Setup"
+        ]
+      },
+      "description_length": 169,
+      "title_length": 52,
+      "h1_count": 1
+    },
+    {
+      "file": "products/ecovacs-goat-o1000-lidar-pro/index.html",
+      "url": "https://hellotendwell.com/products/ecovacs-goat-o1000-lidar-pro/",
+      "headings": {
+        "h1": [
+          "ECOVACS GOAT O1000 LiDAR PRO"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "ECOVACS GOAT O1000 RTK",
+          "ECOVACS GOAT A2500 RTK",
+          "Dreame A3 AWD 1000",
+          "Robot Lawn Mower Buying Guide by Yard Layout",
+          "Robot Mowers for One Acre: Capacity Beyond the Headline",
+          "Robot Mowers for Small Yards: Narrow Spaces and Setup"
+        ]
+      },
+      "description_length": 169,
+      "title_length": 52,
+      "h1_count": 1
+    },
+    {
+      "file": "products/ecovacs-goat-o1000-rtk/index.html",
+      "url": "https://hellotendwell.com/products/ecovacs-goat-o1000-rtk/",
+      "headings": {
+        "h1": [
+          "ECOVACS GOAT O1000 RTK"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "ECOVACS GOAT O1000 LiDAR PRO",
+          "ECOVACS GOAT A2500 RTK",
+          "Dreame A3 AWD 1000",
+          "ECOVACS GOAT O1000 RTK: Model and Garage Bundle Guide",
+          "Robot Lawn Mower Buying Guide by Yard Layout",
+          "Robot Mowers for One Acre: Capacity Beyond the Headline"
+        ]
+      },
+      "description_length": 163,
+      "title_length": 46,
+      "h1_count": 1
+    },
+    {
+      "file": "products/ecovacs-winbot-w2-pro-omni/index.html",
+      "url": "https://hellotendwell.com/products/ecovacs-winbot-w2-pro-omni/",
+      "headings": {
+        "h1": [
+          "ECOVACS WINBOT W2 PRO OMNI"
+        ],
+        "h2": [
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "ECOVACS WINBOT W2S OMNI",
+          "ECOVACS WINBOT W3 OMNI",
+          "Window Cleaning Robots: Glass Layout and Setup Guide",
+          "ECOVACS WINBOT W3 OMNI: Fit, Setup and Upkeep",
+          "ECOVACS WINBOT W2S: Model and Station Differences"
+        ]
+      },
+      "description_length": 167,
+      "title_length": 50,
+      "h1_count": 1
+    },
+    {
+      "file": "products/ecovacs-winbot-w2s-omni/index.html",
+      "url": "https://hellotendwell.com/products/ecovacs-winbot-w2s-omni/",
+      "headings": {
+        "h1": [
+          "ECOVACS WINBOT W2S OMNI"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "ECOVACS WINBOT W2 PRO OMNI",
+          "ECOVACS WINBOT W3 OMNI",
+          "Window Cleaning Robots: Glass Layout and Setup Guide",
+          "ECOVACS WINBOT W2S: Model and Station Differences",
+          "ECOVACS WINBOT W3 OMNI: Fit, Setup and Upkeep"
+        ]
+      },
+      "description_length": 164,
+      "title_length": 47,
+      "h1_count": 1
+    },
+    {
+      "file": "products/ecovacs-winbot-w3-omni/index.html",
+      "url": "https://hellotendwell.com/products/ecovacs-winbot-w3-omni/",
+      "headings": {
+        "h1": [
+          "ECOVACS WINBOT W3 OMNI"
+        ],
+        "h2": [
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "ECOVACS WINBOT W2S OMNI",
+          "ECOVACS WINBOT W2 PRO OMNI",
+          "Window Cleaning Robots: Glass Layout and Setup Guide",
+          "ECOVACS WINBOT W3 OMNI: Fit, Setup and Upkeep",
+          "ECOVACS WINBOT W2S: Model and Station Differences"
+        ]
+      },
+      "description_length": 163,
+      "title_length": 46,
+      "h1_count": 1
+    },
+    {
+      "file": "products/garveelife-5l-countertop-dishwasher/index.html",
+      "url": "https://hellotendwell.com/products/garveelife-5l-countertop-dishwasher/",
+      "headings": {
+        "h1": [
+          "GarveeLife 5L Countertop Dishwasher"
+        ],
+        "h2": [
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "hOmeLabs 18-inch Built-in Dishwasher",
+          "Portable Dishwashers: Space, Hookups and Capacity",
+          "Countertop Dishwashers: Tank and Faucet Options",
+          "Drawer Dishwashers: Installation and Daily Use"
+        ]
+      },
+      "description_length": 176,
+      "title_length": 59,
+      "h1_count": 1
+    },
+    {
+      "file": "products/homelabs-18-inch-built-in-dishwasher/index.html",
+      "url": "https://hellotendwell.com/products/homelabs-18-inch-built-in-dishwasher/",
+      "headings": {
+        "h1": [
+          "hOmeLabs 18-inch Built-in Dishwasher"
+        ],
+        "h2": [
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "GarveeLife 5L Countertop Dishwasher",
+          "Portable Dishwashers: Space, Hookups and Capacity",
+          "Countertop Dishwashers: Tank and Faucet Options",
+          "Drawer Dishwashers: Installation and Daily Use"
+        ]
+      },
+      "description_length": 177,
+      "title_length": 60,
+      "h1_count": 1
+    },
+    {
+      "file": "products/lefant-m5-pro/index.html",
+      "url": "https://hellotendwell.com/products/lefant-m5-pro/",
+      "headings": {
+        "h1": [
+          "Lefant M5 Pro"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Roborock Qrevo Curv",
+          "Dreame X40 Ultra",
+          "ECOVACS DEEBOT X8 PRO OMNI",
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+        ]
+      },
+      "description_length": 154,
+      "title_length": 37,
+      "h1_count": 1
+    },
+    {
+      "file": "products/midea-2-7-cu-ft-washer-dryer-combo/index.html",
+      "url": "https://hellotendwell.com/products/midea-2-7-cu-ft-washer-dryer-combo/",
+      "headings": {
+        "h1": [
+          "Midea 2.7 cu. ft. Washer Dryer Combo"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Midea MLTE37N1BWW Electric Dryer",
+          "Midea MLG45N1AWW Gas Dryer",
+          "Washer Dryer Combos for Apartments: A Fit Checklist",
+          "Midea Washer Dryer Combo: Models and Buying Checks",
+          "All in One Washer Dryer Buying Guide"
+        ]
+      },
+      "description_length": 177,
+      "title_length": 60,
+      "h1_count": 1
+    },
+    {
+      "file": "products/midea-4-4-cu-ft-heat-pump-dryer/index.html",
+      "url": "https://hellotendwell.com/products/midea-4-4-cu-ft-heat-pump-dryer/",
+      "headings": {
+        "h1": [
+          "Midea 4.4 cu. ft. Heat Pump Dryer"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Midea MLTE37N1BWW Electric Dryer",
+          "Midea MLG45N1AWW Gas Dryer",
+          "Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Compact Washer and Dryer Sets: Measure Before Buying",
+          "Heat Pump vs Vented Dryers: Installation and Tradeoffs",
+          "All in One Washer Dryer Buying Guide"
+        ]
+      },
+      "description_length": 174,
+      "title_length": 57,
+      "h1_count": 1
+    },
+    {
+      "file": "products/midea-mlg45n1aww-gas-dryer/index.html",
+      "url": "https://hellotendwell.com/products/midea-mlg45n1aww-gas-dryer/",
+      "headings": {
+        "h1": [
+          "Midea MLG45N1AWW Gas Dryer"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Midea MLTE37N1BWW Electric Dryer",
+          "Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Midea 2.7 cu. ft. Washer Dryer Combo",
+          "All in One Washer Dryer Buying Guide",
+          "Ventless Washer Dryer Combos: Installation and Drying",
+          "Heat Pump Dryers: Space, Cycles and Maintenance"
+        ]
+      },
+      "description_length": 167,
+      "title_length": 50,
+      "h1_count": 1
+    },
+    {
+      "file": "products/midea-mlh25n7bww-washer/index.html",
+      "url": "https://hellotendwell.com/products/midea-mlh25n7bww-washer/",
+      "headings": {
+        "h1": [
+          "Midea MLH25N7BWW Washer"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Midea MLTE37N1BWW Electric Dryer",
+          "Compact Washer and Dryer Sets: Measure Before Buying",
+          "All in One Washer Dryer Buying Guide",
+          "Ventless Washer Dryer Combos: Installation and Drying"
+        ]
+      },
+      "description_length": 164,
+      "title_length": 47,
+      "h1_count": 1
+    },
+    {
+      "file": "products/midea-mlte37n1bww-electric-dryer/index.html",
+      "url": "https://hellotendwell.com/products/midea-mlte37n1bww-electric-dryer/",
+      "headings": {
+        "h1": [
+          "Midea MLTE37N1BWW Electric Dryer"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Midea MLG45N1AWW Gas Dryer",
+          "Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Heat Pump vs Vented Dryers: Installation and Tradeoffs",
+          "All in One Washer Dryer Buying Guide",
+          "Ventless Washer Dryer Combos: Installation and Drying"
+        ]
+      },
+      "description_length": 173,
+      "title_length": 56,
+      "h1_count": 1
+    },
+    {
+      "file": "products/midea-mltg37n1bww-gas-dryer/index.html",
+      "url": "https://hellotendwell.com/products/midea-mltg37n1bww-gas-dryer/",
+      "headings": {
+        "h1": [
+          "Midea MLTG37N1BWW Gas Dryer"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Midea MLTW37A1BWW Washer",
+          "Midea MLG45N1AWW Gas Dryer",
+          "Midea MLTE37N1BWW Electric Dryer",
+          "All in One Washer Dryer Buying Guide",
+          "Ventless Washer Dryer Combos: Installation and Drying",
+          "Heat Pump Dryers: Space, Cycles and Maintenance"
+        ]
+      },
+      "description_length": 168,
+      "title_length": 51,
+      "h1_count": 1
+    },
+    {
+      "file": "products/midea-mltw37a1bww-washer/index.html",
+      "url": "https://hellotendwell.com/products/midea-mltw37a1bww-washer/",
+      "headings": {
+        "h1": [
+          "Midea MLTW37A1BWW Washer"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Midea MLTG37N1BWW Gas Dryer",
+          "Midea MLG45N1AWW Gas Dryer",
+          "Midea MLTE37N1BWW Electric Dryer",
+          "All in One Washer Dryer Buying Guide",
+          "Ventless Washer Dryer Combos: Installation and Drying",
+          "Heat Pump Dryers: Space, Cycles and Maintenance"
+        ]
+      },
+      "description_length": 165,
+      "title_length": 48,
+      "h1_count": 1
+    },
+    {
+      "file": "products/roborock-f25-combo/index.html",
+      "url": "https://hellotendwell.com/products/roborock-f25-combo/",
+      "headings": {
+        "h1": [
+          "Roborock F25 Combo"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Dreame H15 Pro CarpetFlex",
+          "Dreame H14 Pro",
+          "Dreame H15 Pro",
+          "Vacuum Mop Combos for Hard Floors: A Buying Guide",
+          "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs",
+          "Steam Vacuum Cleaners: What the Product Actually Does"
+        ]
+      },
+      "description_length": 159,
+      "title_length": 42,
+      "h1_count": 1
+    },
+    {
+      "file": "products/roborock-f25-ultra/index.html",
+      "url": "https://hellotendwell.com/products/roborock-f25-ultra/",
+      "headings": {
+        "h1": [
+          "Roborock F25 Ultra"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Roborock F25 XT",
+          "Dreame H15 Pro",
+          "Dreame H14 Pro",
+          "Steam Vacuum Cleaners: What the Product Actually Does",
+          "Vacuum Mop Combos for Hard Floors: A Buying Guide",
+          "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs"
+        ]
+      },
+      "description_length": 159,
+      "title_length": 42,
+      "h1_count": 1
+    },
+    {
+      "file": "products/roborock-f25-xt/index.html",
+      "url": "https://hellotendwell.com/products/roborock-f25-xt/",
+      "headings": {
+        "h1": [
+          "Roborock F25 XT"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Dreame H15 Pro",
+          "Dreame H14 Pro",
+          "Dreame H15 Pro CarpetFlex",
+          "Vacuum Mop Combos for Hard Floors: A Buying Guide",
+          "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs",
+          "Steam Vacuum Cleaners: What the Product Actually Does"
+        ]
+      },
+      "description_length": 156,
+      "title_length": 39,
+      "h1_count": 1
+    },
+    {
+      "file": "products/roborock-qrevo-curv/index.html",
+      "url": "https://hellotendwell.com/products/roborock-qrevo-curv/",
+      "headings": {
+        "h1": [
+          "Roborock Qrevo Curv"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Lefant M5 Pro",
+          "Dreame X40 Ultra",
+          "ECOVACS DEEBOT X8 PRO OMNI",
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+        ]
+      },
+      "description_length": 160,
+      "title_length": 43,
+      "h1_count": 1
+    },
+    {
+      "file": "products/roborock-qrevo-maxv/index.html",
+      "url": "https://hellotendwell.com/products/roborock-qrevo-maxv/",
+      "headings": {
+        "h1": [
+          "Roborock Qrevo MaxV"
+        ],
+        "h2": [
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Dreame D20 Pro Plus",
+          "Roborock Qrevo Pro",
+          "ECOVACS DEEBOT T50 PRO OMNI",
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+        ]
+      },
+      "description_length": 160,
+      "title_length": 43,
+      "h1_count": 1
+    },
+    {
+      "file": "products/roborock-qrevo-pro/index.html",
+      "url": "https://hellotendwell.com/products/roborock-qrevo-pro/",
+      "headings": {
+        "h1": [
+          "Roborock Qrevo Pro"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "ECOVACS DEEBOT T50 PRO OMNI",
+          "Roborock Qrevo MaxV",
+          "Dreame D20 Pro Plus",
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+        ]
+      },
+      "description_length": 159,
+      "title_length": 42,
+      "h1_count": 1
+    },
+    {
+      "file": "products/roborock-qrevo-slim/index.html",
+      "url": "https://hellotendwell.com/products/roborock-qrevo-slim/",
+      "headings": {
+        "h1": [
+          "Roborock Qrevo Slim"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Dreame X50 Ultra",
+          "Dreame L50 Ultra",
+          "Roborock Saros 10R",
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+        ]
+      },
+      "description_length": 160,
+      "title_length": 43,
+      "h1_count": 1
+    },
+    {
+      "file": "products/roborock-saros-10/index.html",
+      "url": "https://hellotendwell.com/products/roborock-saros-10/",
+      "headings": {
+        "h1": [
+          "Roborock Saros 10"
+        ],
+        "h2": [
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Dreame Aqua10 Ultra Roller Complete",
+          "ECOVACS DEEBOT X9 PRO OMNI",
+          "Roborock Saros 10R",
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+        ]
+      },
+      "description_length": 158,
+      "title_length": 41,
+      "h1_count": 1
+    },
+    {
+      "file": "products/roborock-saros-10r/index.html",
+      "url": "https://hellotendwell.com/products/roborock-saros-10r/",
+      "headings": {
+        "h1": [
+          "Roborock Saros 10R"
+        ],
+        "h2": [
+          "A dated reference for your budget",
+          "Is the Saros 10R a fit for your home?",
+          "Match this model to your home",
+          "Key benefits to evaluate",
+          "Key specifications",
+          "Product features",
+          "Application & usage scenarios",
+          "Product details & version checks",
+          "What’s included",
+          "Customer reviews",
+          "Frequently asked questions",
+          "Read this profile with context",
+          "Related products to compare",
+          "Guides for your decision",
+          "Check the exact offer before you buy"
+        ],
+        "h3": [
+          "Roborock Saros 10",
+          "Dreame Aqua10 Ultra Roller Complete",
+          "ECOVACS DEEBOT X9 PRO OMNI",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep",
+          "Robot Vacuums for Carpet: Mop Handling, Rugs and Room Access",
+          "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do"
+        ]
+      },
+      "description_length": 159,
+      "title_length": 42,
+      "h1_count": 1
+    },
+    {
+      "file": "categories/dishes/index.html",
+      "url": "https://hellotendwell.com/categories/dishes/",
+      "headings": {
+        "h1": [
+          "Find a place for one less chore."
+        ],
+        "h2": [
+          "Three checks worth making.",
+          "Read before you buy",
+          "What stays on your list?",
+          "Explore the products"
+        ],
+        "h3": [
+          "Portable Dishwashers: Space, Hookups and Capacity",
+          "Countertop Dishwashers: Tank and Faucet Options",
+          "Drawer Dishwashers: Installation and Daily Use",
+          "Built In Dishwasher Buying Checklist",
+          "GarveeLife 5L Countertop Dishwasher",
+          "hOmeLabs 18-inch Built-in Dishwasher"
+        ]
+      },
+      "description_length": 141,
+      "title_length": 47,
+      "h1_count": 1
+    },
+    {
+      "file": "categories/floors/index.html",
+      "url": "https://hellotendwell.com/categories/floors/",
+      "headings": {
+        "h1": [
+          "For the mess a robot misses."
+        ],
+        "h2": [
+          "Three checks worth making.",
+          "Read before you buy",
+          "What stays on your list?",
+          "Explore the products"
+        ],
+        "h3": [
+          "Vacuum Mop Combos for Hard Floors: A Buying Guide",
+          "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs",
+          "Steam Vacuum Cleaners: What the Product Actually Does",
+          "Carpet Cleaning Machines: Choose for Your Household",
+          "Carpet Cleaners for Pet Messes: Limits and Upkeep",
+          "Tineco Vacuum Mops: Compare Models and Maintenance",
+          "Wet Dry Vacuum vs Steam Mop: Which Job Needs Which",
+          "Dreame H15 Pro",
+          "Dreame H14 Pro",
+          "Dreame H15 Pro CarpetFlex",
+          "Roborock F25 Combo",
+          "Roborock F25 Ultra",
+          "Roborock F25 XT"
+        ]
+      },
+      "description_length": 149,
+      "title_length": 46,
+      "h1_count": 1
+    },
+    {
+      "file": "categories/laundry/index.html",
+      "url": "https://hellotendwell.com/categories/laundry/",
+      "headings": {
+        "h1": [
+          "Make room for a better routine."
+        ],
+        "h2": [
+          "Three checks worth making.",
+          "Read before you buy",
+          "What stays on your list?",
+          "Explore the products"
+        ],
+        "h3": [
+          "All in One Washer Dryer Buying Guide",
+          "Ventless Washer Dryer Combos: Installation and Drying",
+          "Heat Pump Dryers: Space, Cycles and Maintenance",
+          "Compact Washer and Dryer Sets: Measure Before Buying",
+          "Washer Dryer Combos for Apartments: A Fit Checklist",
+          "Washer Dryer Combo vs Separate Machines",
+          "Heat Pump vs Vented Dryers: Installation and Tradeoffs",
+          "Midea Washer Dryer Combo: Models and Buying Checks",
+          "Midea MLH25N7BWW Washer",
+          "Midea MLTW37A1BWW Washer",
+          "Midea MLTE37N1BWW Electric Dryer",
+          "Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Midea MLTG37N1BWW Gas Dryer",
+          "Midea MLG45N1AWW Gas Dryer",
+          "Midea 4.4 cu. ft. Heat Pump Dryer"
+        ]
+      },
+      "description_length": 148,
+      "title_length": 43,
+      "h1_count": 1
+    },
+    {
+      "file": "categories/lawns/index.html",
+      "url": "https://hellotendwell.com/categories/lawns/",
+      "headings": {
+        "h1": [
+          "Less mowing. More weekend."
+        ],
+        "h2": [
+          "Three checks worth making.",
+          "Read before you buy",
+          "What stays on your list?",
+          "Explore the products"
+        ],
+        "h3": [
+          "Robot Lawn Mower Buying Guide by Yard Layout",
+          "Robot Mowers for One Acre: Capacity Beyond the Headline",
+          "Robot Mowers for Small Yards: Narrow Spaces and Setup",
+          "Robot Mowers for Hills: Slope Ratings and Yard Limits",
+          "Wire Free Robot Mowers: LiDAR, RTK and Vision",
+          "ECOVACS GOAT O1000 RTK: Model and Garage Bundle Guide",
+          "Dreame A3 AWD Pro: Compare Capacity Versions",
+          "Mammotion LUBA 3 AWD: Household Fit and Alternatives",
+          "Dreame A3 AWD Pro 3500",
+          "Dreame A3 AWD 1000",
+          "Dreame A3 AWD 2000",
+          "ECOVACS GOAT O1000 LiDAR PRO",
+          "ECOVACS GOAT O1000 RTK",
+          "ECOVACS GOAT A2000 LiDAR PRO",
+          "ECOVACS GOAT A3000 LiDAR PRO",
+          "ECOVACS GOAT A2500 RTK"
+        ]
+      },
+      "description_length": 147,
+      "title_length": 45,
+      "h1_count": 1
+    },
+    {
+      "file": "categories/pools/index.html",
+      "url": "https://hellotendwell.com/categories/pools/",
+      "headings": {
+        "h1": [
+          "A clearer path to pool time."
+        ],
+        "h2": [
+          "Three checks worth making.",
+          "Read before you buy",
+          "What stays on your list?",
+          "Explore the products"
+        ],
+        "h3": [
+          "Robotic Pool Cleaner Buying Guide",
+          "Cordless Pool Robots: Battery and Retrieval Tradeoffs",
+          "Robotic Cleaners for Inground Pools",
+          "Robotic Cleaners for Above Ground Pools",
+          "Robotic Pool Skimmers: Surface Debris and Daily Upkeep",
+          "Beatbot vs Aiper: Compare by Pool Cleaning Task",
+          "Beatbot vs Dolphin: Cordless and Corded Tradeoffs",
+          "Robotic vs Suction Pool Cleaners: Setup and Ownership",
+          "Beatbot Sora 10",
+          "Beatbot Sora 30",
+          "Beatbot AquaSense 2",
+          "Beatbot iSkim",
+          "Aiper EcoSurfer S2",
+          "Aiper Scuba S1 2026",
+          "Aiper Scuba V3",
+          "Aiper Scuba V3 Ultra"
+        ]
+      },
+      "description_length": 151,
+      "title_length": 45,
+      "h1_count": 1
+    },
+    {
+      "file": "categories/robots/index.html",
+      "url": "https://hellotendwell.com/categories/robots/",
+      "headings": {
+        "h1": [
+          "Everyday floors, handled."
+        ],
+        "h2": [
+          "Three checks worth making.",
+          "Read before you buy",
+          "What stays on your list?",
+          "Explore the products"
+        ],
+        "h3": [
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep",
+          "Robot Vacuums for Carpet: Mop Handling, Rugs and Room Access",
+          "Robot Vacuums for Hardwood Floors: Water and Brush Choices",
+          "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do",
+          "Robot Vacuum Obstacle Avoidance: What Claims Really Mean",
+          "Roborock vs Dreame: Compare the Models That Fit Your Home",
+          "Roborock vs ECOVACS: Which Features Fit Your Home",
+          "Will the Roborock Saros 10R Fit? Furniture and Dock Planning",
+          "Dreame X50 Ultra: A Research Based Buying Guide",
+          "Robot Vacuum Not Charging: Checks Before Replacement",
+          "Roborock Saros 10R",
+          "Roborock Saros 10",
+          "Roborock Qrevo Curv",
+          "Roborock Qrevo MaxV",
+          "Roborock Qrevo Pro",
+          "Roborock Qrevo Slim",
+          "Dreame X50 Ultra",
+          "Dreame X40 Ultra",
+          "Dreame L50 Ultra",
+          "Dreame L40s Ultra AE",
+          "Dreame D20 Pro Plus",
+          "Dreame Aqua10 Ultra Roller Complete",
+          "ECOVACS DEEBOT X8 PRO OMNI",
+          "ECOVACS DEEBOT X9 PRO OMNI",
+          "ECOVACS DEEBOT T50 PRO OMNI",
+          "Lefant M5 Pro"
+        ]
+      },
+      "description_length": 143,
+      "title_length": 49,
+      "h1_count": 1
+    },
+    {
+      "file": "categories/windows/index.html",
+      "url": "https://hellotendwell.com/categories/windows/",
+      "headings": {
+        "h1": [
+          "Think beyond the glass."
+        ],
+        "h2": [
+          "Three checks worth making.",
+          "Read before you buy",
+          "What stays on your list?",
+          "Explore the products"
+        ],
+        "h3": [
+          "Window Cleaning Robots: Glass Layout and Setup Guide",
+          "ECOVACS WINBOT W3 OMNI: Fit, Setup and Upkeep",
+          "ECOVACS WINBOT W2S: Model and Station Differences",
+          "ECOVACS WINBOT W3 OMNI",
+          "ECOVACS WINBOT W2S OMNI",
+          "ECOVACS WINBOT W2 PRO OMNI"
+        ]
+      },
+      "description_length": 152,
+      "title_length": 47,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/beatbot-vs-aiper/index.html",
+      "url": "https://hellotendwell.com/blog/beatbot-vs-aiper/",
+      "headings": {
+        "h1": [
+          "Beatbot vs Aiper: Compare by Pool Cleaning Task"
+        ],
+        "h2": [
+          "The short answer",
+          "Replace the brand contest with a model comparison",
+          "Compare the work you care about most",
+          "Make retrieval and filters part of the price comparison",
+          "Where the evidence supports a decision",
+          "Sources & scope",
+          "Sun Belt: separate floating debris from submerged dirt",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "Beatbot AquaSense 2",
+          "Aiper Scuba V3",
+          "Robotic Pool Cleaner Buying Guide",
+          "Cordless Pool Robots: Battery and Retrieval Tradeoffs",
+          "Beatbot vs Dolphin: Cordless and Corded Tradeoffs"
+        ]
+      },
+      "description_length": 155,
+      "title_length": 58,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/beatbot-vs-dolphin/index.html",
+      "url": "https://hellotendwell.com/blog/beatbot-vs-dolphin/",
+      "headings": {
+        "h1": [
+          "Beatbot vs Dolphin: Cordless and Corded Tradeoffs"
+        ],
+        "h2": [
+          "The short answer",
+          "Correct the starting assumption",
+          "Think through a corded routine",
+          "Think through a cordless routine",
+          "Choose on matched coverage and practical support",
+          "Sources & scope",
+          "Sun Belt: separate floating debris from submerged dirt",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "Beatbot AquaSense 2",
+          "Cordless Pool Robots: Battery and Retrieval Tradeoffs",
+          "Beatbot vs Aiper: Compare by Pool Cleaning Task",
+          "Robotic vs Suction Pool Cleaners: Setup and Ownership"
+        ]
+      },
+      "description_length": 178,
+      "title_length": 60,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/best-carpet-cleaner-for-pets/index.html",
+      "url": "https://hellotendwell.com/blog/best-carpet-cleaner-for-pets/",
+      "headings": {
+        "h1": [
+          "Carpet Cleaners for Pet Messes: Limits and Upkeep"
+        ],
+        "h2": [
+          "The short answer",
+          "Separate hair from stains",
+          "Follow fabric requirements",
+          "Prioritize cleanup access",
+          "Keep expectations proportionate",
+          "Choose between frequent spots and larger areas",
+          "Compare the after-use routine before attachments",
+          "Sources & scope",
+          "Northeast & Great Lakes: the winter entryway",
+          "Related reading"
+        ],
+        "h3": [
+          "Carpet Cleaning Machines: Choose for Your Household",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep",
+          "Wet Dry Vacuum vs Steam Mop: Which Job Needs Which"
+        ]
+      },
+      "description_length": 139,
+      "title_length": 60,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/best-carpet-cleaner-machine/index.html",
+      "url": "https://hellotendwell.com/blog/best-carpet-cleaner-machine/",
+      "headings": {
+        "h1": [
+          "Carpet Cleaning Machines: Choose for Your Household"
+        ],
+        "h2": [
+          "The short answer",
+          "Spot cleanup or whole rooms",
+          "Check the carpet and tools",
+          "Plan drying and access",
+          "Compare ownership with alternatives",
+          "Use frequency to make the ownership decision",
+          "Check the route from storage to the carpet",
+          "Sources & scope",
+          "Northeast & Great Lakes: the winter entryway",
+          "Related reading"
+        ],
+        "h3": [
+          "Carpet Cleaners for Pet Messes: Limits and Upkeep",
+          "Steam Vacuum Cleaners: What the Product Actually Does",
+          "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs"
+        ]
+      },
+      "description_length": 150,
+      "title_length": 62,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/best-robot-lawn-mower/index.html",
+      "url": "https://hellotendwell.com/blog/best-robot-lawn-mower/",
+      "headings": {
+        "h1": [
+          "Robot Lawn Mower Buying Guide by Yard Layout"
+        ],
+        "h2": [
+          "The short answer",
+          "Draw the mowing area before setting a budget",
+          "Choose navigation for the difficult part of the yard",
+          "Buy enough working time, not only enough rated acreage",
+          "Account for the finishing jobs",
+          "Sources & scope",
+          "Southeast & rolling suburbs: map the lawn first",
+          "Related reading"
+        ],
+        "h3": [
+          "Robot Mowers for One Acre: Capacity Beyond the Headline",
+          "Robot Mowers for Hills: Slope Ratings and Yard Limits",
+          "Wire Free Robot Mowers: LiDAR, RTK and Vision"
+        ]
+      },
+      "description_length": 164,
+      "title_length": 55,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/best-robot-lawn-mower-for-1-acre/index.html",
+      "url": "https://hellotendwell.com/blog/best-robot-lawn-mower-for-1-acre/",
+      "headings": {
+        "h1": [
+          "Robot Mowers for One Acre: Capacity Beyond the Headline"
+        ],
+        "h2": [
+          "The short answer",
+          "Measure the grass you expect to automate",
+          "Leave room in the weekly schedule",
+          "Keep capacity versions separate",
+          "Compare ownership for a larger property",
+          "Sources & scope",
+          "Southeast & rolling suburbs: map the lawn first",
+          "Related reading"
+        ],
+        "h3": [
+          "Robot Lawn Mower Buying Guide by Yard Layout",
+          "Robot Mowers for Hills: Slope Ratings and Yard Limits",
+          "Dreame A3 AWD Pro: Compare Capacity Versions"
+        ]
+      },
+      "description_length": 168,
+      "title_length": 66,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/best-robot-lawn-mower-for-hills/index.html",
+      "url": "https://hellotendwell.com/blog/best-robot-lawn-mower-for-hills/",
+      "headings": {
+        "h1": [
+          "Robot Mowers for Hills: Slope Ratings and Yard Limits"
+        ],
+        "h2": [
+          "The short answer",
+          "Measure slope in a consistent unit",
+          "Separate the working area from the boundary",
+          "Evaluate terrain together with traction",
+          "Use a conservative shortlist",
+          "Sources & scope",
+          "Southeast & rolling suburbs: map the lawn first",
+          "Related reading"
+        ],
+        "h3": [
+          "Robot Mowers for One Acre: Capacity Beyond the Headline",
+          "Wire Free Robot Mowers: LiDAR, RTK and Vision",
+          "Mammotion LUBA 3 AWD: Household Fit and Alternatives"
+        ]
+      },
+      "description_length": 141,
+      "title_length": 64,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/best-robot-lawn-mower-without-perimeter-wire/index.html",
+      "url": "https://hellotendwell.com/blog/best-robot-lawn-mower-without-perimeter-wire/",
+      "headings": {
+        "h1": [
+          "Wire Free Robot Mowers: LiDAR, RTK and Vision"
+        ],
+        "h2": [
+          "The short answer",
+          "Ask what wire free actually removes",
+          "Compare the weak spots in your own garden",
+          "Treat maps as something to maintain",
+          "Choose the installation you can support",
+          "Sources & scope",
+          "Southeast & rolling suburbs: map the lawn first",
+          "Related reading"
+        ],
+        "h3": [
+          "Robot Lawn Mower Buying Guide by Yard Layout",
+          "ECOVACS GOAT O1000 RTK: Model and Garage Bundle Guide",
+          "Mammotion LUBA 3 AWD: Household Fit and Alternatives"
+        ]
+      },
+      "description_length": 169,
+      "title_length": 56,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/best-robot-vacuum/index.html",
+      "url": "https://hellotendwell.com/blog/best-robot-vacuum/",
+      "headings": {
+        "h1": [
+          "Robot Vacuum Buying Guide: Choose for Your Home"
+        ],
+        "h2": [
+          "The short answer",
+          "Map the real cleaning route",
+          "Choose a maintenance level",
+          "Use specifications to eliminate poor fits",
+          "Keep a practical backup",
+          "Build a shortlist in three passes",
+          "Write your acceptance criteria before ordering",
+          "Sources & scope",
+          "Southwest: dry grit at the entryway",
+          "Related reading"
+        ],
+        "h3": [
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep",
+          "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do"
+        ]
+      },
+      "description_length": 154,
+      "title_length": 58,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/best-robot-vacuum-and-mop/index.html",
+      "url": "https://hellotendwell.com/blog/best-robot-vacuum-and-mop/",
+      "headings": {
+        "h1": [
+          "Robot Vacuum and Mop Combos: What to Compare"
+        ],
+        "h2": [
+          "The short answer",
+          "Choose a carpet strategy",
+          "Distinguish floor washing from pad washing",
+          "Let flooring instructions set the boundary",
+          "Design the sequence you need",
+          "Work through a mixed-floor example",
+          "Price the automation you will actually use",
+          "Sources & scope",
+          "Southwest: dry grit at the entryway",
+          "Related reading"
+        ],
+        "h3": [
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuums for Carpet: Mop Handling, Rugs and Room Access",
+          "Robot Vacuums for Hardwood Floors: Water and Brush Choices"
+        ]
+      },
+      "description_length": 141,
+      "title_length": 55,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/best-robot-vacuum-for-carpet/index.html",
+      "url": "https://hellotendwell.com/blog/best-robot-vacuum-for-carpet/",
+      "headings": {
+        "h1": [
+          "Robot Vacuums for Carpet: Mop Handling, Rugs and Room Access"
+        ],
+        "h2": [
+          "The short answer",
+          "Match the carpet problem to the evidence",
+          "Measure the entire rug",
+          "Make mop isolation explicit",
+          "Do not rank carpet cleaning by Pa",
+          "Test the difficult areas first",
+          "Separate access from pickup",
+          "Decide whether a mop dock adds value",
+          "Create a carpet map before comparing robots",
+          "Mop lifting, removal and avoidance are different choices",
+          "Evaluate the route during the return window",
+          "Why a carpet winner may not be your pet-hair winner",
+          "Sources & scope",
+          "Southwest: dry grit at the entryway",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "Roborock Saros 10R",
+          "Dreame X50 Ultra",
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Hardwood Floors: Water and Brush Choices",
+          "Robot Vacuum Obstacle Avoidance: What Claims Really Mean"
+        ]
+      },
+      "description_length": 147,
+      "title_length": 71,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/best-robot-vacuum-for-hardwood-floors/index.html",
+      "url": "https://hellotendwell.com/blog/best-robot-vacuum-for-hardwood-floors/",
+      "headings": {
+        "h1": [
+          "Robot Vacuums for Hardwood Floors: Water and Brush Choices"
+        ],
+        "h2": [
+          "The short answer",
+          "Identify the floor",
+          "Consider dry pickup separately",
+          "Water control is not permission",
+          "Check the route",
+          "Work through an open-plan layout",
+          "Evaluate the upgrade against your existing routine",
+          "Sources & scope",
+          "Southwest: dry grit at the entryway",
+          "Related reading"
+        ],
+        "h3": [
+          "Robot Vacuum and Mop Combos: What to Compare",
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep",
+          "Vacuum Mop Combos for Hard Floors: A Buying Guide"
+        ]
+      },
+      "description_length": 121,
+      "title_length": 69,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/best-robot-vacuum-for-pet-hair/index.html",
+      "url": "https://hellotendwell.com/blog/best-robot-vacuum-for-pet-hair/",
+      "headings": {
+        "h1": [
+          "Robot Vacuums for Pet Hair: Choose for Floors, Fur and Upkeep"
+        ],
+        "h2": [
+          "The short answer",
+          "A pet-hair shortlist starts with the surface",
+          "Describe the hair problem",
+          "Inspect the parts you will clean",
+          "Keep accident handling separate",
+          "Evaluate a normal week",
+          "Choose priorities for your pet’s routine",
+          "Keep a simple maintenance record",
+          "Pet hair on hardwood floors: protect the finish first",
+          "Pet hair on carpet: check access and mop behavior",
+          "Self-emptying, long hair and vacuum-only choices",
+          "Start with the hair you actually clean",
+          "What a pet owner should compare before buying",
+          "Use a floor-preparation routine around pets",
+          "Use a return-window trial instead of trusting a pet-hair label",
+          "Sources & scope",
+          "Southwest: dry grit at the entryway",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "Roborock Saros 10R",
+          "Dreame X50 Ultra",
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuums for Hardwood Floors: Water and Brush Choices",
+          "Robot Vacuum Obstacle Avoidance: What Claims Really Mean"
+        ]
+      },
+      "description_length": 133,
+      "title_length": 72,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/best-robotic-pool-cleaner/index.html",
+      "url": "https://hellotendwell.com/blog/best-robotic-pool-cleaner/",
+      "headings": {
+        "h1": [
+          "Robotic Pool Cleaner Buying Guide"
+        ],
+        "h2": [
+          "The short answer",
+          "Match the pool job before choosing a cleaner",
+          "Separate the jobs inside and above the water",
+          "Check the pool before checking premium features",
+          "Compare the complete cleaning cycle",
+          "Spend on the bottleneck in your routine",
+          "Compare a complete week, not only one runtime figure",
+          "Keep AquaSense 2 and AquaSense 2 Ultra separate",
+          "Sources & scope",
+          "Sun Belt: separate floating debris from submerged dirt",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "Beatbot AquaSense 2",
+          "Cordless Pool Robots: Battery and Retrieval Tradeoffs",
+          "Robotic Cleaners for Inground Pools",
+          "Robotic Cleaners for Above Ground Pools"
+        ]
+      },
+      "description_length": 167,
+      "title_length": 44,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/best-washer-dryer-combo/index.html",
+      "url": "https://hellotendwell.com/blog/best-washer-dryer-combo/",
+      "headings": {
+        "h1": [
+          "All in One Washer Dryer Buying Guide"
+        ],
+        "h2": [
+          "The short answer",
+          "Start with the laundry you actually do",
+          "Compare complete cycles and usable capacity",
+          "Price the installation before choosing",
+          "Choose convenience you can maintain",
+          "Sources & scope",
+          "Pacific Northwest: laundry after a wet commute",
+          "Related reading"
+        ],
+        "h3": [
+          "Ventless Washer Dryer Combos: Installation and Drying",
+          "Washer Dryer Combos for Apartments: A Fit Checklist",
+          "Washer Dryer Combo vs Separate Machines",
+          "Midea Washer Dryer Combo: Models and Buying Checks"
+        ]
+      },
+      "description_length": 169,
+      "title_length": 47,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/best-window-cleaning-robot/index.html",
+      "url": "https://hellotendwell.com/blog/best-window-cleaning-robot/",
+      "headings": {
+        "h1": [
+          "Window Cleaning Robots: Glass Layout and Setup Guide"
+        ],
+        "h2": [
+          "The short answer",
+          "Check every pane before buying a window robot",
+          "Map the glass you actually want cleaned",
+          "Plan placement and retrieval",
+          "Compare work around the cleaning pass",
+          "Choose a specific model, not a family name",
+          "Count placements, not just square feet of glass",
+          "Do not transfer specifications between WINBOT generations",
+          "Sources & scope",
+          "Coastal homes: access matters more than window count",
+          "Compare the fit before the promotion",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "ECOVACS WINBOT W3 OMNI",
+          "ECOVACS WINBOT W2S OMNI",
+          "ECOVACS WINBOT W3 OMNI: Fit, Setup and Upkeep",
+          "ECOVACS WINBOT W2S: Model and Station Differences"
+        ]
+      },
+      "description_length": 177,
+      "title_length": 63,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/built-in-dishwasher/index.html",
+      "url": "https://hellotendwell.com/blog/built-in-dishwasher/",
+      "headings": {
+        "h1": [
+          "Built In Dishwasher Buying Checklist"
+        ],
+        "h2": [
+          "The short answer",
+          "Document the existing opening",
+          "Confirm the full installation scope",
+          "Prioritize the loads you use every day",
+          "Check the purchase beyond checkout",
+          "Sources & scope",
+          "Northeast city apartments: fit the kitchen you have",
+          "Related reading"
+        ],
+        "h3": [
+          "Drawer Dishwashers: Installation and Daily Use",
+          "Portable Dishwashers: Space, Hookups and Capacity",
+          "Countertop Dishwashers: Tank and Faucet Options"
+        ]
+      },
+      "description_length": 167,
+      "title_length": 47,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/compact-washer-and-dryer/index.html",
+      "url": "https://hellotendwell.com/blog/compact-washer-and-dryer/",
+      "headings": {
+        "h1": [
+          "Compact Washer and Dryer Sets: Measure Before Buying"
+        ],
+        "h2": [
+          "The short answer",
+          "Measure more than the installation opening",
+          "Verify that the pair is actually compatible",
+          "Choose a layout around daily use",
+          "Budget for the complete pair",
+          "Sources & scope",
+          "Pacific Northwest: laundry after a wet commute",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "Midea MLH25N7BWW Washer",
+          "Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Heat Pump Dryers: Space, Cycles and Maintenance",
+          "Washer Dryer Combos for Apartments: A Fit Checklist",
+          "Washer Dryer Combo vs Separate Machines"
+        ]
+      },
+      "description_length": 166,
+      "title_length": 63,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/cordless-robotic-pool-cleaner/index.html",
+      "url": "https://hellotendwell.com/blog/cordless-robotic-pool-cleaner/",
+      "headings": {
+        "h1": [
+          "Cordless Pool Robots: Battery and Retrieval Tradeoffs"
+        ],
+        "h2": [
+          "The short answer",
+          "Compare the task behind each runtime number",
+          "Give charging a place in the household routine",
+          "Study retrieval before you buy",
+          "When cordless makes sense",
+          "Sources & scope",
+          "Sun Belt: separate floating debris from submerged dirt",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "Beatbot AquaSense 2",
+          "Robotic Pool Cleaner Buying Guide",
+          "Beatbot vs Dolphin: Cordless and Corded Tradeoffs",
+          "Robotic vs Suction Pool Cleaners: Setup and Ownership"
+        ]
+      },
+      "description_length": 169,
+      "title_length": 64,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/cordless-wet-dry-vacuum/index.html",
+      "url": "https://hellotendwell.com/blog/cordless-wet-dry-vacuum/",
+      "headings": {
+        "h1": [
+          "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs"
+        ],
+        "h2": [
+          "The short answer",
+          "Identify the category",
+          "Match attachments to the job",
+          "Compare battery packages fairly",
+          "Respect pickup restrictions",
+          "Sort your shopping list by material",
+          "Check whether cordless solves the main inconvenience",
+          "Sources & scope",
+          "Northeast & Great Lakes: the winter entryway",
+          "Related reading"
+        ],
+        "h3": [
+          "Vacuum Mop Combos for Hard Floors: A Buying Guide",
+          "Wet Dry Vacuum vs Steam Mop: Which Job Needs Which",
+          "Carpet Cleaning Machines: Choose for Your Household"
+        ]
+      },
+      "description_length": 144,
+      "title_length": 66,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/countertop-dishwasher/index.html",
+      "url": "https://hellotendwell.com/blog/countertop-dishwasher/",
+      "headings": {
+        "h1": [
+          "Countertop Dishwashers: Tank and Faucet Options"
+        ],
+        "h2": [
+          "The short answer",
+          "Choose how water reaches the appliance",
+          "Measure vertical and working clearance",
+          "Test the rack against your actual dishes",
+          "Compare the complete ownership routine",
+          "Sources & scope",
+          "Northeast city apartments: fit the kitchen you have",
+          "Related reading"
+        ],
+        "h3": [
+          "Portable Dishwashers: Space, Hookups and Capacity",
+          "Drawer Dishwashers: Installation and Daily Use",
+          "Built In Dishwasher Buying Checklist"
+        ]
+      },
+      "description_length": 175,
+      "title_length": 58,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/drawer-dishwasher/index.html",
+      "url": "https://hellotendwell.com/blog/drawer-dishwasher/",
+      "headings": {
+        "h1": [
+          "Drawer Dishwashers: Installation and Daily Use"
+        ],
+        "h2": [
+          "The short answer",
+          "Decide what the drawer format solves",
+          "Check cabinetry before selecting a finish",
+          "Compare your dishes with each drawer",
+          "Price installation and support together",
+          "Sources & scope",
+          "Northeast city apartments: fit the kitchen you have",
+          "Related reading"
+        ],
+        "h3": [
+          "Built In Dishwasher Buying Checklist",
+          "Portable Dishwashers: Space, Hookups and Capacity",
+          "Countertop Dishwashers: Tank and Faucet Options"
+        ]
+      },
+      "description_length": 184,
+      "title_length": 57,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/dreame-a3-awd-pro-robot-lawn-mower/index.html",
+      "url": "https://hellotendwell.com/blog/dreame-a3-awd-pro-robot-lawn-mower/",
+      "headings": {
+        "h1": [
+          "Dreame A3 AWD Pro: Compare Capacity Versions"
+        ],
+        "h2": [
+          "The short answer",
+          "Read the complete version name",
+          "Resolve the acreage discrepancy before purchase",
+          "What the Pro feature set means for research",
+          "Separate useful accessories from bundle distractions",
+          "Sources & scope",
+          "Southeast & rolling suburbs: map the lawn first",
+          "Compare the fit before the promotion",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "Dreame A3 AWD Pro 3500",
+          "Robot Mowers for One Acre: Capacity Beyond the Headline",
+          "Robot Mowers for Hills: Slope Ratings and Yard Limits",
+          "Mammotion LUBA 3 AWD: Household Fit and Alternatives"
+        ]
+      },
+      "description_length": 162,
+      "title_length": 55,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/dreame-x50-ultra-robot-vacuum/index.html",
+      "url": "https://hellotendwell.com/blog/dreame-x50-ultra-robot-vacuum/",
+      "headings": {
+        "h1": [
+          "Dreame X50 Ultra: A Research Based Buying Guide"
+        ],
+        "h2": [
+          "The short answer",
+          "X50 Ultra: check the reason for upgrading",
+          "Read crossing claims carefully",
+          "Check the lowered height",
+          "Distinguish the packages",
+          "Understand the evidence boundary",
+          "Match the upgrade to a specific obstruction",
+          "Value the Complete bundle item by item",
+          "Use three separate checks for a carpet-heavy home",
+          "Sources & scope",
+          "Southwest: dry grit at the entryway",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "Dreame X50 Ultra",
+          "Roborock vs Dreame: Compare the Models That Fit Your Home",
+          "Robot Vacuum Obstacle Avoidance: What Claims Really Mean",
+          "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do"
+        ]
+      },
+      "description_length": 157,
+      "title_length": 58,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/ecovacs-winbot-w2s-robot-window/index.html",
+      "url": "https://hellotendwell.com/blog/ecovacs-winbot-w2s-robot-window/",
+      "headings": {
+        "h1": [
+          "ECOVACS WINBOT W2S: Model and Station Differences"
+        ],
+        "h2": [
+          "The short answer",
+          "Separate the three names",
+          "Choose power arrangements for your windows",
+          "Compare ownership tasks as carefully as features",
+          "Resolve the exact retailer offer",
+          "Sources & scope",
+          "Coastal homes: access matters more than window count",
+          "Compare the fit before the promotion",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "ECOVACS WINBOT W2S OMNI",
+          "Window Cleaning Robots: Glass Layout and Setup Guide",
+          "ECOVACS WINBOT W3 OMNI: Fit, Setup and Upkeep"
+        ]
+      },
+      "description_length": 165,
+      "title_length": 60,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/ecovacs-winbot-w3-omni-robot-window/index.html",
+      "url": "https://hellotendwell.com/blog/ecovacs-winbot-w3-omni-robot-window/",
+      "headings": {
+        "h1": [
+          "ECOVACS WINBOT W3 OMNI: Fit, Setup and Upkeep"
+        ],
+        "h2": [
+          "The short answer",
+          "Begin with the W3 model identity",
+          "Check each intended window",
+          "Evaluate the W3 pad-washing station",
+          "Buy with a practical evaluation plan",
+          "Sources & scope",
+          "Coastal homes: access matters more than window count",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "ECOVACS WINBOT W3 OMNI",
+          "Window Cleaning Robots: Glass Layout and Setup Guide",
+          "ECOVACS WINBOT W2S: Model and Station Differences"
+        ]
+      },
+      "description_length": 174,
+      "title_length": 56,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/goat-o1000-rtk-robot-lawn-mower-garage/index.html",
+      "url": "https://hellotendwell.com/blog/goat-o1000-rtk-robot-lawn-mower-garage/",
+      "headings": {
+        "h1": [
+          "ECOVACS GOAT O1000 RTK: Model and Garage Bundle Guide"
+        ],
+        "h2": [
+          "The short answer",
+          "Identify the mower before comparing a bundle",
+          "Use the published limits as a fit check",
+          "Plan the RTK equipment and cutting routine",
+          "What would make this a sensible purchase",
+          "Sources & scope",
+          "Southeast & rolling suburbs: map the lawn first",
+          "Compare the fit before the promotion",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "ECOVACS GOAT O1000 RTK",
+          "Wire Free Robot Mowers: LiDAR, RTK and Vision",
+          "Robot Mowers for Small Yards: Narrow Spaces and Setup",
+          "Dreame A3 AWD Pro: Compare Capacity Versions"
+        ]
+      },
+      "description_length": 162,
+      "title_length": 64,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/heat-pump-dryer/index.html",
+      "url": "https://hellotendwell.com/blog/heat-pump-dryer/",
+      "headings": {
+        "h1": [
+          "Heat Pump Dryers: Space, Cycles and Maintenance"
+        ],
+        "h2": [
+          "The short answer",
+          "Keep appliance types separate",
+          "Match the dryer to the loads",
+          "Verify the proposed location",
+          "Evaluate the maintenance you will repeat",
+          "Sources & scope",
+          "Pacific Northwest: laundry after a wet commute",
+          "Related reading"
+        ],
+        "h3": [
+          "Ventless Washer Dryer Combos: Installation and Drying",
+          "Compact Washer and Dryer Sets: Measure Before Buying",
+          "Heat Pump vs Vented Dryers: Installation and Tradeoffs"
+        ]
+      },
+      "description_length": 187,
+      "title_length": 58,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/heat-pump-dryer-vs-vented-dryer/index.html",
+      "url": "https://hellotendwell.com/blog/heat-pump-dryer-vs-vented-dryer/",
+      "headings": {
+        "h1": [
+          "Heat Pump vs Vented Dryers: Installation and Tradeoffs"
+        ],
+        "h2": [
+          "The short answer",
+          "Start with the available installation",
+          "Keep fuel and model differences visible",
+          "Compare the jobs the dryer must complete",
+          "Use realistic ownership costs",
+          "Sources & scope",
+          "Pacific Northwest: laundry after a wet commute",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Midea MLTE37N1BWW Electric Dryer",
+          "Heat Pump Dryers: Space, Cycles and Maintenance",
+          "Washer Dryer Combo vs Separate Machines",
+          "Ventless Washer Dryer Combos: Installation and Drying"
+        ]
+      },
+      "description_length": 174,
+      "title_length": 65,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/mammotion-luba-3-awd-robotic-lawn-mower/index.html",
+      "url": "https://hellotendwell.com/blog/mammotion-luba-3-awd-robotic-lawn-mower/",
+      "headings": {
+        "h1": [
+          "Mammotion LUBA 3 AWD: Household Fit and Alternatives"
+        ],
+        "h2": [
+          "The short answer",
+          "Begin with capacity and cutting configuration",
+          "Understand the positioning claim without overreading it",
+          "Make ownership part of the comparison",
+          "Compare alternatives on a shared set of requirements",
+          "Sources & scope",
+          "Southeast & rolling suburbs: map the lawn first",
+          "Related reading"
+        ],
+        "h3": [
+          "Wire Free Robot Mowers: LiDAR, RTK and Vision",
+          "Robot Mowers for Hills: Slope Ratings and Yard Limits",
+          "Dreame A3 AWD Pro: Compare Capacity Versions"
+        ]
+      },
+      "description_length": 158,
+      "title_length": 63,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/midea-washer-dryer-combo/index.html",
+      "url": "https://hellotendwell.com/blog/midea-washer-dryer-combo/",
+      "headings": {
+        "h1": [
+          "Midea Washer Dryer Combo: Models and Buying Checks"
+        ],
+        "h2": [
+          "The short answer",
+          "Identify the exact appliance",
+          "Understand the current research limit",
+          "Check the information that changes the decision",
+          "Compare a verified alternative fairly",
+          "Sources & scope",
+          "Pacific Northwest: laundry after a wet commute",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "Midea 2.7 cu. ft. Washer Dryer Combo",
+          "All in One Washer Dryer Buying Guide",
+          "Ventless Washer Dryer Combos: Installation and Drying",
+          "Washer Dryer Combos for Apartments: A Fit Checklist"
+        ]
+      },
+      "description_length": 160,
+      "title_length": 61,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/pool-robot-vs-suction-cleaner/index.html",
+      "url": "https://hellotendwell.com/blog/pool-robot-vs-suction-cleaner/",
+      "headings": {
+        "h1": [
+          "Robotic vs Suction Pool Cleaners: Setup and Ownership"
+        ],
+        "h2": [
+          "The short answer",
+          "Identify what the cleaner connects to",
+          "Compare where collected debris must be handled",
+          "Compare total cost without inventing savings",
+          "Match the route to your household",
+          "Sources & scope",
+          "Sun Belt: separate floating debris from submerged dirt",
+          "Related reading"
+        ],
+        "h3": [
+          "Robotic Pool Cleaner Buying Guide",
+          "Cordless Pool Robots: Battery and Retrieval Tradeoffs",
+          "Beatbot vs Dolphin: Cordless and Corded Tradeoffs"
+        ]
+      },
+      "description_length": 155,
+      "title_length": 64,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/portable-dishwasher/index.html",
+      "url": "https://hellotendwell.com/blog/portable-dishwasher/",
+      "headings": {
+        "h1": [
+          "Portable Dishwashers: Space, Hookups and Capacity"
+        ],
+        "h2": [
+          "The short answer",
+          "Distinguish portable from countertop",
+          "Check the faucet connection before purchase",
+          "Plan the operating position and storage",
+          "Compare capacity using your dishes",
+          "Sources & scope",
+          "Northeast city apartments: fit the kitchen you have",
+          "Related reading"
+        ],
+        "h3": [
+          "Countertop Dishwashers: Tank and Faucet Options",
+          "Drawer Dishwashers: Installation and Daily Use",
+          "Built In Dishwasher Buying Checklist"
+        ]
+      },
+      "description_length": 173,
+      "title_length": 60,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/roborock-saros-10r-robot-vacuum/index.html",
+      "url": "https://hellotendwell.com/blog/roborock-saros-10r-robot-vacuum/",
+      "headings": {
+        "h1": [
+          "Will the Roborock Saros 10R Fit? Furniture and Dock Planning"
+        ],
+        "h2": [
+          "The short answer",
+          "Saros 10R: reasons to shortlist or reconsider",
+          "What is documented",
+          "Where the design matters",
+          "Plan around the station",
+          "Buying limits",
+          "Who should put it on a shortlist",
+          "Plan a useful household evaluation",
+          "Measure the complete path under furniture",
+          "Plan how you will service the station",
+          "Check connectivity and the selected package",
+          "Decide what would justify replacing your current robot",
+          "Sources & scope",
+          "Southwest: dry grit at the entryway",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "Roborock Saros 10R",
+          "Roborock vs Dreame: Compare the Models That Fit Your Home",
+          "Roborock vs ECOVACS: Which Features Fit Your Home",
+          "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do"
+        ]
+      },
+      "description_length": 203,
+      "title_length": 71,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/roborock-vs-dreame/index.html",
+      "url": "https://hellotendwell.com/blog/roborock-vs-dreame/",
+      "headings": {
+        "h1": [
+          "Roborock vs Dreame: Compare the Models That Fit Your Home"
+        ],
+        "h2": [
+          "The short answer",
+          "Choose the model that clears your binding constraint",
+          "Choose an equivalent pair",
+          "Start with the bottleneck",
+          "Compare remaining work",
+          "Make a conditional choice",
+          "Use a decision sheet with pass-or-fail rows",
+          "Compare the same ownership period",
+          "A brand comparison needs a specific pair",
+          "Saros 10R and X50 Ultra: start with access",
+          "Let the practical trade-off decide",
+          "Compare the same jobs, then decide whether the price difference pays off",
+          "Sources & scope",
+          "Southwest: dry grit at the entryway",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "Roborock Saros 10R",
+          "Dreame X50 Ultra",
+          "Will the Roborock Saros 10R Fit? Furniture and Dock Planning",
+          "Dreame X50 Ultra: A Research Based Buying Guide",
+          "Roborock vs ECOVACS: Which Features Fit Your Home"
+        ]
+      },
+      "description_length": 144,
+      "title_length": 68,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/roborock-vs-ecovacs/index.html",
+      "url": "https://hellotendwell.com/blog/roborock-vs-ecovacs/",
+      "headings": {
+        "h1": [
+          "Roborock vs ECOVACS: Which Features Fit Your Home"
+        ],
+        "h2": [
+          "The short answer",
+          "Keep the comparison specific",
+          "Compare mop mechanisms",
+          "Use the layout as a filter",
+          "Verify support and evidence",
+          "Translate the mop difference into questions",
+          "Avoid a misleading price comparison",
+          "Sources & scope",
+          "Southwest: dry grit at the entryway",
+          "Compare the fit before the promotion",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "Roborock Saros 10R",
+          "ECOVACS DEEBOT X8 PRO OMNI",
+          "Roborock vs Dreame: Compare the Models That Fit Your Home",
+          "Will the Roborock Saros 10R Fit? Furniture and Dock Planning",
+          "Robot Vacuum Obstacle Avoidance: What Claims Really Mean"
+        ]
+      },
+      "description_length": 125,
+      "title_length": 60,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/robot-vacuum-not-charging/index.html",
+      "url": "https://hellotendwell.com/blog/robot-vacuum-not-charging/",
+      "headings": {
+        "h1": [
+          "Robot Vacuum Not Charging: Checks Before Replacement"
+        ],
+        "h2": [
+          "The short answer",
+          "Record the symptom",
+          "Check the external connection",
+          "Keep the instructions model-specific",
+          "Escalate with useful information",
+          "Prepare a useful support report",
+          "Decide on repair only after identifying compatibility",
+          "Sources & scope",
+          "Southwest: dry grit at the entryway",
+          "Related reading"
+        ],
+        "h3": [
+          "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do",
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuum Obstacle Avoidance: What Claims Really Mean"
+        ]
+      },
+      "description_length": 155,
+      "title_length": 63,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/robot-vacuum-self-emptying/index.html",
+      "url": "https://hellotendwell.com/blog/robot-vacuum-self-emptying/",
+      "headings": {
+        "h1": [
+          "Self-Emptying Robot Vacuums: What the Dock Does and What You Still Do"
+        ],
+        "h2": [
+          "The short answer",
+          "Which dock work are you paying to remove?",
+          "Know what self-emptying includes",
+          "Measure the service envelope",
+          "Estimate consumables",
+          "Fit the schedule to the household",
+          "Compare a yearly cost range",
+          "Rehearse servicing before choosing a location",
+          "Separate dust automation from water automation",
+          "Measure the service envelope, not only the footprint",
+          "Compare the ownership routine alongside the purchase price",
+          "Build a two-year supplies worksheet",
+          "Sources & scope",
+          "Southwest: dry grit at the entryway",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "Roborock Saros 10R",
+          "Dreame X50 Ultra",
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Robot Vacuum Obstacle Avoidance: What Claims Really Mean",
+          "Robot Vacuum Not Charging: Checks Before Replacement"
+        ]
+      },
+      "description_length": 129,
+      "title_length": 80,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/robot-vacuum-with-obstacle-avoidance/index.html",
+      "url": "https://hellotendwell.com/blog/robot-vacuum-with-obstacle-avoidance/",
+      "headings": {
+        "h1": [
+          "Robot Vacuum Obstacle Avoidance: What Claims Really Mean"
+        ],
+        "h2": [
+          "The short answer",
+          "Separate mapping from recognition",
+          "List realistic obstacles",
+          "Check the settings",
+          "Demand comparable evidence",
+          "Choose an observation plan, not an obstacle course",
+          "Ask what extra spending is meant to solve",
+          "Sources & scope",
+          "Southwest: dry grit at the entryway",
+          "Related reading"
+        ],
+        "h3": [
+          "Robot Vacuum Buying Guide: Choose for Your Home",
+          "Roborock vs Dreame: Compare the Models That Fit Your Home",
+          "Roborock vs ECOVACS: Which Features Fit Your Home"
+        ]
+      },
+      "description_length": 153,
+      "title_length": 67,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/robotic-lawn-mower-for-small-yards/index.html",
+      "url": "https://hellotendwell.com/blog/robotic-lawn-mower-for-small-yards/",
+      "headings": {
+        "h1": [
+          "Robot Mowers for Small Yards: Narrow Spaces and Setup"
+        ],
+        "h2": [
+          "The short answer",
+          "Find the bottleneck, not the biggest specification",
+          "Reserve a practical charging location",
+          "Calculate the border work you will retain",
+          "Match the purchase to the actual inconvenience",
+          "Sources & scope",
+          "Southeast & rolling suburbs: map the lawn first",
+          "Related reading"
+        ],
+        "h3": [
+          "Robot Lawn Mower Buying Guide by Yard Layout",
+          "Wire Free Robot Mowers: LiDAR, RTK and Vision",
+          "ECOVACS GOAT O1000 RTK: Model and Garage Bundle Guide"
+        ]
+      },
+      "description_length": 156,
+      "title_length": 64,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/robotic-pool-cleaners-for-above-ground-pools/index.html",
+      "url": "https://hellotendwell.com/blog/robotic-pool-cleaners-for-above-ground-pools/",
+      "headings": {
+        "h1": [
+          "Robotic Cleaners for Above Ground Pools"
+        ],
+        "h2": [
+          "The short answer",
+          "Identify the exact pool construction",
+          "Decide whether floor cleaning is enough",
+          "Plan removal over the pool wall",
+          "Use price as a boundary, not proof of suitability",
+          "Sources & scope",
+          "Sun Belt: separate floating debris from submerged dirt",
+          "Related reading"
+        ],
+        "h3": [
+          "Robotic Pool Cleaner Buying Guide",
+          "Cordless Pool Robots: Battery and Retrieval Tradeoffs",
+          "Robotic Pool Skimmers: Surface Debris and Daily Upkeep"
+        ]
+      },
+      "description_length": 168,
+      "title_length": 50,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/robotic-pool-cleaners-for-inground-pools/index.html",
+      "url": "https://hellotendwell.com/blog/robotic-pool-cleaners-for-inground-pools/",
+      "headings": {
+        "h1": [
+          "Robotic Cleaners for Inground Pools"
+        ],
+        "h2": [
+          "The short answer",
+          "Create a pool profile",
+          "Treat walls and waterline as distinct requirements",
+          "Match the filter to the debris problem",
+          "Build a shortlist around the hardest requirement",
+          "Sources & scope",
+          "Sun Belt: separate floating debris from submerged dirt",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "Beatbot AquaSense 2",
+          "Robotic Pool Cleaner Buying Guide",
+          "Cordless Pool Robots: Battery and Retrieval Tradeoffs",
+          "Robotic Pool Skimmers: Surface Debris and Daily Upkeep"
+        ]
+      },
+      "description_length": 161,
+      "title_length": 46,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/robotic-pool-skimmer/index.html",
+      "url": "https://hellotendwell.com/blog/robotic-pool-skimmer/",
+      "headings": {
+        "h1": [
+          "Robotic Pool Skimmers: Surface Debris and Daily Upkeep"
+        ],
+        "h2": [
+          "The short answer",
+          "Define the surface problem",
+          "Treat solar operation as a site question",
+          "Check basket access and the route around obstacles",
+          "Keep iSkim generations and bundles distinct",
+          "Sources & scope",
+          "Sun Belt: separate floating debris from submerged dirt",
+          "Compare the fit before the promotion",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "Aiper EcoSurfer S2",
+          "Beatbot iSkim",
+          "Robotic Pool Cleaner Buying Guide",
+          "Robotic Cleaners for Inground Pools",
+          "Beatbot vs Aiper: Compare by Pool Cleaning Task"
+        ]
+      },
+      "description_length": 159,
+      "title_length": 65,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/steam-vacuum-cleaner/index.html",
+      "url": "https://hellotendwell.com/blog/steam-vacuum-cleaner/",
+      "headings": {
+        "h1": [
+          "Steam Vacuum Cleaners: What the Product Actually Does"
+        ],
+        "h2": [
+          "The short answer",
+          "Decode the description",
+          "Use a concrete example",
+          "Check materials before temperature",
+          "Account for the whole task",
+          "Read the feature list as a process diagram",
+          "Choose a simpler tool when the extra function is unused",
+          "Sources & scope",
+          "Northeast & Great Lakes: the winter entryway",
+          "Compare the fit before the promotion",
+          "Related reading"
+        ],
+        "h3": [
+          "Vacuum Mop Combos for Hard Floors: A Buying Guide",
+          "Carpet Cleaning Machines: Choose for Your Household",
+          "Wet Dry Vacuum vs Steam Mop: Which Job Needs Which"
+        ]
+      },
+      "description_length": 156,
+      "title_length": 64,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/tineco-vacuum-mop-reviews/index.html",
+      "url": "https://hellotendwell.com/blog/tineco-vacuum-mop-reviews/",
+      "headings": {
+        "h1": [
+          "Tineco Vacuum Mops: Compare Models and Maintenance"
+        ],
+        "h2": [
+          "The short answer",
+          "Treat suffixes as meaningful",
+          "Start with furniture layout",
+          "Compare daily servicing",
+          "Make the purchase conditional",
+          "Create a comparison without mixing variants",
+          "Choose around the chore you repeat",
+          "Sources & scope",
+          "Northeast & Great Lakes: the winter entryway",
+          "Related reading"
+        ],
+        "h3": [
+          "Vacuum Mop Combos for Hard Floors: A Buying Guide",
+          "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs",
+          "Wet Dry Vacuum vs Steam Mop: Which Job Needs Which"
+        ]
+      },
+      "description_length": 124,
+      "title_length": 61,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/vacuum-mop-combo/index.html",
+      "url": "https://hellotendwell.com/blog/vacuum-mop-combo/",
+      "headings": {
+        "h1": [
+          "Vacuum Mop Combos for Hard Floors: A Buying Guide"
+        ],
+        "h2": [
+          "The short answer",
+          "Choose the actual job",
+          "Consider full working weight",
+          "Evaluate furniture access",
+          "Count cleanup time",
+          "Compare two realistic households",
+          "Make a pre-purchase handling checklist",
+          "Sources & scope",
+          "Northeast & Great Lakes: the winter entryway",
+          "Related reading"
+        ],
+        "h3": [
+          "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs",
+          "Steam Vacuum Cleaners: What the Product Actually Does",
+          "Tineco Vacuum Mops: Compare Models and Maintenance"
+        ]
+      },
+      "description_length": 153,
+      "title_length": 60,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/ventless-washer-dryer-combo/index.html",
+      "url": "https://hellotendwell.com/blog/ventless-washer-dryer-combo/",
+      "headings": {
+        "h1": [
+          "Ventless Washer Dryer Combos: Installation and Drying"
+        ],
+        "h2": [
+          "The short answer",
+          "Identify the drying system",
+          "Draw the connection layout",
+          "Plan around full wash-and-dry loads",
+          "Compare ownership, not just the missing vent",
+          "Sources & scope",
+          "Pacific Northwest: laundry after a wet commute",
+          "Related reading"
+        ],
+        "h3": [
+          "All in One Washer Dryer Buying Guide",
+          "Heat Pump Dryers: Space, Cycles and Maintenance",
+          "Washer Dryer Combos for Apartments: A Fit Checklist"
+        ]
+      },
+      "description_length": 176,
+      "title_length": 64,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/washer-dryer-combo-for-apartment/index.html",
+      "url": "https://hellotendwell.com/blog/washer-dryer-combo-for-apartment/",
+      "headings": {
+        "h1": [
+          "Washer Dryer Combos for Apartments: A Fit Checklist"
+        ],
+        "h2": [
+          "The short answer",
+          "Confirm the apartment can accept the machine",
+          "Measure the route and living space",
+          "Match the cycle to your schedule",
+          "Resolve purchase details before delivery",
+          "Sources & scope",
+          "Pacific Northwest: laundry after a wet commute",
+          "Products to research further",
+          "Related reading"
+        ],
+        "h3": [
+          "Midea 2.7 cu. ft. Washer Dryer Combo",
+          "All in One Washer Dryer Buying Guide",
+          "Ventless Washer Dryer Combos: Installation and Drying",
+          "Compact Washer and Dryer Sets: Measure Before Buying"
+        ]
+      },
+      "description_length": 173,
+      "title_length": 62,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/washer-dryer-combo-vs-separate/index.html",
+      "url": "https://hellotendwell.com/blog/washer-dryer-combo-vs-separate/",
+      "headings": {
+        "h1": [
+          "Washer Dryer Combo vs Separate Machines"
+        ],
+        "h2": [
+          "The short answer",
+          "Compare a real laundry day",
+          "Decide which intervention you want to remove",
+          "Compare installation and usable space",
+          "Consider what happens when plans change",
+          "Sources & scope",
+          "Pacific Northwest: laundry after a wet commute",
+          "Related reading"
+        ],
+        "h3": [
+          "All in One Washer Dryer Buying Guide",
+          "Compact Washer and Dryer Sets: Measure Before Buying",
+          "Heat Pump vs Vented Dryers: Installation and Tradeoffs"
+        ]
+      },
+      "description_length": 155,
+      "title_length": 50,
+      "h1_count": 1
+    },
+    {
+      "file": "blog/wet-dry-vacuum-vs-steam-mop/index.html",
+      "url": "https://hellotendwell.com/blog/wet-dry-vacuum-vs-steam-mop/",
+      "headings": {
+        "h1": [
+          "Wet Dry Vacuum vs Steam Mop: Which Job Needs Which"
+        ],
+        "h2": [
+          "The short answer",
+          "Compare where dirt goes",
+          "Let the surface decide",
+          "Choose for the recurring mess",
+          "Include servicing and storage",
+          "Run a side-by-side task worksheet",
+          "Make the purchase proportional to the routine",
+          "Sources & scope",
+          "Northeast & Great Lakes: the winter entryway",
+          "Related reading"
+        ],
+        "h3": [
+          "Vacuum Mop Combos for Hard Floors: A Buying Guide",
+          "Cordless Wet Dry Vacuums: Floor Washers vs Utility Vacs",
+          "Steam Vacuum Cleaners: What the Product Actually Does"
+        ]
+      },
+      "description_length": 160,
+      "title_length": 61,
+      "h1_count": 1
+    }
+  ],
+  "link_depth": {
+    "https://hellotendwell.com/": 0,
+    "https://hellotendwell.com/guides/": 1,
+    "https://hellotendwell.com/products/": 1,
+    "https://hellotendwell.com/compare/": 1,
+    "https://hellotendwell.com/method/": 1,
+    "https://hellotendwell.com/categories/robots/": 1,
+    "https://hellotendwell.com/categories/floors/": 1,
+    "https://hellotendwell.com/categories/laundry/": 1,
+    "https://hellotendwell.com/categories/lawns/": 1,
+    "https://hellotendwell.com/categories/pools/": 1,
+    "https://hellotendwell.com/categories/windows/": 1,
+    "https://hellotendwell.com/categories/dishes/": 1,
+    "https://hellotendwell.com/blog/best-robot-vacuum-for-pet-hair/": 1,
+    "https://hellotendwell.com/blog/best-robot-lawn-mower-for-1-acre/": 1,
+    "https://hellotendwell.com/blog/washer-dryer-combo-vs-separate/": 1,
+    "https://hellotendwell.com/blog/best-robot-vacuum-and-mop/": 1,
+    "https://hellotendwell.com/blog/best-robot-vacuum-for-hardwood-floors/": 1,
+    "https://hellotendwell.com/blog/vacuum-mop-combo/": 1,
+    "https://hellotendwell.com/blog/best-carpet-cleaner-for-pets/": 1,
+    "https://hellotendwell.com/blog/wet-dry-vacuum-vs-steam-mop/": 1,
+    "https://hellotendwell.com/blog/robotic-lawn-mower-for-small-yards/": 1,
+    "https://hellotendwell.com/blog/best-robot-lawn-mower-for-hills/": 1,
+    "https://hellotendwell.com/blog/robotic-pool-cleaners-for-inground-pools/": 1,
+    "https://hellotendwell.com/blog/robotic-pool-cleaners-for-above-ground-pools/": 1,
+    "https://hellotendwell.com/blog/robotic-pool-skimmer/": 1,
+    "https://hellotendwell.com/blog/washer-dryer-combo-for-apartment/": 1,
+    "https://hellotendwell.com/blog/compact-washer-and-dryer/": 1,
+    "https://hellotendwell.com/blog/best-window-cleaning-robot/": 1,
+    "https://hellotendwell.com/blog/ecovacs-winbot-w3-omni-robot-window/": 1,
+    "https://hellotendwell.com/blog/ecovacs-winbot-w2s-robot-window/": 1,
+    "https://hellotendwell.com/blog/countertop-dishwasher/": 1,
+    "https://hellotendwell.com/blog/portable-dishwasher/": 1,
+    "https://hellotendwell.com/blog/built-in-dishwasher/": 1,
+    "https://hellotendwell.com/products/roborock-saros-10r/": 1,
+    "https://hellotendwell.com/products/beatbot-aquasense-2/": 1,
+    "https://hellotendwell.com/products/ecovacs-winbot-w3-omni/": 1,
+    "https://hellotendwell.com/disclosure/": 1,
+    "https://hellotendwell.com/privacy/": 1,
+    "https://hellotendwell.com/blog/best-robot-vacuum/": 2,
+    "https://hellotendwell.com/blog/best-robot-vacuum-for-carpet/": 2,
+    "https://hellotendwell.com/blog/robot-vacuum-self-emptying/": 2,
+    "https://hellotendwell.com/blog/robot-vacuum-with-obstacle-avoidance/": 2,
+    "https://hellotendwell.com/blog/roborock-vs-dreame/": 2,
+    "https://hellotendwell.com/blog/roborock-vs-ecovacs/": 2,
+    "https://hellotendwell.com/blog/roborock-saros-10r-robot-vacuum/": 2,
+    "https://hellotendwell.com/blog/dreame-x50-ultra-robot-vacuum/": 2,
+    "https://hellotendwell.com/blog/robot-vacuum-not-charging/": 2,
+    "https://hellotendwell.com/blog/cordless-wet-dry-vacuum/": 2,
+    "https://hellotendwell.com/blog/steam-vacuum-cleaner/": 2,
+    "https://hellotendwell.com/blog/best-carpet-cleaner-machine/": 2,
+    "https://hellotendwell.com/blog/tineco-vacuum-mop-reviews/": 2,
+    "https://hellotendwell.com/blog/best-washer-dryer-combo/": 2,
+    "https://hellotendwell.com/blog/ventless-washer-dryer-combo/": 2,
+    "https://hellotendwell.com/blog/heat-pump-dryer/": 2,
+    "https://hellotendwell.com/blog/heat-pump-dryer-vs-vented-dryer/": 2,
+    "https://hellotendwell.com/blog/midea-washer-dryer-combo/": 2,
+    "https://hellotendwell.com/blog/best-robot-lawn-mower/": 2,
+    "https://hellotendwell.com/blog/best-robot-lawn-mower-without-perimeter-wire/": 2,
+    "https://hellotendwell.com/blog/goat-o1000-rtk-robot-lawn-mower-garage/": 2,
+    "https://hellotendwell.com/blog/dreame-a3-awd-pro-robot-lawn-mower/": 2,
+    "https://hellotendwell.com/blog/mammotion-luba-3-awd-robotic-lawn-mower/": 2,
+    "https://hellotendwell.com/blog/best-robotic-pool-cleaner/": 2,
+    "https://hellotendwell.com/blog/cordless-robotic-pool-cleaner/": 2,
+    "https://hellotendwell.com/blog/beatbot-vs-aiper/": 2,
+    "https://hellotendwell.com/blog/beatbot-vs-dolphin/": 2,
+    "https://hellotendwell.com/blog/pool-robot-vs-suction-cleaner/": 2,
+    "https://hellotendwell.com/blog/drawer-dishwasher/": 2,
+    "https://hellotendwell.com/products/roborock-saros-10/": 2,
+    "https://hellotendwell.com/products/roborock-qrevo-curv/": 2,
+    "https://hellotendwell.com/products/roborock-qrevo-maxv/": 2,
+    "https://hellotendwell.com/products/roborock-qrevo-pro/": 2,
+    "https://hellotendwell.com/products/roborock-qrevo-slim/": 2,
+    "https://hellotendwell.com/products/dreame-x50-ultra/": 2,
+    "https://hellotendwell.com/products/dreame-x40-ultra/": 2,
+    "https://hellotendwell.com/products/dreame-l50-ultra/": 2,
+    "https://hellotendwell.com/products/dreame-l40s-ultra-ae/": 2,
+    "https://hellotendwell.com/products/dreame-d20-pro-plus/": 2,
+    "https://hellotendwell.com/products/dreame-aqua10-ultra-roller-complete/": 2,
+    "https://hellotendwell.com/products/ecovacs-deebot-x8-pro-omni/": 2,
+    "https://hellotendwell.com/products/ecovacs-deebot-x9-pro-omni/": 2,
+    "https://hellotendwell.com/products/ecovacs-deebot-t50-pro-omni/": 2,
+    "https://hellotendwell.com/products/lefant-m5-pro/": 2,
+    "https://hellotendwell.com/products/dreame-h15-pro/": 2,
+    "https://hellotendwell.com/products/dreame-h14-pro/": 2,
+    "https://hellotendwell.com/products/dreame-h15-pro-carpetflex/": 2,
+    "https://hellotendwell.com/products/roborock-f25-combo/": 2,
+    "https://hellotendwell.com/products/roborock-f25-ultra/": 2,
+    "https://hellotendwell.com/products/roborock-f25-xt/": 2,
+    "https://hellotendwell.com/products/midea-mlh25n7bww-washer/": 2,
+    "https://hellotendwell.com/products/midea-mltw37a1bww-washer/": 2,
+    "https://hellotendwell.com/products/midea-mlte37n1bww-electric-dryer/": 2,
+    "https://hellotendwell.com/products/midea-2-7-cu-ft-washer-dryer-combo/": 2,
+    "https://hellotendwell.com/products/midea-mltg37n1bww-gas-dryer/": 2,
+    "https://hellotendwell.com/products/midea-mlg45n1aww-gas-dryer/": 2,
+    "https://hellotendwell.com/products/midea-4-4-cu-ft-heat-pump-dryer/": 2,
+    "https://hellotendwell.com/products/dreame-a3-awd-pro-3500/": 2,
+    "https://hellotendwell.com/products/dreame-a3-awd-1000/": 2,
+    "https://hellotendwell.com/products/dreame-a3-awd-2000/": 2,
+    "https://hellotendwell.com/products/ecovacs-goat-o1000-lidar-pro/": 2,
+    "https://hellotendwell.com/products/ecovacs-goat-o1000-rtk/": 2,
+    "https://hellotendwell.com/products/ecovacs-goat-a2000-lidar-pro/": 2,
+    "https://hellotendwell.com/products/ecovacs-goat-a3000-lidar-pro/": 2,
+    "https://hellotendwell.com/products/ecovacs-goat-a2500-rtk/": 2,
+    "https://hellotendwell.com/products/beatbot-sora-10/": 2,
+    "https://hellotendwell.com/products/beatbot-sora-30/": 2,
+    "https://hellotendwell.com/products/beatbot-iskim/": 2,
+    "https://hellotendwell.com/products/aiper-ecosurfer-s2/": 2,
+    "https://hellotendwell.com/products/aiper-scuba-s1-2026/": 2,
+    "https://hellotendwell.com/products/aiper-scuba-v3/": 2,
+    "https://hellotendwell.com/products/aiper-scuba-v3-ultra/": 2,
+    "https://hellotendwell.com/products/ecovacs-winbot-w2s-omni/": 2,
+    "https://hellotendwell.com/products/ecovacs-winbot-w2-pro-omni/": 2,
+    "https://hellotendwell.com/products/garveelife-5l-countertop-dishwasher/": 2,
+    "https://hellotendwell.com/products/homelabs-18-inch-built-in-dishwasher/": 2
+  },
+  "approval": "No new skill-stage approval has been fabricated."
+}
