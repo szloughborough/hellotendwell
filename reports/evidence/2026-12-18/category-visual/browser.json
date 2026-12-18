@@ -1,0 +1,405 @@
+{
+  "states": [
+    {
+      "category": "robots",
+      "width": 1440,
+      "firstTaskTop": 667,
+      "grid": "grid",
+      "guides": 12,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 16,
+      "tasks": 3
+    },
+    {
+      "category": "floors",
+      "width": 1440,
+      "firstTaskTop": 667,
+      "grid": "grid",
+      "guides": 7,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 6,
+      "tasks": 3
+    },
+    {
+      "category": "laundry",
+      "width": 1440,
+      "firstTaskTop": 667,
+      "grid": "grid",
+      "guides": 8,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 7,
+      "tasks": 3
+    },
+    {
+      "category": "lawns",
+      "width": 1440,
+      "firstTaskTop": 667,
+      "grid": "grid",
+      "guides": 8,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 8,
+      "tasks": 3
+    },
+    {
+      "category": "pools",
+      "width": 1440,
+      "firstTaskTop": 667,
+      "grid": "grid",
+      "guides": 8,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 8,
+      "tasks": 3
+    },
+    {
+      "category": "windows",
+      "width": 1440,
+      "firstTaskTop": 667,
+      "grid": "grid",
+      "guides": 3,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 3,
+      "tasks": 3
+    },
+    {
+      "category": "dishes",
+      "width": 1440,
+      "firstTaskTop": 667,
+      "grid": "grid",
+      "guides": 4,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 2,
+      "tasks": 3
+    },
+    {
+      "category": "robots",
+      "width": 768,
+      "firstTaskTop": 644,
+      "grid": "grid",
+      "guides": 12,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 16,
+      "tasks": 3
+    },
+    {
+      "category": "floors",
+      "width": 768,
+      "firstTaskTop": 644,
+      "grid": "grid",
+      "guides": 7,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 6,
+      "tasks": 3
+    },
+    {
+      "category": "laundry",
+      "width": 768,
+      "firstTaskTop": 644,
+      "grid": "grid",
+      "guides": 8,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 7,
+      "tasks": 3
+    },
+    {
+      "category": "lawns",
+      "width": 768,
+      "firstTaskTop": 644,
+      "grid": "grid",
+      "guides": 8,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 8,
+      "tasks": 3
+    },
+    {
+      "category": "pools",
+      "width": 768,
+      "firstTaskTop": 644,
+      "grid": "grid",
+      "guides": 8,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 8,
+      "tasks": 3
+    },
+    {
+      "category": "windows",
+      "width": 768,
+      "firstTaskTop": 644,
+      "grid": "grid",
+      "guides": 3,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 3,
+      "tasks": 3
+    },
+    {
+      "category": "dishes",
+      "width": 768,
+      "firstTaskTop": 602,
+      "grid": "grid",
+      "guides": 4,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 2,
+      "tasks": 3
+    },
+    {
+      "category": "robots",
+      "width": 390,
+      "firstTaskTop": 575,
+      "grid": "grid",
+      "guides": 12,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 16,
+      "tasks": 3
+    },
+    {
+      "category": "floors",
+      "width": 390,
+      "firstTaskTop": 614,
+      "grid": "grid",
+      "guides": 7,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 6,
+      "tasks": 3
+    },
+    {
+      "category": "laundry",
+      "width": 390,
+      "firstTaskTop": 614,
+      "grid": "grid",
+      "guides": 8,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 7,
+      "tasks": 3
+    },
+    {
+      "category": "lawns",
+      "width": 390,
+      "firstTaskTop": 614,
+      "grid": "grid",
+      "guides": 8,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 8,
+      "tasks": 3
+    },
+    {
+      "category": "pools",
+      "width": 390,
+      "firstTaskTop": 614,
+      "grid": "grid",
+      "guides": 8,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 8,
+      "tasks": 3
+    },
+    {
+      "category": "windows",
+      "width": 390,
+      "firstTaskTop": 614,
+      "grid": "grid",
+      "guides": 3,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 3,
+      "tasks": 3
+    },
+    {
+      "category": "dishes",
+      "width": 390,
+      "firstTaskTop": 575,
+      "grid": "grid",
+      "guides": 4,
+      "h1": 1,
+      "overflow": false,
+      "photo": "url(\"http://127.0.0.1:21845/editorial/category-task-scenes-v1.webp\")",
+      "products": 2,
+      "tasks": 3
+    }
+  ],
+  "interactions": [
+    {
+      "category": "robots",
+      "target": "/blog/best-robot-vacuum-for-pet-hair/",
+      "passed": true
+    },
+    {
+      "category": "robots",
+      "target": "/blog/best-robot-vacuum-for-carpet/",
+      "passed": true
+    },
+    {
+      "category": "robots",
+      "target": "/blog/roborock-saros-10r-robot-vacuum/",
+      "passed": true
+    },
+    {
+      "category": "robots",
+      "target": "#category-models",
+      "passed": true
+    },
+    {
+      "category": "floors",
+      "target": "/blog/vacuum-mop-combo/",
+      "passed": true
+    },
+    {
+      "category": "floors",
+      "target": "/blog/best-carpet-cleaner-machine/",
+      "passed": true
+    },
+    {
+      "category": "floors",
+      "target": "/blog/best-carpet-cleaner-for-pets/",
+      "passed": true
+    },
+    {
+      "category": "floors",
+      "target": "#category-models",
+      "passed": true
+    },
+    {
+      "category": "laundry",
+      "target": "/blog/washer-dryer-combo-for-apartment/",
+      "passed": true
+    },
+    {
+      "category": "laundry",
+      "target": "/blog/washer-dryer-combo-vs-separate/",
+      "passed": true
+    },
+    {
+      "category": "laundry",
+      "target": "/blog/heat-pump-dryer-vs-vented-dryer/",
+      "passed": true
+    },
+    {
+      "category": "laundry",
+      "target": "#category-models",
+      "passed": true
+    },
+    {
+      "category": "lawns",
+      "target": "/blog/robotic-lawn-mower-for-small-yards/",
+      "passed": true
+    },
+    {
+      "category": "lawns",
+      "target": "/blog/best-robot-lawn-mower-for-hills/",
+      "passed": true
+    },
+    {
+      "category": "lawns",
+      "target": "/blog/best-robot-lawn-mower-without-perimeter-wire/",
+      "passed": true
+    },
+    {
+      "category": "lawns",
+      "target": "#category-models",
+      "passed": true
+    },
+    {
+      "category": "pools",
+      "target": "/blog/robotic-pool-skimmer/",
+      "passed": true
+    },
+    {
+      "category": "pools",
+      "target": "/blog/robotic-pool-cleaners-for-inground-pools/",
+      "passed": true
+    },
+    {
+      "category": "pools",
+      "target": "/blog/robotic-pool-cleaners-for-above-ground-pools/",
+      "passed": true
+    },
+    {
+      "category": "pools",
+      "target": "#category-models",
+      "passed": true
+    },
+    {
+      "category": "windows",
+      "target": "/blog/best-window-cleaning-robot/",
+      "passed": true
+    },
+    {
+      "category": "windows",
+      "target": "/blog/ecovacs-winbot-w3-omni-robot-window/",
+      "passed": true
+    },
+    {
+      "category": "windows",
+      "target": "/blog/ecovacs-winbot-w2s-robot-window/",
+      "passed": true
+    },
+    {
+      "category": "windows",
+      "target": "#category-models",
+      "passed": true
+    },
+    {
+      "category": "dishes",
+      "target": "/blog/countertop-dishwasher/",
+      "passed": true
+    },
+    {
+      "category": "dishes",
+      "target": "/blog/portable-dishwasher/",
+      "passed": true
+    },
+    {
+      "category": "dishes",
+      "target": "/blog/built-in-dishwasher/",
+      "passed": true
+    },
+    {
+      "category": "dishes",
+      "target": "#category-models",
+      "passed": true
+    }
+  ],
+  "keyboard": {
+    "href": "/blog/best-robot-vacuum-for-carpet/",
+    "tag": "A"
+  },
+  "scope": "7 category pages x 3 widths; not a refreshed 348-state whole-site release",
+  "artifact_sha256": "3219cb8d55b99d943fe9a72b7277640c050807a155e23c9d331474e0299c1fef",
+  "binding": "Browser evidence and contract check bind the same unchanged preview artifact."
+}

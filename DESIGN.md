@@ -207,3 +207,15 @@ Source Sans 3 用于正文、导航、表格及操作；Source Serif 4 用于 h1
 继续使用 A / Evidence Atlas。产品卡片先展示至多3条已有厂商事实，保留完整来源摘录用于核对；不足时明确资料缺口。卡片不显示价格或直接购买动作，历史价格与全部联盟placement仍在详情。详情以约50词摘要加3–5条可验证要点为目标；目前只完成资料较完整的两个样例，不给其他型号拼凑摘要。单图仍为单图，允许键盘打开原图，不复制成虚假图库。手机原图入口固定120px宽、object-fit contain、3px focus ring。
 
 事实列表沿用body字体16px/1.55，说明文字14px，全部使用现有ink/muted/line token。该改造不表示新的视觉方向或全站内容已批准。截图及范围见screenshots/affiliate-v2/README.md。
+
+## Category visual navigation — local 2026-12-18
+
+Seven category pages now reuse the homepage's editorial scene language: compact contextual hero; visible counts linking to the complete guide and model sections; three whole-anchor photographic reading tasks; original fit checks; full reading list, routine and model profiles. Existing H1/H2 contracts remain unchanged. Warm lifestyle photos illustrate context and carry explicit AI disclosure; they never substitute for withheld real product photos.
+
+Desktop uses three image entries across; at 600px and below the layout becomes three rows with 112px square thumbnails and text/action alongside. The decorative cover is omitted on small screens so functional picture links appear earlier. Full guide summaries remain visible in a two-column reading list, one column on mobile. Interaction uses native links, visible arrows, a hover underline and 3px focus outline. Scene crops preserve aspect ratio through CSS, with no new JS dependency or interaction required for navigation. CSS remains scoped to category component classes.
+
+This is a completed local implementation and scoped browser review, not deployment authorization or a new full-site production approval. Evidence and preservation checks: reports/CATEGORY-VISUAL-REVIEW.md.
+
+## Logo — Home & Guide, local 2026-12-18
+
+The user requested a concrete logo. The local header now uses an original house-roof/open-guidebook vector, replacing the former four-square icon. Navy #17384a outline, a single #ebc85b right page, Source Serif 4 wordmark, existing tagline. Header icon 42px, 36px below 700px, native home link with preserved accessible name and minimum 48px target. A currentColor monochrome SVG supports reverse-white use; the favicon uses simplified heavier strokes and a content-version URL. Sources and verified browser previews: reports/LOGO-HOME-GUIDE.md. This local implementation is not yet deployed and does not imply trademark clearance.

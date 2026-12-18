@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "scope": "All 116 HTML SEO/Schema/affiliate/heading signatures compared with retained production artifact; seven category content/link checks",
+  "categories": [
+    {
+      "category": "robots",
+      "guides": 12,
+      "models": 16,
+      "picture_choices": 3,
+      "protected_links_preserved": true
+    },
+    {
+      "category": "floors",
+      "guides": 7,
+      "models": 6,
+      "picture_choices": 3,
+      "protected_links_preserved": true
+    },
+    {
+      "category": "laundry",
+      "guides": 8,
+      "models": 7,
+      "picture_choices": 3,
+      "protected_links_preserved": true
+    },
+    {
+      "category": "lawns",
+      "guides": 8,
+      "models": 8,
+      "picture_choices": 3,
+      "protected_links_preserved": true
+    },
+    {
+      "category": "pools",
+      "guides": 8,
+      "models": 8,
+      "picture_choices": 3,
+      "protected_links_preserved": true
+    },
+    {
+      "category": "windows",
+      "guides": 3,
+      "models": 3,
+      "picture_choices": 3,
+      "protected_links_preserved": true
+    },
+    {
+      "category": "dishes",
+      "guides": 4,
+      "models": 2,
+      "picture_choices": 3,
+      "protected_links_preserved": true
+    }
+  ],
+  "preview_artifact_sha256": "9e32aa01240f19caadd0dc30a09a0bca345c1002b757bafda882d3262f223fa0"
+}

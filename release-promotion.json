@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "authorization": "User: 推送到 GitHub 并部署到 Cloudflare",
-  "authorization_context": "User explicitly requested publishing the new image-led homepage. Existing two-model factual gaps and withheld product-photo policy remain unchanged.",
+  "authorization": "User: 这个 logo 可以，把新 logo 和分类页改造一起推送到 GitHub 并部署到 Cloudflare。",
+  "authorization_context": "User approved the concrete Home & Guide logo and explicitly requested deploying it with all seven scene-led category pages. Existing two-model gaps and product-image withholding remain unchanged.",
   "interpretation": "Deployment instruction authorizes publishing the current disclosed-gap edition. It does not verify missing facts or grant image rights.",
   "review_artifact_sha256": "8edada5cadd953183745215a66364acb2597c1ae81d11fb6eca5b79f8b4f25b1",
-  "review_evidence": "reports/evidence/2026-12-18/home-visual-release/browser.json",
+  "review_evidence": "reports/evidence/2026-12-18/category-brand-release/browser.json",
   "known_gap_asins": [
     "B0HF51H3FS",
     "B0F83L872B"
@@ -23,7 +23,7 @@
     "domain": "https://hellotendwell.com"
   },
   "rollback": {
-    "deployment_id": "ad3ac25a-f5ad-4a6f-9b73-19cd11c3c1b8",
-    "source_commit": "2742c53c7dff2433617c06ff1e12c181cc2531ad"
+    "deployment_id": "320abbb1-caeb-44e7-9662-cae82f925f23",
+    "source_commit": "acfc1a61ef29495cae81f0ad0c716a7a5013efc2"
   }
 }

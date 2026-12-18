@@ -1,0 +1,31 @@
+# Category visual navigation — local review, 2026-12-18
+
+User request: apply the homepage's visual-navigation approach to category pages, preserving SEO and affiliate links. This task implements and reviews the local version; it does not deploy or alter the existing production authorization/hash.
+
+## What changed and why
+
+Before: category first view was a heading followed by a large unavailable-product-photo placeholder and a text checklist. Equal-looking article cards required reading many titles before choosing a destination. Evidence: screenshots/before/category-visual/robots-1440.jpg, robots-768.jpg, robots-390.jpg; production page inspected in a real browser.
+
+After: a compact household-scene cover, exact guide/model counts as working section links, then three whole-card photographic reading tasks with short labels, real article titles, arrows and explicit “Read the guide” actions. The original checklist becomes a compact three-part row. Complete article summaries and links remain visible below; the routine and every model profile remain present. Desktop uses three image choices across; mobile uses three thumbnail-and-label rows and removes the decorative cover to prioritize usable entrances. No carousel, hidden SEO block, new URL, new tracking, branded fake product image or new device dependency.
+
+Examples: robots → pets / rugs / furniture clearance; lawns → small yards / slopes / wire-free boundaries; pools → surface leaves / inground / above-ground. Laundry and dishwashing choices concern installation/layout and ownership decisions. Window model links identify the existing W3 and W2S guides; the repeated window scene is explicitly illustrative and does not represent either machine. Existing category-specific H1/H2 contracts and all original descriptions/checks remain intact.
+
+## Validation and evidence
+
+- Fresh CUA browser review: seven categories × 1440/768/390 = 21 states, one H1, three task links per category, active grid and image background, no horizontal overflow. Full-page after screenshots saved for all 21 states under screenshots/after/category-visual/.
+- Clicked all 21 image tasks and seven model-section links, 28/28 passed. Verified native keyboard Tab moves between article links. Browser evidence: reports/evidence/2026-12-18/category-visual/browser.json.
+- Compared all 116 HTML files with the retained, actually deployed dist-release baseline: title, non-robots metadata, Canonical, parsed JSON-LD, sponsored-link attributes, H1 and H2 match. The already-established preview/private versus public privacy heading conversion is normalized explicitly; no category exception. Category-level original links and three fit checks all remain. Scope and artifact hash: contracts.json beside the browser evidence.
+- Original regression: 116 HTML, 114 canonical/sitemap URLs, four protected data files, 47 affiliate pages, 7,654 local references, zero errors. Existing review tests: 8 + 6 + 7 = 21 passed. `git diff --check` clean.
+- Static full-site audit's route, metadata, headings, schema, article, FAQ and link checks pass. Its browser freshness rules still refer to the prior whole-site release; this scoped 21-state run is not presented as a new 348-state release. Three known content completeness failures for two unresolved models also remain. The production promotion stays hash-pinned to the previous approved artifact and must refuse this changed output until a future refreshed release review.
+
+## Remaining practical limits
+
+The scene cover is decorative and omitted on mobile. Some categories share an environmental photograph across multiple task links; the visible task and actual guide title distinguish the destinations, avoiding manufactured product visuals. Source facts, disputed fields and product-photo restrictions have not changed. First-visit optional analytics consent occupies additional vertical space. Physical touch, full screen reader, user testing, real-user CWV and SEO impact are unmeasured. No claim of conversion or ranking improvement.
+
+## Asset provenance
+
+New original: public/editorial/category-task-scenes-v1.png, 1536 × 1024. Web delivery: category-task-scenes-v1.webp, same dimensions, quality 87. Generated using the built-in image_gen tool, then encoded locally; no third-party product images used or rights inferred. The existing homepage scene sheet supplies decorative category covers. Every new scene module includes an explicit AI-generated illustration disclosure. No Product/OG image field is populated from these illustrations.
+
+Final generation prompt:
+
+Create one editorial photographic contact sheet for a US home-care research publication. EXACTLY FOUR COLUMNS and THREE ROWS, TWELVE equally sized rectangular photographs, no gutters, no borders, no text, no typography, no logos, no machines, no electronics, no appliance or invented branded product. Overall canvas landscape 3:2. Pixel-aligned grid boundaries at 25%, 50%, 75% width and 33.333%,66.667% height. Natural daylight, credible lived-in modest American houses, warm oak, navy accents and sage greens, coherent quality editorial home photography, not illustrations. Twelve clear centered subjects, exact row order: ROW ONE 1 dog resting on hardwood with a few natural strands of shed fur; 2 textured carpet and rug edge beside a sofa; 3 low furniture legs with visible open floor clearance underneath; 4 modest small backyard grass with a narrow side passage. ROW TWO 5 gently sloping grassy yard, believable mild slope; 6 lawn edge and a garden planting border with an open gate; 7 few floating autumn leaves on backyard pool water; 8 close side view of blue pool waterline and pool wall meeting coping. ROW THREE 9 compact empty laundry alcove with visible water hookups and nearby wicker hamper, no appliance; 10 stacked clean towels and everyday clothes in a basket on laundry countertop; 11 kitchen counter beside sink with upright plates bowls and mugs, no dishwasher; 12 clean large house window divided into panes, garden outside, safe interior perspective. Each subject centered in its own tile and readable at small card size; important detail within central two-thirds of every tile. No people, no measuring numbers, no claims of product results. These are explicitly fictional AI lifestyle illustrations, not equipment photos or evidence.

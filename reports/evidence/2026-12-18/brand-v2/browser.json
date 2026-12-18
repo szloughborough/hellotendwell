@@ -1,0 +1,63 @@
+{
+  "states": [
+    {
+      "favicon": "/assets/favicon.svg?v=f5dd5e4402a7",
+      "linkLabel": "Tendwell home",
+      "logo": true,
+      "logoWidth": 42,
+      "overflow": false,
+      "page": "/",
+      "width": 1440
+    },
+    {
+      "favicon": "/assets/favicon.svg?v=f5dd5e4402a7",
+      "linkLabel": "Tendwell home",
+      "logo": true,
+      "logoWidth": 42,
+      "overflow": false,
+      "page": "/categories/robots/",
+      "width": 1440
+    },
+    {
+      "favicon": "/assets/favicon.svg?v=f5dd5e4402a7",
+      "linkLabel": "Tendwell home",
+      "logo": true,
+      "logoWidth": 42,
+      "overflow": false,
+      "page": "/",
+      "width": 768
+    },
+    {
+      "favicon": "/assets/favicon.svg?v=f5dd5e4402a7",
+      "linkLabel": "Tendwell home",
+      "logo": true,
+      "logoWidth": 42,
+      "overflow": false,
+      "page": "/categories/robots/",
+      "width": 768
+    },
+    {
+      "favicon": "/assets/favicon.svg?v=f5dd5e4402a7",
+      "linkLabel": "Tendwell home",
+      "logo": true,
+      "logoWidth": 36,
+      "overflow": false,
+      "page": "/",
+      "width": 390
+    },
+    {
+      "favicon": "/assets/favicon.svg?v=f5dd5e4402a7",
+      "linkLabel": "Tendwell home",
+      "logo": true,
+      "logoWidth": 36,
+      "overflow": false,
+      "page": "/categories/robots/",
+      "width": 390
+    }
+  ],
+  "interactions": {
+    "home": true,
+    "menu": true
+  },
+  "scope": "Local logo changes, six homepage/category header states; no production release"
+}
