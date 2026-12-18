@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "scope": "Additional scoped editorial assets; separate from 50 uncleared legacy catalog images",
+  "production_release_approved": false,
+  "assets": [
+    {
+      "id": "dreame-x50-eu-proleap",
+      "path": "research/media-cleared/dreame-x50-eu/proleap-system-original.jpg",
+      "source_url": "https://www.mynewsdesk.com/se/gandalf-distribution-ab/images/proleap-system-6cm-punkt-jpg-3189453",
+      "download_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/3qzs1qe2vp4536sa4jbid2",
+      "sha256": "942a5edd2008dede1bb18bb3e3118f9f4c9c81514d2acde17b458d7f61be6040",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 10008992,
+      "kind": "manufacturer_product_press_visual",
+      "model_variant": "Dreame X50 Ultra Complete, European press release, white unit",
+      "us_asin_mapping_approved": false,
+      "related_catalog_id": "B0DM5J52GC",
+      "license_basis": "Explicit Media Use permission on the individual asset page (Medieanvändning). Allows media including bloggers to report, explain or comment on the release/information; use unchanged and in full, with customary author attribution. Not a blanket advertising or all-purpose commercial license.",
+      "permission_evidence": "https://www.mynewsdesk.com/se/gandalf-distribution-ab/images/proleap-system-6cm-punkt-jpg-3189453",
+      "permission_label_quote": "Medieanvändning",
+      "review_status": "approved_for_scoped_editorial_use",
+      "reviewed_by": "Codex",
+      "reviewed_at": "2026-12-18",
+      "permitted_placement": "Reporting or commentary about the linked European X50 Ultra Complete release, with full-frame original and visible attribution/source link.",
+      "credit": "Dreame / Gandalf Distribution AB, via Mynewsdesk",
+      "photographer": null,
+      "unknowns": [
+        "US Amazon package/colour equivalence not established",
+        "No separate photographer named on retrieved page"
+      ],
+      "restrictions": [
+        "No crop, retouch, logo/sticker removal, compositing or re-encoding without further permission",
+        "Do not describe supplied render as own photograph or independent test",
+        "Do not infer US accessories or performance from the scene",
+        "Not approved as generic product-card or advertisement artwork"
+      ],
+      "original_bytes_preserved": true,
+      "render_allowed": false,
+      "render_note": "Research library only; not connected to site renderer. Placement must match license context."
+    },
+    {
+      "id": "dreame-x50-eu-release",
+      "path": "research/media-cleared/dreame-x50-eu/release-original.jpg",
+      "source_url": "https://www.mynewsdesk.com/se/gandalf-distribution-ab/images/mdn-dreame-x50-se-punkt-jpg-3189450",
+      "download_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/ectqh6mhfe25tbcfi2uapz",
+      "sha256": "caababe1254646d6ae8dc57c1687b0a5a77a156301fd386111b7d27d326de79a",
+      "width": 2667,
+      "height": 1500,
+      "bytes": 666295,
+      "kind": "manufacturer_product_press_visual",
+      "model_variant": "Dreame X50 Ultra Complete, European press release, white unit",
+      "us_asin_mapping_approved": false,
+      "related_catalog_id": "B0DM5J52GC",
+      "license_basis": "Explicit Media Use permission on the individual asset page (Medieanvändning). Allows media including bloggers to report, explain or comment on the release/information; use unchanged and in full, with customary author attribution. Not a blanket advertising or all-purpose commercial license.",
+      "permission_evidence": "https://www.mynewsdesk.com/se/gandalf-distribution-ab/images/mdn-dreame-x50-se-punkt-jpg-3189450",
+      "permission_label_quote": "Medieanvändning",
+      "review_status": "approved_for_scoped_editorial_use",
+      "reviewed_by": "Codex",
+      "reviewed_at": "2026-12-18",
+      "permitted_placement": "Reporting or commentary about the linked European X50 Ultra Complete release, with full-frame original and visible attribution/source link.",
+      "credit": "Dreame / Gandalf Distribution AB, via Mynewsdesk",
+      "photographer": null,
+      "unknowns": [
+        "US Amazon package/colour equivalence not established",
+        "No separate photographer named on retrieved page"
+      ],
+      "restrictions": [
+        "No crop, retouch, logo/sticker removal, compositing or re-encoding without further permission",
+        "Do not describe supplied render as own photograph or independent test",
+        "Do not infer US accessories or performance from the scene",
+        "Not approved as generic product-card or advertisement artwork"
+      ],
+      "original_bytes_preserved": true,
+      "render_allowed": false,
+      "render_note": "Research library only; not connected to site renderer. Placement must match license context."
+    }
+  ]
+}

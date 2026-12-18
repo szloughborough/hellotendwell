@@ -399,6 +399,42 @@
         "Documented image permission and sufficiently detailed exact-model assets for all 50 models; no image permission was granted by this review."
       ],
       "production_release_approved": false
+    },
+    "remaining-models-and-licensed-media": {
+      "at": "2026-12-18T00:20:38.603730+00:00",
+      "command": "record",
+      "stage": "remaining-models-and-licensed-media",
+      "status": "research-completed-with-unresolved-identities",
+      "scope": "Local research only; no site data or rendering changes",
+      "authorization": "User requested continued verification, explicitly licensed high-resolution product media, all model retention, no invented information and no deployment.",
+      "accepted_new_product_fields": 0,
+      "retained_models": 50,
+      "scoped_press_assets": 2,
+      "generic_catalog_photos_approved": 0,
+      "pending": [
+        "Aiper B0HF51H3FS ASIN/model-year correspondence",
+        "Garvee B0F83L872B manufacturer SKU/manual and listing conflicts",
+        "Model-matched image permission for these two listings",
+        "Final owner page QA and production approval"
+      ],
+      "site_fingerprints": {
+        "artifact_sha256": "3d76228a143e0f47bb072b76f2cddf865e77dc660dabe2085ff409ad3e59896b",
+        "input_sha256": "4127a5e98ad53045cab367c20fe4d0915cc33534cb0bb69c2430dcc7acee6157"
+      },
+      "outputs": [
+        "research/remaining-models-followup.json",
+        "research/media-cleared/media-manifest.json",
+        "reports/REMAINING-MODELS-AND-LICENSED-MEDIA.md",
+        "reports/BRAND-VERIFICATION-REQUESTS.md"
+      ],
+      "output_sha256": {
+        "research/remaining-models-followup.json": "177d44147b8e12bded2ed45e9c5d07cd31f1ee92322e3c8eb13feae679f5b867",
+        "research/media-cleared/media-manifest.json": "bdac9ee44074145b43b7573dd91f06b6eca394be285e100b8efe3e6c6dada79d",
+        "reports/REMAINING-MODELS-AND-LICENSED-MEDIA.md": "265d7b4c93e3ca3b7ffd518bbad82274727d432fd358bb65993e49824d573207",
+        "reports/BRAND-VERIFICATION-REQUESTS.md": "d337f6db4ec8c9f1172b5b926343c919660485d0cb0147659972e7904f706961"
+      },
+      "messages_sent": false,
+      "deployed": false
     }
   },
   "history": [
@@ -1122,6 +1158,42 @@
         "Documented image permission and sufficiently detailed exact-model assets for all 50 models; no image permission was granted by this review."
       ],
       "production_release_approved": false
+    },
+    {
+      "at": "2026-12-18T00:20:38.603730+00:00",
+      "command": "record",
+      "stage": "remaining-models-and-licensed-media",
+      "status": "research-completed-with-unresolved-identities",
+      "scope": "Local research only; no site data or rendering changes",
+      "authorization": "User requested continued verification, explicitly licensed high-resolution product media, all model retention, no invented information and no deployment.",
+      "accepted_new_product_fields": 0,
+      "retained_models": 50,
+      "scoped_press_assets": 2,
+      "generic_catalog_photos_approved": 0,
+      "pending": [
+        "Aiper B0HF51H3FS ASIN/model-year correspondence",
+        "Garvee B0F83L872B manufacturer SKU/manual and listing conflicts",
+        "Model-matched image permission for these two listings",
+        "Final owner page QA and production approval"
+      ],
+      "site_fingerprints": {
+        "artifact_sha256": "3d76228a143e0f47bb072b76f2cddf865e77dc660dabe2085ff409ad3e59896b",
+        "input_sha256": "4127a5e98ad53045cab367c20fe4d0915cc33534cb0bb69c2430dcc7acee6157"
+      },
+      "outputs": [
+        "research/remaining-models-followup.json",
+        "research/media-cleared/media-manifest.json",
+        "reports/REMAINING-MODELS-AND-LICENSED-MEDIA.md",
+        "reports/BRAND-VERIFICATION-REQUESTS.md"
+      ],
+      "output_sha256": {
+        "research/remaining-models-followup.json": "177d44147b8e12bded2ed45e9c5d07cd31f1ee92322e3c8eb13feae679f5b867",
+        "research/media-cleared/media-manifest.json": "bdac9ee44074145b43b7573dd91f06b6eca394be285e100b8efe3e6c6dada79d",
+        "reports/REMAINING-MODELS-AND-LICENSED-MEDIA.md": "265d7b4c93e3ca3b7ffd518bbad82274727d432fd358bb65993e49824d573207",
+        "reports/BRAND-VERIFICATION-REQUESTS.md": "d337f6db4ec8c9f1172b5b926343c919660485d0cb0147659972e7904f706961"
+      },
+      "messages_sent": false,
+      "deployed": false
     }
   ]
 }

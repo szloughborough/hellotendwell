@@ -1,0 +1,161 @@
+{
+  "reviewed_at": "2026-12-18",
+  "reviewed_by": "Codex",
+  "production_release_approved": false,
+  "new_accepted_fields": 0,
+  "all_model_ids_retained": true,
+  "decisions": [
+    {
+      "asin": "B0HF51H3FS",
+      "status": "needs_review",
+      "manufacturer_model_id": null,
+      "finding": "Official US store confirms Scuba S1 2026 Upgrade exists, but exact ASIN mirror identifies X5 Pro 2026. Two public Amazon fetch routes returned error pages; neither proves discontinuation. Do not merge these identities.",
+      "required": "Brand ASIN-to-label/year mapping and matching manual."
+    },
+    {
+      "asin": "B0F83L872B",
+      "status": "needs_review",
+      "manufacturer_model_id": null,
+      "finding": "Exact Amazon ASIN page now retrieved; dimensions differ between table and own description, and noise table is implausible. UPC mirror maps the same details to another ASIN. Manufacturer SKU correspondence is unresolved.",
+      "required": "Brand-confirmed SKU/ASIN mapping, exact manual and resolution of conflicting listing fields."
+    }
+  ],
+  "sources": [
+    {
+      "capture": "research/raw/followup-aiper-affiliates.json",
+      "sha256": "29fb5d2178809ad57c8970e294fb3a595f920a5cc1d7396c7e823b90000d03ec",
+      "url": "https://aiper.store/us/affiliate-program/",
+      "status": 200,
+      "retrieved_at": "2026-12-18",
+      "scope": "Internal source capture; not site copy",
+      "access_note": "Interpret status and content together; HTTP success is not identity or permission proof."
+    },
+    {
+      "capture": "research/raw/followup-aiper-current.json",
+      "sha256": "66c2ab68c625a674d79922c6813acdb1cfa3ffd219b98fd74ff5cd265923af32",
+      "url": "https://aiper.com/us/aiper-scuba-series/aiper-scuba-s1",
+      "status": 200,
+      "retrieved_at": "2026-12-18",
+      "scope": "Internal source capture; not site copy",
+      "access_note": "Interpret status and content together; HTTP success is not identity or permission proof."
+    },
+    {
+      "capture": "research/raw/followup-aiper-store.json",
+      "sha256": "bf0fca4322527328678d35b2b702ea6906b56fd646bbacbc1390692d2acd9bb4",
+      "url": "https://aiper.store/products/aiper-scuba-s1-cordless-robotic-pool-cleaner",
+      "status": 200,
+      "retrieved_at": "2026-12-18",
+      "scope": "Internal source capture; not site copy",
+      "access_note": "Interpret status and content together; HTTP success is not identity or permission proof."
+    },
+    {
+      "capture": "research/raw/followup-aiper-usstore.json",
+      "sha256": "0e3a08074cbea1155dac51bed2f8c4463034c30dc4385142945b70f3d6cad2d6",
+      "url": "https://aiper.store/us/products/aiper-scuba-s1-cordless-robotic-pool-cleaner",
+      "status": 200,
+      "retrieved_at": "2026-12-18",
+      "scope": "Internal source capture; not site copy",
+      "access_note": "Interpret status and content together; HTTP success is not identity or permission proof."
+    },
+    {
+      "capture": "research/raw/followup-amazon-garvee.json",
+      "sha256": "d5f79fdb2c9e4ae18733279d0204fae5c57eacbfa45aed725ed7f2062a644c18",
+      "url": "https://www.amazon.com/dp/B0F83L872B",
+      "status": 200,
+      "retrieved_at": "2026-12-18",
+      "scope": "Internal source capture; not site copy",
+      "access_note": "Interpret status and content together; HTTP success is not identity or permission proof."
+    },
+    {
+      "capture": "research/raw/followup-amazon-s1-product.json",
+      "sha256": "49d8be248295f807a4e8f9eea700d5ff87160ee4c417eac171e3197e599003e7",
+      "url": "https://www.amazon.com/gp/product/B0HF51H3FS",
+      "status": 404,
+      "retrieved_at": "2026-12-18",
+      "scope": "Internal source capture; not site copy",
+      "access_note": "Interpret status and content together; HTTP success is not identity or permission proof."
+    },
+    {
+      "capture": "research/raw/followup-amazon-s1.json",
+      "sha256": "5b75076610b0d5a461b77ea07f24ae84239381cae06be75ae42db32f677969d0",
+      "url": "https://www.amazon.com/dp/B0HF51H3FS",
+      "status": 404,
+      "retrieved_at": "2026-12-18",
+      "scope": "Internal source capture; not site copy",
+      "access_note": "Interpret status and content together; HTTP success is not identity or permission proof."
+    },
+    {
+      "capture": "research/raw/followup-garvee-affiliate.json",
+      "sha256": "1d2739eab7fd9d70f811811a8e50908b9b21e72c78f605319185def943551c4c",
+      "url": "https://www.garvee.com/pages/affiliate",
+      "status": 200,
+      "retrieved_at": "2026-12-18",
+      "scope": "Internal source capture; not site copy",
+      "access_note": "Interpret status and content together; HTTP success is not identity or permission proof."
+    },
+    {
+      "capture": "research/raw/followup-garvee-terms.json",
+      "sha256": "f4b40183bd00ecca8a1b26e0e53e79093a3e8a0eca1e624046ec03c4581d7fcc",
+      "url": "https://www.garvee.com/policies/terms-of-service",
+      "status": 200,
+      "retrieved_at": "2026-12-18",
+      "scope": "Internal source capture; not site copy",
+      "access_note": "Interpret status and content together; HTTP success is not identity or permission proof."
+    },
+    {
+      "capture": "research/raw/followup-garvee-upc-collision.json",
+      "sha256": "3c782ec1903f7ade0f62dd2f56b00cddb0952d5c0bf57baefd17db7d5c1f2287",
+      "url": "https://www.kosovo.ubuy.com/en/product/QE3SKY30E-portable-countertop-dishwasher-with-large-capacity-no-installation-needed-dual-water-intake-direct-connect-auto-fill-quick-hot-air-drying",
+      "status": 200,
+      "retrieved_at": "2026-12-18",
+      "scope": "Internal source capture; not site copy",
+      "access_note": "Only a short product-title extract; conflicting model details were visible in the search/web index, not this direct extract."
+    },
+    {
+      "capture": "research/raw/followup-roborock-assets.json",
+      "sha256": "8070b04cacce46ae93efccdf3e813ca806b3b41435c02dec9e18ff18b86504c6",
+      "url": "https://newsroom.roborock.com/media-assets",
+      "status": 404,
+      "retrieved_at": "2026-12-18",
+      "scope": "Internal source capture; not site copy",
+      "access_note": "Interpret status and content together; HTTP success is not identity or permission proof."
+    },
+    {
+      "capture": "research/raw/followup-roborock-media-us.json",
+      "sha256": "822fa3dd13090098e590a0d6139f9aeddbbb59430d55083a52c806459195baa7",
+      "url": "https://newsroom.roborock.com/us/media",
+      "status": 404,
+      "retrieved_at": "2026-12-18",
+      "scope": "Internal source capture; not site copy",
+      "access_note": "Interpret status and content together; HTTP success is not identity or permission proof."
+    },
+    {
+      "capture": "research/raw/followup-s1-asin-conflict.json",
+      "sha256": "501d2a0dc2acfa27a5728d68c968784ea3c93b9149830e93b738bd4494a4abf1",
+      "url": "https://www.u-buy.com.au/product/UB4SEVOFE-aiper-scuba-s1-2024-smart",
+      "status": 200,
+      "retrieved_at": "2026-12-18",
+      "scope": "Internal source capture; not site copy",
+      "access_note": "Only a short product-title extract; conflicting model details were visible in the search/web index, not this direct extract."
+    },
+    {
+      "capture": "research/raw/followup-x50-proleap-license.json",
+      "sha256": "62e10ef1ab69bd1d699998b1a28b86b8338d502a0bb77d24ca1c50e20085759c",
+      "url": "https://www.mynewsdesk.com/se/gandalf-distribution-ab/images/proleap-system-6cm-punkt-jpg-3189453",
+      "status": 200,
+      "retrieved_at": "2026-12-18",
+      "scope": "Internal source capture; not site copy",
+      "access_note": "Interpret status and content together; HTTP success is not identity or permission proof."
+    },
+    {
+      "capture": "research/raw/followup-x50-release-license.json",
+      "sha256": "02c3579b0619bf1a9b46512aa932663b48ccaf2ee202865ca91c6c1c7b3661c3",
+      "url": "https://www.mynewsdesk.com/se/gandalf-distribution-ab/images/mdn-dreame-x50-se-punkt-jpg-3189450",
+      "status": 200,
+      "retrieved_at": "2026-12-18",
+      "scope": "Internal source capture; not site copy",
+      "access_note": "Interpret status and content together; HTTP success is not identity or permission proof."
+    }
+  ],
+  "media_manifest": "research/media-cleared/media-manifest.json"
+}
