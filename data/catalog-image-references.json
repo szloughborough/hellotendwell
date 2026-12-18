@@ -1,187 +1,325 @@
 {
   "B0CQ7JCN6Z": {
-    "url": "https://m.media-amazon.com/images/I/31JHcocxkbL._SS60_.jpg",
-    "source": "wayward-roborock-1.json"
+    "url": "https://m.media-amazon.com/images/I/31JHcocxkbL.jpg",
+    "source": "wayward-roborock-1.json",
+    "previous_url": "https://m.media-amazon.com/images/I/31JHcocxkbL._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0DBQNYQ5M": {
-    "url": "https://m.media-amazon.com/images/I/41v2UaVsx0L._SS60_.jpg",
-    "source": "wayward-roborock-1.json"
+    "url": "https://m.media-amazon.com/images/I/41v2UaVsx0L.jpg",
+    "source": "wayward-roborock-1.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41v2UaVsx0L._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0DHCJ571Z": {
-    "url": "https://m.media-amazon.com/images/I/31ECgSwvaXL._SS60_.jpg",
-    "source": "wayward-roborock-1.json"
+    "url": "https://m.media-amazon.com/images/I/31ECgSwvaXL.jpg",
+    "source": "wayward-roborock-1.json",
+    "previous_url": "https://m.media-amazon.com/images/I/31ECgSwvaXL._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0DHTW17RR": {
-    "url": "https://m.media-amazon.com/images/I/31CGLPJpvaL._SS60_.jpg",
-    "source": "wayward-roborock-1.json"
+    "url": "https://m.media-amazon.com/images/I/31CGLPJpvaL.jpg",
+    "source": "wayward-roborock-1.json",
+    "previous_url": "https://m.media-amazon.com/images/I/31CGLPJpvaL._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0DK4QTRF5": {
-    "url": "https://m.media-amazon.com/images/I/41JSVydZb2L._SS60_.jpg",
-    "source": "wayward-roborock-1.json"
+    "url": "https://m.media-amazon.com/images/I/41JSVydZb2L.jpg",
+    "source": "wayward-roborock-1.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41JSVydZb2L._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0DLH247PS": {
-    "url": "https://m.media-amazon.com/images/I/41ctqZMlJLL._SS60_.jpg",
-    "source": "wayward-roborock-1.json"
+    "url": "https://m.media-amazon.com/images/I/41ctqZMlJLL.jpg",
+    "source": "wayward-roborock-1.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41ctqZMlJLL._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0FHHRXJ56": {
-    "url": "https://m.media-amazon.com/images/I/3179o2MqQaL._SS60_.jpg",
-    "source": "wayward-roborock-1.json"
+    "url": "https://m.media-amazon.com/images/I/3179o2MqQaL.jpg",
+    "source": "wayward-roborock-1.json",
+    "previous_url": "https://m.media-amazon.com/images/I/3179o2MqQaL._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0GR8TQHV9": {
-    "url": "https://m.media-amazon.com/images/I/41uiV5+jNKL._SS60_.jpg",
-    "source": "wayward-dreame-2.json"
+    "url": "https://m.media-amazon.com/images/I/41uiV5+jNKL.jpg",
+    "source": "wayward-dreame-2.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41uiV5+jNKL._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0GTM1CG6X": {
-    "url": "https://m.media-amazon.com/images/I/41JniIYuwJL._SS60_.jpg",
-    "source": "wayward-dreame-2.json"
+    "url": "https://m.media-amazon.com/images/I/41JniIYuwJL.jpg",
+    "source": "wayward-dreame-2.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41JniIYuwJL._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0GTTMZTD7": {
-    "url": "https://m.media-amazon.com/images/I/41JniIYuwJL._SS60_.jpg",
-    "source": "wayward-dreame-2.json"
+    "url": "https://m.media-amazon.com/images/I/41JniIYuwJL.jpg",
+    "source": "wayward-dreame-2.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41JniIYuwJL._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0CXD5YDTF": {
-    "url": "https://m.media-amazon.com/images/I/41kazFFWVML._SS60_.jpg",
-    "source": "wayward-dreame-1.json"
+    "url": "https://m.media-amazon.com/images/I/41kazFFWVML.jpg",
+    "source": "wayward-dreame-1.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41kazFFWVML._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0DM5J52GC": {
-    "url": "https://m.media-amazon.com/images/I/41DnBhsGUuL._SS60_.jpg",
-    "source": "wayward-dreame-1.json"
+    "url": "https://m.media-amazon.com/images/I/41DnBhsGUuL.jpg",
+    "source": "wayward-dreame-1.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41DnBhsGUuL._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0DZHNSL1H": {
-    "url": "https://m.media-amazon.com/images/I/31sR-OBgiPL._SS60_.jpg",
-    "source": "wayward-dreame-1.json"
+    "url": "https://m.media-amazon.com/images/I/31sR-OBgiPL.jpg",
+    "source": "wayward-dreame-1.json",
+    "previous_url": "https://m.media-amazon.com/images/I/31sR-OBgiPL._SS60_.jpg",
+    "width": 375,
+    "height": 500
   },
   "B0F138D56C": {
-    "url": "https://m.media-amazon.com/images/I/41pqi3e1uRL._SS60_.jpg",
-    "source": "wayward-dreame-1.json"
+    "url": "https://m.media-amazon.com/images/I/41pqi3e1uRL.jpg",
+    "source": "wayward-dreame-1.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41pqi3e1uRL._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0F32THV6T": {
-    "url": "https://m.media-amazon.com/images/I/41JtqnrvKlL._SS60_.jpg",
-    "source": "wayward-dreame-1.json"
+    "url": "https://m.media-amazon.com/images/I/41JtqnrvKlL.jpg",
+    "source": "wayward-dreame-1.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41JtqnrvKlL._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0F3BXY5M1": {
-    "url": "https://m.media-amazon.com/images/I/31bxysUCPmL._SS60_.jpg",
-    "source": "wayward-dreame-1.json"
+    "url": "https://m.media-amazon.com/images/I/31bxysUCPmL.jpg",
+    "source": "wayward-dreame-1.json",
+    "previous_url": "https://m.media-amazon.com/images/I/31bxysUCPmL._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0F3J6FR1H": {
-    "url": "https://m.media-amazon.com/images/I/31oh6AcW8yL._SS60_.jpg",
-    "source": "wayward-dreame-1.json"
+    "url": "https://m.media-amazon.com/images/I/31oh6AcW8yL.jpg",
+    "source": "wayward-dreame-1.json",
+    "previous_url": "https://m.media-amazon.com/images/I/31oh6AcW8yL._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0F9PHS282": {
-    "url": "https://m.media-amazon.com/images/I/416P2snnauL._SS60_.jpg",
-    "source": "wayward-dreame-1.json"
+    "url": "https://m.media-amazon.com/images/I/416P2snnauL.jpg",
+    "source": "wayward-dreame-1.json",
+    "previous_url": "https://m.media-amazon.com/images/I/416P2snnauL._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0FLJPZD5B": {
-    "url": "https://m.media-amazon.com/images/I/41ImfKGh7mL._SS60_.jpg",
-    "source": "wayward-dreame-1.json"
+    "url": "https://m.media-amazon.com/images/I/41ImfKGh7mL.jpg",
+    "source": "wayward-dreame-1.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41ImfKGh7mL._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0F83L872B": {
-    "url": "https://m.media-amazon.com/images/I/31ndmo1jPvL._SS60_.jpg",
-    "source": "wayward-dishwasher-1.json"
+    "url": "https://m.media-amazon.com/images/I/31ndmo1jPvL.jpg",
+    "source": "wayward-dishwasher-1.json",
+    "previous_url": "https://m.media-amazon.com/images/I/31ndmo1jPvL._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B08JWZZ7QG": {
-    "url": "https://m.media-amazon.com/images/I/311FpHbsrQL._SS60_.jpg",
-    "source": "wayward-dishwasher-1.json"
+    "url": "https://m.media-amazon.com/images/I/311FpHbsrQL.jpg",
+    "source": "wayward-dishwasher-1.json",
+    "previous_url": "https://m.media-amazon.com/images/I/311FpHbsrQL._SS60_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0C7CGMHCZ": {
-    "url": "https://m.media-amazon.com/images/I/212l2yCShkL._SS500_.jpg",
-    "source": "refresh-20261111-pb-94238.json"
+    "url": "https://m.media-amazon.com/images/I/212l2yCShkL.jpg",
+    "source": "refresh-20261111-pb-94238.json",
+    "previous_url": "https://m.media-amazon.com/images/I/212l2yCShkL._SS500_.jpg",
+    "width": 385,
+    "height": 500
   },
   "B0BJ73MYQY": {
-    "url": "https://m.media-amazon.com/images/I/417YMJxh3yL._SS500_.jpg",
-    "source": "refresh-20261111-pb-94238.json"
+    "url": "https://m.media-amazon.com/images/I/417YMJxh3yL.jpg",
+    "source": "refresh-20261111-pb-94238.json",
+    "previous_url": "https://m.media-amazon.com/images/I/417YMJxh3yL._SS500_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0C7CL53CS": {
-    "url": "https://m.media-amazon.com/images/I/21NGuiEOLIL._SS500_.jpg",
-    "source": "refresh-20261111-pb-94238.json"
+    "url": "https://m.media-amazon.com/images/I/21NGuiEOLIL.jpg",
+    "source": "refresh-20261111-pb-94238.json",
+    "previous_url": "https://m.media-amazon.com/images/I/21NGuiEOLIL._SS500_.jpg",
+    "width": 385,
+    "height": 500
   },
   "B0CX518TCS": {
-    "url": "https://m.media-amazon.com/images/I/31SCQ-n6m6L._SS500_.jpg",
-    "source": "refresh-20261111-pb-94238.json"
+    "url": "https://m.media-amazon.com/images/I/31SCQ-n6m6L.jpg",
+    "source": "refresh-20261111-pb-94238.json",
+    "previous_url": "https://m.media-amazon.com/images/I/31SCQ-n6m6L._SS500_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0C7CJ8WJM": {
-    "url": "https://m.media-amazon.com/images/I/21NGuiEOLIL._SS500_.jpg",
-    "source": "refresh-20261111-pb-94238.json"
+    "url": "https://m.media-amazon.com/images/I/21NGuiEOLIL.jpg",
+    "source": "refresh-20261111-pb-94238.json",
+    "previous_url": "https://m.media-amazon.com/images/I/21NGuiEOLIL._SS500_.jpg",
+    "width": 385,
+    "height": 500
   },
   "B08675L7TK": {
-    "url": "https://m.media-amazon.com/images/I/311We2TsTfL._SS500_.jpg",
-    "source": "refresh-20261111-pb-94238.json"
+    "url": "https://m.media-amazon.com/images/I/311We2TsTfL.jpg",
+    "source": "refresh-20261111-pb-94238.json",
+    "previous_url": "https://m.media-amazon.com/images/I/311We2TsTfL._SS500_.jpg",
+    "width": 334,
+    "height": 500
   },
   "B0BJ6ZCHWX": {
-    "url": "https://m.media-amazon.com/images/I/41zOjHSEyaL._SS500_.jpg",
-    "source": "refresh-20261111-pb-94238.json"
+    "url": "https://m.media-amazon.com/images/I/41zOjHSEyaL.jpg",
+    "source": "refresh-20261111-pb-94238.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41zOjHSEyaL._SS500_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0DR8NJMCJ": {
-    "url": "https://m.media-amazon.com/images/I/41c2pUAx5XL._SS500_.jpg",
-    "source": "refresh-20261111-pb-139936.json"
+    "url": "https://m.media-amazon.com/images/I/41c2pUAx5XL.jpg",
+    "source": "refresh-20261111-pb-139936.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41c2pUAx5XL._SS500_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0H4QG6HD4": {
-    "url": "https://m.media-amazon.com/images/I/31NtIztyqyL._SS500_.jpg",
-    "source": "refresh-20261111-pb-139936.json"
+    "url": "https://m.media-amazon.com/images/I/31NtIztyqyL.jpg",
+    "source": "refresh-20261111-pb-139936.json",
+    "previous_url": "https://m.media-amazon.com/images/I/31NtIztyqyL._SS500_.jpg",
+    "width": 500,
+    "height": 375
   },
   "B0DSB92P1N": {
-    "url": "https://m.media-amazon.com/images/I/41Emlkhml3L._SS500_.jpg",
-    "source": "refresh-20261111-pb-139936.json"
+    "url": "https://m.media-amazon.com/images/I/41Emlkhml3L.jpg",
+    "source": "refresh-20261111-pb-139936.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41Emlkhml3L._SS500_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0GGZQTY2N": {
-    "url": "https://m.media-amazon.com/images/I/41-I+gdU+YL._SS500_.jpg",
-    "source": "refresh-20261111-pb-139936.json"
+    "url": "https://m.media-amazon.com/images/I/41-I+gdU+YL.jpg",
+    "source": "refresh-20261111-pb-139936.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41-I+gdU+YL._SS500_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0DRG2HMD2": {
-    "url": "https://m.media-amazon.com/images/I/31tmOKOs0VL._SS500_.jpg",
-    "source": "refresh-20261111-pb-139936.json"
+    "url": "https://m.media-amazon.com/images/I/31tmOKOs0VL.jpg",
+    "source": "refresh-20261111-pb-139936.json",
+    "previous_url": "https://m.media-amazon.com/images/I/31tmOKOs0VL._SS500_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0DRY1KR8Z": {
-    "url": "https://m.media-amazon.com/images/I/31IYAa6-7IL._SS500_.jpg",
-    "source": "refresh-20261111-pb-139936.json"
+    "url": "https://m.media-amazon.com/images/I/31IYAa6-7IL.jpg",
+    "source": "refresh-20261111-pb-139936.json",
+    "previous_url": "https://m.media-amazon.com/images/I/31IYAa6-7IL._SS500_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0GGYYQLXL": {
-    "url": "https://m.media-amazon.com/images/I/41-I+gdU+YL._SS500_.jpg",
-    "source": "refresh-20261111-pb-139936.json"
+    "url": "https://m.media-amazon.com/images/I/41-I+gdU+YL.jpg",
+    "source": "refresh-20261111-pb-139936.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41-I+gdU+YL._SS500_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0D81675BQ": {
-    "url": "https://m.media-amazon.com/images/I/31fGKCPEyIL._SS500_.jpg",
-    "source": "refresh-20261111-pb-136976.json"
+    "url": "https://m.media-amazon.com/images/I/31fGKCPEyIL.jpg",
+    "source": "refresh-20261111-pb-136976.json",
+    "previous_url": "https://m.media-amazon.com/images/I/31fGKCPEyIL._SS500_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0FJLBTLZW": {
-    "url": "https://m.media-amazon.com/images/I/31uFbcrPpWL._SS500_.jpg",
-    "source": "refresh-20261111-pb-136976.json"
+    "url": "https://m.media-amazon.com/images/I/31uFbcrPpWL.jpg",
+    "source": "refresh-20261111-pb-136976.json",
+    "previous_url": "https://m.media-amazon.com/images/I/31uFbcrPpWL._SS500_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0G4RK6QZX": {
-    "url": "https://m.media-amazon.com/images/I/41ShhHQRyoL._SS500_.jpg",
-    "source": "refresh-20261111-pb-127464.json"
+    "url": "https://m.media-amazon.com/images/I/41ShhHQRyoL.jpg",
+    "source": "refresh-20261111-pb-127464.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41ShhHQRyoL._SS500_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0DPMDQ2RD": {
-    "url": "https://m.media-amazon.com/images/I/41KLDKkCYdL._SS500_.jpg",
-    "source": "refresh-20261111-pb-100129.json"
+    "url": "https://m.media-amazon.com/images/I/41KLDKkCYdL.jpg",
+    "source": "refresh-20261111-pb-100129.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41KLDKkCYdL._SS500_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0GWF6FPPS": {
-    "url": "https://m.media-amazon.com/images/I/31T0ewoBm-L._SS500_.jpg",
-    "source": "refresh-20261111-pb-100129.json"
+    "url": "https://m.media-amazon.com/images/I/31T0ewoBm-L.jpg",
+    "source": "refresh-20261111-pb-100129.json",
+    "previous_url": "https://m.media-amazon.com/images/I/31T0ewoBm-L._SS500_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0GS65PVHY": {
-    "url": "https://m.media-amazon.com/images/I/41m2SNW-5LL._SS500_.jpg",
-    "source": "refresh-20261111-pb-100129.json"
+    "url": "https://m.media-amazon.com/images/I/41m2SNW-5LL.jpg",
+    "source": "refresh-20261111-pb-100129.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41m2SNW-5LL._SS500_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0GS2BQBJ9": {
-    "url": "https://m.media-amazon.com/images/I/41eDPtyLI3L._SS500_.jpg",
-    "source": "refresh-20261111-pb-100129.json"
+    "url": "https://m.media-amazon.com/images/I/41eDPtyLI3L.jpg",
+    "source": "refresh-20261111-pb-100129.json",
+    "previous_url": "https://m.media-amazon.com/images/I/41eDPtyLI3L._SS500_.jpg",
+    "width": 500,
+    "height": 500
   },
   "B0G5XYX1VH": {
     "url": "https://m.media-amazon.com/images/I/51hmD072peL.jpg",
-    "source": "refresh-20261111-lv-products.json"
+    "source": "refresh-20261111-lv-products.json",
+    "previous_url": "https://m.media-amazon.com/images/I/51hmD072peL.jpg",
+    "width": 1000,
+    "height": 1000
   },
   "B0DPHGPLGM": {
     "url": "https://m.media-amazon.com/images/I/71cLZFSGLKL.jpg",
-    "source": "refresh-20261111-lv-products.json"
+    "source": "refresh-20261111-lv-products.json",
+    "previous_url": "https://m.media-amazon.com/images/I/71cLZFSGLKL.jpg",
+    "width": 1600,
+    "height": 1600
   },
   "B0GJDQ59J1": {
     "url": "https://m.media-amazon.com/images/I/51So27WT+bL.jpg",
-    "source": "refresh-20261111-lv-products.json"
+    "source": "refresh-20261111-lv-products.json",
+    "previous_url": "https://m.media-amazon.com/images/I/51So27WT+bL.jpg",
+    "width": 1000,
+    "height": 1000
   },
   "B0DZXFNVQ2": {
     "url": "https://m.media-amazon.com/images/I/61HurwWJFaL.jpg",
-    "source": "refresh-20261111-lv-products.json"
+    "source": "refresh-20261111-lv-products.json",
+    "previous_url": "https://m.media-amazon.com/images/I/61HurwWJFaL.jpg",
+    "width": 1500,
+    "height": 1295
   },
   "B0GY8DDHTN": {
     "url": "https://m.media-amazon.com/images/I/01RmK+J4pJL._AC_.gif",
@@ -189,14 +327,23 @@
   },
   "B0DR8Y4VF9": {
     "url": "https://m.media-amazon.com/images/I/51dSailp3GL.jpg",
-    "source": "refresh-20261111-lv-products.json"
+    "source": "refresh-20261111-lv-products.json",
+    "previous_url": "https://m.media-amazon.com/images/I/51dSailp3GL.jpg",
+    "width": 1600,
+    "height": 1600
   },
   "B0H3P677QR": {
-    "url": "https://m.media-amazon.com/images/I/71yO2gqeLFL._AC_SL1500_.jpg",
-    "source": "refresh-20261111-artemis.json"
+    "url": "https://m.media-amazon.com/images/I/71yO2gqeLFL.jpg",
+    "source": "refresh-20261111-artemis.json",
+    "previous_url": "https://m.media-amazon.com/images/I/71yO2gqeLFL._AC_SL1500_.jpg",
+    "width": 2000,
+    "height": 2000
   },
   "B0HF51H3FS": {
     "url": "https://m.media-amazon.com/images/I/71A4qnh0U2L.jpg",
-    "source": "levanta-aiper.json"
+    "source": "levanta-aiper.json",
+    "previous_url": "https://m.media-amazon.com/images/I/71A4qnh0U2L.jpg",
+    "width": 1600,
+    "height": 1600
   }
 }
