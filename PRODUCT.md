@@ -1,5 +1,9 @@
 # Tendwell — Product Context
 
+## Local model and media review — 2026-12-18
+
+全部 50 个型号保留。本地核验覆盖增加至 48 款、144 条字段；Aiper Scuba S1 2026 和 GarveeLife 的准确对应资料仍缺失。图片原件全部保留，但没有许可证明的 50 张旧素材在独立研究预览中集中停止展示；没有生成虚假外观或放大占位/低清图。三款新核验依据、两款缺口及素材恢复条件见 [MODEL-MEDIA-REVIEW.md](reports/MODEL-MEDIA-REVIEW.md)。当前验收见 [FINAL-SITE-QA.md](reports/FINAL-SITE-QA.md)。未推送、未部署；这不更新历史生产批准。
+
 ## Current maintenance scope — 2026-12-17
 
 上一轮改造已获用户授权，于2026-12-14发布到GitHub与Cloudflare，生产源提交01c26c7。下文Phase 1/2的“禁止部署”和86ed249对比为当时阶段记录，不是当前上线状态。

@@ -57,3 +57,11 @@
 .prose .reading-brief-next{font-size:16px;line-height:1.5;margin:16px 0 0;padding-top:16px;border-top:1px solid var(--line)}
 .reading-brief-next a{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:700px){.reading-brief{padding-block:20px;margin-bottom:24px}.prose .reading-brief h2{font-size:25px}.reading-route li{column-gap:12px;padding-block:12px}}
+.media-unavailable{display:block;font:600 17px/1.5 var(--font-body,sans-serif);color:var(--ink,#202d33);text-align:left;max-width:34ch;padding:24px}
+.media-unavailable>span{display:block;font-weight:400;font-size:15px;margin-top:8px;color:var(--muted,#50616b)}
+.media-withheld{align-self:start;min-height:0!important;background:var(--surface-subtle,#f3f6f7)}
+.product-art:has(.media-unavailable){height:auto;aspect-ratio:auto;min-height:0}
+.product-detail:has(.media-withheld){grid-template-columns:minmax(0,1fr);max-width:880px}
+.product-detail:has(.media-withheld) .detail-summary{grid-row:1}
+.product-detail:has(.media-withheld) .detail-art{grid-row:2;display:block}
+.product-detail .media-unavailable{max-width:65ch}

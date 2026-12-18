@@ -112,7 +112,7 @@ def products():
    return f'<a class="button" data-product-id="{E(p["asin"])}" data-placement="{placement}" rel="sponsored noopener" href="{E(p["buy_url"])}" target="_blank">Buy on Amazon ↗</a>' if p.get('buy_url') else '<p>A verified purchase link is currently unavailable.</p>'
   facts=[t for x in e for t in x.get('facts',[])]
   limits=[t for x in e for t in x.get('limits',[])]
-  sources=''.join(f'<li><a href="{E(x["official_url"])}" rel="noopener" target="_blank">{E(x["model"])} — manufacturer source</a></li>' for x in e if x.get('official_url'))
+  sources=''.join(f'<li><a href="{E(x["official_url"])}" rel="noopener" target="_blank">{E(x["model"])} — {"archived manufacturer manual (third-party host)" if x.get("source_kind")=="archived_manufacturer_manual" else "manufacturer source"}</a></li>' for x in e if x.get('official_url'))
   ul=lambda xs:'<ul>'+''.join('<li>'+E(t)+'</li>' for t in xs)+'</ul>'
   related=[x for x in P if x['category']==p['category'] and x['asin']!=p['asin']]
   related.sort(key=lambda x:abs(x['budget_snapshot']-p['budget_snapshot']))

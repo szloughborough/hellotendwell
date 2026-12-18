@@ -9,6 +9,7 @@ from html import unescape
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 from reviewed_presentation import public_fact_text,present_product
+from media_policy import sanitize_head
 from quality_audit import Document
 
 
@@ -20,8 +21,8 @@ class ResearchPreview(unittest.TestCase):
 
  def test_quarantine_and_identity_scope(self):
   self.assertEqual(len(self.library['products']),50)
-  self.assertEqual(len(self.accepted),135)
-  self.assertEqual(sum(not p['facts'] for p in self.library['products'].values()),5)
+  self.assertEqual(len(self.accepted),144)
+  self.assertEqual({k for k,p in self.library['products'].items() if not p['facts']},{'B0HF51H3FS','B0F83L872B'})
   for field in self.accepted.values():
    self.assertFalse(field['publishable'])
    self.assertTrue(field['local_presentation_allowed'])
@@ -53,7 +54,7 @@ class ResearchPreview(unittest.TestCase):
    signature=lambda doc:sorted(json.dumps(n.attrs,sort_keys=True) for n in doc.find('a') if 'sponsored' in n.attrs.get('rel','').split())
    self.assertEqual(signature(before),signature(after),name)
    # Heads differ only in robots; JSON-LD and affiliate tracking attributes remain original.
-   h1=re.search(r'<head>.*?</head>',originals[name].read_text(encoding='utf8'),re.S).group().replace('content="index,follow"','content="noindex,nofollow"')
+   h1=sanitize_head(re.search(r'<head>.*?</head>',originals[name].read_text(encoding='utf8'),re.S).group().replace('content="index,follow"','content="noindex,nofollow"'))
    h2=re.search(r'<head>.*?</head>',path.read_text(encoding='utf8'),re.S).group()
    strip_schema=lambda s:re.sub(r'<script type="application/ld\+json">.*?</script>','',s,flags=re.S)
    self.assertEqual(strip_schema(h1),strip_schema(h2),name)
@@ -94,7 +95,7 @@ class ResearchPreview(unittest.TestCase):
 
  def test_summary_counts_and_no_legacy_us_claim_in_saros_profile(self):
   with (ROOT/'research/product-summaries.tsv').open(encoding='utf8',newline='') as f:rows=list(csv.DictReader(f,delimiter='\t'))
-  self.assertEqual(len(rows),45)
+  self.assertEqual(len(rows),48)
   for row in rows:self.assertTrue(45<=len(row['summary'].split())<=65)
   text=unescape((self.target/'products/roborock-saros-10r/index.html').read_text(encoding='utf8'))
   self.assertNotIn('Roborock’s US information lists a 3.14-inch body and 2.4 GHz Wi-Fi support',text)

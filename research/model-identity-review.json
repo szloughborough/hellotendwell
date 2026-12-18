@@ -1,0 +1,93 @@
+{
+  "reviewed_at": "2026-12-18",
+  "reviewed_by": "Codex",
+  "production_approved": false,
+  "accepted": [
+    {
+      "asin": "B0CX518TCS",
+      "model": "MLC27N3AWW",
+      "identity_basis": "Cross-source model-level corroboration; no current seller package verification",
+      "identity_search_sha256": "9e4cde14f40e127333ad2a76fa1ca825eac0c1c6f68e1ef49789250ea78c4842",
+      "results": [
+        {
+          "url": "https://www.youtube.com/watch?v=O4keXdKDDk0",
+          "title": "Midea 2.7 Cu.ft Washer Dryer Combo The Compact Laundry Solution You ...",
+          "description": "... B0CX518TCS.",
+          "position": 1,
+          "source": "web"
+        },
+        {
+          "url": "https://atxauctions-s.hibid.com/lot/321509833/midea-washer-dryer-combo-2-7-cu-ft-front-load",
+          "title": "Midea Washer Dryer Combo 2.7 Cu.ft Front Load | ATX Auction Portal",
+          "description": "Retail Price: $999 In Packaging?: Yes Assembly Required?: Yes Brand: Midea Model: MLC27N3AWW Functional?: Yes Damaged?: No Missing Parts?: No ASIN: B0CX518TCS ...",
+          "position": 2,
+          "source": "web"
+        },
+        {
+          "url": "https://manuals.plus/m/7065b4fed9ed249fe699f79bdfa2b02e61467481535c20b3a7f8875510f0c007",
+          "title": "Midea 2.7 Cu.Ft. Washer and Dryer Owner's Manual (MLC27N3AWW)",
+          "description": "... B0CX518TCS. Brand: Midea. Model: MLC27N3AWW. Ask a question about this manual. Ask about setup, troubleshooting, compatibility, parts, safety, or missing ...",
+          "position": 3,
+          "source": "web"
+        }
+      ],
+      "decision": "ASIN-linked archived manual and auction model record independently identify MLC27N3AWW; official US page and live manufacturer manual agree on identity. Accept wash capacity and single-unit workflow only; steam conflict, separate dry-load limit, seller package and availability remain unverified."
+    },
+    {
+      "asin": "B0BJ6ZCHWX",
+      "model": "MLE25H7BWW",
+      "identity_basis": "Cross-source model-level corroboration; no current seller package verification",
+      "identity_search_sha256": "cbc83d5ec3e58c226dbee7a05a6e6f7c3cca64931e467c7a5942e3a67f2280de",
+      "results": [
+        {
+          "url": "https://eu.manuals.plus/asin/B0BJ6ZCHWX",
+          "title": "Midea MLE25H7BWW Bero-ponpa, aurrealdeko kargako aireztapenik ...",
+          "description": "Midea MLE25H7BWW bero-ponpako eta aurrealdeko kargako lehorgailuaren ... https://eu.manuals.plus/asin/B0BJ6ZCHWX. More documents and user manuals ...",
+          "position": 1,
+          "source": "web"
+        },
+        {
+          "url": "https://manuals.plus/fr/asin/B0BJ6ZCHWX",
+          "title": "Midea MLE25H7BWW Heat Pump, Ventless Front Load Dryer ...",
+          "description": "The Midea MLE25H7BWW dryer is designed for flexible installation due to its ventless heat pump technology. It can be installed freestanding or stacked with a ...",
+          "position": 2,
+          "source": "web"
+        },
+        {
+          "url": "https://www.amazon.de/-/en/Midea-MLE25H7BWW-Unvented-Stackable-Efficient/dp/B0BJ6ZCHWX",
+          "title": "Midea MLE25H7BWW Heat Pump, Unvented Front Load Dryer ...",
+          "description": "Midea MLE25H7BWW Heat Pump, Unvented Front Load Dryer, Stackable, Energy Efficient and Space Saving, 4.4 Cubic Feet (White) : Amazon ... B0BJ6ZCHWX.",
+          "position": 3,
+          "source": "web"
+        }
+      ],
+      "decision": "Exact ASIN indexed retailer title and independent manual index identify MLE25H7BWW. Official primary feature block supports heat pump, Sensor Dry and compatible stacking; exclude contradictory capacity/dimensions/electrical table and do not imply supplied kit in selected offer."
+    },
+    {
+      "asin": "B08JWZZ7QG",
+      "model": "HME030286N",
+      "identity_basis": "Cross-source model-level corroboration; no current seller package verification",
+      "identity_search_sha256": "ddf6b76da88bb6e219db91c394236c5667a7d7c8d6534024c78a60225fe76d62",
+      "results": [
+        {
+          "url": "https://device.report/homelabs/hme030286n",
+          "title": "‎hOmeLabs HME030286N Manuals, Certifications & Specs",
+          "description": "Material Type, ‎Stainless Steel ; Batteries Required? ‎No ; ASIN, B08JWZZ7QG ; Customer Reviews, 3.6 3.6 out of 5 stars (69) 3.6 out of 5 stars.",
+          "position": 1,
+          "source": "web"
+        }
+      ],
+      "decision": "Exact ASIN model index corroborates HME030286N; live third-party archive of manufacturer manual confirms identity and three features. Clearly label archived source, not current manufacturer hosting. Support, seller terms and current availability remain unknown."
+    }
+  ],
+  "unresolved": [
+    {
+      "asin": "B0HF51H3FS",
+      "reason": "No exact-generation primary source; base Scuba S1 and X5 recommendation cannot verify 2026 listing."
+    },
+    {
+      "asin": "B0F83L872B",
+      "reason": "Manufacturer SKU not tied to exact ASIN; third-party metadata lists suspect unrelated model SBV6ZCX49E and random identifier."
+    }
+  ]
+}

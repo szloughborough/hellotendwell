@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-17",
+  "reviewed_by": "Codex",
+  "review_method": "Read all 50 model contexts; inspected primary sections and corrected recommendation, review, variant and FAQ contamination; summaries manually authored against accepted fields",
+  "authorization": "User: 委托你核验，通过后用于本地改造",
+  "scope": "Local presentation only; no final QA or production approval",
+  "reviewed_inputs": {
+    "product-candidates.json": "77695af49440685056f5673eeedf4fb600878922e0a17f7f344423cdc496ea8c",
+    "field-review-decisions.tsv": "1c2df1daf621ff146f15860045339447f801fe7401ee93b47ff0b56a4fb43699",
+    "review-overrides.json": "207330fae08baca862dddcb340e642cb53762a2a10be645ad21016839dfb40f3",
+    "delegation.json": "7a0476a673f8bf9eb762bd2c956b3ae1efc09617569075301b9327648b2f230a",
+    "product-summaries.tsv": "bf4ad8158820c33d8aebf8db2c297532dc1caf132200c6c35856c358b31ceb02"
+  },
+  "previous_session_sha256": "1748fe480c893dbd39bd02d32009f94f2002d8eefafbbae11ee092131c159197",
+  "final_qa_revision": "Codex inspected the exact A3000 primary mapping paragraph and replaced the duplicate candidate with automatic or remote lawn mapping; original candidate and prior decisions remain in Git history."
+}

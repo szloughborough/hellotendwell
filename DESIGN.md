@@ -122,6 +122,10 @@ components:
 
 # Design System: Tendwell — Evidence Atlas
 
+## Local media correction — 2026-12-18
+
+仅适用于未部署的研究预览：当产品图缺少许可、准确型号对应或合格质量时，使用文字缺图状态，不保留空大图框，不提供无效大图链接。详情优先显示型号、摘要和已核查要点，缺图说明置后；卡片与比较保留阅读和比较功能。所有原始图档保留归档，获准前不进入预览文件集或社交/结构化数据图片引用。此规则落实 affiliate-site-builder 的明确素材许可要求，不代表当前已拥有替换素材。见 [素材复核](reports/MODEL-MEDIA-REVIEW.md)。Evidence Atlas 的视觉方向和其他现有规范继续有效。
+
 ## Overview
 
 **Creative North Star: "Evidence Atlas（证据图谱）"**

@@ -1290,20 +1290,20 @@
     },
     {
       "id": "B0CX518TCS:manufacturer:0",
-      "statement": "Listed wash capacity: 2.7 cu. ft. (IEC 3.1)",
+      "statement": "Manufacturer-listed wash capacity: 2.7 cu. ft. (IEC 3.1)",
       "source_quote": "Rated Capacity2.7 cu. ft. (IEC 3.1)",
       "additional_evidence": null,
-      "conditions": null,
+      "conditions": "Wash capacity only; this does not establish the separate drying-load limit.",
       "source_url": "https://www.midea.com/us/laundry/Washer-Dryer-Combo/combo-washer-dryer-2-7-cu-ft.mlc27n3aww",
       "source_sha256": "1aabb2db0f8e1d6ceda52eea3a3457e0df18176dbe1c9f451d4277d488981cb3",
       "retrieved_at": "2026-12-17",
       "market": "US",
       "model_variant": "Midea 2.7 cu. ft. Washer Dryer Combo",
       "reviewed_by": "Codex",
-      "review_status": "needs_review",
+      "review_status": "accepted_for_local",
       "publishable": false,
-      "local_presentation_allowed": false,
-      "review_note": "Catalog lacks model number and separate drying capacity. Candidate MLC27N3AWW identity requires stronger ASIN evidence before fact promotion."
+      "local_presentation_allowed": true,
+      "review_note": "ASIN-linked archived manual and auction model record independently identify MLC27N3AWW; official US page and live manufacturer manual agree on identity. Accept wash capacity and single-unit workflow only; steam conflict, separate dry-load limit, seller package and availability remain unverified."
     },
     {
       "id": "B0CX518TCS:manufacturer:1",
@@ -1317,27 +1317,27 @@
       "market": "US",
       "model_variant": "Midea 2.7 cu. ft. Washer Dryer Combo",
       "reviewed_by": "Codex",
-      "review_status": "needs_review",
+      "review_status": "accepted_for_local",
       "publishable": false,
-      "local_presentation_allowed": false,
-      "review_note": "Catalog lacks model number and separate drying capacity. Candidate MLC27N3AWW identity requires stronger ASIN evidence before fact promotion."
+      "local_presentation_allowed": true,
+      "review_note": "ASIN-linked archived manual and auction model record independently identify MLC27N3AWW; official US page and live manufacturer manual agree on identity. Accept wash capacity and single-unit workflow only; steam conflict, separate dry-load limit, seller package and availability remain unverified."
     },
     {
       "id": "B0CX518TCS:manufacturer:2",
-      "statement": "Manufacturer model identifier: MLC27N3AWW",
-      "source_quote": "Model NumberMLC27N3AWW",
+      "statement": "Quick Wash option for small, lightly soiled loads",
+      "source_quote": "Small and lightly soiled loads can be thoroughly washed in just 36 minutes.",
       "additional_evidence": null,
-      "conditions": null,
+      "conditions": "Manufacturer describes a 36-minute wash program, not a complete wash-and-dry cycle or a guarantee for every load.",
       "source_url": "https://www.midea.com/us/laundry/Washer-Dryer-Combo/combo-washer-dryer-2-7-cu-ft.mlc27n3aww",
       "source_sha256": "1aabb2db0f8e1d6ceda52eea3a3457e0df18176dbe1c9f451d4277d488981cb3",
       "retrieved_at": "2026-12-17",
       "market": "US",
       "model_variant": "Midea 2.7 cu. ft. Washer Dryer Combo",
       "reviewed_by": "Codex",
-      "review_status": "needs_review",
+      "review_status": "accepted_for_local",
       "publishable": false,
-      "local_presentation_allowed": false,
-      "review_note": "Catalog lacks model number and separate drying capacity. Candidate MLC27N3AWW identity requires stronger ASIN evidence before fact promotion."
+      "local_presentation_allowed": true,
+      "review_note": "ASIN-linked archived manual and auction model record independently identify MLC27N3AWW; official US page and live manufacturer manual agree on identity. Accept wash capacity and single-unit workflow only; steam conflict, separate dry-load limit, seller package and availability remain unverified."
     },
     {
       "id": "B0C7CJ8WJM:manufacturer:0",
@@ -1443,20 +1443,20 @@
     },
     {
       "id": "B0BJ6ZCHWX:manufacturer:0",
-      "statement": "Manufacturer page identifies MLE25H7BWW",
-      "source_quote": "Model Number MLE25H7BWW",
+      "statement": "Stacking supported with the matching washer and suitable kit",
+      "source_quote": "Use the included stacking kit to install this dryer on top of the matching washer.",
       "additional_evidence": null,
-      "conditions": null,
+      "conditions": "Model-level installation option; kit inclusion in the selected Amazon offer is not verified.",
       "source_url": "https://www.midea.com/us/laundry/dryers-electric/midea-4-4-cu-ft-front-load-dryer-stackable.mle25h7bww",
       "source_sha256": "aba094d89ebf5d111fe4cee1096e0dcbb3f26a8aa69e4f6f2c9b9bc0b24df5a5",
       "retrieved_at": "2026-12-17",
       "market": "US",
       "model_variant": "Midea 4.4 cu. ft. Heat Pump Dryer",
       "reviewed_by": "Codex",
-      "review_status": "needs_review",
+      "review_status": "accepted_for_local",
       "publishable": false,
-      "local_presentation_allowed": false,
-      "review_note": "Catalog lacks model number; MLE25 versus MLHE27 identity unresolved and official numeric table conflicts. Keep all new fields isolated."
+      "local_presentation_allowed": true,
+      "review_note": "Exact ASIN indexed retailer title and independent manual index identify MLE25H7BWW. Official primary feature block supports heat pump, Sensor Dry and compatible stacking; exclude contradictory capacity/dimensions/electrical table and do not imply supplied kit in selected offer."
     },
     {
       "id": "B0BJ6ZCHWX:manufacturer:1",
@@ -1470,10 +1470,10 @@
       "market": "US",
       "model_variant": "Midea 4.4 cu. ft. Heat Pump Dryer",
       "reviewed_by": "Codex",
-      "review_status": "needs_review",
+      "review_status": "accepted_for_local",
       "publishable": false,
-      "local_presentation_allowed": false,
-      "review_note": "Catalog lacks model number; MLE25 versus MLHE27 identity unresolved and official numeric table conflicts. Keep all new fields isolated."
+      "local_presentation_allowed": true,
+      "review_note": "Exact ASIN indexed retailer title and independent manual index identify MLE25H7BWW. Official primary feature block supports heat pump, Sensor Dry and compatible stacking; exclude contradictory capacity/dimensions/electrical table and do not imply supplied kit in selected offer."
     },
     {
       "id": "B0BJ6ZCHWX:manufacturer:2",
@@ -1487,10 +1487,10 @@
       "market": "US",
       "model_variant": "Midea 4.4 cu. ft. Heat Pump Dryer",
       "reviewed_by": "Codex",
-      "review_status": "needs_review",
+      "review_status": "accepted_for_local",
       "publishable": false,
-      "local_presentation_allowed": false,
-      "review_note": "Catalog lacks model number; MLE25 versus MLHE27 identity unresolved and official numeric table conflicts. Keep all new fields isolated."
+      "local_presentation_allowed": true,
+      "review_note": "Exact ASIN indexed retailer title and independent manual index identify MLE25H7BWW. Official primary feature block supports heat pump, Sensor Dry and compatible stacking; exclude contradictory capacity/dimensions/electrical table and do not imply supplied kit in selected offer."
     },
     {
       "id": "B0GJDQ59J1:manufacturer:0",
@@ -2517,51 +2517,51 @@
       "statement": "Cycle time remaining indicator",
       "source_quote": "Time remaining indicator Indicates the remaining cycle time",
       "additional_evidence": null,
-      "conditions": null,
+      "conditions": "Described in the archived HME030286N manufacturer manual hosted by ManualsLib; confirm the model label and current seller configuration.",
       "source_url": "https://www.manualslib.com/manual/2365753/Home-Hme030286n.html",
       "source_sha256": "f68b4c0d80065764ecf9182517600045454edbd16275487ae0100832f5ab9318",
       "retrieved_at": "2026-12-17",
       "market": "US manual archive",
       "model_variant": "hOmeLabs 18-inch Built-in Dishwasher",
       "reviewed_by": "Codex",
-      "review_status": "needs_review",
+      "review_status": "accepted_for_local",
       "publishable": false,
-      "local_presentation_allowed": false,
-      "review_note": "Archived HME030286N manual alone does not establish exact catalog ASIN model. Keep claims isolated pending identity corroboration."
+      "local_presentation_allowed": true,
+      "review_note": "Exact ASIN model index corroborates HME030286N; live third-party archive of manufacturer manual confirms identity and three features. Clearly label archived source, not current manufacturer hosting. Support, seller terms and current availability remain unknown."
     },
     {
       "id": "B08JWZZ7QG:manufacturer:1",
       "statement": "Nominal 18-inch built-in form factor",
       "source_quote": "18\" Built In Dishwasher",
       "additional_evidence": null,
-      "conditions": null,
+      "conditions": "Described in the archived HME030286N manufacturer manual hosted by ManualsLib; confirm the model label and current seller configuration.",
       "source_url": "https://www.manualslib.com/manual/2365753/Home-Hme030286n.html",
       "source_sha256": "f68b4c0d80065764ecf9182517600045454edbd16275487ae0100832f5ab9318",
       "retrieved_at": "2026-12-17",
       "market": "US manual archive",
       "model_variant": "hOmeLabs 18-inch Built-in Dishwasher",
       "reviewed_by": "Codex",
-      "review_status": "needs_review",
+      "review_status": "accepted_for_local",
       "publishable": false,
-      "local_presentation_allowed": false,
-      "review_note": "Archived HME030286N manual alone does not establish exact catalog ASIN model. Keep claims isolated pending identity corroboration."
+      "local_presentation_allowed": true,
+      "review_note": "Exact ASIN model index corroborates HME030286N; live third-party archive of manufacturer manual confirms identity and three features. Clearly label archived source, not current manufacturer hosting. Support, seller terms and current availability remain unknown."
     },
     {
       "id": "B08JWZZ7QG:manufacturer:2",
       "statement": "Delay start in one-hour increments up to 24 hours",
       "source_quote": "Start of a cycle can be delayed in 1-hour increments up to 24 hours",
       "additional_evidence": null,
-      "conditions": null,
+      "conditions": "Described in the archived HME030286N manufacturer manual hosted by ManualsLib; confirm the model label and current seller configuration.",
       "source_url": "https://www.manualslib.com/manual/2365753/Home-Hme030286n.html",
       "source_sha256": "f68b4c0d80065764ecf9182517600045454edbd16275487ae0100832f5ab9318",
       "retrieved_at": "2026-12-17",
       "market": "US manual archive",
       "model_variant": "hOmeLabs 18-inch Built-in Dishwasher",
       "reviewed_by": "Codex",
-      "review_status": "needs_review",
+      "review_status": "accepted_for_local",
       "publishable": false,
-      "local_presentation_allowed": false,
-      "review_note": "Archived HME030286N manual alone does not establish exact catalog ASIN model. Keep claims isolated pending identity corroboration."
+      "local_presentation_allowed": true,
+      "review_note": "Exact ASIN model index corroborates HME030286N; live third-party archive of manufacturer manual confirms identity and three features. Clearly label archived source, not current manufacturer hosting. Support, seller terms and current availability remain unknown."
     }
   ]
 }

@@ -127,7 +127,7 @@ Choose the arrangement that meets essential constraints and fits the household's
 @@p36
 > Identify the exact Midea washer dryer combo before comparing capacity or installation. Similar-sized washers, standalone dryers and all-in-one machines should not share specifications simply because their names resemble one another.
 @@1
-Match the seller's complete model identification to its documentation, not only the Midea brand and a capacity in the title. The cataloged 2.7-cubic-foot combo still lacks sufficient exact-model correspondence for the new specification table. Keep it as a research entry without importing candidate MLC27N3AWW fields as if that identity had already been established.
+Match the seller's complete model identification to its documentation, not only the Midea brand and a capacity in the title. Cross-source model records now corroborate MLC27N3AWW for the cataloged entry, and its manufacturer documentation supports the limited fields shown in the profile. This model-level match does not verify the current seller package. Steam descriptions conflict, and the separate drying-load limit remains outside the accepted specification.
 
 Separate the appliance from any related standalone washer or dryer. A similar width, color or product image does not establish the same mechanism, connections or included accessories. Save the seller's model and packing information before using a manufacturer's specification sheet. If the identification remains incomplete, resolve that step rather than filling gaps from a visually similar model.
 @@2

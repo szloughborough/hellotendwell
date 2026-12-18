@@ -13,11 +13,12 @@ from html import unescape
 from quality_audit import ROOT,Document,digest_files,exact_set,prohibited_faq,source_questions
 sys.path.insert(0,str(ROOT))
 from reviewed_presentation import public_fact_text
+from media_policy import sanitize_head,sanitize_schema,blocked_paths
 TARGET=ROOT/'dist-research-preview'
 def load(path):return json.loads(path.read_text(encoding='utf8'))
 
 def review_fingerprints():
- inputs=[ROOT/p for p in ['build.py','interactive.py','product_presentation.py','reviewed_presentation.py','editorial_briefs.py','editorial_render.py','seo_enrich.py','release_build.py','quality.config.json','release.json','package.json']]
+ inputs=[ROOT/p for p in ['build.py','interactive.py','product_presentation.py','reviewed_presentation.py','media_policy.py','editorial_briefs.py','editorial_render.py','seo_enrich.py','release_build.py','quality.config.json','release.json','package.json']]
  inputs += [p for folder in ['data','src','scripts','research/rewrites'] for p in (ROOT/folder).rglob('*') if p.is_file() and p.suffix in ['.json','.py','.css','.js','.md','.svg']]
  inputs += [ROOT/'research'/p for p in ['directory-faq.json','product-summaries.tsv','heading-plan-draft.json','field-review-session.json','delegation.json']]
  return {'artifact_sha256':digest_files([p for p in TARGET.rglob('*') if p.is_file()],TARGET),
@@ -89,7 +90,7 @@ def audit():
    descriptions += [n.attrs.get('content','') for n in doc.find('meta') if n.attrs.get('name')=='description']
   if c:graph[c[0]]=['https://hellotendwell.com'+urlsplit(ref).path for ref in links if ref.startswith('/')]
   base=(ROOT/'dist'/name).read_text(encoding='utf8')
-  original_head=re.search(r'<head>.*?</head>',base,re.S)[0].replace('content="index,follow"','content="noindex,nofollow"')
+  original_head=sanitize_head(re.search(r'<head>.*?</head>',base,re.S)[0].replace('content="index,follow"','content="noindex,nofollow"'))
   actual_head=re.search(r'<head>.*?</head>',text,re.S)[0]
   strip=lambda h:re.sub(r'<script type="application/ld\+json">.*?</script>','',h,flags=re.S)
   if strip(original_head)!=strip(actual_head):metadata_errors.append(name)
@@ -189,8 +190,13 @@ def audit():
    if not label and not node.attrs.get('aria-label') and not any(n.attrs.get('for')==node.attrs.get('id') for n in doc.find('label')):form_errors.append(name)
  add('STATIC-A11Y','failed' if image_errors or form_errors else 'passed',{'image_errors':image_errors,'form_label_errors':form_errors,'scope':'Alt/dimensions and labels only; not a complete accessibility conformance claim.'})
  media=load(ROOT/'data/media-manifest.json')
- add('MEDIA-RIGHTS','not_tested',{'unverified':sum(p['rights_status']!='verified' for p in media),'note':'Existing materials retained; no new usage-rights assertion.'})
- add('GALLERY-COVERAGE','advisory',{'single_image_profiles':50,'note':'One honest existing image per profile; no duplicated views.'})
+ blocked=blocked_paths()
+ leaked=[name for name,text in pages.items() if any(p in text for p in blocked)]
+ catalog=load(TARGET/'assets/products.json')
+ leaked_catalog=[p['asin'] for p in catalog if p.get('image') in blocked]
+ exposed=[p for p in blocked if (TARGET/p.lstrip('/')).exists()]
+ add('MEDIA-RIGHTS','failed' if leaked or leaked_catalog or exposed else 'passed',{'unlicensed_references':leaked,'comparison_leaks':leaked_catalog,'exposed_binaries':exposed,'withheld_assets':len(blocked),'note':'Permission remains unverified; blocked in HTML, social/schema, comparison data and review artifact files. Original assets retained.'})
+ add('GALLERY-COVERAGE','advisory',{'profiles_without_cleared_photos':len(blocked),'note':'Text fallback only until model-matched, sufficiently detailed images have documented permission. No duplicated or invented views.'})
  evidence_path=ROOT/'reports/build/final-browser.json'
  if evidence_path.exists():
   browser=load(evidence_path);current=browser.get('fingerprints')==fp;states=browser.get('states',[])

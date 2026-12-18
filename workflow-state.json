@@ -353,6 +353,52 @@
         }
       ],
       "status": "implemented-awaiting-review"
+    },
+    "model-media-review": {
+      "at": "2026-12-18T00:05:39.451295+00:00",
+      "command": "record",
+      "stage": "model-media-review",
+      "scope": "dist-research-preview only",
+      "status": "implemented-awaiting-review",
+      "evidence": "User requested verification of five remaining models, media permission/placeholder/low-resolution handling, all models retained, no invented missing facts, full QA and no deployment. Delegated field-review authorization remains applicable. No QA or production approval granted.",
+      "fingerprints": {
+        "artifact_sha256": "3d76228a143e0f47bb072b76f2cddf865e77dc660dabe2085ff409ad3e59896b",
+        "input_sha256": "4127a5e98ad53045cab367c20fe4d0915cc33534cb0bb69c2430dcc7acee6157"
+      },
+      "outputs": [
+        "reports/MODEL-MEDIA-REVIEW.md",
+        "reports/FINAL-SITE-QA.md",
+        "research/model-identity-review.json",
+        "data/media-manifest.json",
+        "reports/evidence/2026-12-18/model-media-pass/qa.json",
+        "reports/evidence/2026-12-18/model-media-pass/browser.json"
+      ],
+      "pending": [
+        {
+          "rule": "CARD-FACT-COVERAGE",
+          "status": "failed"
+        },
+        {
+          "rule": "PRODUCT-SUMMARIES",
+          "status": "failed"
+        },
+        {
+          "rule": "PRODUCT-HERO-FEATURES",
+          "status": "failed"
+        },
+        {
+          "rule": "GALLERY-COVERAGE",
+          "status": "advisory"
+        },
+        {
+          "rule": "PHYSICAL-AND-ASSISTIVE-TESTING",
+          "status": "not_tested"
+        }
+      ],
+      "additional_pending": [
+        "Documented image permission and sufficiently detailed exact-model assets for all 50 models; no image permission was granted by this review."
+      ],
+      "production_release_approved": false
     }
   },
   "history": [
@@ -1030,6 +1076,52 @@
           "status": "failed"
         }
       ]
+    },
+    {
+      "at": "2026-12-18T00:05:39.451295+00:00",
+      "command": "record",
+      "stage": "model-media-review",
+      "scope": "dist-research-preview only",
+      "status": "implemented-awaiting-review",
+      "evidence": "User requested verification of five remaining models, media permission/placeholder/low-resolution handling, all models retained, no invented missing facts, full QA and no deployment. Delegated field-review authorization remains applicable. No QA or production approval granted.",
+      "fingerprints": {
+        "artifact_sha256": "3d76228a143e0f47bb072b76f2cddf865e77dc660dabe2085ff409ad3e59896b",
+        "input_sha256": "4127a5e98ad53045cab367c20fe4d0915cc33534cb0bb69c2430dcc7acee6157"
+      },
+      "outputs": [
+        "reports/MODEL-MEDIA-REVIEW.md",
+        "reports/FINAL-SITE-QA.md",
+        "research/model-identity-review.json",
+        "data/media-manifest.json",
+        "reports/evidence/2026-12-18/model-media-pass/qa.json",
+        "reports/evidence/2026-12-18/model-media-pass/browser.json"
+      ],
+      "pending": [
+        {
+          "rule": "CARD-FACT-COVERAGE",
+          "status": "failed"
+        },
+        {
+          "rule": "PRODUCT-SUMMARIES",
+          "status": "failed"
+        },
+        {
+          "rule": "PRODUCT-HERO-FEATURES",
+          "status": "failed"
+        },
+        {
+          "rule": "GALLERY-COVERAGE",
+          "status": "advisory"
+        },
+        {
+          "rule": "PHYSICAL-AND-ASSISTIVE-TESTING",
+          "status": "not_tested"
+        }
+      ],
+      "additional_pending": [
+        "Documented image permission and sufficiently detailed exact-model assets for all 50 models; no image permission was granted by this review."
+      ],
+      "production_release_approved": false
     }
   ]
 }

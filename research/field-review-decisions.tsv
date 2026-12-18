@@ -24,10 +24,10 @@ B0DHTW17RR	0,1,2	Use XT key-features block. Replace FAQ-derived dual-scraper det
 B0BJ73MYQY	0,1,2	Exact MLH25N7BWW US page and capacity standard identified; availability is not approved.
 B0C7CGMHCZ	0,1,2	Exact MLTW37A1BWW page matches catalog model, agitator and load sensing; no inferred cycle count.
 B0C7CL53CS	0,1,2	Exact MLTE37N1BWW electric model matched; do not reuse gas installation specifications.
-B0CX518TCS		Catalog lacks model number and separate drying capacity. Candidate MLC27N3AWW identity requires stronger ASIN evidence before fact promotion.
+B0CX518TCS	0,1,2	ASIN-linked archived manual and auction model record independently identify MLC27N3AWW; official US page and live manufacturer manual agree on identity. Accept wash capacity and single-unit workflow only; steam conflict, separate dry-load limit, seller package and availability remain unverified.
 B0C7CJ8WJM	0,1,2	Exact MLTG37N1BWW gas model matched; sensor drying is listed, no electric connection inference.
 B08675L7TK	0,1,2	Official paired-model PDF explicitly names MLG gas; shared capacity and cycles apply. Contradictory web model table excluded.
-B0BJ6ZCHWX		Catalog lacks model number; MLE25 versus MLHE27 identity unresolved and official numeric table conflicts. Keep all new fields isolated.
+B0BJ6ZCHWX	0,1,2	Exact ASIN indexed retailer title and independent manual index identify MLE25H7BWW. Official primary feature block supports heat pump, Sensor Dry and compatible stacking; exclude contradictory capacity/dimensions/electrical table and do not imply supplied kit in selected offer.
 B0GJDQ59J1	0,1,2	Replace first OMNI Station match from customer review with primary Vortex Wash section; other named technologies supported by key points.
 B0G5XYX1VH	0,1,2	Exact W2S OMNI station and spray blocks; do not transfer W2S Pro configuration.
 B0DR8Y4VF9	0,1,2	Exact W2 PRO OMNI feature list supports portable station, three nozzles and WIN-SLAM 4.0.
@@ -48,4 +48,4 @@ B0HF51H3FS		2026 generation not established; apparent track evidence is an X5 re
 B0GY8DDHTN	0,1,2	V3 primary AI, wireless power and MicroMesh sections match catalog configuration; no copied speed advantage claims.
 B0H3P677QR	0,1,2	V3 Ultra primary dual-camera, surface coverage and dual-brush text; no inferred charging arrangement or absolute best claim.
 B0F83L872B		Manufacturer SKU not tied to exact GarveeLife ASIN. Same capacity and appearance are insufficient identity evidence.
-B08JWZZ7QG		Archived HME030286N manual alone does not establish exact catalog ASIN model. Keep claims isolated pending identity corroboration.
+B08JWZZ7QG	0,1,2	Exact ASIN model index corroborates HME030286N; live third-party archive of manufacturer manual confirms identity and three features. Clearly label archived source, not current manufacturer hosting. Support, seller terms and current availability remain unknown.

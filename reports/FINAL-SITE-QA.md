@@ -1,19 +1,18 @@
-# 全文改写、目录 FAQ 与最终全站 QA
+# 当前全站 QA — 型号与素材复核后
 
-2026-12-18。分支 `codex/affiliate-v2-adoption`。本报告针对独立本地 `dist-research-preview/`；检查完成不等于发布门禁通过。
+2026-12-18。分支 `codex/affiliate-v2-adoption`；仅独立本地 noindex 预览。未推送、未部署，未记录任何新的 QA 或发布批准。
 
-## 已完成的内容
+## 本轮变化
 
-- 50 篇文章全部重新撰写并渲染为正文，共 23,784 个英文词、200 个问题型章节；每篇 458–494 词，不包含导航和推荐卡。原文章数据保留在原文件，新稿独立保存，未把原文藏在折叠区充字数。
-- 新正文围绕已确认的独立搜索任务展开；所有可见文章推荐标题、摘要同步到新职责，产品页与安装/维护文章不再用同一套泛化入口。
-- 6 条目录 FAQ 已放在所有目录内容之后、footer 之前。答案 58–62 词，介绍 87 词；答案在静态 HTML 内，保留原生 details/summary 键盘操作与依据链接。
-- FAQ 是基于资料和选购任务的编辑问题。没有可用 Ahrefs questions 数据，没有伪造搜索量、Parent Topic 或热门排名，没有采用品牌声誉选题。
-- 114 个可索引历史 URL 全部保留；本地输出还保留两个 404 HTML，总计 116 个文件。所有旧 section-N 锚点映射到相应新章节。
-- 135 个经委托核验的型号字段用于本地展示。最终核查为 A3000 找到独立的自动/遥控建图依据，替换了重复卖点，原候选和历史核验记录保留。5 个未核准型号的 15 条候选继续隔离。
+- 剩余五款全部复核：两款 Midea 和 hOmeLabs 建立型号级对应；接受九条附范围限制的资料。Aiper S1 2026 和 GarveeLife 继续隔离，全部 50 款保留。
+- 事实库共 144 条，48 款有核准资料和 45–65 词摘要，另两款保留明确的资料缺口。具体冲突、来源和许可缺口见 [MODEL-MEDIA-REVIEW.md](MODEL-MEDIA-REVIEW.md)。
+- 全部 50 张旧素材原件保留；没有明确许可的图片不渲染、不进入预览文件集。卡片、详情、分类与动态比较采用文字缺图状态。占位图和两张 60px 低清图不放大、不伪造补图。
+- 详情先展示摘要与证据，再显示缺图说明，取消无效大图入口。hOmeLabs 明确显示存档手册来源。
+- 保留全部 50 篇重写文章、200 个章节；当前正文共 23,796 英文词。Midea 相关文章已同步新的身份核验结论。目录六条 FAQ 保留。
 
-## QA 实测结果
+## 实际验收
 
-当前统计：`blocked`；passed 17、failed 3、not_tested 2、advisory 1。
+当前结果 **blocked**：passed 18；failed 3；advisory 1；not_tested 1。
 
 | 检查 | 结果 |
 |---|---|
@@ -35,44 +34,45 @@
 | PRODUCT-SUMMARIES | failed |
 | PRODUCT-HERO-FEATURES | failed |
 | STATIC-A11Y | passed |
-| MEDIA-RIGHTS | not_tested |
+| MEDIA-RIGHTS | passed |
 | GALLERY-COVERAGE | advisory |
 | CURRENT-BROWSER-RENDER | passed |
 | BROWSER-INTERACTIONS | passed |
 | PHYSICAL-AND-ASSISTIVE-TESTING | not_tested |
 
-覆盖了 116 页 × 1440 / 768 / 390px，共 348 次 Chromium 实际渲染。未发现页面横向溢出、H1 数量异常或观察到的首屏破图。额外检查 320px、减少动态效果、FAQ 键盘展开、菜单 Escape/焦点返回、搜索/空结果/重置、阅读路线、比较三项上限与移除、旧锚点、新目录及键盘打开原图。
+自动化 21 项测试全部通过，包括未授权、占位/低清状态不得放行、图片隔离不掩盖其他 Schema 变更、原图片保留与预览素材泄漏检查。原站回归通过：116 HTML、114 canonical/sitemap URL、50 篇原文章、4 个受保护数据文件及 47 个联盟页面；7,617 处本地引用无错误。
 
-截图证据 73 张：36 张改造前全页、36 张最终改造后全页及 FAQ 展开状态。初轮截图没有冒充最终证据。浏览器结果、静态产物、输入和截图哈希均已绑定。
+新产物逐页检查 116 页 × 1440 / 768 / 390px，共 348 个真实 Chromium 状态：未发现页面横向溢出、H1 数量异常、首屏破图、空图片 src 或残留产品图片渲染。静态审查还检查全文、锚点、标题契约、来源字段及受保护链接。
 
-## 元数据与商业信息保护
+12 项交互通过：FAQ 键盘展开及焦点、菜单 Escape 返回、搜索、空结果与重置、阅读路线、比较三项上限、比较移除及缺图状态、旧章节锚点、文章目录、详情无无效图片入口、320px 重排、减少动态效果。
 
-普通构建 dist 与生产部署未接入新内容。本地保留原 SEO Title、Description、canonical、schema 类型/实体 ID/其他字段及全部联盟链接属性与位置。仅 Article.headline 和 Article.citation 同步新标题和已核查来源；没有把未核验的产品参数注入 schema，没有新造评分、报价或库存。
+本轮新增 46 张截图（45 张全页、1 张 FAQ 展开），位于 `screenshots/after/model-media-*.png`。所有模板截图都已归档；人工查看了桌面详情和手机首屏。原有 `screenshots/before/final-*.png` 及上一轮 after 图片保留用于比较，没有冒充本轮新证据。
 
-原始 products.json、articles.json、guide-routes.json、release.json 保持不变。正常版本回归通过：116 HTML、114 canonical/sitemap URL、50 原文章、47 个联盟链接页面及原追踪约束。新预览保持 noindex、robots 禁止、空 sitemap、可选统计关闭，不是生产上传包。
+## 视觉检查与适用边界
 
-## 仍然阻止发布的事项
+按 Impeccable 的 craft-floor、harden、audit 和 critique-rubric 对本轮改动做了限定范围审查：资料先于素材缺口，避免空商品大图占据主视觉；缺图卡仍能进入型号资料；手机摘要可读且控件可操作。Evidence Atlas 的字体、色彩与导航方向保留。手动 detect 对变更文件未报告匹配问题。此结论不等于独立双人设计评审或全站无障碍认证。
 
-以下 5 个型号保留入口，但未以无依据规格补齐摘要和 3–5 条要点，因此卡片、摘要和首屏要点门禁仍失败：
+与前一轮相比：待核型号从 5 款减至 2 款；接受字段从 135 增至 144；不再把 Amazon 占位图当作可用产品照片；没有许可的图片从继续显示改为集中隔离；详情大图键盘操作检查改为确认无无效入口，比较改为验证文字缺图。
 
-- Midea 2.7 cu. ft. Washer Dryer Combo
-- Midea 4.4 cu. ft. Heat Pump Dryer
-- Aiper Scuba S1 2026
-- GarveeLife 5L Countertop Dishwasher
-- hOmeLabs 18-inch Built-in Dishwasher
+## SEO 与商业约束
 
-补充查询找到部分第三方或其他市场的型号对应线索，但尚不足以批准全部精确配置；Midea 页面还有容量/Steam 功能等冲突。没有为了消除失败而复制可疑参数、把型号编号当卖点或改低验收标准。
+保留 URL、SEO Title/Description、canonical、实体 ID、非媒体 Schema 属性、联盟链接属性及位置。Article.headline/citation 仍只随已核查的新正文同步。为阻断未经许可的图片引用，仅在隔离预览中去掉相关 og:image、twitter:image 和 Schema.image；不是给未知图片补造替代 URL。原生产构建及四个原始数据文件没有接入本轮研究内容。
 
-50 张既有产品图的完整使用授权依据仍未归档；保持原素材不等于本次已取得新的权利证明。只有单张素材的页面继续使用单图，不制造多视角。物理触控、完整屏幕阅读器、原生浏览器缩放和真实用户 CWV 未测；不据模拟视口宣称通过。
+预览所有页面 noindex/nofollow、robots Disallow、空 sitemap、可选统计关闭。没有部署操作。
 
-截图人工复核还发现：Aiper Scuba V3 的原文件 B0GY8DDHTN.jpg 为 60×40 的“No image available”占位图，并非真实产品照；GarveeLife 与 hOmeLabs 两张原图仅 60×60。网络加载成功不等于图片内容合格。另有 3 组跨型号同图，不能据此直接认定错误，但代际/配置还需素材复核。这些素材问题不计为已通过；缺少获准的替换素材时保留原资产并阻止发布，未生成假产品图充数。证据见 media-findings.json 和最终品牌对比页截图。
+## 仍未通过的门禁
 
-可读性复核确认：来源和主阅读路径清楚、移动端自然折叠、FAQ 直接回答问题。仍建议后续补充有依据的图解和型号专属 FAQ，并用实际读者行为验证阅读收益；本轮没有流量或转化率增长的实测结果。
+卡片事实、产品摘要和首屏要点三项失败，都源于 Aiper Scuba S1 2026（B0HF51H3FS）与 GarveeLife（B0F83L872B）缺乏准确对应资料。未降低数量要求，也没有用通用描述或型号编号补足卖点。
 
-## 复现与下一门槛
+MEDIA-RIGHTS 的 passed **只表示未经许可素材已被有效阻断**，不代表取得图片授权。50 款都还缺可展示的许可素材，多角度画廊列为建议项。恢复图片需要逐图证明许可范围、核对型号并提供足够清晰的原图。
 
-使用 npm run review:build、npm run review:test、npm run review:qa；用 npm run review:start 在本机查看。QA 在这些资料阻断项解决前会返回非零状态。不要绕过发布 guard。
+未测试：实体触屏、完整读屏流程、原生浏览器缩放及真实用户 CWV。没有用视口模拟替代这些结果。最终重点页面人工确认仍待用户实际审核，不能据此发布。
 
-请以本报告和最终截图审阅重点页面；真实页面验收和生产部署仍需单独确认。本轮没有推送 GitHub、没有部署 Cloudflare。
+## 证据
 
-证据：reports/evidence/2026-12-18/final-browser.json 与 final-site-qa.json。正文、FAQ、标题契约及事实核验保持可回溯。
+- 当前静态检查：[qa.json](evidence/2026-12-18/model-media-pass/qa.json)
+- 当前浏览器/截图哈希：[browser.json](evidence/2026-12-18/model-media-pass/browser.json)
+- 前一轮报告：[previous-final-report.md](evidence/2026-12-18/model-media-pass/previous-final-report.md)
+
+产物 SHA-256：`3d76228a143e0f47bb072b76f2cddf865e77dc660dabe2085ff409ad3e59896b`。
+输入 SHA-256：`4127a5e98ad53045cab367c20fe4d0915cc33534cb0bb69c2430dcc7acee6157`。

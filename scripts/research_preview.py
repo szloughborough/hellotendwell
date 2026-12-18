@@ -13,6 +13,7 @@ sys.path.insert(0,str(ROOT))
 import build
 from reviewed_presentation import present_product,fact_list
 from editorial_render import render_articles,append_directory_faq,apply_heading_contract
+from media_policy import image,sanitize_head,finish_review_media,blocked_paths
 
 TARGET=ROOT/'dist-research-preview'
 assert TARGET.resolve().parent==ROOT.resolve() and TARGET.name=='dist-research-preview'
@@ -23,13 +24,14 @@ for name,expected in json.loads(session_path.read_text(encoding='utf8'))['review
  assert hashlib.sha256((ROOT/'research'/name).read_bytes()).hexdigest()==expected, 'Reviewed input changed: '+name
 with (ROOT/'research/product-summaries.tsv').open(encoding='utf8',newline='') as f:rows=list(csv.DictReader(f,delimiter='\t'))
 summaries={r['asin']:r['summary'] for r in rows}
-assert len(summaries)==len(rows)==45
+assert len(summaries)==len(rows)==48
 assert all(45<=len(summary.split())<=65 for summary in summaries.values())
 assert set(summaries)=={asin for asin,p in library['products'].items() if p['facts']}
 shutil.copytree(ROOT/'dist',TARGET,dirs_exist_ok=True)
 build.DIST=TARGET
 build.P=[present_product(p,library['products'][p['asin']]) for p in build.P]
 build.BY={p['asin']:p for p in build.P}
+build.image=image
 build.fact_list=partial(fact_list,limit=3)
 build.render_fact_list=fact_list
 build.hero_summary=lambda p,fallback:summaries.get(p['asin'],fallback)
@@ -61,10 +63,17 @@ for path in TARGET.rglob('*.html'):
    visit(value)
    return '<script type="application/ld+json">'+json.dumps(value,ensure_ascii=False,separators=(',',':'))+'</script>'
   head=re.sub(r'<script type="application/ld\+json">(.*?)</script>',synchronize_article,head,flags=re.S)
+ head=sanitize_head(head)
  text=re.sub(r'<head>.*?</head>',lambda _:head,path.read_text(encoding='utf8'),count=1,flags=re.S)
  text=text.replace('<body>','<body><div class="research-preview-notice" role="status">Local research preview · pending final review · not for publication</div>',1)
  # Only Article headline/citation follow the authorized full rewrite. No product facts are injected into schema.
  path.write_text(text,encoding='utf8')
+finish_review_media(TARGET)
+catalog_path=TARGET/'assets/products.json'
+catalog=json.loads(catalog_path.read_text(encoding='utf8'))
+for product in catalog:
+ if product.get('image') in blocked_paths():product['image']=''
+catalog_path.write_text(json.dumps(catalog,ensure_ascii=False),encoding='utf8')
 (TARGET/'robots.txt').write_text('User-agent: *\nDisallow: /\n',encoding='utf8')
 (TARGET/'sitemap.xml').write_text('<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"/>',encoding='utf8')
 (TARGET/'_headers').write_text('/*\n  X-Robots-Tag: noindex, nofollow\n  X-Content-Type-Options: nosniff\n',encoding='utf8')
@@ -77,4 +86,4 @@ manifest={'purpose':'local research adaptation only','production_approval':False
 out=ROOT/'reports/build/research-preview-manifest.json'
 out.parent.mkdir(parents=True,exist_ok=True)
 out.write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf8')
-print('Research preview only:',TARGET,'; 45 sourced summaries; 5 model identities isolated; dist unchanged')
+print('Research preview only:',TARGET,'; 48 sourced summaries; 2 model identities isolated; uncleared photos withheld; dist unchanged')

@@ -61,7 +61,7 @@ def main():
     'source_kind':product['source_kind'],'facts':facts,
     'quarantined_fields':len(product['facts'])-len(facts)}
  payload={'schema_version':1,'status':'delegated_semantic_review_for_local_adaptation',
-  'reviewed_by':'Codex','reviewed_at':'2026-12-17','delegation':delegation['user_confirmation'],
+  'reviewed_by':'Codex','reviewed_at':session['date'],'delegation':delegation['user_confirmation'],
   'delegation_sha256':sha(HERE/'delegation.json'),'candidate_sha256':sha(HERE/'product-candidates.json'),
   'decisions_sha256':sha(HERE/'field-review-decisions.tsv'),'overrides_sha256':sha(HERE/'review-overrides.json'),
   'review_session_sha256':sha(HERE/'field-review-session.json'),

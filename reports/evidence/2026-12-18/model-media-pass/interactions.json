@@ -1,0 +1,44 @@
+{
+  "faq_keyboard": {
+    "passed": true,
+    "focusVisible": true
+  },
+  "menu": {
+    "passed": true
+  },
+  "search": {
+    "passed": true,
+    "count": "4 products shown"
+  },
+  "search_empty_reset": {
+    "passed": true
+  },
+  "compare_limit": {
+    "passed": true
+  },
+  "compare_remove": {
+    "passed": true,
+    "focusTarget": "BUTTON"
+  },
+  "finder": {
+    "passed": true
+  },
+  "legacy_anchor": {
+    "passed": true,
+    "target": "#section-6"
+  },
+  "toc": {
+    "passed": true,
+    "target": "http://127.0.0.1:20845/blog/best-robot-vacuum/#question-1"
+  },
+  "media_fallback": {
+    "passed": true
+  },
+  "narrow320": {
+    "passed": true,
+    "width": 320
+  },
+  "reduced_motion": {
+    "passed": true
+  }
+}
