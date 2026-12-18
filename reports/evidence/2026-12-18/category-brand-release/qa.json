@@ -1,0 +1,3573 @@
+{
+  "scope": "Full local editorial review artifact; never production authorization",
+  "fingerprints": {
+    "artifact_sha256": "9e32aa01240f19caadd0dc30a09a0bca345c1002b757bafda882d3262f223fa0",
+    "input_sha256": "c7486f69736c16d79de61584cff2c763292ea93d14ad06f016afbe7ddbdda4cd"
+  },
+  "status": "blocked",
+  "counts": {
+    "passed": 18,
+    "failed": 3,
+    "advisory": 1,
+    "not_tested": 1
+  },
+  "checks": [
+    {
+      "rule": "ROUTE-SET",
+      "status": "passed",
+      "detail": {
+        "missing": [],
+        "unexpected": [],
+        "duplicates": []
+      }
+    },
+    {
+      "rule": "LOCAL-NOINDEX",
+      "status": "passed",
+      "detail": {
+        "pages_without_noindex": [],
+        "sitemap": "empty by design; local preview only"
+      }
+    },
+    {
+      "rule": "CANONICAL-SET",
+      "status": "passed",
+      "detail": {
+        "missing": [],
+        "unexpected": [],
+        "duplicates": []
+      }
+    },
+    {
+      "rule": "METADATA-PRESERVATION",
+      "status": "passed",
+      "detail": {
+        "changed_heads": [],
+        "duplicates": {
+          "titles": [],
+          "descriptions": []
+        }
+      }
+    },
+    {
+      "rule": "SCHEMA-PROTECTION",
+      "status": "passed",
+      "detail": {
+        "errors": [],
+        "article_copy_sync_pages": 50,
+        "allowed_fields": [
+          "Article.headline",
+          "Article.citation"
+        ]
+      }
+    },
+    {
+      "rule": "AFFILIATE-INTEGRITY",
+      "status": "passed",
+      "detail": []
+    },
+    {
+      "rule": "LOCAL-LINKS-AND-ANCHORS",
+      "status": "passed",
+      "detail": {
+        "errors": [],
+        "duplicate_id_pages": []
+      }
+    },
+    {
+      "rule": "KEYWORD-HEADING-CONTRACT",
+      "status": "passed",
+      "detail": {
+        "pages": 114,
+        "errors": []
+      }
+    },
+    {
+      "rule": "HOME-REACHABILITY",
+      "status": "passed",
+      "detail": {
+        "orphans": []
+      }
+    },
+    {
+      "rule": "FULL-ARTICLE-REWRITE",
+      "status": "passed",
+      "detail": {
+        "articles": 50,
+        "sections": 200,
+        "total_words": 23796,
+        "body_word_range": [
+          458,
+          494
+        ],
+        "errors": [],
+        "legacy_anchor_errors": []
+      }
+    },
+    {
+      "rule": "ARTICLE-SCHEMA-COPY-SYNC",
+      "status": "passed",
+      "detail": []
+    },
+    {
+      "rule": "DIRECTORY-FAQ",
+      "status": "passed",
+      "detail": {
+        "count": 6,
+        "answer_words": [
+          58,
+          58,
+          61,
+          62,
+          59,
+          60
+        ],
+        "intro_words": 87,
+        "errors": []
+      }
+    },
+    {
+      "rule": "FAQ-RESEARCH-AND-INTENT",
+      "status": "passed",
+      "detail": {
+        "method": "Editorial questions selected from documented cross-category buying distinctions and the confirmed reading-first site purpose; not search-volume-ranked questions",
+        "ahrefs": "not_available",
+        "prohibited_questions": []
+      }
+    },
+    {
+      "rule": "REVIEWED-FACT-IDENTITY",
+      "status": "passed",
+      "detail": []
+    },
+    {
+      "rule": "CARD-FACT-COVERAGE",
+      "status": "failed",
+      "detail": {
+        "isolated_models": [
+          {
+            "asin": "B0HF51H3FS",
+            "name": "Aiper Scuba S1 2026",
+            "facts": 0
+          },
+          {
+            "asin": "B0F83L872B",
+            "name": "GarveeLife 5L Countertop Dishwasher",
+            "facts": 0
+          }
+        ],
+        "explanation": "Preserving the model and an honest evidence gap is allowed locally; missing core specifications still block production."
+      }
+    },
+    {
+      "rule": "PRODUCT-SUMMARIES",
+      "status": "failed",
+      "detail": {
+        "valid": 48,
+        "isolated": [
+          {
+            "asin": "B0HF51H3FS",
+            "words": 7
+          },
+          {
+            "asin": "B0F83L872B",
+            "words": 8
+          }
+        ]
+      }
+    },
+    {
+      "rule": "PRODUCT-HERO-FEATURES",
+      "status": "failed",
+      "detail": [
+        {
+          "asin": "B0HF51H3FS",
+          "fields": 0
+        },
+        {
+          "asin": "B0F83L872B",
+          "fields": 0
+        }
+      ]
+    },
+    {
+      "rule": "STATIC-A11Y",
+      "status": "passed",
+      "detail": {
+        "image_errors": [],
+        "form_label_errors": [],
+        "scope": "Alt/dimensions and labels only; not a complete accessibility conformance claim."
+      }
+    },
+    {
+      "rule": "MEDIA-RIGHTS",
+      "status": "passed",
+      "detail": {
+        "unlicensed_references": [],
+        "comparison_leaks": [],
+        "exposed_binaries": [],
+        "withheld_assets": 50,
+        "note": "Permission remains unverified; blocked in HTML, social/schema, comparison data and review artifact files. Original assets retained."
+      }
+    },
+    {
+      "rule": "GALLERY-COVERAGE",
+      "status": "advisory",
+      "detail": {
+        "profiles_without_cleared_photos": 50,
+        "note": "Text fallback only until model-matched, sufficiently detailed images have documented permission. No duplicated or invented views."
+      }
+    },
+    {
+      "rule": "CURRENT-BROWSER-RENDER",
+      "status": "passed",
+      "detail": {
+        "current": true,
+        "states": 348,
+        "expected": 348,
+        "errors": [],
+        "missing": []
+      }
+    },
+    {
+      "rule": "BROWSER-INTERACTIONS",
+      "status": "passed",
+      "detail": {
+        "category_robots": {
+          "passed": true,
+          "target": "/blog/best-robot-vacuum-for-pet-hair/"
+        },
+        "category_floors": {
+          "passed": true,
+          "target": "/blog/vacuum-mop-combo/"
+        },
+        "category_laundry": {
+          "passed": true,
+          "target": "/blog/washer-dryer-combo-for-apartment/"
+        },
+        "category_lawns": {
+          "passed": true,
+          "target": "/blog/robotic-lawn-mower-for-small-yards/"
+        },
+        "category_pools": {
+          "passed": true,
+          "target": "/blog/robotic-pool-skimmer/"
+        },
+        "category_windows": {
+          "passed": true,
+          "target": "/blog/best-window-cleaning-robot/"
+        },
+        "category_dishes": {
+          "passed": true,
+          "target": "/blog/countertop-dishwasher/"
+        },
+        "category-guides": {
+          "passed": true
+        },
+        "category-models": {
+          "passed": true,
+          "note": "Retested with navigation wait after initial immediate URL read."
+        },
+        "mobile_menu": {
+          "passed": true
+        },
+        "logo_home": {
+          "passed": true
+        },
+        "all_guides": {
+          "passed": true
+        }
+      }
+    },
+    {
+      "rule": "PHYSICAL-AND-ASSISTIVE-TESTING",
+      "status": "not_tested",
+      "detail": "No physical touch device, full screen reader or real-user CWV measurement; viewport and keyboard results are recorded separately."
+    }
+  ],
+  "pages": [
+    {
+      "file": "404.html",
+      "headings": {
+        "h1": [
+          "This page isn’t here."
+        ],
+        "h2": [],
+        "h3": []
+      },
+      "html_bytes": 4641
+    },
+    {
+      "file": "index.html",
+      "headings": {
+        "h1": [
+          "Home-care equipment guides for everyday living."
+        ],
+        "h2": [
+          "Start your home-care equipment research",
+          "Find home-care equipment by task",
+          "Home-care equipment buying decisions",
+          "Choose your home-care equipment reading route",
+          "Home-care equipment model profiles",
+          "How we research home-care equipment"
+        ],
+        "h3": [
+          "Robot vacuum for pet hair",
+          "Robot lawn mower for 1 acre",
+          "Washer dryer combo vs separate",
+          "Robot vacuum for pet hair",
+          "Robot vacuum and mop",
+          "Robot vacuum for hardwood floors",
+          "Vacuum mop combo",
+          "Carpet cleaner for pets",
+          "Wet dry vacuum vs steam mop",
+          "Robot lawn mower for small yards",
+          "Robot lawn mower for 1 acre",
+          "Robot lawn mower for hills",
+          "Robotic pool cleaner for inground pools",
+          "Robotic pool cleaner for above ground pools",
+          "Robotic pool skimmer",
+          "Washer dryer combo for apartment",
+          "Compact washer and dryer",
+          "Washer dryer combo vs separate",
+          "Window cleaning robot buying guide",
+          "WINBOT W3 OMNI setup",
+          "WINBOT W2S station differences",
+          "Countertop dishwasher",
+          "Portable dishwasher",
+          "Built in dishwasher buying guide",
+          "Roborock Saros 10R",
+          "Beatbot AquaSense 2",
+          "ECOVACS WINBOT W3 OMNI"
+        ]
+      },
+      "html_bytes": 32840
+    },
+    {
+      "file": "404/index.html",
+      "headings": {
+        "h1": [
+          "This page isn’t here."
+        ],
+        "h2": [],
+        "h3": []
+      },
+      "html_bytes": 4641
+    },
+    {
+      "file": "compare/index.html",
+      "headings": {
+        "h1": [
+          "Compare home-care equipment"
+        ],
+        "h2": [],
+        "h3": []
+      },
+      "html_bytes": 6416
+    },
+    {
+      "file": "disclosure/index.html",
+      "headings": {
+        "h1": [
+          "Affiliate disclosure"
+        ],
+        "h2": [
+          "Our affiliate links",
+          "Your purchase",
+          "Our content"
+        ],
+        "h3": []
+      },
+      "html_bytes": 6880
+    },
+    {
+      "file": "guides/index.html",
+      "headings": {
+        "h1": [
+          "Home-care buying guides"
+        ],
+        "h2": [
+          "Robot vacuums buying guides",
+          "Floor care buying guides",
+          "Laundry buying guides",
+          "Lawn care buying guides",
+          "Pool care buying guides",
+          "Window care buying guides",
+          "Dishwashers buying guides"
+        ],
+        "h3": [
+          "Robot vacuum buying guide",
+          "Robot vacuum and mop",
+          "Robot vacuum for pet hair",
+          "Robot vacuum for carpet",
+          "Robot vacuum for hardwood floors",
+          "Self emptying robot vacuum",
+          "Robot vacuum obstacle avoidance",
+          "Roborock vs Dreame",
+          "Roborock vs ECOVACS",
+          "Roborock Saros 10R clearance",
+          "Dreame X50 Ultra maintenance",
+          "Robot vacuum not charging",
+          "Vacuum mop combo",
+          "Cordless wet dry vacuum",
+          "Steam vacuum cleaner",
+          "Carpet cleaner machine buying guide",
+          "Carpet cleaner for pets",
+          "Tineco vacuum mop models",
+          "Wet dry vacuum vs steam mop",
+          "Washer dryer combo buying guide",
+          "Ventless washer dryer combo",
+          "Heat pump dryer",
+          "Compact washer and dryer",
+          "Washer dryer combo for apartment",
+          "Washer dryer combo vs separate",
+          "Heat pump dryer vs vented dryer",
+          "Midea washer dryer combo models",
+          "Robot lawn mower buying guide",
+          "Robot lawn mower for 1 acre",
+          "Robot lawn mower for small yards",
+          "Robot lawn mower for hills",
+          "Robot lawn mower without perimeter wire",
+          "GOAT O1000 RTK garage compatibility",
+          "Dreame A3 AWD Pro capacity versions",
+          "Mammotion LUBA 3 AWD buying guide",
+          "Robotic pool cleaner buying guide",
+          "Cordless robotic pool cleaner",
+          "Robotic pool cleaner for inground pools",
+          "Robotic pool cleaner for above ground pools",
+          "Robotic pool skimmer",
+          "Beatbot vs Aiper",
+          "Beatbot vs Dolphin",
+          "Robotic pool cleaner vs suction cleaner",
+          "Window cleaning robot buying guide",
+          "WINBOT W3 OMNI setup",
+          "WINBOT W2S station differences",
+          "Portable dishwasher",
+          "Countertop dishwasher",
+          "Drawer dishwasher",
+          "Built in dishwasher buying guide"
+        ]
+      },
+      "html_bytes": 53787
+    },
+    {
+      "file": "method/index.html",
+      "headings": {
+        "h1": [
+          "Our research approach"
+        ],
+        "h2": [
+          "Start with the job",
+          "Separate facts from performance",
+          "Keep variants separate",
+          "Explain commercial relationships",
+          "Understand this edition",
+          "Sources and updates"
+        ],
+        "h3": []
+      },
+      "html_bytes": 8621
+    },
+    {
+      "file": "privacy/index.html",
+      "headings": {
+        "h1": [
+          "Privacy"
+        ],
+        "h2": [
+          "Browsing this site",
+          "Your comparison list",
+          "External websites",
+          "Preview access"
+        ],
+        "h3": []
+      },
+      "html_bytes": 7070
+    },
+    {
+      "file": "products/index.html",
+      "headings": {
+        "h1": [
+          "Home-care equipment directory"
+        ],
+        "h2": [
+          "Robot vacuum profiles",
+          "Wet-dry floor-care equipment",
+          "Laundry washers and dryers",
+          "Robot lawn mower profiles",
+          "Pool cleaners and surface skimmers",
+          "Window-cleaning robots",
+          "Dishwashers for different kitchens",
+          "Buying guides for home-care equipment",
+          "Compare home-care equipment before a promotion",
+          "Home-care equipment directory questions"
+        ],
+        "h3": [
+          "Roborock Saros 10R",
+          "Roborock Saros 10",
+          "Roborock Qrevo Curv",
+          "Roborock Qrevo MaxV",
+          "Roborock Qrevo Pro",
+          "Roborock Qrevo Slim",
+          "Dreame X50 Ultra",
+          "Dreame X40 Ultra",
+          "Dreame L50 Ultra",
+          "Dreame L40s Ultra AE",
+          "Dreame D20 Pro Plus",
+          "Dreame Aqua10 Ultra Roller Complete",
+          "ECOVACS DEEBOT X8 PRO OMNI",
+          "ECOVACS DEEBOT X9 PRO OMNI",
+          "ECOVACS DEEBOT T50 PRO OMNI",
+          "Lefant M5 Pro",
+          "Dreame H15 Pro",
+          "Dreame H14 Pro",
+          "Dreame H15 Pro CarpetFlex",
+          "Roborock F25 Combo",
+          "Roborock F25 Ultra",
+          "Roborock F25 XT",
+          "Midea MLH25N7BWW Washer",
+          "Midea MLTW37A1BWW Washer",
+          "Midea MLTE37N1BWW Electric Dryer",
+          "Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Midea MLTG37N1BWW Gas Dryer",
+          "Midea MLG45N1AWW Gas Dryer",
+          "Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Dreame A3 AWD Pro 3500",
+          "Dreame A3 AWD 1000",
+          "Dreame A3 AWD 2000",
+          "ECOVACS GOAT O1000 LiDAR PRO",
+          "ECOVACS GOAT O1000 RTK",
+          "ECOVACS GOAT A2000 LiDAR PRO",
+          "ECOVACS GOAT A3000 LiDAR PRO",
+          "ECOVACS GOAT A2500 RTK",
+          "Beatbot Sora 10",
+          "Beatbot Sora 30",
+          "Beatbot AquaSense 2",
+          "Beatbot iSkim",
+          "Aiper EcoSurfer S2",
+          "Aiper Scuba S1 2026",
+          "Aiper Scuba V3",
+          "Aiper Scuba V3 Ultra",
+          "ECOVACS WINBOT W3 OMNI",
+          "ECOVACS WINBOT W2S OMNI",
+          "ECOVACS WINBOT W2 PRO OMNI",
+          "GarveeLife 5L Countertop Dishwasher",
+          "hOmeLabs 18-inch Built-in Dishwasher"
+        ]
+      },
+      "html_bytes": 110905
+    },
+    {
+      "file": "products/aiper-ecosurfer-s2/index.html",
+      "headings": {
+        "h1": [
+          "Aiper EcoSurfer S2"
+        ],
+        "h2": [
+          "Where Aiper EcoSurfer S2 fits your routine",
+          "Aiper EcoSurfer S2: identity and configuration",
+          "Manufacturer-listed Aiper EcoSurfer S2 details",
+          "Planning daily use of Aiper EcoSurfer S2",
+          "Choose the correct Aiper EcoSurfer S2 version",
+          "Check the Aiper EcoSurfer S2 package",
+          "Reading feedback about Aiper EcoSurfer S2",
+          "Questions about Aiper EcoSurfer S2",
+          "Research context for Aiper EcoSurfer S2",
+          "Alternatives to Aiper EcoSurfer S2",
+          "Buying context for Aiper EcoSurfer S2",
+          "Confirm the Aiper EcoSurfer S2 offer"
+        ],
+        "h3": [
+          "Beatbot iSkim",
+          "Beatbot Sora 10",
+          "Aiper Scuba S1 2026",
+          "Robotic pool skimmer",
+          "Robotic pool cleaner buying guide",
+          "Cordless robotic pool cleaner"
+        ]
+      },
+      "html_bytes": 23530
+    },
+    {
+      "file": "products/aiper-scuba-s1-2026/index.html",
+      "headings": {
+        "h1": [
+          "Aiper Scuba S1 2026"
+        ],
+        "h2": [
+          "Where Aiper Scuba S1 2026 fits your routine",
+          "Aiper Scuba S1 2026: identity and configuration",
+          "Manufacturer-listed Aiper Scuba S1 2026 details",
+          "Planning daily use of Aiper Scuba S1 2026",
+          "Choose the correct Aiper Scuba S1 2026 version",
+          "Check the Aiper Scuba S1 2026 package",
+          "Reading feedback about Aiper Scuba S1 2026",
+          "Questions about Aiper Scuba S1 2026",
+          "Research context for Aiper Scuba S1 2026",
+          "Alternatives to Aiper Scuba S1 2026",
+          "Buying context for Aiper Scuba S1 2026",
+          "Confirm the Aiper Scuba S1 2026 offer"
+        ],
+        "h3": [
+          "Beatbot Sora 10",
+          "Beatbot Sora 30",
+          "Aiper EcoSurfer S2",
+          "Robotic pool cleaner buying guide",
+          "Cordless robotic pool cleaner",
+          "Robotic pool cleaner for inground pools"
+        ]
+      },
+      "html_bytes": 22964
+    },
+    {
+      "file": "products/aiper-scuba-v3/index.html",
+      "headings": {
+        "h1": [
+          "Aiper Scuba V3"
+        ],
+        "h2": [
+          "Where Aiper Scuba V3 fits your routine",
+          "Aiper Scuba V3: identity and configuration",
+          "Manufacturer-listed Aiper Scuba V3 details",
+          "Planning daily use of Aiper Scuba V3",
+          "Choose the correct Aiper Scuba V3 version",
+          "Check the Aiper Scuba V3 package",
+          "Reading feedback about Aiper Scuba V3",
+          "Questions about Aiper Scuba V3",
+          "Research context for Aiper Scuba V3",
+          "Alternatives to Aiper Scuba V3",
+          "Buying context for Aiper Scuba V3",
+          "Confirm the Aiper Scuba V3 offer"
+        ],
+        "h3": [
+          "Beatbot AquaSense 2",
+          "Beatbot Sora 30",
+          "Aiper Scuba S1 2026",
+          "Beatbot vs Aiper",
+          "Robotic pool cleaner buying guide",
+          "Cordless robotic pool cleaner"
+        ]
+      },
+      "html_bytes": 23348
+    },
+    {
+      "file": "products/aiper-scuba-v3-ultra/index.html",
+      "headings": {
+        "h1": [
+          "Aiper Scuba V3 Ultra"
+        ],
+        "h2": [
+          "Where Aiper Scuba V3 Ultra fits your routine",
+          "Aiper Scuba V3 Ultra: identity and configuration",
+          "Manufacturer-listed Aiper Scuba V3 Ultra details",
+          "Planning daily use of Aiper Scuba V3 Ultra",
+          "Choose the correct Aiper Scuba V3 Ultra version",
+          "Check the Aiper Scuba V3 Ultra package",
+          "Reading feedback about Aiper Scuba V3 Ultra",
+          "Questions about Aiper Scuba V3 Ultra",
+          "Research context for Aiper Scuba V3 Ultra",
+          "Alternatives to Aiper Scuba V3 Ultra",
+          "Buying context for Aiper Scuba V3 Ultra",
+          "Confirm the Aiper Scuba V3 Ultra offer"
+        ],
+        "h3": [
+          "Aiper Scuba V3",
+          "Beatbot AquaSense 2",
+          "Beatbot Sora 30",
+          "Robotic pool cleaner buying guide",
+          "Cordless robotic pool cleaner",
+          "Robotic pool cleaner for inground pools"
+        ]
+      },
+      "html_bytes": 24196
+    },
+    {
+      "file": "products/beatbot-aquasense-2/index.html",
+      "headings": {
+        "h1": [
+          "Beatbot AquaSense 2"
+        ],
+        "h2": [
+          "Historical price context for Beatbot AquaSense 2",
+          "Where Beatbot AquaSense 2 fits your routine",
+          "Beatbot AquaSense 2: identity and configuration",
+          "Manufacturer-listed Beatbot AquaSense 2 details",
+          "Planning daily use of Beatbot AquaSense 2",
+          "Choose the correct Beatbot AquaSense 2 version",
+          "Check the Beatbot AquaSense 2 package",
+          "Reading feedback about Beatbot AquaSense 2",
+          "Questions about Beatbot AquaSense 2",
+          "Research context for Beatbot AquaSense 2",
+          "Alternatives to Beatbot AquaSense 2",
+          "Buying context for Beatbot AquaSense 2",
+          "Confirm the Beatbot AquaSense 2 offer"
+        ],
+        "h3": [
+          "Aiper Scuba V3",
+          "Beatbot Sora 30",
+          "Aiper Scuba S1 2026",
+          "Robotic pool cleaner buying guide",
+          "Cordless robotic pool cleaner",
+          "Robotic pool cleaner for inground pools"
+        ]
+      },
+      "html_bytes": 23412
+    },
+    {
+      "file": "products/beatbot-iskim/index.html",
+      "headings": {
+        "h1": [
+          "Beatbot iSkim"
+        ],
+        "h2": [
+          "Historical price context for Beatbot iSkim",
+          "Where Beatbot iSkim fits your routine",
+          "Beatbot iSkim: identity and configuration",
+          "Manufacturer-listed Beatbot iSkim details",
+          "Planning daily use of Beatbot iSkim",
+          "Choose the correct Beatbot iSkim version",
+          "Check the Beatbot iSkim package",
+          "Reading feedback about Beatbot iSkim",
+          "Questions about Beatbot iSkim",
+          "Research context for Beatbot iSkim",
+          "Alternatives to Beatbot iSkim",
+          "Buying context for Beatbot iSkim",
+          "Confirm the Beatbot iSkim offer"
+        ],
+        "h3": [
+          "Aiper EcoSurfer S2",
+          "Beatbot Sora 10",
+          "Aiper Scuba S1 2026",
+          "Robotic pool skimmer",
+          "Robotic pool cleaner buying guide",
+          "Cordless robotic pool cleaner"
+        ]
+      },
+      "html_bytes": 25244
+    },
+    {
+      "file": "products/beatbot-sora-10/index.html",
+      "headings": {
+        "h1": [
+          "Beatbot Sora 10"
+        ],
+        "h2": [
+          "Historical price context for Beatbot Sora 10",
+          "Where Beatbot Sora 10 fits your routine",
+          "Beatbot Sora 10: identity and configuration",
+          "Manufacturer-listed Beatbot Sora 10 details",
+          "Planning daily use of Beatbot Sora 10",
+          "Choose the correct Beatbot Sora 10 version",
+          "Check the Beatbot Sora 10 package",
+          "Reading feedback about Beatbot Sora 10",
+          "Questions about Beatbot Sora 10",
+          "Research context for Beatbot Sora 10",
+          "Alternatives to Beatbot Sora 10",
+          "Buying context for Beatbot Sora 10",
+          "Confirm the Beatbot Sora 10 offer"
+        ],
+        "h3": [
+          "Aiper Scuba S1 2026",
+          "Aiper EcoSurfer S2",
+          "Beatbot iSkim",
+          "Robotic pool cleaner buying guide",
+          "Cordless robotic pool cleaner",
+          "Robotic pool cleaner for inground pools"
+        ]
+      },
+      "html_bytes": 25235
+    },
+    {
+      "file": "products/beatbot-sora-30/index.html",
+      "headings": {
+        "h1": [
+          "Beatbot Sora 30"
+        ],
+        "h2": [
+          "Historical price context for Beatbot Sora 30",
+          "Where Beatbot Sora 30 fits your routine",
+          "Beatbot Sora 30: identity and configuration",
+          "Manufacturer-listed Beatbot Sora 30 details",
+          "Planning daily use of Beatbot Sora 30",
+          "Choose the correct Beatbot Sora 30 version",
+          "Check the Beatbot Sora 30 package",
+          "Reading feedback about Beatbot Sora 30",
+          "Questions about Beatbot Sora 30",
+          "Research context for Beatbot Sora 30",
+          "Alternatives to Beatbot Sora 30",
+          "Buying context for Beatbot Sora 30",
+          "Confirm the Beatbot Sora 30 offer"
+        ],
+        "h3": [
+          "Beatbot AquaSense 2",
+          "Aiper Scuba V3",
+          "Aiper Scuba S1 2026",
+          "Robotic pool cleaner buying guide",
+          "Cordless robotic pool cleaner",
+          "Robotic pool cleaner for inground pools"
+        ]
+      },
+      "html_bytes": 25177
+    },
+    {
+      "file": "products/dreame-a3-awd-1000/index.html",
+      "headings": {
+        "h1": [
+          "Dreame A3 AWD 1000"
+        ],
+        "h2": [
+          "Historical price context for Dreame A3 AWD 1000",
+          "Where Dreame A3 AWD 1000 fits your routine",
+          "Dreame A3 AWD 1000: identity and configuration",
+          "Manufacturer-listed Dreame A3 AWD 1000 details",
+          "Planning daily use of Dreame A3 AWD 1000",
+          "Choose the correct Dreame A3 AWD 1000 version",
+          "Check the Dreame A3 AWD 1000 package",
+          "Reading feedback about Dreame A3 AWD 1000",
+          "Questions about Dreame A3 AWD 1000",
+          "Research context for Dreame A3 AWD 1000",
+          "Alternatives to Dreame A3 AWD 1000",
+          "Buying context for Dreame A3 AWD 1000",
+          "Confirm the Dreame A3 AWD 1000 offer"
+        ],
+        "h3": [
+          "ECOVACS GOAT A2000 LiDAR PRO",
+          "ECOVACS GOAT A2500 RTK",
+          "Dreame A3 AWD Pro 3500",
+          "Robot lawn mower buying guide",
+          "Robot lawn mower for 1 acre",
+          "Robot lawn mower for small yards"
+        ]
+      },
+      "html_bytes": 26482
+    },
+    {
+      "file": "products/dreame-a3-awd-2000/index.html",
+      "headings": {
+        "h1": [
+          "Dreame A3 AWD 2000"
+        ],
+        "h2": [
+          "Historical price context for Dreame A3 AWD 2000",
+          "Where Dreame A3 AWD 2000 fits your routine",
+          "Dreame A3 AWD 2000: identity and configuration",
+          "Manufacturer-listed Dreame A3 AWD 2000 details",
+          "Planning daily use of Dreame A3 AWD 2000",
+          "Choose the correct Dreame A3 AWD 2000 version",
+          "Check the Dreame A3 AWD 2000 package",
+          "Reading feedback about Dreame A3 AWD 2000",
+          "Questions about Dreame A3 AWD 2000",
+          "Research context for Dreame A3 AWD 2000",
+          "Alternatives to Dreame A3 AWD 2000",
+          "Buying context for Dreame A3 AWD 2000",
+          "Confirm the Dreame A3 AWD 2000 offer"
+        ],
+        "h3": [
+          "ECOVACS GOAT A3000 LiDAR PRO",
+          "Dreame A3 AWD Pro 3500",
+          "Dreame A3 AWD 1000",
+          "Robot lawn mower buying guide",
+          "Robot lawn mower for 1 acre",
+          "Robot lawn mower for small yards"
+        ]
+      },
+      "html_bytes": 26581
+    },
+    {
+      "file": "products/dreame-a3-awd-pro-3500/index.html",
+      "headings": {
+        "h1": [
+          "Dreame A3 AWD Pro 3500"
+        ],
+        "h2": [
+          "Historical price context for Dreame A3 AWD Pro 3500",
+          "Where Dreame A3 AWD Pro 3500 fits your routine",
+          "Dreame A3 AWD Pro 3500: identity and configuration",
+          "Manufacturer-listed Dreame A3 AWD Pro 3500 details",
+          "Planning daily use of Dreame A3 AWD Pro 3500",
+          "Choose the correct Dreame A3 AWD Pro 3500 version",
+          "Check the Dreame A3 AWD Pro 3500 package",
+          "Reading feedback about Dreame A3 AWD Pro 3500",
+          "Questions about Dreame A3 AWD Pro 3500",
+          "Research context for Dreame A3 AWD Pro 3500",
+          "Alternatives to Dreame A3 AWD Pro 3500",
+          "Buying context for Dreame A3 AWD Pro 3500",
+          "Confirm the Dreame A3 AWD Pro 3500 offer"
+        ],
+        "h3": [
+          "ECOVACS GOAT A3000 LiDAR PRO",
+          "Dreame A3 AWD 2000",
+          "Dreame A3 AWD 1000",
+          "Dreame A3 AWD Pro capacity versions",
+          "Robot lawn mower buying guide",
+          "Robot lawn mower for 1 acre"
+        ]
+      },
+      "html_bytes": 26706
+    },
+    {
+      "file": "products/dreame-aqua10-ultra-roller-complete/index.html",
+      "headings": {
+        "h1": [
+          "Dreame Aqua10 Ultra Roller Complete"
+        ],
+        "h2": [
+          "Historical price context for Dreame Aqua10 Ultra Roller Complete",
+          "Where Dreame Aqua10 Ultra Roller Complete fits your routine",
+          "Dreame Aqua10 Ultra Roller Complete: identity and configuration",
+          "Manufacturer-listed Dreame Aqua10 Ultra Roller Complete details",
+          "Planning daily use of Dreame Aqua10 Ultra Roller Complete",
+          "Choose the correct Dreame Aqua10 Ultra Roller Complete version",
+          "Check the Dreame Aqua10 Ultra Roller Complete package",
+          "Reading feedback about Dreame Aqua10 Ultra Roller Complete",
+          "Questions about Dreame Aqua10 Ultra Roller Complete",
+          "Research context for Dreame Aqua10 Ultra Roller Complete",
+          "Alternatives to Dreame Aqua10 Ultra Roller Complete",
+          "Buying context for Dreame Aqua10 Ultra Roller Complete",
+          "Confirm the Dreame Aqua10 Ultra Roller Complete offer"
+        ],
+        "h3": [
+          "Roborock Saros 10",
+          "ECOVACS DEEBOT X9 PRO OMNI",
+          "Roborock Saros 10R",
+          "Robot vacuum buying guide",
+          "Robot vacuum and mop",
+          "Robot vacuum for pet hair"
+        ]
+      },
+      "html_bytes": 26565
+    },
+    {
+      "file": "products/dreame-d20-pro-plus/index.html",
+      "headings": {
+        "h1": [
+          "Dreame D20 Pro Plus"
+        ],
+        "h2": [
+          "Historical price context for Dreame D20 Pro Plus",
+          "Where Dreame D20 Pro Plus fits your routine",
+          "Dreame D20 Pro Plus: identity and configuration",
+          "Manufacturer-listed Dreame D20 Pro Plus details",
+          "Planning daily use of Dreame D20 Pro Plus",
+          "Choose the correct Dreame D20 Pro Plus version",
+          "Check the Dreame D20 Pro Plus package",
+          "Reading feedback about Dreame D20 Pro Plus",
+          "Questions about Dreame D20 Pro Plus",
+          "Research context for Dreame D20 Pro Plus",
+          "Alternatives to Dreame D20 Pro Plus",
+          "Buying context for Dreame D20 Pro Plus",
+          "Confirm the Dreame D20 Pro Plus offer"
+        ],
+        "h3": [
+          "Roborock Qrevo MaxV",
+          "Roborock Qrevo Pro",
+          "ECOVACS DEEBOT T50 PRO OMNI",
+          "Robot vacuum buying guide",
+          "Robot vacuum and mop",
+          "Robot vacuum for pet hair"
+        ]
+      },
+      "html_bytes": 26306
+    },
+    {
+      "file": "products/dreame-h14-pro/index.html",
+      "headings": {
+        "h1": [
+          "Dreame H14 Pro"
+        ],
+        "h2": [
+          "Where Dreame H14 Pro fits your routine",
+          "Dreame H14 Pro: identity and configuration",
+          "Manufacturer-listed Dreame H14 Pro details",
+          "Planning daily use of Dreame H14 Pro",
+          "Choose the correct Dreame H14 Pro version",
+          "Check the Dreame H14 Pro package",
+          "Reading feedback about Dreame H14 Pro",
+          "Questions about Dreame H14 Pro",
+          "Research context for Dreame H14 Pro",
+          "Alternatives to Dreame H14 Pro",
+          "Buying context for Dreame H14 Pro",
+          "Confirm the Dreame H14 Pro offer"
+        ],
+        "h3": [
+          "Dreame H15 Pro CarpetFlex",
+          "Dreame H15 Pro",
+          "Roborock F25 XT",
+          "Vacuum mop combo",
+          "Cordless wet dry vacuum",
+          "Steam vacuum cleaner"
+        ]
+      },
+      "html_bytes": 25113
+    },
+    {
+      "file": "products/dreame-h15-pro/index.html",
+      "headings": {
+        "h1": [
+          "Dreame H15 Pro"
+        ],
+        "h2": [
+          "Historical price context for Dreame H15 Pro",
+          "Where Dreame H15 Pro fits your routine",
+          "Dreame H15 Pro: identity and configuration",
+          "Manufacturer-listed Dreame H15 Pro details",
+          "Planning daily use of Dreame H15 Pro",
+          "Choose the correct Dreame H15 Pro version",
+          "Check the Dreame H15 Pro package",
+          "Reading feedback about Dreame H15 Pro",
+          "Questions about Dreame H15 Pro",
+          "Research context for Dreame H15 Pro",
+          "Alternatives to Dreame H15 Pro",
+          "Buying context for Dreame H15 Pro",
+          "Confirm the Dreame H15 Pro offer"
+        ],
+        "h3": [
+          "Roborock F25 XT",
+          "Dreame H14 Pro",
+          "Dreame H15 Pro CarpetFlex",
+          "Vacuum mop combo",
+          "Cordless wet dry vacuum",
+          "Steam vacuum cleaner"
+        ]
+      },
+      "html_bytes": 26603
+    },
+    {
+      "file": "products/dreame-h15-pro-carpetflex/index.html",
+      "headings": {
+        "h1": [
+          "Dreame H15 Pro CarpetFlex"
+        ],
+        "h2": [
+          "Where Dreame H15 Pro CarpetFlex fits your routine",
+          "Dreame H15 Pro CarpetFlex: identity and configuration",
+          "Manufacturer-listed Dreame H15 Pro CarpetFlex details",
+          "Planning daily use of Dreame H15 Pro CarpetFlex",
+          "Choose the correct Dreame H15 Pro CarpetFlex version",
+          "Check the Dreame H15 Pro CarpetFlex package",
+          "Reading feedback about Dreame H15 Pro CarpetFlex",
+          "Questions about Dreame H15 Pro CarpetFlex",
+          "Research context for Dreame H15 Pro CarpetFlex",
+          "Alternatives to Dreame H15 Pro CarpetFlex",
+          "Buying context for Dreame H15 Pro CarpetFlex",
+          "Confirm the Dreame H15 Pro CarpetFlex offer"
+        ],
+        "h3": [
+          "Dreame H14 Pro",
+          "Dreame H15 Pro",
+          "Roborock F25 Combo",
+          "Vacuum mop combo",
+          "Cordless wet dry vacuum",
+          "Steam vacuum cleaner"
+        ]
+      },
+      "html_bytes": 25524
+    },
+    {
+      "file": "products/dreame-l40s-ultra-ae/index.html",
+      "headings": {
+        "h1": [
+          "Dreame L40s Ultra AE"
+        ],
+        "h2": [
+          "Where Dreame L40s Ultra AE fits your routine",
+          "Dreame L40s Ultra AE: identity and configuration",
+          "Manufacturer-listed Dreame L40s Ultra AE details",
+          "Planning daily use of Dreame L40s Ultra AE",
+          "Choose the correct Dreame L40s Ultra AE version",
+          "Check the Dreame L40s Ultra AE package",
+          "Reading feedback about Dreame L40s Ultra AE",
+          "Questions about Dreame L40s Ultra AE",
+          "Research context for Dreame L40s Ultra AE",
+          "Alternatives to Dreame L40s Ultra AE",
+          "Buying context for Dreame L40s Ultra AE",
+          "Confirm the Dreame L40s Ultra AE offer"
+        ],
+        "h3": [
+          "ECOVACS DEEBOT X8 PRO OMNI",
+          "Roborock Qrevo Curv",
+          "Lefant M5 Pro",
+          "Robot vacuum buying guide",
+          "Robot vacuum and mop",
+          "Robot vacuum for pet hair"
+        ]
+      },
+      "html_bytes": 25141
+    },
+    {
+      "file": "products/dreame-l50-ultra/index.html",
+      "headings": {
+        "h1": [
+          "Dreame L50 Ultra"
+        ],
+        "h2": [
+          "Where Dreame L50 Ultra fits your routine",
+          "Dreame L50 Ultra: identity and configuration",
+          "Manufacturer-listed Dreame L50 Ultra details",
+          "Planning daily use of Dreame L50 Ultra",
+          "Choose the correct Dreame L50 Ultra version",
+          "Check the Dreame L50 Ultra package",
+          "Reading feedback about Dreame L50 Ultra",
+          "Questions about Dreame L50 Ultra",
+          "Research context for Dreame L50 Ultra",
+          "Alternatives to Dreame L50 Ultra",
+          "Buying context for Dreame L50 Ultra",
+          "Confirm the Dreame L50 Ultra offer"
+        ],
+        "h3": [
+          "Roborock Saros 10R",
+          "Roborock Saros 10",
+          "Dreame X50 Ultra",
+          "Robot vacuum buying guide",
+          "Robot vacuum and mop",
+          "Robot vacuum for pet hair"
+        ]
+      },
+      "html_bytes": 24952
+    },
+    {
+      "file": "products/dreame-x40-ultra/index.html",
+      "headings": {
+        "h1": [
+          "Dreame X40 Ultra"
+        ],
+        "h2": [
+          "Historical price context for Dreame X40 Ultra",
+          "Where Dreame X40 Ultra fits your routine",
+          "Dreame X40 Ultra: identity and configuration",
+          "Manufacturer-listed Dreame X40 Ultra details",
+          "Planning daily use of Dreame X40 Ultra",
+          "Choose the correct Dreame X40 Ultra version",
+          "Check the Dreame X40 Ultra package",
+          "Reading feedback about Dreame X40 Ultra",
+          "Questions about Dreame X40 Ultra",
+          "Research context for Dreame X40 Ultra",
+          "Alternatives to Dreame X40 Ultra",
+          "Buying context for Dreame X40 Ultra",
+          "Confirm the Dreame X40 Ultra offer"
+        ],
+        "h3": [
+          "Roborock Qrevo Curv",
+          "Lefant M5 Pro",
+          "ECOVACS DEEBOT X8 PRO OMNI",
+          "Robot vacuum buying guide",
+          "Robot vacuum and mop",
+          "Robot vacuum for pet hair"
+        ]
+      },
+      "html_bytes": 25772
+    },
+    {
+      "file": "products/dreame-x50-ultra/index.html",
+      "headings": {
+        "h1": [
+          "Dreame X50 Ultra"
+        ],
+        "h2": [
+          "Historical price context for Dreame X50 Ultra",
+          "Your routine with Dreame X50 Ultra",
+          "Where Dreame X50 Ultra fits your routine",
+          "Dreame X50 Ultra: identity and configuration",
+          "Manufacturer-listed Dreame X50 Ultra details",
+          "Planning daily use of Dreame X50 Ultra",
+          "Choose the correct Dreame X50 Ultra version",
+          "Check the Dreame X50 Ultra package",
+          "Reading feedback about Dreame X50 Ultra",
+          "Questions about Dreame X50 Ultra",
+          "Research context for Dreame X50 Ultra",
+          "Alternatives to Dreame X50 Ultra",
+          "Buying context for Dreame X50 Ultra",
+          "Confirm the Dreame X50 Ultra offer"
+        ],
+        "h3": [
+          "Dreame L50 Ultra",
+          "Roborock Saros 10R",
+          "Roborock Saros 10",
+          "Robot vacuum for pet hair",
+          "Robot vacuum for carpet",
+          "Self emptying robot vacuum"
+        ]
+      },
+      "html_bytes": 27356
+    },
+    {
+      "file": "products/ecovacs-deebot-t50-pro-omni/index.html",
+      "headings": {
+        "h1": [
+          "ECOVACS DEEBOT T50 PRO OMNI"
+        ],
+        "h2": [
+          "Historical price context for ECOVACS DEEBOT T50 PRO OMNI",
+          "Where ECOVACS DEEBOT T50 PRO OMNI fits your routine",
+          "ECOVACS DEEBOT T50 PRO OMNI: identity and configuration",
+          "Manufacturer-listed ECOVACS DEEBOT T50 PRO OMNI details",
+          "Planning daily use of ECOVACS DEEBOT T50 PRO OMNI",
+          "Choose the correct ECOVACS DEEBOT T50 PRO OMNI version",
+          "Check the ECOVACS DEEBOT T50 PRO OMNI package",
+          "Reading feedback about ECOVACS DEEBOT T50 PRO OMNI",
+          "Questions about ECOVACS DEEBOT T50 PRO OMNI",
+          "Research context for ECOVACS DEEBOT T50 PRO OMNI",
+          "Alternatives to ECOVACS DEEBOT T50 PRO OMNI",
+          "Buying context for ECOVACS DEEBOT T50 PRO OMNI",
+          "Confirm the ECOVACS DEEBOT T50 PRO OMNI offer"
+        ],
+        "h3": [
+          "Roborock Qrevo Pro",
+          "Roborock Qrevo MaxV",
+          "Dreame D20 Pro Plus",
+          "Robot vacuum buying guide",
+          "Robot vacuum and mop",
+          "Robot vacuum for pet hair"
+        ]
+      },
+      "html_bytes": 26126
+    },
+    {
+      "file": "products/ecovacs-deebot-x8-pro-omni/index.html",
+      "headings": {
+        "h1": [
+          "ECOVACS DEEBOT X8 PRO OMNI"
+        ],
+        "h2": [
+          "Historical price context for ECOVACS DEEBOT X8 PRO OMNI",
+          "Where ECOVACS DEEBOT X8 PRO OMNI fits your routine",
+          "ECOVACS DEEBOT X8 PRO OMNI: identity and configuration",
+          "Manufacturer-listed ECOVACS DEEBOT X8 PRO OMNI details",
+          "Planning daily use of ECOVACS DEEBOT X8 PRO OMNI",
+          "Choose the correct ECOVACS DEEBOT X8 PRO OMNI version",
+          "Check the ECOVACS DEEBOT X8 PRO OMNI package",
+          "Reading feedback about ECOVACS DEEBOT X8 PRO OMNI",
+          "Questions about ECOVACS DEEBOT X8 PRO OMNI",
+          "Research context for ECOVACS DEEBOT X8 PRO OMNI",
+          "Alternatives to ECOVACS DEEBOT X8 PRO OMNI",
+          "Buying context for ECOVACS DEEBOT X8 PRO OMNI",
+          "Confirm the ECOVACS DEEBOT X8 PRO OMNI offer"
+        ],
+        "h3": [
+          "Roborock Qrevo Curv",
+          "Lefant M5 Pro",
+          "Dreame X40 Ultra",
+          "Roborock vs ECOVACS",
+          "Robot vacuum buying guide",
+          "Robot vacuum and mop"
+        ]
+      },
+      "html_bytes": 25731
+    },
+    {
+      "file": "products/ecovacs-deebot-x9-pro-omni/index.html",
+      "headings": {
+        "h1": [
+          "ECOVACS DEEBOT X9 PRO OMNI"
+        ],
+        "h2": [
+          "Historical price context for ECOVACS DEEBOT X9 PRO OMNI",
+          "Where ECOVACS DEEBOT X9 PRO OMNI fits your routine",
+          "ECOVACS DEEBOT X9 PRO OMNI: identity and configuration",
+          "Manufacturer-listed ECOVACS DEEBOT X9 PRO OMNI details",
+          "Planning daily use of ECOVACS DEEBOT X9 PRO OMNI",
+          "Choose the correct ECOVACS DEEBOT X9 PRO OMNI version",
+          "Check the ECOVACS DEEBOT X9 PRO OMNI package",
+          "Reading feedback about ECOVACS DEEBOT X9 PRO OMNI",
+          "Questions about ECOVACS DEEBOT X9 PRO OMNI",
+          "Research context for ECOVACS DEEBOT X9 PRO OMNI",
+          "Alternatives to ECOVACS DEEBOT X9 PRO OMNI",
+          "Buying context for ECOVACS DEEBOT X9 PRO OMNI",
+          "Confirm the ECOVACS DEEBOT X9 PRO OMNI offer"
+        ],
+        "h3": [
+          "Roborock Saros 10",
+          "Dreame Aqua10 Ultra Roller Complete",
+          "Roborock Saros 10R",
+          "Robot vacuum buying guide",
+          "Robot vacuum and mop",
+          "Robot vacuum for pet hair"
+        ]
+      },
+      "html_bytes": 25706
+    },
+    {
+      "file": "products/ecovacs-goat-a2000-lidar-pro/index.html",
+      "headings": {
+        "h1": [
+          "ECOVACS GOAT A2000 LiDAR PRO"
+        ],
+        "h2": [
+          "Historical price context for ECOVACS GOAT A2000 LiDAR PRO",
+          "Where ECOVACS GOAT A2000 LiDAR PRO fits your routine",
+          "ECOVACS GOAT A2000 LiDAR PRO: identity and configuration",
+          "Manufacturer-listed ECOVACS GOAT A2000 LiDAR PRO details",
+          "Planning daily use of ECOVACS GOAT A2000 LiDAR PRO",
+          "Choose the correct ECOVACS GOAT A2000 LiDAR PRO version",
+          "Check the ECOVACS GOAT A2000 LiDAR PRO package",
+          "Reading feedback about ECOVACS GOAT A2000 LiDAR PRO",
+          "Questions about ECOVACS GOAT A2000 LiDAR PRO",
+          "Research context for ECOVACS GOAT A2000 LiDAR PRO",
+          "Alternatives to ECOVACS GOAT A2000 LiDAR PRO",
+          "Buying context for ECOVACS GOAT A2000 LiDAR PRO",
+          "Confirm the ECOVACS GOAT A2000 LiDAR PRO offer"
+        ],
+        "h3": [
+          "Dreame A3 AWD 1000",
+          "ECOVACS GOAT A2500 RTK",
+          "Dreame A3 AWD Pro 3500",
+          "Robot lawn mower buying guide",
+          "Robot lawn mower for 1 acre",
+          "Robot lawn mower for small yards"
+        ]
+      },
+      "html_bytes": 26058
+    },
+    {
+      "file": "products/ecovacs-goat-a2500-rtk/index.html",
+      "headings": {
+        "h1": [
+          "ECOVACS GOAT A2500 RTK"
+        ],
+        "h2": [
+          "Historical price context for ECOVACS GOAT A2500 RTK",
+          "Where ECOVACS GOAT A2500 RTK fits your routine",
+          "ECOVACS GOAT A2500 RTK: identity and configuration",
+          "Manufacturer-listed ECOVACS GOAT A2500 RTK details",
+          "Planning daily use of ECOVACS GOAT A2500 RTK",
+          "Choose the correct ECOVACS GOAT A2500 RTK version",
+          "Check the ECOVACS GOAT A2500 RTK package",
+          "Reading feedback about ECOVACS GOAT A2500 RTK",
+          "Questions about ECOVACS GOAT A2500 RTK",
+          "Research context for ECOVACS GOAT A2500 RTK",
+          "Alternatives to ECOVACS GOAT A2500 RTK",
+          "Buying context for ECOVACS GOAT A2500 RTK",
+          "Confirm the ECOVACS GOAT A2500 RTK offer"
+        ],
+        "h3": [
+          "Dreame A3 AWD 1000",
+          "ECOVACS GOAT A2000 LiDAR PRO",
+          "Dreame A3 AWD Pro 3500",
+          "Robot lawn mower buying guide",
+          "Robot lawn mower for 1 acre",
+          "Robot lawn mower for small yards"
+        ]
+      },
+      "html_bytes": 26519
+    },
+    {
+      "file": "products/ecovacs-goat-a3000-lidar-pro/index.html",
+      "headings": {
+        "h1": [
+          "ECOVACS GOAT A3000 LiDAR PRO"
+        ],
+        "h2": [
+          "Historical price context for ECOVACS GOAT A3000 LiDAR PRO",
+          "Where ECOVACS GOAT A3000 LiDAR PRO fits your routine",
+          "ECOVACS GOAT A3000 LiDAR PRO: identity and configuration",
+          "Manufacturer-listed ECOVACS GOAT A3000 LiDAR PRO details",
+          "Planning daily use of ECOVACS GOAT A3000 LiDAR PRO",
+          "Choose the correct ECOVACS GOAT A3000 LiDAR PRO version",
+          "Check the ECOVACS GOAT A3000 LiDAR PRO package",
+          "Reading feedback about ECOVACS GOAT A3000 LiDAR PRO",
+          "Questions about ECOVACS GOAT A3000 LiDAR PRO",
+          "Research context for ECOVACS GOAT A3000 LiDAR PRO",
+          "Alternatives to ECOVACS GOAT A3000 LiDAR PRO",
+          "Buying context for ECOVACS GOAT A3000 LiDAR PRO",
+          "Confirm the ECOVACS GOAT A3000 LiDAR PRO offer"
+        ],
+        "h3": [
+          "Dreame A3 AWD Pro 3500",
+          "Dreame A3 AWD 2000",
+          "Dreame A3 AWD 1000",
+          "Robot lawn mower buying guide",
+          "Robot lawn mower for 1 acre",
+          "Robot lawn mower for small yards"
+        ]
+      },
+      "html_bytes": 26182
+    },
+    {
+      "file": "products/ecovacs-goat-o1000-lidar-pro/index.html",
+      "headings": {
+        "h1": [
+          "ECOVACS GOAT O1000 LiDAR PRO"
+        ],
+        "h2": [
+          "Historical price context for ECOVACS GOAT O1000 LiDAR PRO",
+          "Where ECOVACS GOAT O1000 LiDAR PRO fits your routine",
+          "ECOVACS GOAT O1000 LiDAR PRO: identity and configuration",
+          "Manufacturer-listed ECOVACS GOAT O1000 LiDAR PRO details",
+          "Planning daily use of ECOVACS GOAT O1000 LiDAR PRO",
+          "Choose the correct ECOVACS GOAT O1000 LiDAR PRO version",
+          "Check the ECOVACS GOAT O1000 LiDAR PRO package",
+          "Reading feedback about ECOVACS GOAT O1000 LiDAR PRO",
+          "Questions about ECOVACS GOAT O1000 LiDAR PRO",
+          "Research context for ECOVACS GOAT O1000 LiDAR PRO",
+          "Alternatives to ECOVACS GOAT O1000 LiDAR PRO",
+          "Buying context for ECOVACS GOAT O1000 LiDAR PRO",
+          "Confirm the ECOVACS GOAT O1000 LiDAR PRO offer"
+        ],
+        "h3": [
+          "ECOVACS GOAT O1000 RTK",
+          "ECOVACS GOAT A2500 RTK",
+          "Dreame A3 AWD 1000",
+          "Robot lawn mower buying guide",
+          "Robot lawn mower for 1 acre",
+          "Robot lawn mower for small yards"
+        ]
+      },
+      "html_bytes": 26056
+    },
+    {
+      "file": "products/ecovacs-goat-o1000-rtk/index.html",
+      "headings": {
+        "h1": [
+          "ECOVACS GOAT O1000 RTK"
+        ],
+        "h2": [
+          "Historical price context for ECOVACS GOAT O1000 RTK",
+          "Where ECOVACS GOAT O1000 RTK fits your routine",
+          "ECOVACS GOAT O1000 RTK: identity and configuration",
+          "Manufacturer-listed ECOVACS GOAT O1000 RTK details",
+          "Planning daily use of ECOVACS GOAT O1000 RTK",
+          "Choose the correct ECOVACS GOAT O1000 RTK version",
+          "Check the ECOVACS GOAT O1000 RTK package",
+          "Reading feedback about ECOVACS GOAT O1000 RTK",
+          "Questions about ECOVACS GOAT O1000 RTK",
+          "Research context for ECOVACS GOAT O1000 RTK",
+          "Alternatives to ECOVACS GOAT O1000 RTK",
+          "Buying context for ECOVACS GOAT O1000 RTK",
+          "Confirm the ECOVACS GOAT O1000 RTK offer"
+        ],
+        "h3": [
+          "ECOVACS GOAT O1000 LiDAR PRO",
+          "ECOVACS GOAT A2500 RTK",
+          "Dreame A3 AWD 1000",
+          "GOAT O1000 RTK garage compatibility",
+          "Robot lawn mower buying guide",
+          "Robot lawn mower for 1 acre"
+        ]
+      },
+      "html_bytes": 25943
+    },
+    {
+      "file": "products/ecovacs-winbot-w2-pro-omni/index.html",
+      "headings": {
+        "h1": [
+          "ECOVACS WINBOT W2 PRO OMNI"
+        ],
+        "h2": [
+          "Where ECOVACS WINBOT W2 PRO OMNI fits your routine",
+          "ECOVACS WINBOT W2 PRO OMNI: identity and configuration",
+          "Manufacturer-listed ECOVACS WINBOT W2 PRO OMNI details",
+          "Planning daily use of ECOVACS WINBOT W2 PRO OMNI",
+          "Choose the correct ECOVACS WINBOT W2 PRO OMNI version",
+          "Check the ECOVACS WINBOT W2 PRO OMNI package",
+          "Reading feedback about ECOVACS WINBOT W2 PRO OMNI",
+          "Questions about ECOVACS WINBOT W2 PRO OMNI",
+          "Research context for ECOVACS WINBOT W2 PRO OMNI",
+          "Alternatives to ECOVACS WINBOT W2 PRO OMNI",
+          "Buying context for ECOVACS WINBOT W2 PRO OMNI",
+          "Confirm the ECOVACS WINBOT W2 PRO OMNI offer"
+        ],
+        "h3": [
+          "ECOVACS WINBOT W2S OMNI",
+          "ECOVACS WINBOT W3 OMNI",
+          "Window cleaning robot buying guide",
+          "WINBOT W3 OMNI setup",
+          "WINBOT W2S station differences"
+        ]
+      },
+      "html_bytes": 23008
+    },
+    {
+      "file": "products/ecovacs-winbot-w2s-omni/index.html",
+      "headings": {
+        "h1": [
+          "ECOVACS WINBOT W2S OMNI"
+        ],
+        "h2": [
+          "Historical price context for ECOVACS WINBOT W2S OMNI",
+          "Where ECOVACS WINBOT W2S OMNI fits your routine",
+          "ECOVACS WINBOT W2S OMNI: identity and configuration",
+          "Manufacturer-listed ECOVACS WINBOT W2S OMNI details",
+          "Planning daily use of ECOVACS WINBOT W2S OMNI",
+          "Choose the correct ECOVACS WINBOT W2S OMNI version",
+          "Check the ECOVACS WINBOT W2S OMNI package",
+          "Reading feedback about ECOVACS WINBOT W2S OMNI",
+          "Questions about ECOVACS WINBOT W2S OMNI",
+          "Research context for ECOVACS WINBOT W2S OMNI",
+          "Alternatives to ECOVACS WINBOT W2S OMNI",
+          "Buying context for ECOVACS WINBOT W2S OMNI",
+          "Confirm the ECOVACS WINBOT W2S OMNI offer"
+        ],
+        "h3": [
+          "ECOVACS WINBOT W2 PRO OMNI",
+          "ECOVACS WINBOT W3 OMNI",
+          "Window cleaning robot buying guide",
+          "WINBOT W2S station differences",
+          "WINBOT W3 OMNI setup"
+        ]
+      },
+      "html_bytes": 24102
+    },
+    {
+      "file": "products/ecovacs-winbot-w3-omni/index.html",
+      "headings": {
+        "h1": [
+          "ECOVACS WINBOT W3 OMNI"
+        ],
+        "h2": [
+          "Where ECOVACS WINBOT W3 OMNI fits your routine",
+          "ECOVACS WINBOT W3 OMNI: identity and configuration",
+          "Manufacturer-listed ECOVACS WINBOT W3 OMNI details",
+          "Planning daily use of ECOVACS WINBOT W3 OMNI",
+          "Choose the correct ECOVACS WINBOT W3 OMNI version",
+          "Check the ECOVACS WINBOT W3 OMNI package",
+          "Reading feedback about ECOVACS WINBOT W3 OMNI",
+          "Questions about ECOVACS WINBOT W3 OMNI",
+          "Research context for ECOVACS WINBOT W3 OMNI",
+          "Alternatives to ECOVACS WINBOT W3 OMNI",
+          "Buying context for ECOVACS WINBOT W3 OMNI",
+          "Confirm the ECOVACS WINBOT W3 OMNI offer"
+        ],
+        "h3": [
+          "ECOVACS WINBOT W2S OMNI",
+          "ECOVACS WINBOT W2 PRO OMNI",
+          "Window cleaning robot buying guide",
+          "WINBOT W3 OMNI setup",
+          "WINBOT W2S station differences"
+        ]
+      },
+      "html_bytes": 22943
+    },
+    {
+      "file": "products/garveelife-5l-countertop-dishwasher/index.html",
+      "headings": {
+        "h1": [
+          "GarveeLife 5L Countertop Dishwasher"
+        ],
+        "h2": [
+          "Where GarveeLife 5L Countertop Dishwasher fits your routine",
+          "GarveeLife 5L Countertop Dishwasher: identity and configuration",
+          "Manufacturer-listed GarveeLife 5L Countertop Dishwasher details",
+          "Planning daily use of GarveeLife 5L Countertop Dishwasher",
+          "Choose the correct GarveeLife 5L Countertop Dishwasher version",
+          "Check the GarveeLife 5L Countertop Dishwasher package",
+          "Reading feedback about GarveeLife 5L Countertop Dishwasher",
+          "Questions about GarveeLife 5L Countertop Dishwasher",
+          "Research context for GarveeLife 5L Countertop Dishwasher",
+          "Alternatives to GarveeLife 5L Countertop Dishwasher",
+          "Buying context for GarveeLife 5L Countertop Dishwasher",
+          "Confirm the GarveeLife 5L Countertop Dishwasher offer"
+        ],
+        "h3": [
+          "hOmeLabs 18-inch Built-in Dishwasher",
+          "Portable dishwasher",
+          "Countertop dishwasher",
+          "Drawer dishwasher"
+        ]
+      },
+      "html_bytes": 20039
+    },
+    {
+      "file": "products/homelabs-18-inch-built-in-dishwasher/index.html",
+      "headings": {
+        "h1": [
+          "hOmeLabs 18-inch Built-in Dishwasher"
+        ],
+        "h2": [
+          "Where hOmeLabs 18-inch Built-in Dishwasher fits your routine",
+          "hOmeLabs 18-inch Built-in Dishwasher: identity and configuration",
+          "Manufacturer-listed hOmeLabs 18-inch Built-in Dishwasher details",
+          "Planning daily use of hOmeLabs 18-inch Built-in Dishwasher",
+          "Choose the correct hOmeLabs 18-inch Built-in Dishwasher version",
+          "Check the hOmeLabs 18-inch Built-in Dishwasher package",
+          "Reading feedback about hOmeLabs 18-inch Built-in Dishwasher",
+          "Questions about hOmeLabs 18-inch Built-in Dishwasher",
+          "Research context for hOmeLabs 18-inch Built-in Dishwasher",
+          "Alternatives to hOmeLabs 18-inch Built-in Dishwasher",
+          "Buying context for hOmeLabs 18-inch Built-in Dishwasher",
+          "Confirm the hOmeLabs 18-inch Built-in Dishwasher offer"
+        ],
+        "h3": [
+          "GarveeLife 5L Countertop Dishwasher",
+          "Portable dishwasher",
+          "Countertop dishwasher",
+          "Drawer dishwasher"
+        ]
+      },
+      "html_bytes": 22154
+    },
+    {
+      "file": "products/lefant-m5-pro/index.html",
+      "headings": {
+        "h1": [
+          "Lefant M5 Pro"
+        ],
+        "h2": [
+          "Historical price context for Lefant M5 Pro",
+          "Where Lefant M5 Pro fits your routine",
+          "Lefant M5 Pro: identity and configuration",
+          "Manufacturer-listed Lefant M5 Pro details",
+          "Planning daily use of Lefant M5 Pro",
+          "Choose the correct Lefant M5 Pro version",
+          "Check the Lefant M5 Pro package",
+          "Reading feedback about Lefant M5 Pro",
+          "Questions about Lefant M5 Pro",
+          "Research context for Lefant M5 Pro",
+          "Alternatives to Lefant M5 Pro",
+          "Buying context for Lefant M5 Pro",
+          "Confirm the Lefant M5 Pro offer"
+        ],
+        "h3": [
+          "Roborock Qrevo Curv",
+          "Dreame X40 Ultra",
+          "ECOVACS DEEBOT X8 PRO OMNI",
+          "Robot vacuum buying guide",
+          "Robot vacuum and mop",
+          "Robot vacuum for pet hair"
+        ]
+      },
+      "html_bytes": 26088
+    },
+    {
+      "file": "products/midea-2-7-cu-ft-washer-dryer-combo/index.html",
+      "headings": {
+        "h1": [
+          "Midea 2.7 cu. ft. Washer Dryer Combo"
+        ],
+        "h2": [
+          "Historical price context for Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Where Midea 2.7 cu. ft. Washer Dryer Combo fits your routine",
+          "Midea 2.7 cu. ft. Washer Dryer Combo: identity and configuration",
+          "Manufacturer-listed Midea 2.7 cu. ft. Washer Dryer Combo details",
+          "Planning daily use of Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Choose the correct Midea 2.7 cu. ft. Washer Dryer Combo version",
+          "Check the Midea 2.7 cu. ft. Washer Dryer Combo package",
+          "Reading feedback about Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Questions about Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Research context for Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Alternatives to Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Buying context for Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Confirm the Midea 2.7 cu. ft. Washer Dryer Combo offer"
+        ],
+        "h3": [
+          "Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Midea MLTE37N1BWW Electric Dryer",
+          "Midea MLG45N1AWW Gas Dryer",
+          "Washer dryer combo for apartment",
+          "Midea washer dryer combo models",
+          "Washer dryer combo buying guide"
+        ]
+      },
+      "html_bytes": 28109
+    },
+    {
+      "file": "products/midea-4-4-cu-ft-heat-pump-dryer/index.html",
+      "headings": {
+        "h1": [
+          "Midea 4.4 cu. ft. Heat Pump Dryer"
+        ],
+        "h2": [
+          "Historical price context for Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Where Midea 4.4 cu. ft. Heat Pump Dryer fits your routine",
+          "Midea 4.4 cu. ft. Heat Pump Dryer: identity and configuration",
+          "Manufacturer-listed Midea 4.4 cu. ft. Heat Pump Dryer details",
+          "Planning daily use of Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Choose the correct Midea 4.4 cu. ft. Heat Pump Dryer version",
+          "Check the Midea 4.4 cu. ft. Heat Pump Dryer package",
+          "Reading feedback about Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Questions about Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Research context for Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Alternatives to Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Buying context for Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Confirm the Midea 4.4 cu. ft. Heat Pump Dryer offer"
+        ],
+        "h3": [
+          "Midea MLTE37N1BWW Electric Dryer",
+          "Midea MLG45N1AWW Gas Dryer",
+          "Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Compact washer and dryer",
+          "Heat pump dryer vs vented dryer",
+          "Washer dryer combo buying guide"
+        ]
+      },
+      "html_bytes": 26040
+    },
+    {
+      "file": "products/midea-mlg45n1aww-gas-dryer/index.html",
+      "headings": {
+        "h1": [
+          "Midea MLG45N1AWW Gas Dryer"
+        ],
+        "h2": [
+          "Historical price context for Midea MLG45N1AWW Gas Dryer",
+          "Where Midea MLG45N1AWW Gas Dryer fits your routine",
+          "Midea MLG45N1AWW Gas Dryer: identity and configuration",
+          "Manufacturer-listed Midea MLG45N1AWW Gas Dryer details",
+          "Planning daily use of Midea MLG45N1AWW Gas Dryer",
+          "Choose the correct Midea MLG45N1AWW Gas Dryer version",
+          "Check the Midea MLG45N1AWW Gas Dryer package",
+          "Reading feedback about Midea MLG45N1AWW Gas Dryer",
+          "Questions about Midea MLG45N1AWW Gas Dryer",
+          "Research context for Midea MLG45N1AWW Gas Dryer",
+          "Alternatives to Midea MLG45N1AWW Gas Dryer",
+          "Buying context for Midea MLG45N1AWW Gas Dryer",
+          "Confirm the Midea MLG45N1AWW Gas Dryer offer"
+        ],
+        "h3": [
+          "Midea MLTE37N1BWW Electric Dryer",
+          "Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Washer dryer combo buying guide",
+          "Ventless washer dryer combo",
+          "Heat pump dryer"
+        ]
+      },
+      "html_bytes": 27619
+    },
+    {
+      "file": "products/midea-mlh25n7bww-washer/index.html",
+      "headings": {
+        "h1": [
+          "Midea MLH25N7BWW Washer"
+        ],
+        "h2": [
+          "Historical price context for Midea MLH25N7BWW Washer",
+          "Where Midea MLH25N7BWW Washer fits your routine",
+          "Midea MLH25N7BWW Washer: identity and configuration",
+          "Manufacturer-listed Midea MLH25N7BWW Washer details",
+          "Planning daily use of Midea MLH25N7BWW Washer",
+          "Choose the correct Midea MLH25N7BWW Washer version",
+          "Check the Midea MLH25N7BWW Washer package",
+          "Reading feedback about Midea MLH25N7BWW Washer",
+          "Questions about Midea MLH25N7BWW Washer",
+          "Research context for Midea MLH25N7BWW Washer",
+          "Alternatives to Midea MLH25N7BWW Washer",
+          "Buying context for Midea MLH25N7BWW Washer",
+          "Confirm the Midea MLH25N7BWW Washer offer"
+        ],
+        "h3": [
+          "Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Midea MLTE37N1BWW Electric Dryer",
+          "Compact washer and dryer",
+          "Washer dryer combo buying guide",
+          "Ventless washer dryer combo"
+        ]
+      },
+      "html_bytes": 27172
+    },
+    {
+      "file": "products/midea-mlte37n1bww-electric-dryer/index.html",
+      "headings": {
+        "h1": [
+          "Midea MLTE37N1BWW Electric Dryer"
+        ],
+        "h2": [
+          "Historical price context for Midea MLTE37N1BWW Electric Dryer",
+          "Where Midea MLTE37N1BWW Electric Dryer fits your routine",
+          "Midea MLTE37N1BWW Electric Dryer: identity and configuration",
+          "Manufacturer-listed Midea MLTE37N1BWW Electric Dryer details",
+          "Planning daily use of Midea MLTE37N1BWW Electric Dryer",
+          "Choose the correct Midea MLTE37N1BWW Electric Dryer version",
+          "Check the Midea MLTE37N1BWW Electric Dryer package",
+          "Reading feedback about Midea MLTE37N1BWW Electric Dryer",
+          "Questions about Midea MLTE37N1BWW Electric Dryer",
+          "Research context for Midea MLTE37N1BWW Electric Dryer",
+          "Alternatives to Midea MLTE37N1BWW Electric Dryer",
+          "Buying context for Midea MLTE37N1BWW Electric Dryer",
+          "Confirm the Midea MLTE37N1BWW Electric Dryer offer"
+        ],
+        "h3": [
+          "Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Midea MLG45N1AWW Gas Dryer",
+          "Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Heat pump dryer vs vented dryer",
+          "Washer dryer combo buying guide",
+          "Ventless washer dryer combo"
+        ]
+      },
+      "html_bytes": 27737
+    },
+    {
+      "file": "products/midea-mltg37n1bww-gas-dryer/index.html",
+      "headings": {
+        "h1": [
+          "Midea MLTG37N1BWW Gas Dryer"
+        ],
+        "h2": [
+          "Historical price context for Midea MLTG37N1BWW Gas Dryer",
+          "Where Midea MLTG37N1BWW Gas Dryer fits your routine",
+          "Midea MLTG37N1BWW Gas Dryer: identity and configuration",
+          "Manufacturer-listed Midea MLTG37N1BWW Gas Dryer details",
+          "Planning daily use of Midea MLTG37N1BWW Gas Dryer",
+          "Choose the correct Midea MLTG37N1BWW Gas Dryer version",
+          "Check the Midea MLTG37N1BWW Gas Dryer package",
+          "Reading feedback about Midea MLTG37N1BWW Gas Dryer",
+          "Questions about Midea MLTG37N1BWW Gas Dryer",
+          "Research context for Midea MLTG37N1BWW Gas Dryer",
+          "Alternatives to Midea MLTG37N1BWW Gas Dryer",
+          "Buying context for Midea MLTG37N1BWW Gas Dryer",
+          "Confirm the Midea MLTG37N1BWW Gas Dryer offer"
+        ],
+        "h3": [
+          "Midea MLTW37A1BWW Washer",
+          "Midea MLG45N1AWW Gas Dryer",
+          "Midea MLTE37N1BWW Electric Dryer",
+          "Washer dryer combo buying guide",
+          "Ventless washer dryer combo",
+          "Heat pump dryer"
+        ]
+      },
+      "html_bytes": 26791
+    },
+    {
+      "file": "products/midea-mltw37a1bww-washer/index.html",
+      "headings": {
+        "h1": [
+          "Midea MLTW37A1BWW Washer"
+        ],
+        "h2": [
+          "Historical price context for Midea MLTW37A1BWW Washer",
+          "Where Midea MLTW37A1BWW Washer fits your routine",
+          "Midea MLTW37A1BWW Washer: identity and configuration",
+          "Manufacturer-listed Midea MLTW37A1BWW Washer details",
+          "Planning daily use of Midea MLTW37A1BWW Washer",
+          "Choose the correct Midea MLTW37A1BWW Washer version",
+          "Check the Midea MLTW37A1BWW Washer package",
+          "Reading feedback about Midea MLTW37A1BWW Washer",
+          "Questions about Midea MLTW37A1BWW Washer",
+          "Research context for Midea MLTW37A1BWW Washer",
+          "Alternatives to Midea MLTW37A1BWW Washer",
+          "Buying context for Midea MLTW37A1BWW Washer",
+          "Confirm the Midea MLTW37A1BWW Washer offer"
+        ],
+        "h3": [
+          "Midea MLTG37N1BWW Gas Dryer",
+          "Midea MLG45N1AWW Gas Dryer",
+          "Midea MLTE37N1BWW Electric Dryer",
+          "Washer dryer combo buying guide",
+          "Ventless washer dryer combo",
+          "Heat pump dryer"
+        ]
+      },
+      "html_bytes": 26671
+    },
+    {
+      "file": "products/roborock-f25-combo/index.html",
+      "headings": {
+        "h1": [
+          "Roborock F25 Combo"
+        ],
+        "h2": [
+          "Historical price context for Roborock F25 Combo",
+          "Where Roborock F25 Combo fits your routine",
+          "Roborock F25 Combo: identity and configuration",
+          "Manufacturer-listed Roborock F25 Combo details",
+          "Planning daily use of Roborock F25 Combo",
+          "Choose the correct Roborock F25 Combo version",
+          "Check the Roborock F25 Combo package",
+          "Reading feedback about Roborock F25 Combo",
+          "Questions about Roborock F25 Combo",
+          "Research context for Roborock F25 Combo",
+          "Alternatives to Roborock F25 Combo",
+          "Buying context for Roborock F25 Combo",
+          "Confirm the Roborock F25 Combo offer"
+        ],
+        "h3": [
+          "Dreame H15 Pro CarpetFlex",
+          "Dreame H14 Pro",
+          "Dreame H15 Pro",
+          "Vacuum mop combo",
+          "Cordless wet dry vacuum",
+          "Steam vacuum cleaner"
+        ]
+      },
+      "html_bytes": 26361
+    },
+    {
+      "file": "products/roborock-f25-ultra/index.html",
+      "headings": {
+        "h1": [
+          "Roborock F25 Ultra"
+        ],
+        "h2": [
+          "Historical price context for Roborock F25 Ultra",
+          "Where Roborock F25 Ultra fits your routine",
+          "Roborock F25 Ultra: identity and configuration",
+          "Manufacturer-listed Roborock F25 Ultra details",
+          "Planning daily use of Roborock F25 Ultra",
+          "Choose the correct Roborock F25 Ultra version",
+          "Check the Roborock F25 Ultra package",
+          "Reading feedback about Roborock F25 Ultra",
+          "Questions about Roborock F25 Ultra",
+          "Research context for Roborock F25 Ultra",
+          "Alternatives to Roborock F25 Ultra",
+          "Buying context for Roborock F25 Ultra",
+          "Confirm the Roborock F25 Ultra offer"
+        ],
+        "h3": [
+          "Roborock F25 XT",
+          "Dreame H15 Pro",
+          "Dreame H14 Pro",
+          "Steam vacuum cleaner",
+          "Vacuum mop combo",
+          "Cordless wet dry vacuum"
+        ]
+      },
+      "html_bytes": 26205
+    },
+    {
+      "file": "products/roborock-f25-xt/index.html",
+      "headings": {
+        "h1": [
+          "Roborock F25 XT"
+        ],
+        "h2": [
+          "Historical price context for Roborock F25 XT",
+          "Where Roborock F25 XT fits your routine",
+          "Roborock F25 XT: identity and configuration",
+          "Manufacturer-listed Roborock F25 XT details",
+          "Planning daily use of Roborock F25 XT",
+          "Choose the correct Roborock F25 XT version",
+          "Check the Roborock F25 XT package",
+          "Reading feedback about Roborock F25 XT",
+          "Questions about Roborock F25 XT",
+          "Research context for Roborock F25 XT",
+          "Alternatives to Roborock F25 XT",
+          "Buying context for Roborock F25 XT",
+          "Confirm the Roborock F25 XT offer"
+        ],
+        "h3": [
+          "Dreame H15 Pro",
+          "Dreame H14 Pro",
+          "Dreame H15 Pro CarpetFlex",
+          "Vacuum mop combo",
+          "Cordless wet dry vacuum",
+          "Steam vacuum cleaner"
+        ]
+      },
+      "html_bytes": 26498
+    },
+    {
+      "file": "products/roborock-qrevo-curv/index.html",
+      "headings": {
+        "h1": [
+          "Roborock Qrevo Curv"
+        ],
+        "h2": [
+          "Historical price context for Roborock Qrevo Curv",
+          "Where Roborock Qrevo Curv fits your routine",
+          "Roborock Qrevo Curv: identity and configuration",
+          "Manufacturer-listed Roborock Qrevo Curv details",
+          "Planning daily use of Roborock Qrevo Curv",
+          "Choose the correct Roborock Qrevo Curv version",
+          "Check the Roborock Qrevo Curv package",
+          "Reading feedback about Roborock Qrevo Curv",
+          "Questions about Roborock Qrevo Curv",
+          "Research context for Roborock Qrevo Curv",
+          "Alternatives to Roborock Qrevo Curv",
+          "Buying context for Roborock Qrevo Curv",
+          "Confirm the Roborock Qrevo Curv offer"
+        ],
+        "h3": [
+          "Lefant M5 Pro",
+          "Dreame X40 Ultra",
+          "ECOVACS DEEBOT X8 PRO OMNI",
+          "Robot vacuum buying guide",
+          "Robot vacuum and mop",
+          "Robot vacuum for pet hair"
+        ]
+      },
+      "html_bytes": 26169
+    },
+    {
+      "file": "products/roborock-qrevo-maxv/index.html",
+      "headings": {
+        "h1": [
+          "Roborock Qrevo MaxV"
+        ],
+        "h2": [
+          "Where Roborock Qrevo MaxV fits your routine",
+          "Roborock Qrevo MaxV: identity and configuration",
+          "Manufacturer-listed Roborock Qrevo MaxV details",
+          "Planning daily use of Roborock Qrevo MaxV",
+          "Choose the correct Roborock Qrevo MaxV version",
+          "Check the Roborock Qrevo MaxV package",
+          "Reading feedback about Roborock Qrevo MaxV",
+          "Questions about Roborock Qrevo MaxV",
+          "Research context for Roborock Qrevo MaxV",
+          "Alternatives to Roborock Qrevo MaxV",
+          "Buying context for Roborock Qrevo MaxV",
+          "Confirm the Roborock Qrevo MaxV offer"
+        ],
+        "h3": [
+          "Dreame D20 Pro Plus",
+          "Roborock Qrevo Pro",
+          "ECOVACS DEEBOT T50 PRO OMNI",
+          "Robot vacuum buying guide",
+          "Robot vacuum and mop",
+          "Robot vacuum for pet hair"
+        ]
+      },
+      "html_bytes": 24667
+    },
+    {
+      "file": "products/roborock-qrevo-pro/index.html",
+      "headings": {
+        "h1": [
+          "Roborock Qrevo Pro"
+        ],
+        "h2": [
+          "Historical price context for Roborock Qrevo Pro",
+          "Where Roborock Qrevo Pro fits your routine",
+          "Roborock Qrevo Pro: identity and configuration",
+          "Manufacturer-listed Roborock Qrevo Pro details",
+          "Planning daily use of Roborock Qrevo Pro",
+          "Choose the correct Roborock Qrevo Pro version",
+          "Check the Roborock Qrevo Pro package",
+          "Reading feedback about Roborock Qrevo Pro",
+          "Questions about Roborock Qrevo Pro",
+          "Research context for Roborock Qrevo Pro",
+          "Alternatives to Roborock Qrevo Pro",
+          "Buying context for Roborock Qrevo Pro",
+          "Confirm the Roborock Qrevo Pro offer"
+        ],
+        "h3": [
+          "ECOVACS DEEBOT T50 PRO OMNI",
+          "Roborock Qrevo MaxV",
+          "Dreame D20 Pro Plus",
+          "Robot vacuum buying guide",
+          "Robot vacuum and mop",
+          "Robot vacuum for pet hair"
+        ]
+      },
+      "html_bytes": 26304
+    },
+    {
+      "file": "products/roborock-qrevo-slim/index.html",
+      "headings": {
+        "h1": [
+          "Roborock Qrevo Slim"
+        ],
+        "h2": [
+          "Historical price context for Roborock Qrevo Slim",
+          "Where Roborock Qrevo Slim fits your routine",
+          "Roborock Qrevo Slim: identity and configuration",
+          "Manufacturer-listed Roborock Qrevo Slim details",
+          "Planning daily use of Roborock Qrevo Slim",
+          "Choose the correct Roborock Qrevo Slim version",
+          "Check the Roborock Qrevo Slim package",
+          "Reading feedback about Roborock Qrevo Slim",
+          "Questions about Roborock Qrevo Slim",
+          "Research context for Roborock Qrevo Slim",
+          "Alternatives to Roborock Qrevo Slim",
+          "Buying context for Roborock Qrevo Slim",
+          "Confirm the Roborock Qrevo Slim offer"
+        ],
+        "h3": [
+          "Dreame X50 Ultra",
+          "Dreame L50 Ultra",
+          "Roborock Saros 10R",
+          "Robot vacuum buying guide",
+          "Robot vacuum and mop",
+          "Robot vacuum for pet hair"
+        ]
+      },
+      "html_bytes": 25782
+    },
+    {
+      "file": "products/roborock-saros-10/index.html",
+      "headings": {
+        "h1": [
+          "Roborock Saros 10"
+        ],
+        "h2": [
+          "Where Roborock Saros 10 fits your routine",
+          "Roborock Saros 10: identity and configuration",
+          "Manufacturer-listed Roborock Saros 10 details",
+          "Planning daily use of Roborock Saros 10",
+          "Choose the correct Roborock Saros 10 version",
+          "Check the Roborock Saros 10 package",
+          "Reading feedback about Roborock Saros 10",
+          "Questions about Roborock Saros 10",
+          "Research context for Roborock Saros 10",
+          "Alternatives to Roborock Saros 10",
+          "Buying context for Roborock Saros 10",
+          "Confirm the Roborock Saros 10 offer"
+        ],
+        "h3": [
+          "Dreame Aqua10 Ultra Roller Complete",
+          "ECOVACS DEEBOT X9 PRO OMNI",
+          "Roborock Saros 10R",
+          "Robot vacuum buying guide",
+          "Robot vacuum and mop",
+          "Robot vacuum for pet hair"
+        ]
+      },
+      "html_bytes": 24829
+    },
+    {
+      "file": "products/roborock-saros-10r/index.html",
+      "headings": {
+        "h1": [
+          "Roborock Saros 10R"
+        ],
+        "h2": [
+          "Historical price context for Roborock Saros 10R",
+          "Planning a home for Saros 10R",
+          "Your routine with Roborock Saros 10R",
+          "Where Roborock Saros 10R fits your routine",
+          "Roborock Saros 10R: identity and configuration",
+          "Manufacturer-listed Roborock Saros 10R details",
+          "Planning daily use of Roborock Saros 10R",
+          "Choose the correct Roborock Saros 10R version",
+          "Check the Roborock Saros 10R package",
+          "Reading feedback about Roborock Saros 10R",
+          "Questions about Roborock Saros 10R",
+          "Research context for Roborock Saros 10R",
+          "Alternatives to Roborock Saros 10R",
+          "Buying context for Roborock Saros 10R",
+          "Confirm the Roborock Saros 10R offer"
+        ],
+        "h3": [
+          "Roborock Saros 10",
+          "Dreame Aqua10 Ultra Roller Complete",
+          "ECOVACS DEEBOT X9 PRO OMNI",
+          "Robot vacuum for pet hair",
+          "Robot vacuum for carpet",
+          "Self emptying robot vacuum"
+        ]
+      },
+      "html_bytes": 27724
+    },
+    {
+      "file": "categories/dishes/index.html",
+      "headings": {
+        "h1": [
+          "Dishwasher guides"
+        ],
+        "h2": [
+          "Dishwasher fit checks",
+          "Dishwasher buying questions",
+          "Life with a dishwasher",
+          "Dishwasher model profiles"
+        ],
+        "h3": [
+          "Portable dishwasher",
+          "Countertop dishwasher",
+          "Drawer dishwasher",
+          "Built in dishwasher buying guide",
+          "GarveeLife 5L Countertop Dishwasher",
+          "hOmeLabs 18-inch Built-in Dishwasher"
+        ]
+      },
+      "html_bytes": 19567
+    },
+    {
+      "file": "categories/floors/index.html",
+      "headings": {
+        "h1": [
+          "Wet dry vacuum guides"
+        ],
+        "h2": [
+          "Wet dry vacuum fit checks",
+          "Wet dry vacuum buying questions",
+          "Life with a wet dry vacuum",
+          "Wet dry vacuum model profiles"
+        ],
+        "h3": [
+          "Vacuum mop combo",
+          "Cordless wet dry vacuum",
+          "Steam vacuum cleaner",
+          "Carpet cleaner machine buying guide",
+          "Carpet cleaner for pets",
+          "Tineco vacuum mop models",
+          "Wet dry vacuum vs steam mop",
+          "Dreame H15 Pro",
+          "Dreame H14 Pro",
+          "Dreame H15 Pro CarpetFlex",
+          "Roborock F25 Combo",
+          "Roborock F25 Ultra",
+          "Roborock F25 XT"
+        ]
+      },
+      "html_bytes": 29559
+    },
+    {
+      "file": "categories/laundry/index.html",
+      "headings": {
+        "h1": [
+          "Washer and dryer guides"
+        ],
+        "h2": [
+          "Washer and dryer fit checks",
+          "Washer and dryer buying questions",
+          "Life with a washer and dryer",
+          "Washer and dryer model profiles"
+        ],
+        "h3": [
+          "Washer dryer combo buying guide",
+          "Ventless washer dryer combo",
+          "Heat pump dryer",
+          "Compact washer and dryer",
+          "Washer dryer combo for apartment",
+          "Washer dryer combo vs separate",
+          "Heat pump dryer vs vented dryer",
+          "Midea washer dryer combo models",
+          "Midea MLH25N7BWW Washer",
+          "Midea MLTW37A1BWW Washer",
+          "Midea MLTE37N1BWW Electric Dryer",
+          "Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Midea MLTG37N1BWW Gas Dryer",
+          "Midea MLG45N1AWW Gas Dryer",
+          "Midea 4.4 cu. ft. Heat Pump Dryer"
+        ]
+      },
+      "html_bytes": 33853
+    },
+    {
+      "file": "categories/lawns/index.html",
+      "headings": {
+        "h1": [
+          "Robot lawn mower guides"
+        ],
+        "h2": [
+          "Robot lawn mower fit checks",
+          "Robot lawn mower buying questions",
+          "Life with a robot lawn mower",
+          "Robot lawn mower model profiles"
+        ],
+        "h3": [
+          "Robot lawn mower buying guide",
+          "Robot lawn mower for 1 acre",
+          "Robot lawn mower for small yards",
+          "Robot lawn mower for hills",
+          "Robot lawn mower without perimeter wire",
+          "GOAT O1000 RTK garage compatibility",
+          "Dreame A3 AWD Pro capacity versions",
+          "Mammotion LUBA 3 AWD buying guide",
+          "Dreame A3 AWD Pro 3500",
+          "Dreame A3 AWD 1000",
+          "Dreame A3 AWD 2000",
+          "ECOVACS GOAT O1000 LiDAR PRO",
+          "ECOVACS GOAT O1000 RTK",
+          "ECOVACS GOAT A2000 LiDAR PRO",
+          "ECOVACS GOAT A3000 LiDAR PRO",
+          "ECOVACS GOAT A2500 RTK"
+        ]
+      },
+      "html_bytes": 34561
+    },
+    {
+      "file": "categories/pools/index.html",
+      "headings": {
+        "h1": [
+          "Robotic pool cleaner guides"
+        ],
+        "h2": [
+          "Robotic pool cleaner fit checks",
+          "Robotic pool cleaner buying questions",
+          "Life with a robotic pool cleaner",
+          "Robotic pool cleaner model profiles"
+        ],
+        "h3": [
+          "Robotic pool cleaner buying guide",
+          "Cordless robotic pool cleaner",
+          "Robotic pool cleaner for inground pools",
+          "Robotic pool cleaner for above ground pools",
+          "Robotic pool skimmer",
+          "Beatbot vs Aiper",
+          "Beatbot vs Dolphin",
+          "Robotic pool cleaner vs suction cleaner",
+          "Beatbot Sora 10",
+          "Beatbot Sora 30",
+          "Beatbot AquaSense 2",
+          "Beatbot iSkim",
+          "Aiper EcoSurfer S2",
+          "Aiper Scuba S1 2026",
+          "Aiper Scuba V3",
+          "Aiper Scuba V3 Ultra"
+        ]
+      },
+      "html_bytes": 32725
+    },
+    {
+      "file": "categories/robots/index.html",
+      "headings": {
+        "h1": [
+          "Robot vacuum guides"
+        ],
+        "h2": [
+          "Robot vacuum fit checks",
+          "Robot vacuum buying questions",
+          "Life with a robot vacuum",
+          "Robot vacuum model profiles"
+        ],
+        "h3": [
+          "Robot vacuum buying guide",
+          "Robot vacuum and mop",
+          "Robot vacuum for pet hair",
+          "Robot vacuum for carpet",
+          "Robot vacuum for hardwood floors",
+          "Self emptying robot vacuum",
+          "Robot vacuum obstacle avoidance",
+          "Roborock vs Dreame",
+          "Roborock vs ECOVACS",
+          "Roborock Saros 10R clearance",
+          "Dreame X50 Ultra maintenance",
+          "Robot vacuum not charging",
+          "Roborock Saros 10R",
+          "Roborock Saros 10",
+          "Roborock Qrevo Curv",
+          "Roborock Qrevo MaxV",
+          "Roborock Qrevo Pro",
+          "Roborock Qrevo Slim",
+          "Dreame X50 Ultra",
+          "Dreame X40 Ultra",
+          "Dreame L50 Ultra",
+          "Dreame L40s Ultra AE",
+          "Dreame D20 Pro Plus",
+          "Dreame Aqua10 Ultra Roller Complete",
+          "ECOVACS DEEBOT X8 PRO OMNI",
+          "ECOVACS DEEBOT X9 PRO OMNI",
+          "ECOVACS DEEBOT T50 PRO OMNI",
+          "Lefant M5 Pro"
+        ]
+      },
+      "html_bytes": 52372
+    },
+    {
+      "file": "categories/windows/index.html",
+      "headings": {
+        "h1": [
+          "Window cleaning robot guides"
+        ],
+        "h2": [
+          "Window cleaning robot fit checks",
+          "Window cleaning robot buying questions",
+          "Life with a window cleaning robot",
+          "Window cleaning robot model profiles"
+        ],
+        "h3": [
+          "Window cleaning robot buying guide",
+          "WINBOT W3 OMNI setup",
+          "WINBOT W2S station differences",
+          "ECOVACS WINBOT W3 OMNI",
+          "ECOVACS WINBOT W2S OMNI",
+          "ECOVACS WINBOT W2 PRO OMNI"
+        ]
+      },
+      "html_bytes": 20560
+    },
+    {
+      "file": "blog/beatbot-vs-aiper/index.html",
+      "headings": {
+        "h1": [
+          "Beatbot vs Aiper"
+        ],
+        "h2": [
+          "Beatbot vs Aiper: start here",
+          "Compare Beatbot and Aiper models doing the same task",
+          "Check Beatbot and Aiper pool coverage and filtration",
+          "Compare Beatbot and Aiper charging and retrieval",
+          "Choose Beatbot or Aiper around your pool's constraints",
+          "Sources for Beatbot vs Aiper",
+          "Model profiles for Beatbot vs Aiper",
+          "Related guides for Beatbot vs Aiper"
+        ],
+        "h3": [
+          "Beatbot AquaSense 2",
+          "Aiper Scuba V3",
+          "Robotic pool cleaner buying guide",
+          "Cordless robotic pool cleaner",
+          "Beatbot vs Dolphin"
+        ]
+      },
+      "html_bytes": 20547
+    },
+    {
+      "file": "blog/beatbot-vs-dolphin/index.html",
+      "headings": {
+        "h1": [
+          "Beatbot vs Dolphin"
+        ],
+        "h2": [
+          "Beatbot vs Dolphin: start here",
+          "Choose comparable Beatbot and Dolphin models",
+          "Compare Beatbot and Dolphin cordless and corded routines",
+          "Compare Beatbot and Dolphin filtration and retrieval",
+          "Choose a Beatbot or Dolphin ownership routine for your pool",
+          "Sources for Beatbot vs Dolphin",
+          "Model profiles for Beatbot vs Dolphin",
+          "Related guides for Beatbot vs Dolphin"
+        ],
+        "h3": [
+          "Beatbot AquaSense 2",
+          "Cordless robotic pool cleaner",
+          "Beatbot vs Aiper",
+          "Robotic pool cleaner vs suction cleaner"
+        ]
+      },
+      "html_bytes": 19235
+    },
+    {
+      "file": "blog/best-carpet-cleaner-for-pets/index.html",
+      "headings": {
+        "h1": [
+          "Carpet cleaner for pets"
+        ],
+        "h2": [
+          "Carpet cleaner for pets: start here",
+          "Choose pet-mess carpet extraction for the affected material",
+          "Separate pet-stain extraction from ordinary carpet vacuuming",
+          "Plan tank and tool cleanup after pet messes",
+          "Evaluate a pet carpet cleaner against recurring household tasks",
+          "Sources for carpet cleaner for pets",
+          "Related guides for carpet cleaner for pets"
+        ],
+        "h3": [
+          "Carpet cleaner machine buying guide",
+          "Robot vacuum for pet hair",
+          "Wet dry vacuum vs steam mop"
+        ]
+      },
+      "html_bytes": 17826
+    },
+    {
+      "file": "blog/best-carpet-cleaner-machine/index.html",
+      "headings": {
+        "h1": [
+          "Carpet cleaner machine buying guide"
+        ],
+        "h2": [
+          "Carpet cleaner machine buying guide: start here",
+          "Choose a carpet cleaner for the area and type of mess",
+          "Check carpet and upholstery compatibility before extraction",
+          "Plan carpet-cleaner water handling, drying and storage",
+          "Compare carpet cleaning machines without borrowing vacuum claims",
+          "Sources for carpet cleaner machine buying guide",
+          "Related guides for carpet cleaner machine buying guide"
+        ],
+        "h3": [
+          "Carpet cleaner for pets",
+          "Steam vacuum cleaner",
+          "Cordless wet dry vacuum"
+        ]
+      },
+      "html_bytes": 18006
+    },
+    {
+      "file": "blog/best-robot-lawn-mower/index.html",
+      "headings": {
+        "h1": [
+          "Robot lawn mower buying guide"
+        ],
+        "h2": [
+          "Robot lawn mower buying guide: start here",
+          "Map the area a robot lawn mower must reach",
+          "Choose robot mower navigation for the difficult yard areas",
+          "Allow working time beyond the rated lawn area",
+          "Plan border finishing after the robot mower",
+          "Sources for robot lawn mower buying guide",
+          "Related guides for robot lawn mower buying guide"
+        ],
+        "h3": [
+          "Robot lawn mower for 1 acre",
+          "Robot lawn mower for hills",
+          "Robot lawn mower without perimeter wire"
+        ]
+      },
+      "html_bytes": 17265
+    },
+    {
+      "file": "blog/best-robot-lawn-mower-for-1-acre/index.html",
+      "headings": {
+        "h1": [
+          "Robot lawn mower for 1 acre"
+        ],
+        "h2": [
+          "Robot lawn mower for 1 acre: start here",
+          "Measure the mowable grass on a one-acre property",
+          "Check charging and mowing time for a one-acre schedule",
+          "Keep robot mower capacity variants separate",
+          "Compare robot mower upkeep across a one-acre property",
+          "Sources for robot lawn mower for 1 acre",
+          "Related guides for robot lawn mower for 1 acre"
+        ],
+        "h3": [
+          "Robot lawn mower buying guide",
+          "Robot lawn mower for hills",
+          "Dreame A3 AWD Pro capacity versions"
+        ]
+      },
+      "html_bytes": 17313
+    },
+    {
+      "file": "blog/best-robot-lawn-mower-for-hills/index.html",
+      "headings": {
+        "h1": [
+          "Robot lawn mower for hills"
+        ],
+        "h2": [
+          "Robot lawn mower for hills: start here",
+          "Measure lawn slope before comparing robot mowers",
+          "Distinguish robot mower working slope from boundary slope",
+          "Evaluate traction and terrain on a hilly lawn",
+          "Choose a conservative robot mower operating area",
+          "Sources for robot lawn mower for hills",
+          "Related guides for robot lawn mower for hills"
+        ],
+        "h3": [
+          "Robot lawn mower for 1 acre",
+          "Robot lawn mower without perimeter wire",
+          "Mammotion LUBA 3 AWD buying guide"
+        ]
+      },
+      "html_bytes": 17380
+    },
+    {
+      "file": "blog/best-robot-lawn-mower-without-perimeter-wire/index.html",
+      "headings": {
+        "h1": [
+          "Robot lawn mower without perimeter wire"
+        ],
+        "h2": [
+          "Robot lawn mower without perimeter wire: start here",
+          "Understand what a wire-free robot mower still needs",
+          "Compare wire-free mower RTK, LiDAR and vision requirements",
+          "Plan map changes and excluded areas without perimeter wire",
+          "Choose a wire-free installation you can maintain",
+          "Sources for robot lawn mower without perimeter wire",
+          "Related guides for robot lawn mower without perimeter wire"
+        ],
+        "h3": [
+          "Robot lawn mower buying guide",
+          "GOAT O1000 RTK garage compatibility",
+          "Mammotion LUBA 3 AWD buying guide"
+        ]
+      },
+      "html_bytes": 17598
+    },
+    {
+      "file": "blog/best-robot-vacuum/index.html",
+      "headings": {
+        "h1": [
+          "Robot vacuum buying guide"
+        ],
+        "h2": [
+          "Robot vacuum buying guide: start here",
+          "Choose a robot vacuum for the rooms it must reach",
+          "Decide which robot vacuum chores the dock should handle",
+          "Compare robot vacuum specifications under the same conditions",
+          "Set a household acceptance checklist for your robot vacuum",
+          "Sources for robot vacuum buying guide",
+          "Related guides for robot vacuum buying guide"
+        ],
+        "h3": [
+          "Robot vacuum and mop",
+          "Robot vacuum for pet hair",
+          "Self emptying robot vacuum"
+        ]
+      },
+      "html_bytes": 16885
+    },
+    {
+      "file": "blog/best-robot-vacuum-and-mop/index.html",
+      "headings": {
+        "h1": [
+          "Robot vacuum and mop"
+        ],
+        "h2": [
+          "Robot vacuum and mop: start here",
+          "Match robot vacuum and mop behavior to your rugs",
+          "Separate robot floor mopping from dock pad washing",
+          "Plan a robot vacuum and mop route for mixed floors",
+          "Decide whether the mop automation solves your daily chore",
+          "Sources for robot vacuum and mop",
+          "Related guides for robot vacuum and mop"
+        ],
+        "h3": [
+          "Robot vacuum buying guide",
+          "Robot vacuum for carpet",
+          "Robot vacuum for hardwood floors"
+        ]
+      },
+      "html_bytes": 16743
+    },
+    {
+      "file": "blog/best-robot-vacuum-for-carpet/index.html",
+      "headings": {
+        "h1": [
+          "Robot vacuum for carpet"
+        ],
+        "h2": [
+          "Robot vacuum for carpet: start here",
+          "Map carpet pile, edges and access for a robot vacuum",
+          "Choose how the robot vacuum handles wet mops near carpet",
+          "Compare carpet pickup evidence beyond suction ratings",
+          "Check a robot vacuum on the carpet areas that matter most",
+          "Sources for robot vacuum for carpet",
+          "Model profiles for robot vacuum for carpet",
+          "Related guides for robot vacuum for carpet"
+        ],
+        "h3": [
+          "Roborock Saros 10R",
+          "Dreame X50 Ultra",
+          "Robot vacuum and mop",
+          "Robot vacuum for hardwood floors",
+          "Robot vacuum obstacle avoidance"
+        ]
+      },
+      "html_bytes": 21168
+    },
+    {
+      "file": "blog/best-robot-vacuum-for-hardwood-floors/index.html",
+      "headings": {
+        "h1": [
+          "Robot vacuum for hardwood floors"
+        ],
+        "h2": [
+          "Robot vacuum for hardwood floors: start here",
+          "Read your hardwood floor care instructions before choosing a robot",
+          "Compare dry pickup and water control on hardwood floors",
+          "Plan robot vacuum routes around hardwood and rugs",
+          "Decide what a hardwood-floor robot should improve",
+          "Sources for robot vacuum for hardwood floors",
+          "Related guides for robot vacuum for hardwood floors"
+        ],
+        "h3": [
+          "Robot vacuum and mop",
+          "Robot vacuum for pet hair",
+          "Vacuum mop combo"
+        ]
+      },
+      "html_bytes": 16976
+    },
+    {
+      "file": "blog/best-robot-vacuum-for-pet-hair/index.html",
+      "headings": {
+        "h1": [
+          "Robot vacuum for pet hair"
+        ],
+        "h2": [
+          "Robot vacuum for pet hair: start here",
+          "Match a pet-hair robot vacuum to fur and floor types",
+          "Compare brush access and bin care for pet hair",
+          "Keep pet accidents outside the robot vacuum routine",
+          "Evaluate a pet-hair robot vacuum during an ordinary week",
+          "Sources for robot vacuum for pet hair",
+          "Model profiles for robot vacuum for pet hair",
+          "Related guides for robot vacuum for pet hair"
+        ],
+        "h3": [
+          "Roborock Saros 10R",
+          "Dreame X50 Ultra",
+          "Robot vacuum buying guide",
+          "Robot vacuum for hardwood floors",
+          "Robot vacuum obstacle avoidance"
+        ]
+      },
+      "html_bytes": 21501
+    },
+    {
+      "file": "blog/best-robotic-pool-cleaner/index.html",
+      "headings": {
+        "h1": [
+          "Robotic pool cleaner buying guide"
+        ],
+        "h2": [
+          "Robotic pool cleaner buying guide: start here",
+          "Separate pool-floor, wall, waterline and surface jobs",
+          "Match a robotic pool cleaner to the pool construction",
+          "Compare pool-cleaner filtration, retrieval and cycle conditions",
+          "Plan a week of robotic pool-cleaner upkeep",
+          "Sources for robotic pool cleaner buying guide",
+          "Model profiles for robotic pool cleaner buying guide",
+          "Related guides for robotic pool cleaner buying guide"
+        ],
+        "h3": [
+          "Beatbot AquaSense 2",
+          "Cordless robotic pool cleaner",
+          "Robotic pool cleaner for inground pools",
+          "Robotic pool cleaner for above ground pools"
+        ]
+      },
+      "html_bytes": 19387
+    },
+    {
+      "file": "blog/best-washer-dryer-combo/index.html",
+      "headings": {
+        "h1": [
+          "Washer dryer combo buying guide"
+        ],
+        "h2": [
+          "Washer dryer combo buying guide: start here",
+          "Match a washer dryer combo to your household loads",
+          "Separate washer dryer combo washing and drying capacities",
+          "Check combo installation before planning the room",
+          "Fit washer dryer combo cycles into your weekly laundry routine",
+          "Sources for washer dryer combo buying guide",
+          "Related guides for washer dryer combo buying guide"
+        ],
+        "h3": [
+          "Ventless washer dryer combo",
+          "Washer dryer combo for apartment",
+          "Washer dryer combo vs separate",
+          "Midea washer dryer combo models"
+        ]
+      },
+      "html_bytes": 18300
+    },
+    {
+      "file": "blog/best-window-cleaning-robot/index.html",
+      "headings": {
+        "h1": [
+          "Window cleaning robot buying guide"
+        ],
+        "h2": [
+          "Window cleaning robot buying guide: start here",
+          "Check glass layout before choosing a window cleaning robot",
+          "Plan window robot access and anchoring from exact instructions",
+          "Compare window robot station and pad-care requirements",
+          "Decide which windows still need another cleaning method",
+          "Sources for window cleaning robot buying guide",
+          "Historical offer context for window cleaning robot buying guide",
+          "Model profiles for window cleaning robot buying guide",
+          "Related guides for window cleaning robot buying guide"
+        ],
+        "h3": [
+          "ECOVACS WINBOT W3 OMNI",
+          "ECOVACS WINBOT W2S OMNI",
+          "WINBOT W3 OMNI setup",
+          "WINBOT W2S station differences"
+        ]
+      },
+      "html_bytes": 21641
+    },
+    {
+      "file": "blog/built-in-dishwasher/index.html",
+      "headings": {
+        "h1": [
+          "Built in dishwasher buying guide"
+        ],
+        "h2": [
+          "Built in dishwasher buying guide: start here",
+          "Measure the cabinet opening for a built-in dishwasher",
+          "Confirm built-in dishwasher connections and installation scope",
+          "Check built-in dishwasher racks against everyday dishes",
+          "Plan built-in dishwasher delivery and ownership costs",
+          "Sources for built in dishwasher buying guide",
+          "Related guides for built in dishwasher buying guide"
+        ],
+        "h3": [
+          "Drawer dishwasher",
+          "Portable dishwasher",
+          "Countertop dishwasher"
+        ]
+      },
+      "html_bytes": 17121
+    },
+    {
+      "file": "blog/compact-washer-and-dryer/index.html",
+      "headings": {
+        "h1": [
+          "Compact washer and dryer"
+        ],
+        "h2": [
+          "Compact washer and dryer: start here",
+          "Measure the full compact washer and dryer installation",
+          "Confirm the compact washer, dryer and stacking kit match",
+          "Compare compact washer and dryer capacities separately",
+          "Plan access for servicing a compact laundry pair",
+          "Sources for compact washer and dryer",
+          "Model profiles for compact washer and dryer",
+          "Related guides for compact washer and dryer"
+        ],
+        "h3": [
+          "Midea MLH25N7BWW Washer",
+          "Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Heat pump dryer",
+          "Washer dryer combo for apartment",
+          "Washer dryer combo vs separate"
+        ]
+      },
+      "html_bytes": 21528
+    },
+    {
+      "file": "blog/cordless-robotic-pool-cleaner/index.html",
+      "headings": {
+        "h1": [
+          "Cordless robotic pool cleaner"
+        ],
+        "h2": [
+          "Cordless robotic pool cleaner: start here",
+          "Compare cordless pool-robot runtime in the same mode",
+          "Plan a dry and accessible pool-robot charging location",
+          "Check cordless robot retrieval before purchase",
+          "Decide when cordless cleaning suits your pool routine",
+          "Sources for cordless robotic pool cleaner",
+          "Model profiles for cordless robotic pool cleaner",
+          "Related guides for cordless robotic pool cleaner"
+        ],
+        "h3": [
+          "Beatbot AquaSense 2",
+          "Robotic pool cleaner buying guide",
+          "Beatbot vs Dolphin",
+          "Robotic pool cleaner vs suction cleaner"
+        ]
+      },
+      "html_bytes": 19142
+    },
+    {
+      "file": "blog/cordless-wet-dry-vacuum/index.html",
+      "headings": {
+        "h1": [
+          "Cordless wet dry vacuum"
+        ],
+        "h2": [
+          "Cordless wet dry vacuum: start here",
+          "Distinguish cordless floor washers from utility wet dry vacuums",
+          "Match a cordless wet dry vacuum to the actual mess",
+          "Compare cordless wet dry vacuum battery and tank conditions",
+          "Plan cordless wet dry vacuum cleanup and storage",
+          "Sources for cordless wet dry vacuum",
+          "Related guides for cordless wet dry vacuum"
+        ],
+        "h3": [
+          "Vacuum mop combo",
+          "Wet dry vacuum vs steam mop",
+          "Carpet cleaner machine buying guide"
+        ]
+      },
+      "html_bytes": 17662
+    },
+    {
+      "file": "blog/countertop-dishwasher/index.html",
+      "headings": {
+        "h1": [
+          "Countertop dishwasher"
+        ],
+        "h2": [
+          "Countertop dishwasher: start here",
+          "Compare countertop dishwasher tank and faucet setups",
+          "Measure countertop dishwasher counter and drain-route clearance",
+          "Check countertop dishwasher racks against everyday dishes",
+          "Plan filling and servicing a countertop dishwasher",
+          "Sources for countertop dishwasher",
+          "Related guides for countertop dishwasher"
+        ],
+        "h3": [
+          "Portable dishwasher",
+          "Drawer dishwasher",
+          "Built in dishwasher buying guide"
+        ]
+      },
+      "html_bytes": 17075
+    },
+    {
+      "file": "blog/drawer-dishwasher/index.html",
+      "headings": {
+        "h1": [
+          "Drawer dishwasher"
+        ],
+        "h2": [
+          "Drawer dishwasher: start here",
+          "Choose a drawer dishwasher configuration for the household",
+          "Check drawer movement and cabinet installation",
+          "Match drawer loading to plates and cookware",
+          "Confirm drawer dishwasher panels and installation accessories",
+          "Sources for drawer dishwasher",
+          "Related guides for drawer dishwasher"
+        ],
+        "h3": [
+          "Built in dishwasher buying guide",
+          "Portable dishwasher",
+          "Countertop dishwasher"
+        ]
+      },
+      "html_bytes": 17095
+    },
+    {
+      "file": "blog/dreame-a3-awd-pro-robot-lawn-mower/index.html",
+      "headings": {
+        "h1": [
+          "Dreame A3 AWD Pro capacity versions"
+        ],
+        "h2": [
+          "Dreame A3 AWD Pro capacity versions: start here",
+          "Identify each Dreame A3 AWD Pro capacity version",
+          "Verify the A3 AWD Pro area rating and region",
+          "Compare A3 AWD Pro scheduling for the actual lawn",
+          "Separate Pro accessories from capacity differences",
+          "Sources for Dreame A3 AWD Pro capacity versions",
+          "Historical offer context for Dreame A3 AWD Pro capacity versions",
+          "Model profiles for Dreame A3 AWD Pro capacity versions",
+          "Related guides for Dreame A3 AWD Pro capacity versions"
+        ],
+        "h3": [
+          "Dreame A3 AWD Pro 3500",
+          "Robot lawn mower for 1 acre",
+          "Robot lawn mower for hills",
+          "Mammotion LUBA 3 AWD buying guide"
+        ]
+      },
+      "html_bytes": 20257
+    },
+    {
+      "file": "blog/dreame-x50-ultra-robot-vacuum/index.html",
+      "headings": {
+        "h1": [
+          "Dreame X50 Ultra maintenance"
+        ],
+        "h2": [
+          "Dreame X50 Ultra maintenance: start here",
+          "Build an X50 Ultra maintenance routine from its manual",
+          "Keep X50 Ultra brush, mop and dock tasks separate",
+          "Check which X50 Ultra Complete accessories you will use",
+          "Compare X50 Ultra upkeep with your current routine",
+          "Sources for Dreame X50 Ultra maintenance",
+          "Model profiles for Dreame X50 Ultra maintenance",
+          "Related guides for Dreame X50 Ultra maintenance"
+        ],
+        "h3": [
+          "Dreame X50 Ultra",
+          "Roborock vs Dreame",
+          "Robot vacuum obstacle avoidance",
+          "Self emptying robot vacuum"
+        ]
+      },
+      "html_bytes": 19181
+    },
+    {
+      "file": "blog/ecovacs-winbot-w2s-robot-window/index.html",
+      "headings": {
+        "h1": [
+          "WINBOT W2S station differences"
+        ],
+        "h2": [
+          "WINBOT W2S station differences: start here",
+          "Separate WINBOT W2S station and model variants",
+          "Compare the W2S power arrangements from exact documentation",
+          "Plan W2S movement between windows",
+          "Check which W2S accessories are included in the offer",
+          "Sources for WINBOT W2S station differences",
+          "Historical offer context for WINBOT W2S station differences",
+          "Model profiles for WINBOT W2S station differences",
+          "Related guides for WINBOT W2S station differences"
+        ],
+        "h3": [
+          "ECOVACS WINBOT W2S OMNI",
+          "Window cleaning robot buying guide",
+          "WINBOT W3 OMNI setup"
+        ]
+      },
+      "html_bytes": 19387
+    },
+    {
+      "file": "blog/ecovacs-winbot-w3-omni-robot-window/index.html",
+      "headings": {
+        "h1": [
+          "WINBOT W3 OMNI setup"
+        ],
+        "h2": [
+          "WINBOT W3 OMNI setup: start here",
+          "Identify the WINBOT W3 OMNI and its station",
+          "Plan W3 OMNI placement using its installation instructions",
+          "Organize W3 OMNI pad care and the cleaning sequence",
+          "Check the W3 package and the windows it can serve",
+          "Sources for WINBOT W3 OMNI setup",
+          "Model profiles for WINBOT W3 OMNI setup",
+          "Related guides for WINBOT W3 OMNI setup"
+        ],
+        "h3": [
+          "ECOVACS WINBOT W3 OMNI",
+          "Window cleaning robot buying guide",
+          "WINBOT W2S station differences"
+        ]
+      },
+      "html_bytes": 18813
+    },
+    {
+      "file": "blog/goat-o1000-rtk-robot-lawn-mower-garage/index.html",
+      "headings": {
+        "h1": [
+          "GOAT O1000 RTK garage compatibility"
+        ],
+        "h2": [
+          "GOAT O1000 RTK garage compatibility: start here",
+          "Identify the GOAT O1000 RTK before choosing a garage",
+          "Check garage fit against the exact GOAT configuration",
+          "Plan the O1000 RTK installation from model instructions",
+          "Separate garage bundle contents from mower features",
+          "Sources for GOAT O1000 RTK garage compatibility",
+          "Historical offer context for GOAT O1000 RTK garage compatibility",
+          "Model profiles for GOAT O1000 RTK garage compatibility",
+          "Related guides for GOAT O1000 RTK garage compatibility"
+        ],
+        "h3": [
+          "ECOVACS GOAT O1000 RTK",
+          "Robot lawn mower without perimeter wire",
+          "Robot lawn mower for small yards",
+          "Dreame A3 AWD Pro capacity versions"
+        ]
+      },
+      "html_bytes": 20409
+    },
+    {
+      "file": "blog/heat-pump-dryer/index.html",
+      "headings": {
+        "h1": [
+          "Heat pump dryer"
+        ],
+        "h2": [
+          "Heat pump dryer: start here",
+          "Understand how a heat pump dryer handles moisture",
+          "Check heat pump dryer placement and connections",
+          "Plan heat pump filter and condenser care",
+          "Decide whether heat pump drying fits your load schedule",
+          "Sources for heat pump dryer",
+          "Related guides for heat pump dryer"
+        ],
+        "h3": [
+          "Ventless washer dryer combo",
+          "Compact washer and dryer",
+          "Heat pump dryer vs vented dryer"
+        ]
+      },
+      "html_bytes": 17316
+    },
+    {
+      "file": "blog/heat-pump-dryer-vs-vented-dryer/index.html",
+      "headings": {
+        "h1": [
+          "Heat pump dryer vs vented dryer"
+        ],
+        "h2": [
+          "Heat pump dryer vs vented dryer: start here",
+          "Compare heat pump and vented dryer installation",
+          "Compare heat pump and vented dryer cycles on the same load basis",
+          "Plan heat pump filters and vented dryer duct care",
+          "Choose dryer technology around the existing laundry space",
+          "Sources for heat pump dryer vs vented dryer",
+          "Model profiles for heat pump dryer vs vented dryer",
+          "Related guides for heat pump dryer vs vented dryer"
+        ],
+        "h3": [
+          "Midea 4.4 cu. ft. Heat Pump Dryer",
+          "Midea MLTE37N1BWW Electric Dryer",
+          "Heat pump dryer",
+          "Washer dryer combo vs separate",
+          "Ventless washer dryer combo"
+        ]
+      },
+      "html_bytes": 21796
+    },
+    {
+      "file": "blog/mammotion-luba-3-awd-robotic-lawn-mower/index.html",
+      "headings": {
+        "h1": [
+          "Mammotion LUBA 3 AWD buying guide"
+        ],
+        "h2": [
+          "Mammotion LUBA 3 AWD buying guide: start here",
+          "Identify the exact LUBA 3 AWD capacity version",
+          "Check LUBA positioning requirements against the yard",
+          "Plan LUBA 3 AWD service and boundary work",
+          "Compare LUBA 3 AWD alternatives on shared requirements",
+          "Sources for Mammotion LUBA 3 AWD buying guide",
+          "Related guides for Mammotion LUBA 3 AWD buying guide"
+        ],
+        "h3": [
+          "Robot lawn mower without perimeter wire",
+          "Robot lawn mower for hills",
+          "Dreame A3 AWD Pro capacity versions"
+        ]
+      },
+      "html_bytes": 17904
+    },
+    {
+      "file": "blog/midea-washer-dryer-combo/index.html",
+      "headings": {
+        "h1": [
+          "Midea washer dryer combo models"
+        ],
+        "h2": [
+          "Midea washer dryer combo models: start here",
+          "Identify the exact Midea washer dryer combo model",
+          "Verify Midea washing and drying capacities separately",
+          "Check the Midea model's installation documents",
+          "Compare Midea configurations without mixing dryer technologies",
+          "Sources for Midea washer dryer combo models",
+          "Model profiles for Midea washer dryer combo models",
+          "Related guides for Midea washer dryer combo models"
+        ],
+        "h3": [
+          "Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Washer dryer combo buying guide",
+          "Ventless washer dryer combo",
+          "Washer dryer combo for apartment"
+        ]
+      },
+      "html_bytes": 20148
+    },
+    {
+      "file": "blog/pool-robot-vs-suction-cleaner/index.html",
+      "headings": {
+        "h1": [
+          "Robotic pool cleaner vs suction cleaner"
+        ],
+        "h2": [
+          "Robotic pool cleaner vs suction cleaner: start here",
+          "Compare robotic and suction pool-cleaner dependencies",
+          "Check setup and routing for each pool-cleaner type",
+          "Compare robotic and suction pool-cleaner debris handling",
+          "Choose between robotic and suction cleaning for your pool",
+          "Sources for robotic pool cleaner vs suction cleaner",
+          "Related guides for robotic pool cleaner vs suction cleaner"
+        ],
+        "h3": [
+          "Robotic pool cleaner buying guide",
+          "Cordless robotic pool cleaner",
+          "Beatbot vs Dolphin"
+        ]
+      },
+      "html_bytes": 17531
+    },
+    {
+      "file": "blog/portable-dishwasher/index.html",
+      "headings": {
+        "h1": [
+          "Portable dishwasher"
+        ],
+        "h2": [
+          "Portable dishwasher: start here",
+          "Distinguish rolling and countertop portable dishwashers",
+          "Check portable dishwasher water and drainage connections",
+          "Measure portable dishwasher delivery and door-opening space",
+          "Choose a portable dishwasher for the actual dish load",
+          "Sources for portable dishwasher",
+          "Related guides for portable dishwasher"
+        ],
+        "h3": [
+          "Countertop dishwasher",
+          "Drawer dishwasher",
+          "Built in dishwasher buying guide"
+        ]
+      },
+      "html_bytes": 17070
+    },
+    {
+      "file": "blog/roborock-saros-10r-robot-vacuum/index.html",
+      "headings": {
+        "h1": [
+          "Roborock Saros 10R clearance"
+        ],
+        "h2": [
+          "Roborock Saros 10R clearance: start here",
+          "Measure the complete Saros 10R furniture route",
+          "Plan Saros 10R dock access and tank servicing",
+          "Keep Saros 10R operating configurations separate",
+          "Use a clearance worksheet before ordering the Saros 10R",
+          "Sources for Roborock Saros 10R clearance",
+          "Model profiles for Roborock Saros 10R clearance",
+          "Related guides for Roborock Saros 10R clearance"
+        ],
+        "h3": [
+          "Roborock Saros 10R",
+          "Roborock vs Dreame",
+          "Roborock vs ECOVACS",
+          "Self emptying robot vacuum"
+        ]
+      },
+      "html_bytes": 19486
+    },
+    {
+      "file": "blog/roborock-vs-dreame/index.html",
+      "headings": {
+        "h1": [
+          "Roborock vs Dreame"
+        ],
+        "h2": [
+          "Roborock vs Dreame: start here",
+          "Choose equivalent Roborock and Dreame models",
+          "Compare Roborock and Dreame access requirements",
+          "Compare the work left by Roborock and Dreame",
+          "Make a conditional Roborock versus Dreame decision",
+          "Sources for Roborock vs Dreame",
+          "Model profiles for Roborock vs Dreame",
+          "Related guides for Roborock vs Dreame"
+        ],
+        "h3": [
+          "Roborock Saros 10R",
+          "Dreame X50 Ultra",
+          "Roborock Saros 10R clearance",
+          "Dreame X50 Ultra maintenance",
+          "Roborock vs ECOVACS"
+        ]
+      },
+      "html_bytes": 21009
+    },
+    {
+      "file": "blog/roborock-vs-ecovacs/index.html",
+      "headings": {
+        "h1": [
+          "Roborock vs ECOVACS"
+        ],
+        "h2": [
+          "Roborock vs ECOVACS: start here",
+          "Choose comparable Roborock and ECOVACS models",
+          "Compare Roborock and ECOVACS mop systems for your floor task",
+          "Check Roborock and ECOVACS docks against your layout",
+          "Confirm support and package terms for Roborock and ECOVACS",
+          "Sources for Roborock vs ECOVACS",
+          "Historical offer context for Roborock vs ECOVACS",
+          "Model profiles for Roborock vs ECOVACS",
+          "Related guides for Roborock vs ECOVACS"
+        ],
+        "h3": [
+          "Roborock Saros 10R",
+          "ECOVACS DEEBOT X8 PRO OMNI",
+          "Roborock vs Dreame",
+          "Roborock Saros 10R clearance",
+          "Robot vacuum obstacle avoidance"
+        ]
+      },
+      "html_bytes": 21299
+    },
+    {
+      "file": "blog/robot-vacuum-not-charging/index.html",
+      "headings": {
+        "h1": [
+          "Robot vacuum not charging"
+        ],
+        "h2": [
+          "Robot vacuum not charging: start here",
+          "Describe how the robot vacuum fails to charge",
+          "Check the robot vacuum's external power using its instructions",
+          "Match robot vacuum charging parts to the exact model",
+          "Prepare a charging-fault report for official support",
+          "Sources for robot vacuum not charging",
+          "Related guides for robot vacuum not charging"
+        ],
+        "h3": [
+          "Self emptying robot vacuum",
+          "Robot vacuum buying guide",
+          "Robot vacuum obstacle avoidance"
+        ]
+      },
+      "html_bytes": 17593
+    },
+    {
+      "file": "blog/robot-vacuum-self-emptying/index.html",
+      "headings": {
+        "h1": [
+          "Self emptying robot vacuum"
+        ],
+        "h2": [
+          "Self emptying robot vacuum: start here",
+          "Separate self-emptying dust collection from mop care",
+          "Measure the self-emptying dock's service space",
+          "Calculate self-emptying bags and other consumables",
+          "Choose a self-emptying schedule that fits your household",
+          "Sources for self emptying robot vacuum",
+          "Model profiles for self emptying robot vacuum",
+          "Related guides for self emptying robot vacuum"
+        ],
+        "h3": [
+          "Roborock Saros 10R",
+          "Dreame X50 Ultra",
+          "Robot vacuum buying guide",
+          "Robot vacuum obstacle avoidance",
+          "Robot vacuum not charging"
+        ]
+      },
+      "html_bytes": 21272
+    },
+    {
+      "file": "blog/robot-vacuum-with-obstacle-avoidance/index.html",
+      "headings": {
+        "h1": [
+          "Robot vacuum obstacle avoidance"
+        ],
+        "h2": [
+          "Robot vacuum obstacle avoidance: start here",
+          "Distinguish robot vacuum mapping from obstacle avoidance",
+          "List the objects your robot should avoid",
+          "Check obstacle-avoidance settings and evidence",
+          "Observe robot vacuum interventions without creating hazards",
+          "Sources for robot vacuum obstacle avoidance",
+          "Related guides for robot vacuum obstacle avoidance"
+        ],
+        "h3": [
+          "Robot vacuum buying guide",
+          "Roborock vs Dreame",
+          "Roborock vs ECOVACS"
+        ]
+      },
+      "html_bytes": 16964
+    },
+    {
+      "file": "blog/robotic-lawn-mower-for-small-yards/index.html",
+      "headings": {
+        "h1": [
+          "Robot lawn mower for small yards"
+        ],
+        "h2": [
+          "Robot lawn mower for small yards: start here",
+          "Find the narrowest route in a small yard",
+          "Place the robot mower charger without blocking access",
+          "Plan the edge work left in a small garden",
+          "Decide whether a robot mower saves your specific task",
+          "Sources for robot lawn mower for small yards",
+          "Related guides for robot lawn mower for small yards"
+        ],
+        "h3": [
+          "Robot lawn mower buying guide",
+          "Robot lawn mower without perimeter wire",
+          "GOAT O1000 RTK garage compatibility"
+        ]
+      },
+      "html_bytes": 17344
+    },
+    {
+      "file": "blog/robotic-pool-cleaners-for-above-ground-pools/index.html",
+      "headings": {
+        "h1": [
+          "Robotic pool cleaner for above ground pools"
+        ],
+        "h2": [
+          "Robotic pool cleaner for above ground pools: start here",
+          "Confirm the above-ground pool's construction",
+          "Check whether the pool needs floor-only cleaning",
+          "Plan lifting a robot over the above-ground pool wall",
+          "Check above-ground pool compatibility before comparing price",
+          "Sources for robotic pool cleaner for above ground pools",
+          "Related guides for robotic pool cleaner for above ground pools"
+        ],
+        "h3": [
+          "Robotic pool cleaner buying guide",
+          "Cordless robotic pool cleaner",
+          "Robotic pool skimmer"
+        ]
+      },
+      "html_bytes": 17376
+    },
+    {
+      "file": "blog/robotic-pool-cleaners-for-inground-pools/index.html",
+      "headings": {
+        "h1": [
+          "Robotic pool cleaner for inground pools"
+        ],
+        "h2": [
+          "Robotic pool cleaner for inground pools: start here",
+          "Record the inground pool's finish and shape",
+          "Separate inground floor, wall and waterline requirements",
+          "Choose filtration for the debris in your inground pool",
+          "Shortlist inground pool robots against the hardest task",
+          "Sources for robotic pool cleaner for inground pools",
+          "Model profiles for robotic pool cleaner for inground pools",
+          "Related guides for robotic pool cleaner for inground pools"
+        ],
+        "h3": [
+          "Beatbot AquaSense 2",
+          "Robotic pool cleaner buying guide",
+          "Cordless robotic pool cleaner",
+          "Robotic pool skimmer"
+        ]
+      },
+      "html_bytes": 19149
+    },
+    {
+      "file": "blog/robotic-pool-skimmer/index.html",
+      "headings": {
+        "h1": [
+          "Robotic pool skimmer"
+        ],
+        "h2": [
+          "Robotic pool skimmer: start here",
+          "Describe the floating debris a pool skimmer must collect",
+          "Check solar exposure and charging conditions for the skimmer",
+          "Plan emptying and retrieving a robotic pool skimmer",
+          "Combine surface skimming with other pool-cleaning tasks",
+          "Sources for robotic pool skimmer",
+          "Historical offer context for robotic pool skimmer",
+          "Model profiles for robotic pool skimmer",
+          "Related guides for robotic pool skimmer"
+        ],
+        "h3": [
+          "Aiper EcoSurfer S2",
+          "Beatbot iSkim",
+          "Robotic pool cleaner buying guide",
+          "Robotic pool cleaner for inground pools",
+          "Beatbot vs Aiper"
+        ]
+      },
+      "html_bytes": 21326
+    },
+    {
+      "file": "blog/steam-vacuum-cleaner/index.html",
+      "headings": {
+        "h1": [
+          "Steam vacuum cleaner"
+        ],
+        "h2": [
+          "Steam vacuum cleaner: start here",
+          "Identify what the steam vacuum cleaner actually does",
+          "Check whether your surface permits steam treatment",
+          "Separate steam generation from dirt extraction",
+          "Compare steam-cleaner upkeep and handling requirements",
+          "Sources for steam vacuum cleaner",
+          "Historical offer context for steam vacuum cleaner",
+          "Related guides for steam vacuum cleaner"
+        ],
+        "h3": [
+          "Vacuum mop combo",
+          "Carpet cleaner machine buying guide",
+          "Wet dry vacuum vs steam mop"
+        ]
+      },
+      "html_bytes": 18573
+    },
+    {
+      "file": "blog/tineco-vacuum-mop-reviews/index.html",
+      "headings": {
+        "h1": [
+          "Tineco vacuum mop models"
+        ],
+        "h2": [
+          "Tineco vacuum mop models: start here",
+          "Identify the exact Tineco vacuum mop model",
+          "Check each Tineco model's floor and cleaning functions",
+          "Compare Tineco tanks, reach and maintenance instructions",
+          "Choose a Tineco configuration without mixing model generations",
+          "Sources for Tineco vacuum mop models",
+          "Related guides for Tineco vacuum mop models"
+        ],
+        "h3": [
+          "Vacuum mop combo",
+          "Cordless wet dry vacuum",
+          "Wet dry vacuum vs steam mop"
+        ]
+      },
+      "html_bytes": 17926
+    },
+    {
+      "file": "blog/vacuum-mop-combo/index.html",
+      "headings": {
+        "h1": [
+          "Vacuum mop combo"
+        ],
+        "h2": [
+          "Vacuum mop combo: start here",
+          "Choose a vacuum mop combo for the floor-care instructions",
+          "Separate vacuum mop floor washing from carpet extraction",
+          "Check vacuum mop tank handling and furniture access",
+          "Plan cleaning the vacuum mop after a wet mess",
+          "Sources for vacuum mop combo",
+          "Related guides for vacuum mop combo"
+        ],
+        "h3": [
+          "Cordless wet dry vacuum",
+          "Steam vacuum cleaner",
+          "Tineco vacuum mop models"
+        ]
+      },
+      "html_bytes": 17727
+    },
+    {
+      "file": "blog/ventless-washer-dryer-combo/index.html",
+      "headings": {
+        "h1": [
+          "Ventless washer dryer combo"
+        ],
+        "h2": [
+          "Ventless washer dryer combo: start here",
+          "Distinguish ventless drying methods in washer dryer combos",
+          "Check the ventless combo's connections and drainage",
+          "Plan complete wash-and-dry loads in a ventless machine",
+          "Understand the maintenance a ventless combo retains",
+          "Sources for ventless washer dryer combo",
+          "Related guides for ventless washer dryer combo"
+        ],
+        "h3": [
+          "Washer dryer combo buying guide",
+          "Heat pump dryer",
+          "Washer dryer combo for apartment"
+        ]
+      },
+      "html_bytes": 17411
+    },
+    {
+      "file": "blog/washer-dryer-combo-for-apartment/index.html",
+      "headings": {
+        "h1": [
+          "Washer dryer combo for apartment"
+        ],
+        "h2": [
+          "Washer dryer combo for apartment: start here",
+          "Check apartment permission before ordering a laundry combo",
+          "Verify apartment connections and delivery access",
+          "Match combo load size to the apartment routine",
+          "Plan apartment combo installation with the property owner",
+          "Sources for washer dryer combo for apartment",
+          "Model profiles for washer dryer combo for apartment",
+          "Related guides for washer dryer combo for apartment"
+        ],
+        "h3": [
+          "Midea 2.7 cu. ft. Washer Dryer Combo",
+          "Washer dryer combo buying guide",
+          "Ventless washer dryer combo",
+          "Compact washer and dryer"
+        ]
+      },
+      "html_bytes": 20099
+    },
+    {
+      "file": "blog/washer-dryer-combo-vs-separate/index.html",
+      "headings": {
+        "h1": [
+          "Washer dryer combo vs separate"
+        ],
+        "h2": [
+          "Washer dryer combo vs separate: start here",
+          "Compare laundry throughput in a combo and separate machines",
+          "Measure space for combo and separate laundry layouts",
+          "Plan combo and separate-machine laundry downtime",
+          "Choose a combo or separate pair around your weekly loads",
+          "Sources for washer dryer combo vs separate",
+          "Related guides for washer dryer combo vs separate"
+        ],
+        "h3": [
+          "Washer dryer combo buying guide",
+          "Compact washer and dryer",
+          "Heat pump dryer vs vented dryer"
+        ]
+      },
+      "html_bytes": 17276
+    },
+    {
+      "file": "blog/wet-dry-vacuum-vs-steam-mop/index.html",
+      "headings": {
+        "h1": [
+          "Wet dry vacuum vs steam mop"
+        ],
+        "h2": [
+          "Wet dry vacuum vs steam mop: start here",
+          "Compare wet dry pickup with steam-mop treatment",
+          "Check floor-care permission for wet dry or steam cleaning",
+          "Plan preparation and cleanup for wet dry and steam methods",
+          "Choose a wet dry vacuum or steam mop for the recurring task",
+          "Sources for wet dry vacuum vs steam mop",
+          "Related guides for wet dry vacuum vs steam mop"
+        ],
+        "h3": [
+          "Vacuum mop combo",
+          "Cordless wet dry vacuum",
+          "Steam vacuum cleaner"
+        ]
+      },
+      "html_bytes": 17799
+    }
+  ],
+  "human_approval": "Pending actual owner page acceptance",
+  "release": "Not deployed; normal dist remains separate"
+}

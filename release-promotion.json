@@ -3,7 +3,7 @@
   "authorization": "User: 这个 logo 可以，把新 logo 和分类页改造一起推送到 GitHub 并部署到 Cloudflare。",
   "authorization_context": "User approved the concrete Home & Guide logo and explicitly requested deploying it with all seven scene-led category pages. Existing two-model gaps and product-image withholding remain unchanged.",
   "interpretation": "Deployment instruction authorizes publishing the current disclosed-gap edition. It does not verify missing facts or grant image rights.",
-  "review_artifact_sha256": "8edada5cadd953183745215a66364acb2597c1ae81d11fb6eca5b79f8b4f25b1",
+  "review_artifact_sha256": "9e32aa01240f19caadd0dc30a09a0bca345c1002b757bafda882d3262f223fa0",
   "review_evidence": "reports/evidence/2026-12-18/category-brand-release/browser.json",
   "known_gap_asins": [
     "B0HF51H3FS",
@@ -23,7 +23,7 @@
     "domain": "https://hellotendwell.com"
   },
   "rollback": {
-    "deployment_id": "320abbb1-caeb-44e7-9662-cae82f925f23",
-    "source_commit": "acfc1a61ef29495cae81f0ad0c716a7a5013efc2"
+    "deployment_id": "6865a7ec-18cd-43c2-bc8b-e749249a6159",
+    "source_commit": "3f6b46be520bdd8f3164997bae3d36595650a50c"
   }
 }

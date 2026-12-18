@@ -1,0 +1,300 @@
+{
+  "status": "ready_with_disclosed_content_exceptions",
+  "artifact_sha256": "e9ec886e93c3ab10447e9c6cac7dab17f0015507b9c3262c4f557d089e4b066f",
+  "source_review_artifact_sha256": "9e32aa01240f19caadd0dc30a09a0bca345c1002b757bafda882d3262f223fa0",
+  "authorization": "User: 这个 logo 可以，把新 logo 和分类页改造一起推送到 GitHub 并部署到 Cloudflare。",
+  "known_gap_asins": [
+    "B0HF51H3FS",
+    "B0F83L872B"
+  ],
+  "content_score": "Three missing-data rules remain exceptions, not passes.",
+  "review_static_checks": [
+    {
+      "rule": "ROUTE-SET",
+      "status": "passed",
+      "detail": {
+        "missing": [],
+        "unexpected": [],
+        "duplicates": []
+      }
+    },
+    {
+      "rule": "LOCAL-NOINDEX",
+      "status": "passed",
+      "detail": {
+        "pages_without_noindex": [],
+        "sitemap": "empty by design; local preview only"
+      }
+    },
+    {
+      "rule": "CANONICAL-SET",
+      "status": "passed",
+      "detail": {
+        "missing": [],
+        "unexpected": [],
+        "duplicates": []
+      }
+    },
+    {
+      "rule": "METADATA-PRESERVATION",
+      "status": "passed",
+      "detail": {
+        "changed_heads": [],
+        "duplicates": {
+          "titles": [],
+          "descriptions": []
+        }
+      }
+    },
+    {
+      "rule": "SCHEMA-PROTECTION",
+      "status": "passed",
+      "detail": {
+        "errors": [],
+        "article_copy_sync_pages": 50,
+        "allowed_fields": [
+          "Article.headline",
+          "Article.citation"
+        ]
+      }
+    },
+    {
+      "rule": "AFFILIATE-INTEGRITY",
+      "status": "passed",
+      "detail": []
+    },
+    {
+      "rule": "LOCAL-LINKS-AND-ANCHORS",
+      "status": "passed",
+      "detail": {
+        "errors": [],
+        "duplicate_id_pages": []
+      }
+    },
+    {
+      "rule": "KEYWORD-HEADING-CONTRACT",
+      "status": "passed",
+      "detail": {
+        "pages": 114,
+        "errors": []
+      }
+    },
+    {
+      "rule": "HOME-REACHABILITY",
+      "status": "passed",
+      "detail": {
+        "orphans": []
+      }
+    },
+    {
+      "rule": "FULL-ARTICLE-REWRITE",
+      "status": "passed",
+      "detail": {
+        "articles": 50,
+        "sections": 200,
+        "total_words": 23796,
+        "body_word_range": [
+          458,
+          494
+        ],
+        "errors": [],
+        "legacy_anchor_errors": []
+      }
+    },
+    {
+      "rule": "ARTICLE-SCHEMA-COPY-SYNC",
+      "status": "passed",
+      "detail": []
+    },
+    {
+      "rule": "DIRECTORY-FAQ",
+      "status": "passed",
+      "detail": {
+        "count": 6,
+        "answer_words": [
+          58,
+          58,
+          61,
+          62,
+          59,
+          60
+        ],
+        "intro_words": 87,
+        "errors": []
+      }
+    },
+    {
+      "rule": "FAQ-RESEARCH-AND-INTENT",
+      "status": "passed",
+      "detail": {
+        "method": "Editorial questions selected from documented cross-category buying distinctions and the confirmed reading-first site purpose; not search-volume-ranked questions",
+        "ahrefs": "not_available",
+        "prohibited_questions": []
+      }
+    },
+    {
+      "rule": "REVIEWED-FACT-IDENTITY",
+      "status": "passed",
+      "detail": []
+    },
+    {
+      "rule": "CARD-FACT-COVERAGE",
+      "status": "failed",
+      "detail": {
+        "isolated_models": [
+          {
+            "asin": "B0HF51H3FS",
+            "name": "Aiper Scuba S1 2026",
+            "facts": 0
+          },
+          {
+            "asin": "B0F83L872B",
+            "name": "GarveeLife 5L Countertop Dishwasher",
+            "facts": 0
+          }
+        ],
+        "explanation": "Preserving the model and an honest evidence gap is allowed locally; missing core specifications still block production."
+      }
+    },
+    {
+      "rule": "PRODUCT-SUMMARIES",
+      "status": "failed",
+      "detail": {
+        "valid": 48,
+        "isolated": [
+          {
+            "asin": "B0HF51H3FS",
+            "words": 7
+          },
+          {
+            "asin": "B0F83L872B",
+            "words": 8
+          }
+        ]
+      }
+    },
+    {
+      "rule": "PRODUCT-HERO-FEATURES",
+      "status": "failed",
+      "detail": [
+        {
+          "asin": "B0HF51H3FS",
+          "fields": 0
+        },
+        {
+          "asin": "B0F83L872B",
+          "fields": 0
+        }
+      ]
+    },
+    {
+      "rule": "STATIC-A11Y",
+      "status": "passed",
+      "detail": {
+        "image_errors": [],
+        "form_label_errors": [],
+        "scope": "Alt/dimensions and labels only; not a complete accessibility conformance claim."
+      }
+    },
+    {
+      "rule": "MEDIA-RIGHTS",
+      "status": "passed",
+      "detail": {
+        "unlicensed_references": [],
+        "comparison_leaks": [],
+        "exposed_binaries": [],
+        "withheld_assets": 50,
+        "note": "Permission remains unverified; blocked in HTML, social/schema, comparison data and review artifact files. Original assets retained."
+      }
+    },
+    {
+      "rule": "GALLERY-COVERAGE",
+      "status": "advisory",
+      "detail": {
+        "profiles_without_cleared_photos": 50,
+        "note": "Text fallback only until model-matched, sufficiently detailed images have documented permission. No duplicated or invented views."
+      }
+    },
+    {
+      "rule": "CURRENT-BROWSER-RENDER",
+      "status": "passed",
+      "detail": {
+        "current": true,
+        "states": 348,
+        "expected": 348,
+        "errors": [],
+        "missing": []
+      }
+    },
+    {
+      "rule": "BROWSER-INTERACTIONS",
+      "status": "passed",
+      "detail": {
+        "category_robots": {
+          "passed": true,
+          "target": "/blog/best-robot-vacuum-for-pet-hair/"
+        },
+        "category_floors": {
+          "passed": true,
+          "target": "/blog/vacuum-mop-combo/"
+        },
+        "category_laundry": {
+          "passed": true,
+          "target": "/blog/washer-dryer-combo-for-apartment/"
+        },
+        "category_lawns": {
+          "passed": true,
+          "target": "/blog/robotic-lawn-mower-for-small-yards/"
+        },
+        "category_pools": {
+          "passed": true,
+          "target": "/blog/robotic-pool-skimmer/"
+        },
+        "category_windows": {
+          "passed": true,
+          "target": "/blog/best-window-cleaning-robot/"
+        },
+        "category_dishes": {
+          "passed": true,
+          "target": "/blog/countertop-dishwasher/"
+        },
+        "category-guides": {
+          "passed": true
+        },
+        "category-models": {
+          "passed": true,
+          "note": "Retested with navigation wait after initial immediate URL read."
+        },
+        "mobile_menu": {
+          "passed": true
+        },
+        "logo_home": {
+          "passed": true
+        },
+        "all_guides": {
+          "passed": true
+        }
+      }
+    },
+    {
+      "rule": "PHYSICAL-AND-ASSISTIVE-TESTING",
+      "status": "not_tested",
+      "detail": "No physical touch device, full screen reader or real-user CWV measurement; viewport and keyboard results are recorded separately."
+    }
+  ],
+  "browser_evidence_reuse": "Exact byte-identical source artifact has 348 prior viewport states and 12 interactions. New promotion changes only indexing, local notice, public privacy text, photo wording and restores existing analytics. Production browser smoke check required.",
+  "routes": 116,
+  "canonical_urls": 114,
+  "uncleared_product_images_shipped": 0,
+  "analytics_sha256": "deb9b270676bc418fa3596239b5773914a3a7fedb966871df5b92d54001fea64",
+  "deployment": {
+    "account_id": "fa9dcb38c7edac15b083428568562624",
+    "project": "hellotendwell",
+    "production_branch": "main",
+    "domain": "https://hellotendwell.com"
+  },
+  "rollback": {
+    "deployment_id": "6865a7ec-18cd-43c2-bc8b-e749249a6159",
+    "source_commit": "3f6b46be520bdd8f3164997bae3d36595650a50c"
+  }
+}
