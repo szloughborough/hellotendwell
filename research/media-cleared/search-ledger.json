@@ -1,0 +1,62 @@
+{
+  "reviewed_at": "2026-12-18",
+  "scope": "Continuation focused on other existing models; no approval inferred from public access or search hits. Not an exhaustive clearance of all 50.",
+  "leads": [
+    {
+      "model": "Beatbot AquaSense 2",
+      "catalog_id": "B0DPMDQ2RD",
+      "source_url": "https://competition.adesignaward.com/press-kit.php?KIT=169691",
+      "status": "requires_media_accreditation",
+      "rights_owner": "Beijing Fromd Design Consulting Co.,Ltd, copyright 2025",
+      "finding": "Exact named base AquaSense 2 press kit explicitly permits accredited press to feature the winning work. Site accreditation is not established; high-resolution originals were not downloaded or adopted.",
+      "allowed_to_render": false
+    },
+    {
+      "model": "Beatbot Sora 30",
+      "catalog_id": "B0GS65PVHY",
+      "source_url": "https://competition.adesignaward.com/press-kit.php?KIT=179740",
+      "status": "requires_media_accreditation",
+      "rights_owner": "Beijing Fromd Design Consulting Co.,Ltd, copyright 2026",
+      "finding": "Exact Sora 30 press kit has the same accredited-press condition; no credentials or registration inferred. No high-resolution download/adoption.",
+      "allowed_to_render": false
+    },
+    {
+      "model": "Dreame X40 Ultra",
+      "catalog_id": "B0DZHNSL1H",
+      "source_url": "https://www.mynewsdesk.com/se/gandalf-distribution-ab/news/hitta-den-perfekta-robotdammsugaren-foer-ditt-hushaall-490372?site=se",
+      "status": "context_visual_only_identity_unresolved",
+      "finding": "Article mentions X40 and L10s; linked three-panel dock collage is licensed but not individually labelled. Do not extract a panel or substitute for exact ASIN photo.",
+      "allowed_to_render": false
+    },
+    {
+      "model": "Dreame D20 Pro Plus",
+      "catalog_id": "B0F3BXY5M1",
+      "source_url": "https://www.mynewsdesk.com/se/gandalf-distribution-ab/pressreleases/d20-serien-tre-nivaaer-av-smart-staedning-fraan-dreame-3398444",
+      "status": "different_variant_not_approved",
+      "finding": "Archive describes D20, D20 Plus and D20 Ultra; it does not establish D20 Pro Plus correspondence.",
+      "allowed_to_render": false
+    }
+  ],
+  "unresolved_searches": [
+    {
+      "models": [
+        "Dreame L50 Ultra",
+        "Dreame H15 Pro",
+        "Dreame H14 Pro"
+      ],
+      "finding": "Searches found product/review or other-generation material; no new exact-model image permission was approved."
+    },
+    {
+      "models": [
+        "Roborock Saros 10",
+        "Roborock Qrevo family",
+        "ECOVACS DEEBOT X8 PRO OMNI",
+        "ECOVACS DEEBOT X9 PRO OMNI"
+      ],
+      "finding": "Product/news/review sources are not a transferable permission grant; no cleared exact-model replacement obtained in this pass."
+    }
+  ],
+  "new_context_assets": 1,
+  "new_model_specific_catalog_images": 0,
+  "deployed": false
+}

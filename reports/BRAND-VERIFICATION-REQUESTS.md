@@ -1,6 +1,10 @@
 # 品牌型号与图片许可核验草稿
 
-仅供后续发送审核，当前没有发送。原页面联系方式/联盟管理员入口应在实际发送时复核。
+用户已授权发送，正文不再需要重复确认。2026-12-18 已复核官方收件地址，并使用浏览器中现有 Gmail 登录会话实际发送两封申请。Gmail 均显示发送成功，已打开“已发送”中的准确会话核对。发送记录见 `research/outreach/queue.json`；私人回执链接仅本地保存，不进入公开 Git。该目录的 .eml 是已发送正文的本地模板，不得再次自动发送。尚未收到或核验品牌授权答复。
+
+Aiper：To `service@aiper.com`，请求转交型号与媒体授权负责人。来源：https://aiper.com/us/faq/ 。
+
+Garvee：To `branding@garvee.com`，CC `support@garvee.com`。来源：https://www.garvee.com/pages/contact 。
 
 ## Aiper 草稿
 

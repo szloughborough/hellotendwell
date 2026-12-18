@@ -74,6 +74,40 @@
       "original_bytes_preserved": true,
       "render_allowed": false,
       "render_note": "Research library only; not connected to site renderer. Placement must match license context."
+    },
+    {
+      "id": "dreame-dock-types-context",
+      "path": "research/media-cleared/dreame-dock-context/dock-types-original.jpg",
+      "source_url": "https://www.mynewsdesk.com/se/gandalf-distribution-ab/images/dreame-standalone-autoddock-punkt-jpg-3136724",
+      "download_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/2gwlmihfgeplt90n0frsdq",
+      "sha256": "c7d4e8c775ea9e809231e5bba4826b717a6b231418d05e2a6bf98801f5c3aad1",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 878829,
+      "kind": "manufacturer_context_collage",
+      "model_variant": null,
+      "us_asin_mapping_approved": false,
+      "related_catalog_id": null,
+      "license_basis": "Explicit Medieanvändning: media including bloggers may use the full unchanged content to report, explain or comment on the publisher information, with customary author attribution. Not a blanket advertising license.",
+      "permission_evidence": "https://www.mynewsdesk.com/se/gandalf-distribution-ab/images/dreame-standalone-autoddock-punkt-jpg-3136724",
+      "review_status": "approved_for_scoped_editorial_use",
+      "reviewed_by": "Codex",
+      "reviewed_at": "2026-12-18",
+      "permitted_placement": "Reporting/commentary about the source article explaining Dreame standalone, self-emptying and all-in-one docking categories. Full original composition only.",
+      "context_url": "https://www.mynewsdesk.com/se/gandalf-distribution-ab/news/hitta-den-perfekta-robotdammsugaren-foer-ditt-hushaall-490372?site=se",
+      "credit": "Dreame / Gandalf Distribution AB, via Mynewsdesk",
+      "photographer": null,
+      "unknowns": [
+        "Three panels are not individually model-labelled; X40 or other exact ASIN identities are not approved."
+      ],
+      "restrictions": [
+        "Do not crop a panel into an exact-model product photo",
+        "Do not modify or remove logos",
+        "Do not imply own photography, testing, exact US accessories or brand endorsement"
+      ],
+      "original_bytes_preserved": true,
+      "render_allowed": false,
+      "render_note": "Research only; contextual visual, not an additional approved model-specific catalog photo."
     }
   ]
 }

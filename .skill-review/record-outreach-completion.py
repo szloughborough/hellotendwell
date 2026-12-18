@@ -1,0 +1,9 @@
+import json,hashlib
+from datetime import datetime,timezone
+from pathlib import Path
+R=Path(__file__).resolve().parents[1];p=R/'workflow-state.json';state=json.loads(p.read_text(encoding='utf8'))
+files=['research/outreach/queue.json','research/media-cleared/media-manifest.json','research/media-cleared/search-ledger.json','reports/BRAND-OUTREACH-AND-MEDIA.md']
+entry={'at':datetime.now(timezone.utc).isoformat(),'command':'record','stage':'brand-outreach-and-media','status':'requests-sent-replies-unverified','authorization':'User explicitly requested sending model verification and image permission requests to Aiper and Garvee, continuing other-model image research, and no deployment; user then instructed direct use.','sending_method':'Existing authenticated Gmail browser session; each send confirmed by Message sent and opened Sent Mail conversation.','messages_sent':2,'delivery_status':'unknown','permission_replies_verified':False,'all_model_ids_retained':50,'additional_context_media':1,'additional_exact_model_accreditation_gated_leads':2,'new_catalog_image_approvals':0,'outputs':files,'output_sha256':{f:hashlib.sha256((R/f).read_bytes()).hexdigest() for f in files},'pending':['Actual Aiper/Garvee model and license replies','Exact catalog-model matching for product imagery','Beatbot press accreditation not established','Final owner QA and any production authorization'],'production_release_approved':False,'deployed':False}
+state['stages'][entry['stage']]=entry;state['history'].append(entry);p.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+(R/'reports/evidence/2026-12-18/brand-outreach-completion.json').write_text(json.dumps(entry,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+print('Recorded sent requests and research outcomes without approving facts, licenses or deployment.')

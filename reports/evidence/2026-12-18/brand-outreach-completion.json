@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-18T00:38:29.300766+00:00",
+  "command": "record",
+  "stage": "brand-outreach-and-media",
+  "status": "requests-sent-replies-unverified",
+  "authorization": "User explicitly requested sending model verification and image permission requests to Aiper and Garvee, continuing other-model image research, and no deployment; user then instructed direct use.",
+  "sending_method": "Existing authenticated Gmail browser session; each send confirmed by Message sent and opened Sent Mail conversation.",
+  "messages_sent": 2,
+  "delivery_status": "unknown",
+  "permission_replies_verified": false,
+  "all_model_ids_retained": 50,
+  "additional_context_media": 1,
+  "additional_exact_model_accreditation_gated_leads": 2,
+  "new_catalog_image_approvals": 0,
+  "outputs": [
+    "research/outreach/queue.json",
+    "research/media-cleared/media-manifest.json",
+    "research/media-cleared/search-ledger.json",
+    "reports/BRAND-OUTREACH-AND-MEDIA.md"
+  ],
+  "output_sha256": {
+    "research/outreach/queue.json": "f2cb73ba475b6c43676d0cc6d7d8587e4811e0e1924aee75e99229edd1141708",
+    "research/media-cleared/media-manifest.json": "85868ac3c8fd025df7691f67240ab4862ccd78a24091998f650d92ced025a6f5",
+    "research/media-cleared/search-ledger.json": "ed10047bab17a1aa87f47cbb85d95a6536550c20ef1aa8918f06bcd727c78ce3",
+    "reports/BRAND-OUTREACH-AND-MEDIA.md": "0b6f6fde4949ad8f2d40d7bdfb68fa4649c0c41beea89d0deb8adc8dd3f5270c"
+  },
+  "pending": [
+    "Actual Aiper/Garvee model and license replies",
+    "Exact catalog-model matching for product imagery",
+    "Beatbot press accreditation not established",
+    "Final owner QA and any production authorization"
+  ],
+  "production_release_approved": false,
+  "deployed": false
+}

@@ -15,4 +15,6 @@ dist-research-preview/
 
 # Scoped press-use originals stay local; not licensed for blanket repository distribution.
 research/media-cleared/dreame-x50-eu/*.jpg
+research/media-cleared/dreame-dock-context/*.jpg
+research/outreach/*.private.json
 .skill-review/licensed-proleap-inspection.png
