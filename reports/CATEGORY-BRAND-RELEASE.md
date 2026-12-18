@@ -14,4 +14,10 @@ Validation: npm run verify passes (protected-route, metadata, Schema, affiliate 
 
 Before upload, current production was 6865a7ec-18cd-43c2-bc8b-e749249a6159 (source 3f6b46b). It remains available as rollback; earlier 320abbb1 deployment is also retained. No DNS, security rule or account-permission change is included. Physical touch, full screen reader and field CWV/SEO effects are unmeasured.
 
-Actual deployed commit, deployment ID and live results will be appended on completion.
+## Completed production deployment
+
+- Deployed source: d54c67d4adcd5ced076aef70cfe1292b037a4706. GitHub main and codex/affiliate-v2-adoption include the upstream merge and this release.
+- Cloudflare production: 09d26245-0797-480f-8b76-4bdefd73dc6b, main, source d54c67d. Wrangler reported successful completion and production listing confirms the source. Immutable URL: https://09d26245.hellotendwell.pages.dev . Formal domain: https://hellotendwell.com .
+- Live HTTP check: 185/185 files passed, including 114 normal HTML pages and all uploaded assets. SEO metadata, canonical, parsed Schema, affiliate-link attributes and resource bytes match the final package. Evidence: live-check.json in the release evidence folder.
+- Live browser: all seven categories at 1440/768/390, 21 states, zero failures. Three image tasks per category, active photo grid, approved SVG logo, versioned favicon, index,follow, no preview notice and no horizontal overflow. Verified pet-hair article navigation and the logo returning home. Complete live screenshot: screenshots/after/category-brand-release/live-robots.jpg. Evidence: live-browser.json beside the HTTP results.
+- Prior production deployment 6865a7ec-18cd-43c2-bc8b-e749249a6159 remains available for rollback. No change to unresolved product facts or image permissions.
