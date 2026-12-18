@@ -40,7 +40,7 @@ def transform(text,path,release):
 
 def main():
  config=read(ROOT/'release-promotion.json');release=read(ROOT/'release.json')
- assert config['authorization']=='User: 先推送并部署'
+ assert config['authorization'] in ['User: 先推送并部署','User: 推送到 GitHub 并部署到 Cloudflare']
  assert digest_files([p for p in SOURCE.rglob('*') if p.is_file()],SOURCE)==config['review_artifact_sha256'],'Reviewed artifact changed; obtain new render evidence'
  browser=read(ROOT/config['review_evidence'])
  assert browser['fingerprints']['artifact_sha256']==config['review_artifact_sha256']

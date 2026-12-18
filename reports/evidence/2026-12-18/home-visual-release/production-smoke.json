@@ -1,0 +1,26 @@
+[
+  {
+    "hero": 1536,
+    "notice": false,
+    "overflow": false,
+    "robots": "index,follow",
+    "scenes": 8,
+    "width": 1440
+  },
+  {
+    "hero": 1536,
+    "notice": false,
+    "overflow": false,
+    "robots": "index,follow",
+    "scenes": 8,
+    "width": 768
+  },
+  {
+    "hero": 1536,
+    "notice": false,
+    "overflow": false,
+    "robots": "index,follow",
+    "scenes": 8,
+    "width": 390
+  }
+]

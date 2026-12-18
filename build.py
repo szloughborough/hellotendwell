@@ -3,6 +3,7 @@ import json,html,re,shutil
 from pathlib import Path
 from datetime import date
 from interactive import finder,routine,checklist
+from home_visual import opening as visual_opening,topics as visual_topics
 from product_presentation import fact_list as render_fact_list,hero_summary
 from functools import partial
 ROOT=Path(__file__).resolve().parent; DIST=ROOT/'dist'; DATA=ROOT/'data'
@@ -62,9 +63,9 @@ def disclosure():return '<p class="inline-disclosure">This page may contain affi
 def home():
  choices=[('p03','Floors, fur and upkeep'),('p14','Lawn size and charging time'),('p34','Capacity, space and connections')]
  index=''.join('<a href="'+aurl(GUIDE_BY_ID[pid])+'"><div><strong>'+E(GUIDE_BY_ID[pid]['title'])+'</strong><small>'+E(detail)+'</small></div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>' for pid,detail in choices)
- body='<section class="atlas-hero wrap"><div class="hero-copy"><h1>Find the right help for your home.</h1><p class="lead">Find the home helpers that fit your space, your routine, and the jobs you’d happily hand over.</p><div class="actions"><a class="button" href="/guides/">Explore buying guides</a><a class="text-link" href="#home-finder">Find your reading route</a></div><p class="hero-purpose">Less to do. More room to live.<br>Start with the job. Check the fit. Understand the upkeep.</p></div><div class="hero-index"><h2>A good place to begin</h2>'+index+'</div></section>'
+ body=visual_opening()+visual_topics(C)
  body+='<div class="wrap research-note"><p><strong>Useful questions. Honest answers.</strong> Multiple brands, clear trade-offs and source-linked buying guidance. These are research-based guides, not laboratory reviews.</p><a class="text-link" href="/method/">Our approach</a></div>'
- body+='<section class="wrap section"><div class="section-head"><h2>What would you like off your list?</h2><p>Different homes need different help. Choose the job before the gadget.</p></div><div class="topic-index">'+''.join('<a href="/categories/'+k+'/"><strong>'+c[0]+'</strong><span>'+c[1]+'</span></a>' for k,c in C.items())+'</div></section>'
+ body+='<section class="wrap home-reading-links"><h2>A good place to begin</h2><div class="home-reading-grid">'+index+'</div></section>'
  featured=[GUIDE_BY_ID[x] for x in ['p03','p14','p34']]
  body+='<section class="guide-band"><div class="wrap section"><div class="section-head"><div><h2>Buy for your life.</h2><p>Not the longest feature list. Start with the decisions that change what will work in your home.</p></div><a class="text-link" href="/guides/">Explore all guides</a></div>'+grids(featured,'guide')+'</div></section>'
  body+=finder(C,GUIDE_BY_ID)
@@ -235,6 +236,7 @@ def main():
  (DIST/'assets').mkdir(parents=True,exist_ok=True)
  for name in ['style.css','app.js','favicon.svg','analytics.js']:shutil.copyfile(ROOT/'src'/name,DIST/'assets'/name)
  shutil.copytree(ROOT/'assets/fonts',DIST/'assets/fonts',dirs_exist_ok=True)
+ shutil.copytree(ROOT/'public/editorial',DIST/'editorial',dirs_exist_ok=True)
  public=[{k:p[k] for k in ['asin','name','brand','category','slug','budget_snapshot','price_date','image','catalog_title']} | {'checks':C[p['category']][4],'category_label':C[p['category']][0]} for p in P]
  (DIST/'assets/products.json').write_text(json.dumps(public,ensure_ascii=False),encoding='utf8')
  home();directories();products();articles();other()

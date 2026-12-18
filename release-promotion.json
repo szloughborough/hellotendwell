@@ -1,14 +1,29 @@
 {
   "schema_version": 1,
-  "authorization": "User: 先推送并部署",
-  "authorization_context": "Following explicit reports that two retained models have unresolved identity/specifications and all unlicensed catalog photos are withheld. Release the current evidence-limited edition; do not publish disputed fields or uncleared media.",
+  "authorization": "User: 推送到 GitHub 并部署到 Cloudflare",
+  "authorization_context": "User explicitly requested publishing the new image-led homepage. Existing two-model factual gaps and withheld product-photo policy remain unchanged.",
   "interpretation": "Deployment instruction authorizes publishing the current disclosed-gap edition. It does not verify missing facts or grant image rights.",
-  "review_artifact_sha256": "3d76228a143e0f47bb072b76f2cddf865e77dc660dabe2085ff409ad3e59896b",
-  "review_evidence": "reports/evidence/2026-12-18/model-media-pass/browser.json",
-  "known_gap_asins": ["B0HF51H3FS", "B0F83L872B"],
-  "known_gap_rules": ["CARD-FACT-COVERAGE", "PRODUCT-SUMMARIES", "PRODUCT-HERO-FEATURES"],
+  "review_artifact_sha256": "af44b5ff19cbadd283d2716e685ae029a7699d5c0cfdfc2ff1c17c52f7866bb6",
+  "review_evidence": "reports/evidence/2026-12-18/home-visual-release/browser.json",
+  "known_gap_asins": [
+    "B0HF51H3FS",
+    "B0F83L872B"
+  ],
+  "known_gap_rules": [
+    "CARD-FACT-COVERAGE",
+    "PRODUCT-SUMMARIES",
+    "PRODUCT-HERO-FEATURES"
+  ],
   "known_gap_policy": "Retain URL and identity entry with honest missing-data notice and no candidate specifications. This is an explicit release exception, not a passing content score.",
   "media_policy": "All 50 uncleared legacy images remain withheld. Scoped press assets remain research-only.",
-  "target": {"account_id": "fa9dcb38c7edac15b083428568562624", "project": "hellotendwell", "production_branch": "main", "domain": "https://hellotendwell.com"},
-  "rollback": {"deployment_id": "b685fedb-a6bc-4623-af54-23ab2026fcac", "source_commit": "01c26c715bab3e207d006b5e532d77752b800d7d"}
+  "target": {
+    "account_id": "fa9dcb38c7edac15b083428568562624",
+    "project": "hellotendwell",
+    "production_branch": "main",
+    "domain": "https://hellotendwell.com"
+  },
+  "rollback": {
+    "deployment_id": "ad3ac25a-f5ad-4a6f-9b73-19cd11c3c1b8",
+    "source_commit": "2742c53c7dff2433617c06ff1e12c181cc2531ad"
+  }
 }
