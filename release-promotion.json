@@ -3,7 +3,7 @@
   "authorization": "User: 推送到 GitHub 并部署到 Cloudflare",
   "authorization_context": "User explicitly requested publishing the new image-led homepage. Existing two-model factual gaps and withheld product-photo policy remain unchanged.",
   "interpretation": "Deployment instruction authorizes publishing the current disclosed-gap edition. It does not verify missing facts or grant image rights.",
-  "review_artifact_sha256": "af44b5ff19cbadd283d2716e685ae029a7699d5c0cfdfc2ff1c17c52f7866bb6",
+  "review_artifact_sha256": "8edada5cadd953183745215a66364acb2597c1ae81d11fb6eca5b79f8b4f25b1",
   "review_evidence": "reports/evidence/2026-12-18/home-visual-release/browser.json",
   "known_gap_asins": [
     "B0HF51H3FS",

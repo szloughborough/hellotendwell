@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
   "fingerprints": {
-    "artifact_sha256": "af44b5ff19cbadd283d2716e685ae029a7699d5c0cfdfc2ff1c17c52f7866bb6",
-    "input_sha256": "a5967298ec400262cacdced562b32d937a21e66e57ccd1b6c1c068fd4af6ba64"
+    "artifact_sha256": "8edada5cadd953183745215a66364acb2597c1ae81d11fb6eca5b79f8b4f25b1",
+    "input_sha256": "cccaa53d90b27c8ea2ccf24a09d91f3925d3d1d210f41b005738475b4c534e89"
   },
   "states": [
     {
@@ -12,8 +12,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "index.html",
@@ -22,8 +21,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "404/index.html",
@@ -32,8 +30,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "compare/index.html",
@@ -42,8 +39,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "disclosure/index.html",
@@ -52,8 +48,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "guides/index.html",
@@ -62,8 +57,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "method/index.html",
@@ -72,8 +66,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "privacy/index.html",
@@ -82,8 +75,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/index.html",
@@ -92,8 +84,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/aiper-ecosurfer-s2/index.html",
@@ -102,8 +93,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/aiper-scuba-s1-2026/index.html",
@@ -112,8 +102,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/aiper-scuba-v3/index.html",
@@ -122,8 +111,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/aiper-scuba-v3-ultra/index.html",
@@ -132,8 +120,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/beatbot-aquasense-2/index.html",
@@ -142,8 +129,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/beatbot-iskim/index.html",
@@ -152,8 +138,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/beatbot-sora-10/index.html",
@@ -162,8 +147,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/beatbot-sora-30/index.html",
@@ -172,8 +156,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-a3-awd-1000/index.html",
@@ -182,8 +165,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-a3-awd-2000/index.html",
@@ -192,8 +174,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-a3-awd-pro-3500/index.html",
@@ -202,8 +183,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-aqua10-ultra-roller-complete/index.html",
@@ -212,8 +192,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-d20-pro-plus/index.html",
@@ -222,8 +201,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-h14-pro/index.html",
@@ -232,8 +210,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-h15-pro/index.html",
@@ -242,8 +219,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-h15-pro-carpetflex/index.html",
@@ -252,8 +228,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-l40s-ultra-ae/index.html",
@@ -262,8 +237,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-l50-ultra/index.html",
@@ -272,8 +246,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-x40-ultra/index.html",
@@ -282,8 +255,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-x50-ultra/index.html",
@@ -292,8 +264,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-deebot-t50-pro-omni/index.html",
@@ -302,8 +273,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-deebot-x8-pro-omni/index.html",
@@ -312,8 +282,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-deebot-x9-pro-omni/index.html",
@@ -322,8 +291,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-goat-a2000-lidar-pro/index.html",
@@ -332,8 +300,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-goat-a2500-rtk/index.html",
@@ -342,8 +309,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-goat-a3000-lidar-pro/index.html",
@@ -352,8 +318,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-goat-o1000-lidar-pro/index.html",
@@ -362,8 +327,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-goat-o1000-rtk/index.html",
@@ -372,8 +336,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-winbot-w2-pro-omni/index.html",
@@ -382,8 +345,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-winbot-w2s-omni/index.html",
@@ -392,8 +354,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-winbot-w3-omni/index.html",
@@ -402,8 +363,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/garveelife-5l-countertop-dishwasher/index.html",
@@ -412,8 +372,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/homelabs-18-inch-built-in-dishwasher/index.html",
@@ -422,8 +381,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/lefant-m5-pro/index.html",
@@ -432,8 +390,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-2-7-cu-ft-washer-dryer-combo/index.html",
@@ -442,8 +399,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-4-4-cu-ft-heat-pump-dryer/index.html",
@@ -452,8 +408,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-mlg45n1aww-gas-dryer/index.html",
@@ -462,8 +417,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-mlh25n7bww-washer/index.html",
@@ -472,8 +426,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-mlte37n1bww-electric-dryer/index.html",
@@ -482,8 +435,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-mltg37n1bww-gas-dryer/index.html",
@@ -492,8 +444,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-mltw37a1bww-washer/index.html",
@@ -502,8 +453,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-f25-combo/index.html",
@@ -512,8 +462,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-f25-ultra/index.html",
@@ -522,8 +471,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-f25-xt/index.html",
@@ -532,8 +480,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-qrevo-curv/index.html",
@@ -542,8 +489,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-qrevo-maxv/index.html",
@@ -552,8 +498,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-qrevo-pro/index.html",
@@ -562,8 +507,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-qrevo-slim/index.html",
@@ -572,8 +516,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-saros-10/index.html",
@@ -582,8 +525,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-saros-10r/index.html",
@@ -592,8 +534,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/dishes/index.html",
@@ -602,8 +543,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/floors/index.html",
@@ -612,8 +552,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/laundry/index.html",
@@ -622,8 +561,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/lawns/index.html",
@@ -632,8 +570,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/pools/index.html",
@@ -642,8 +579,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/robots/index.html",
@@ -652,8 +588,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/windows/index.html",
@@ -662,8 +597,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/beatbot-vs-aiper/index.html",
@@ -672,8 +606,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/beatbot-vs-dolphin/index.html",
@@ -682,8 +615,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-carpet-cleaner-for-pets/index.html",
@@ -692,8 +624,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-carpet-cleaner-machine/index.html",
@@ -702,8 +633,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-lawn-mower/index.html",
@@ -712,8 +642,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-lawn-mower-for-1-acre/index.html",
@@ -722,8 +651,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-lawn-mower-for-hills/index.html",
@@ -732,8 +660,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-lawn-mower-without-perimeter-wire/index.html",
@@ -742,8 +669,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-vacuum/index.html",
@@ -752,8 +678,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-vacuum-and-mop/index.html",
@@ -762,8 +687,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-vacuum-for-carpet/index.html",
@@ -772,8 +696,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-vacuum-for-hardwood-floors/index.html",
@@ -782,8 +705,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-vacuum-for-pet-hair/index.html",
@@ -792,8 +714,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robotic-pool-cleaner/index.html",
@@ -802,8 +723,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-washer-dryer-combo/index.html",
@@ -812,8 +732,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-window-cleaning-robot/index.html",
@@ -822,8 +741,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/built-in-dishwasher/index.html",
@@ -832,8 +750,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/compact-washer-and-dryer/index.html",
@@ -842,8 +759,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/cordless-robotic-pool-cleaner/index.html",
@@ -852,8 +768,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/cordless-wet-dry-vacuum/index.html",
@@ -862,8 +777,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/countertop-dishwasher/index.html",
@@ -872,8 +786,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/drawer-dishwasher/index.html",
@@ -882,8 +795,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/dreame-a3-awd-pro-robot-lawn-mower/index.html",
@@ -892,8 +804,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/dreame-x50-ultra-robot-vacuum/index.html",
@@ -902,8 +813,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/ecovacs-winbot-w2s-robot-window/index.html",
@@ -912,8 +822,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/ecovacs-winbot-w3-omni-robot-window/index.html",
@@ -922,8 +831,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/goat-o1000-rtk-robot-lawn-mower-garage/index.html",
@@ -932,8 +840,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/heat-pump-dryer/index.html",
@@ -942,8 +849,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/heat-pump-dryer-vs-vented-dryer/index.html",
@@ -952,8 +858,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/mammotion-luba-3-awd-robotic-lawn-mower/index.html",
@@ -962,8 +867,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/midea-washer-dryer-combo/index.html",
@@ -972,8 +876,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/pool-robot-vs-suction-cleaner/index.html",
@@ -982,8 +885,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/portable-dishwasher/index.html",
@@ -992,8 +894,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/roborock-saros-10r-robot-vacuum/index.html",
@@ -1002,8 +903,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/roborock-vs-dreame/index.html",
@@ -1012,8 +912,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/roborock-vs-ecovacs/index.html",
@@ -1022,8 +921,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robot-vacuum-not-charging/index.html",
@@ -1032,8 +930,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robot-vacuum-self-emptying/index.html",
@@ -1042,8 +939,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robot-vacuum-with-obstacle-avoidance/index.html",
@@ -1052,8 +948,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robotic-lawn-mower-for-small-yards/index.html",
@@ -1062,8 +957,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robotic-pool-cleaners-for-above-ground-pools/index.html",
@@ -1072,8 +966,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robotic-pool-cleaners-for-inground-pools/index.html",
@@ -1082,8 +975,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robotic-pool-skimmer/index.html",
@@ -1092,8 +984,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/steam-vacuum-cleaner/index.html",
@@ -1102,8 +993,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/tineco-vacuum-mop-reviews/index.html",
@@ -1112,8 +1002,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/vacuum-mop-combo/index.html",
@@ -1122,8 +1011,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/ventless-washer-dryer-combo/index.html",
@@ -1132,8 +1020,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/washer-dryer-combo-for-apartment/index.html",
@@ -1142,8 +1029,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/washer-dryer-combo-vs-separate/index.html",
@@ -1152,8 +1038,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/wet-dry-vacuum-vs-steam-mop/index.html",
@@ -1162,8 +1047,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 1440
+      "robots": "noindex,nofollow"
     },
     {
       "file": "404.html",
@@ -1172,8 +1056,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "index.html",
@@ -1182,8 +1065,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "404/index.html",
@@ -1192,8 +1074,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "compare/index.html",
@@ -1202,8 +1083,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "disclosure/index.html",
@@ -1212,8 +1092,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "guides/index.html",
@@ -1222,8 +1101,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "method/index.html",
@@ -1232,8 +1110,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "privacy/index.html",
@@ -1242,8 +1119,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/index.html",
@@ -1252,8 +1128,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/aiper-ecosurfer-s2/index.html",
@@ -1262,8 +1137,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/aiper-scuba-s1-2026/index.html",
@@ -1272,8 +1146,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/aiper-scuba-v3/index.html",
@@ -1282,8 +1155,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/aiper-scuba-v3-ultra/index.html",
@@ -1292,8 +1164,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/beatbot-aquasense-2/index.html",
@@ -1302,8 +1173,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/beatbot-iskim/index.html",
@@ -1312,8 +1182,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/beatbot-sora-10/index.html",
@@ -1322,8 +1191,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/beatbot-sora-30/index.html",
@@ -1332,8 +1200,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-a3-awd-1000/index.html",
@@ -1342,8 +1209,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-a3-awd-2000/index.html",
@@ -1352,8 +1218,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-a3-awd-pro-3500/index.html",
@@ -1362,8 +1227,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-aqua10-ultra-roller-complete/index.html",
@@ -1372,8 +1236,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-d20-pro-plus/index.html",
@@ -1382,8 +1245,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-h14-pro/index.html",
@@ -1392,8 +1254,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-h15-pro/index.html",
@@ -1402,8 +1263,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-h15-pro-carpetflex/index.html",
@@ -1412,8 +1272,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-l40s-ultra-ae/index.html",
@@ -1422,8 +1281,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-l50-ultra/index.html",
@@ -1432,8 +1290,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-x40-ultra/index.html",
@@ -1442,8 +1299,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-x50-ultra/index.html",
@@ -1452,8 +1308,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-deebot-t50-pro-omni/index.html",
@@ -1462,8 +1317,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-deebot-x8-pro-omni/index.html",
@@ -1472,8 +1326,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-deebot-x9-pro-omni/index.html",
@@ -1482,8 +1335,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-goat-a2000-lidar-pro/index.html",
@@ -1492,8 +1344,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-goat-a2500-rtk/index.html",
@@ -1502,8 +1353,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-goat-a3000-lidar-pro/index.html",
@@ -1512,8 +1362,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-goat-o1000-lidar-pro/index.html",
@@ -1522,8 +1371,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-goat-o1000-rtk/index.html",
@@ -1532,8 +1380,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-winbot-w2-pro-omni/index.html",
@@ -1542,8 +1389,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-winbot-w2s-omni/index.html",
@@ -1552,8 +1398,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-winbot-w3-omni/index.html",
@@ -1562,8 +1407,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/garveelife-5l-countertop-dishwasher/index.html",
@@ -1572,8 +1416,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/homelabs-18-inch-built-in-dishwasher/index.html",
@@ -1582,8 +1425,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/lefant-m5-pro/index.html",
@@ -1592,8 +1434,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-2-7-cu-ft-washer-dryer-combo/index.html",
@@ -1602,8 +1443,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-4-4-cu-ft-heat-pump-dryer/index.html",
@@ -1612,8 +1452,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-mlg45n1aww-gas-dryer/index.html",
@@ -1622,8 +1461,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-mlh25n7bww-washer/index.html",
@@ -1632,8 +1470,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-mlte37n1bww-electric-dryer/index.html",
@@ -1642,8 +1479,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-mltg37n1bww-gas-dryer/index.html",
@@ -1652,8 +1488,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-mltw37a1bww-washer/index.html",
@@ -1662,8 +1497,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-f25-combo/index.html",
@@ -1672,8 +1506,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-f25-ultra/index.html",
@@ -1682,8 +1515,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-f25-xt/index.html",
@@ -1692,8 +1524,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-qrevo-curv/index.html",
@@ -1702,8 +1533,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-qrevo-maxv/index.html",
@@ -1712,8 +1542,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-qrevo-pro/index.html",
@@ -1722,8 +1551,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-qrevo-slim/index.html",
@@ -1732,8 +1560,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-saros-10/index.html",
@@ -1742,8 +1569,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-saros-10r/index.html",
@@ -1752,8 +1578,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/dishes/index.html",
@@ -1762,8 +1587,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/floors/index.html",
@@ -1772,8 +1596,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/laundry/index.html",
@@ -1782,8 +1605,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/lawns/index.html",
@@ -1792,8 +1614,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/pools/index.html",
@@ -1802,8 +1623,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/robots/index.html",
@@ -1812,8 +1632,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/windows/index.html",
@@ -1822,8 +1641,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/beatbot-vs-aiper/index.html",
@@ -1832,8 +1650,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/beatbot-vs-dolphin/index.html",
@@ -1842,8 +1659,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-carpet-cleaner-for-pets/index.html",
@@ -1852,8 +1668,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-carpet-cleaner-machine/index.html",
@@ -1862,8 +1677,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-lawn-mower/index.html",
@@ -1872,8 +1686,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-lawn-mower-for-1-acre/index.html",
@@ -1882,8 +1695,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-lawn-mower-for-hills/index.html",
@@ -1892,8 +1704,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-lawn-mower-without-perimeter-wire/index.html",
@@ -1902,8 +1713,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-vacuum/index.html",
@@ -1912,8 +1722,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-vacuum-and-mop/index.html",
@@ -1922,8 +1731,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-vacuum-for-carpet/index.html",
@@ -1932,8 +1740,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-vacuum-for-hardwood-floors/index.html",
@@ -1942,8 +1749,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-vacuum-for-pet-hair/index.html",
@@ -1952,8 +1758,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robotic-pool-cleaner/index.html",
@@ -1962,8 +1767,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-washer-dryer-combo/index.html",
@@ -1972,8 +1776,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-window-cleaning-robot/index.html",
@@ -1982,8 +1785,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/built-in-dishwasher/index.html",
@@ -1992,8 +1794,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/compact-washer-and-dryer/index.html",
@@ -2002,8 +1803,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/cordless-robotic-pool-cleaner/index.html",
@@ -2012,8 +1812,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/cordless-wet-dry-vacuum/index.html",
@@ -2022,8 +1821,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/countertop-dishwasher/index.html",
@@ -2032,8 +1830,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/drawer-dishwasher/index.html",
@@ -2042,8 +1839,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/dreame-a3-awd-pro-robot-lawn-mower/index.html",
@@ -2052,8 +1848,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/dreame-x50-ultra-robot-vacuum/index.html",
@@ -2062,8 +1857,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/ecovacs-winbot-w2s-robot-window/index.html",
@@ -2072,8 +1866,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/ecovacs-winbot-w3-omni-robot-window/index.html",
@@ -2082,8 +1875,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/goat-o1000-rtk-robot-lawn-mower-garage/index.html",
@@ -2092,8 +1884,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/heat-pump-dryer/index.html",
@@ -2102,8 +1893,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/heat-pump-dryer-vs-vented-dryer/index.html",
@@ -2112,8 +1902,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/mammotion-luba-3-awd-robotic-lawn-mower/index.html",
@@ -2122,8 +1911,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/midea-washer-dryer-combo/index.html",
@@ -2132,8 +1920,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/pool-robot-vs-suction-cleaner/index.html",
@@ -2142,8 +1929,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/portable-dishwasher/index.html",
@@ -2152,8 +1938,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/roborock-saros-10r-robot-vacuum/index.html",
@@ -2162,8 +1947,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/roborock-vs-dreame/index.html",
@@ -2172,8 +1956,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/roborock-vs-ecovacs/index.html",
@@ -2182,8 +1965,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robot-vacuum-not-charging/index.html",
@@ -2192,8 +1974,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robot-vacuum-self-emptying/index.html",
@@ -2202,8 +1983,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robot-vacuum-with-obstacle-avoidance/index.html",
@@ -2212,8 +1992,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robotic-lawn-mower-for-small-yards/index.html",
@@ -2222,8 +2001,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robotic-pool-cleaners-for-above-ground-pools/index.html",
@@ -2232,8 +2010,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robotic-pool-cleaners-for-inground-pools/index.html",
@@ -2242,8 +2019,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robotic-pool-skimmer/index.html",
@@ -2252,8 +2028,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/steam-vacuum-cleaner/index.html",
@@ -2262,8 +2037,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/tineco-vacuum-mop-reviews/index.html",
@@ -2272,8 +2046,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/vacuum-mop-combo/index.html",
@@ -2282,8 +2055,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/ventless-washer-dryer-combo/index.html",
@@ -2292,8 +2064,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/washer-dryer-combo-for-apartment/index.html",
@@ -2302,8 +2073,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/washer-dryer-combo-vs-separate/index.html",
@@ -2312,8 +2082,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/wet-dry-vacuum-vs-steam-mop/index.html",
@@ -2322,8 +2091,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 768
+      "robots": "noindex,nofollow"
     },
     {
       "file": "404.html",
@@ -2332,8 +2100,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "index.html",
@@ -2342,8 +2109,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "404/index.html",
@@ -2352,8 +2118,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "compare/index.html",
@@ -2362,8 +2127,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "disclosure/index.html",
@@ -2372,8 +2136,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "guides/index.html",
@@ -2382,8 +2145,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "method/index.html",
@@ -2392,8 +2154,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "privacy/index.html",
@@ -2402,8 +2163,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/index.html",
@@ -2412,8 +2172,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/aiper-ecosurfer-s2/index.html",
@@ -2422,8 +2181,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/aiper-scuba-s1-2026/index.html",
@@ -2432,8 +2190,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/aiper-scuba-v3/index.html",
@@ -2442,8 +2199,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/aiper-scuba-v3-ultra/index.html",
@@ -2452,8 +2208,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/beatbot-aquasense-2/index.html",
@@ -2462,8 +2217,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/beatbot-iskim/index.html",
@@ -2472,8 +2226,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/beatbot-sora-10/index.html",
@@ -2482,8 +2235,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/beatbot-sora-30/index.html",
@@ -2492,8 +2244,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-a3-awd-1000/index.html",
@@ -2502,8 +2253,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-a3-awd-2000/index.html",
@@ -2512,8 +2262,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-a3-awd-pro-3500/index.html",
@@ -2522,8 +2271,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-aqua10-ultra-roller-complete/index.html",
@@ -2532,8 +2280,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-d20-pro-plus/index.html",
@@ -2542,8 +2289,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-h14-pro/index.html",
@@ -2552,8 +2298,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-h15-pro/index.html",
@@ -2562,8 +2307,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-h15-pro-carpetflex/index.html",
@@ -2572,8 +2316,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-l40s-ultra-ae/index.html",
@@ -2582,8 +2325,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-l50-ultra/index.html",
@@ -2592,8 +2334,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-x40-ultra/index.html",
@@ -2602,8 +2343,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/dreame-x50-ultra/index.html",
@@ -2612,8 +2352,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-deebot-t50-pro-omni/index.html",
@@ -2622,8 +2361,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-deebot-x8-pro-omni/index.html",
@@ -2632,8 +2370,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-deebot-x9-pro-omni/index.html",
@@ -2642,8 +2379,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-goat-a2000-lidar-pro/index.html",
@@ -2652,8 +2388,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-goat-a2500-rtk/index.html",
@@ -2662,8 +2397,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-goat-a3000-lidar-pro/index.html",
@@ -2672,8 +2406,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-goat-o1000-lidar-pro/index.html",
@@ -2682,8 +2415,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-goat-o1000-rtk/index.html",
@@ -2692,8 +2424,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-winbot-w2-pro-omni/index.html",
@@ -2702,8 +2433,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-winbot-w2s-omni/index.html",
@@ -2712,8 +2442,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/ecovacs-winbot-w3-omni/index.html",
@@ -2722,8 +2451,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/garveelife-5l-countertop-dishwasher/index.html",
@@ -2732,8 +2460,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/homelabs-18-inch-built-in-dishwasher/index.html",
@@ -2742,8 +2469,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/lefant-m5-pro/index.html",
@@ -2752,8 +2478,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-2-7-cu-ft-washer-dryer-combo/index.html",
@@ -2762,8 +2487,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-4-4-cu-ft-heat-pump-dryer/index.html",
@@ -2772,8 +2496,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-mlg45n1aww-gas-dryer/index.html",
@@ -2782,8 +2505,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-mlh25n7bww-washer/index.html",
@@ -2792,8 +2514,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-mlte37n1bww-electric-dryer/index.html",
@@ -2802,8 +2523,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-mltg37n1bww-gas-dryer/index.html",
@@ -2812,8 +2532,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/midea-mltw37a1bww-washer/index.html",
@@ -2822,8 +2541,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-f25-combo/index.html",
@@ -2832,8 +2550,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-f25-ultra/index.html",
@@ -2842,8 +2559,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-f25-xt/index.html",
@@ -2852,8 +2568,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-qrevo-curv/index.html",
@@ -2862,8 +2577,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-qrevo-maxv/index.html",
@@ -2872,8 +2586,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-qrevo-pro/index.html",
@@ -2882,8 +2595,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-qrevo-slim/index.html",
@@ -2892,8 +2604,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-saros-10/index.html",
@@ -2902,8 +2613,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "products/roborock-saros-10r/index.html",
@@ -2912,8 +2622,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/dishes/index.html",
@@ -2922,8 +2631,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/floors/index.html",
@@ -2932,8 +2640,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/laundry/index.html",
@@ -2942,8 +2649,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/lawns/index.html",
@@ -2952,8 +2658,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/pools/index.html",
@@ -2962,8 +2667,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/robots/index.html",
@@ -2972,8 +2676,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "categories/windows/index.html",
@@ -2982,8 +2685,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/beatbot-vs-aiper/index.html",
@@ -2992,8 +2694,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/beatbot-vs-dolphin/index.html",
@@ -3002,8 +2703,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-carpet-cleaner-for-pets/index.html",
@@ -3012,8 +2712,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-carpet-cleaner-machine/index.html",
@@ -3022,8 +2721,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-lawn-mower/index.html",
@@ -3032,8 +2730,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-lawn-mower-for-1-acre/index.html",
@@ -3042,8 +2739,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-lawn-mower-for-hills/index.html",
@@ -3052,8 +2748,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-lawn-mower-without-perimeter-wire/index.html",
@@ -3062,8 +2757,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-vacuum/index.html",
@@ -3072,8 +2766,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-vacuum-and-mop/index.html",
@@ -3082,8 +2775,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-vacuum-for-carpet/index.html",
@@ -3092,8 +2784,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-vacuum-for-hardwood-floors/index.html",
@@ -3102,8 +2793,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robot-vacuum-for-pet-hair/index.html",
@@ -3112,8 +2802,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-robotic-pool-cleaner/index.html",
@@ -3122,8 +2811,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-washer-dryer-combo/index.html",
@@ -3132,8 +2820,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/best-window-cleaning-robot/index.html",
@@ -3142,8 +2829,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/built-in-dishwasher/index.html",
@@ -3152,8 +2838,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/compact-washer-and-dryer/index.html",
@@ -3162,8 +2847,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/cordless-robotic-pool-cleaner/index.html",
@@ -3172,8 +2856,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/cordless-wet-dry-vacuum/index.html",
@@ -3182,8 +2865,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/countertop-dishwasher/index.html",
@@ -3192,8 +2874,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/drawer-dishwasher/index.html",
@@ -3202,8 +2883,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/dreame-a3-awd-pro-robot-lawn-mower/index.html",
@@ -3212,8 +2892,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/dreame-x50-ultra-robot-vacuum/index.html",
@@ -3222,8 +2901,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/ecovacs-winbot-w2s-robot-window/index.html",
@@ -3232,8 +2910,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/ecovacs-winbot-w3-omni-robot-window/index.html",
@@ -3242,8 +2919,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/goat-o1000-rtk-robot-lawn-mower-garage/index.html",
@@ -3252,8 +2928,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/heat-pump-dryer/index.html",
@@ -3262,8 +2937,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/heat-pump-dryer-vs-vented-dryer/index.html",
@@ -3272,8 +2946,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/mammotion-luba-3-awd-robotic-lawn-mower/index.html",
@@ -3282,8 +2955,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/midea-washer-dryer-combo/index.html",
@@ -3292,8 +2964,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/pool-robot-vs-suction-cleaner/index.html",
@@ -3302,8 +2973,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/portable-dishwasher/index.html",
@@ -3312,8 +2982,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/roborock-saros-10r-robot-vacuum/index.html",
@@ -3322,8 +2991,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/roborock-vs-dreame/index.html",
@@ -3332,8 +3000,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/roborock-vs-ecovacs/index.html",
@@ -3342,8 +3009,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robot-vacuum-not-charging/index.html",
@@ -3352,8 +3018,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robot-vacuum-self-emptying/index.html",
@@ -3362,8 +3027,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robot-vacuum-with-obstacle-avoidance/index.html",
@@ -3372,8 +3036,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robotic-lawn-mower-for-small-yards/index.html",
@@ -3382,8 +3045,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robotic-pool-cleaners-for-above-ground-pools/index.html",
@@ -3392,8 +3054,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robotic-pool-cleaners-for-inground-pools/index.html",
@@ -3402,8 +3063,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/robotic-pool-skimmer/index.html",
@@ -3412,8 +3072,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/steam-vacuum-cleaner/index.html",
@@ -3422,8 +3081,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/tineco-vacuum-mop-reviews/index.html",
@@ -3432,8 +3090,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/vacuum-mop-combo/index.html",
@@ -3442,8 +3099,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/ventless-washer-dryer-combo/index.html",
@@ -3452,8 +3108,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/washer-dryer-combo-for-apartment/index.html",
@@ -3462,8 +3117,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/washer-dryer-combo-vs-separate/index.html",
@@ -3472,8 +3126,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     },
     {
       "file": "blog/wet-dry-vacuum-vs-steam-mop/index.html",
@@ -3482,8 +3135,7 @@
       "h1Count": 1,
       "main": true,
       "overflow": false,
-      "robots": "noindex,nofollow",
-      "viewport": 390
+      "robots": "noindex,nofollow"
     }
   ],
   "interactions": {
@@ -3512,9 +3164,7 @@
       "passed": true
     },
     "mobile_menu": {
-      "passed": true,
-      "before": "false",
-      "after": "true"
+      "passed": true
     },
     "directory_search": {
       "passed": true
@@ -3526,11 +3176,5 @@
       "passed": true
     }
   },
-  "method": "Fresh CUA IAB DOM rendering; screenshot files are fresh captures",
-  "not_tested": [
-    "physical touch",
-    "screen reader",
-    "field CWV"
-  ],
-  "binding_note": "Input fingerprint refreshed after accepting the new explicit authorization string. No rendered artifact bytes changed after the fresh 348-state CUA run."
+  "method": "Fresh 348-state and 12-interaction CUA run after stylesheet content-version fix"
 }

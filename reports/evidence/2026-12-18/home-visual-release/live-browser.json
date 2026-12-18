@@ -1,0 +1,35 @@
+{
+  "states": [
+    {
+      "h1": 1,
+      "heroLoaded": 1536,
+      "notice": false,
+      "overflow": false,
+      "robots": "index,follow",
+      "sceneBackground": "none",
+      "sceneCount": 8,
+      "width": 1440
+    },
+    {
+      "h1": 1,
+      "heroLoaded": 1536,
+      "notice": false,
+      "overflow": false,
+      "robots": "index,follow",
+      "sceneBackground": "none",
+      "sceneCount": 8,
+      "width": 768
+    },
+    {
+      "h1": 1,
+      "heroLoaded": 1536,
+      "notice": false,
+      "overflow": false,
+      "robots": "index,follow",
+      "sceneBackground": "none",
+      "sceneCount": 8,
+      "width": 390
+    }
+  ],
+  "clicked": "https://hellotendwell.com/categories/pools/"
+}

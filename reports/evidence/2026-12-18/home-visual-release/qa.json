@@ -1,8 +1,8 @@
 {
   "scope": "Full local editorial review artifact; never production authorization",
   "fingerprints": {
-    "artifact_sha256": "af44b5ff19cbadd283d2716e685ae029a7699d5c0cfdfc2ff1c17c52f7866bb6",
-    "input_sha256": "a5967298ec400262cacdced562b32d937a21e66e57ccd1b6c1c068fd4af6ba64"
+    "artifact_sha256": "8edada5cadd953183745215a66364acb2597c1ae81d11fb6eca5b79f8b4f25b1",
+    "input_sha256": "cccaa53d90b27c8ea2ccf24a09d91f3925d3d1d210f41b005738475b4c534e89"
   },
   "status": "blocked",
   "counts": {
@@ -258,9 +258,7 @@
           "passed": true
         },
         "mobile_menu": {
-          "passed": true,
-          "before": "false",
-          "after": "true"
+          "passed": true
         },
         "directory_search": {
           "passed": true
@@ -289,7 +287,7 @@
         "h2": [],
         "h3": []
       },
-      "html_bytes": 3743
+      "html_bytes": 3758
     },
     {
       "file": "index.html",
@@ -335,7 +333,7 @@
           "ECOVACS WINBOT W3 OMNI"
         ]
       },
-      "html_bytes": 31942
+      "html_bytes": 31957
     },
     {
       "file": "404/index.html",
@@ -346,7 +344,7 @@
         "h2": [],
         "h3": []
       },
-      "html_bytes": 3743
+      "html_bytes": 3758
     },
     {
       "file": "compare/index.html",
@@ -357,7 +355,7 @@
         "h2": [],
         "h3": []
       },
-      "html_bytes": 5518
+      "html_bytes": 5533
     },
     {
       "file": "disclosure/index.html",
@@ -372,7 +370,7 @@
         ],
         "h3": []
       },
-      "html_bytes": 5982
+      "html_bytes": 5997
     },
     {
       "file": "guides/index.html",
@@ -442,7 +440,7 @@
           "Built in dishwasher buying guide"
         ]
       },
-      "html_bytes": 52889
+      "html_bytes": 52904
     },
     {
       "file": "method/index.html",
@@ -460,7 +458,7 @@
         ],
         "h3": []
       },
-      "html_bytes": 7723
+      "html_bytes": 7738
     },
     {
       "file": "privacy/index.html",
@@ -476,7 +474,7 @@
         ],
         "h3": []
       },
-      "html_bytes": 6172
+      "html_bytes": 6187
     },
     {
       "file": "products/index.html",
@@ -549,7 +547,7 @@
           "hOmeLabs 18-inch Built-in Dishwasher"
         ]
       },
-      "html_bytes": 110007
+      "html_bytes": 110022
     },
     {
       "file": "products/aiper-ecosurfer-s2/index.html",
@@ -580,7 +578,7 @@
           "Cordless robotic pool cleaner"
         ]
       },
-      "html_bytes": 22632
+      "html_bytes": 22647
     },
     {
       "file": "products/aiper-scuba-s1-2026/index.html",
@@ -611,7 +609,7 @@
           "Robotic pool cleaner for inground pools"
         ]
       },
-      "html_bytes": 22066
+      "html_bytes": 22081
     },
     {
       "file": "products/aiper-scuba-v3/index.html",
@@ -642,7 +640,7 @@
           "Cordless robotic pool cleaner"
         ]
       },
-      "html_bytes": 22450
+      "html_bytes": 22465
     },
     {
       "file": "products/aiper-scuba-v3-ultra/index.html",
@@ -673,7 +671,7 @@
           "Robotic pool cleaner for inground pools"
         ]
       },
-      "html_bytes": 23298
+      "html_bytes": 23313
     },
     {
       "file": "products/beatbot-aquasense-2/index.html",
@@ -705,7 +703,7 @@
           "Robotic pool cleaner for inground pools"
         ]
       },
-      "html_bytes": 22514
+      "html_bytes": 22529
     },
     {
       "file": "products/beatbot-iskim/index.html",
@@ -737,7 +735,7 @@
           "Cordless robotic pool cleaner"
         ]
       },
-      "html_bytes": 24346
+      "html_bytes": 24361
     },
     {
       "file": "products/beatbot-sora-10/index.html",
@@ -769,7 +767,7 @@
           "Robotic pool cleaner for inground pools"
         ]
       },
-      "html_bytes": 24337
+      "html_bytes": 24352
     },
     {
       "file": "products/beatbot-sora-30/index.html",
@@ -801,7 +799,7 @@
           "Robotic pool cleaner for inground pools"
         ]
       },
-      "html_bytes": 24279
+      "html_bytes": 24294
     },
     {
       "file": "products/dreame-a3-awd-1000/index.html",
@@ -833,7 +831,7 @@
           "Robot lawn mower for small yards"
         ]
       },
-      "html_bytes": 25584
+      "html_bytes": 25599
     },
     {
       "file": "products/dreame-a3-awd-2000/index.html",
@@ -865,7 +863,7 @@
           "Robot lawn mower for small yards"
         ]
       },
-      "html_bytes": 25683
+      "html_bytes": 25698
     },
     {
       "file": "products/dreame-a3-awd-pro-3500/index.html",
@@ -897,7 +895,7 @@
           "Robot lawn mower for 1 acre"
         ]
       },
-      "html_bytes": 25808
+      "html_bytes": 25823
     },
     {
       "file": "products/dreame-aqua10-ultra-roller-complete/index.html",
@@ -929,7 +927,7 @@
           "Robot vacuum for pet hair"
         ]
       },
-      "html_bytes": 25667
+      "html_bytes": 25682
     },
     {
       "file": "products/dreame-d20-pro-plus/index.html",
@@ -961,7 +959,7 @@
           "Robot vacuum for pet hair"
         ]
       },
-      "html_bytes": 25408
+      "html_bytes": 25423
     },
     {
       "file": "products/dreame-h14-pro/index.html",
@@ -992,7 +990,7 @@
           "Steam vacuum cleaner"
         ]
       },
-      "html_bytes": 24215
+      "html_bytes": 24230
     },
     {
       "file": "products/dreame-h15-pro/index.html",
@@ -1024,7 +1022,7 @@
           "Steam vacuum cleaner"
         ]
       },
-      "html_bytes": 25705
+      "html_bytes": 25720
     },
     {
       "file": "products/dreame-h15-pro-carpetflex/index.html",
@@ -1055,7 +1053,7 @@
           "Steam vacuum cleaner"
         ]
       },
-      "html_bytes": 24626
+      "html_bytes": 24641
     },
     {
       "file": "products/dreame-l40s-ultra-ae/index.html",
@@ -1086,7 +1084,7 @@
           "Robot vacuum for pet hair"
         ]
       },
-      "html_bytes": 24243
+      "html_bytes": 24258
     },
     {
       "file": "products/dreame-l50-ultra/index.html",
@@ -1117,7 +1115,7 @@
           "Robot vacuum for pet hair"
         ]
       },
-      "html_bytes": 24054
+      "html_bytes": 24069
     },
     {
       "file": "products/dreame-x40-ultra/index.html",
@@ -1149,7 +1147,7 @@
           "Robot vacuum for pet hair"
         ]
       },
-      "html_bytes": 24874
+      "html_bytes": 24889
     },
     {
       "file": "products/dreame-x50-ultra/index.html",
@@ -1182,7 +1180,7 @@
           "Self emptying robot vacuum"
         ]
       },
-      "html_bytes": 26458
+      "html_bytes": 26473
     },
     {
       "file": "products/ecovacs-deebot-t50-pro-omni/index.html",
@@ -1214,7 +1212,7 @@
           "Robot vacuum for pet hair"
         ]
       },
-      "html_bytes": 25228
+      "html_bytes": 25243
     },
     {
       "file": "products/ecovacs-deebot-x8-pro-omni/index.html",
@@ -1246,7 +1244,7 @@
           "Robot vacuum and mop"
         ]
       },
-      "html_bytes": 24833
+      "html_bytes": 24848
     },
     {
       "file": "products/ecovacs-deebot-x9-pro-omni/index.html",
@@ -1278,7 +1276,7 @@
           "Robot vacuum for pet hair"
         ]
       },
-      "html_bytes": 24808
+      "html_bytes": 24823
     },
     {
       "file": "products/ecovacs-goat-a2000-lidar-pro/index.html",
@@ -1310,7 +1308,7 @@
           "Robot lawn mower for small yards"
         ]
       },
-      "html_bytes": 25160
+      "html_bytes": 25175
     },
     {
       "file": "products/ecovacs-goat-a2500-rtk/index.html",
@@ -1342,7 +1340,7 @@
           "Robot lawn mower for small yards"
         ]
       },
-      "html_bytes": 25621
+      "html_bytes": 25636
     },
     {
       "file": "products/ecovacs-goat-a3000-lidar-pro/index.html",
@@ -1374,7 +1372,7 @@
           "Robot lawn mower for small yards"
         ]
       },
-      "html_bytes": 25284
+      "html_bytes": 25299
     },
     {
       "file": "products/ecovacs-goat-o1000-lidar-pro/index.html",
@@ -1406,7 +1404,7 @@
           "Robot lawn mower for small yards"
         ]
       },
-      "html_bytes": 25158
+      "html_bytes": 25173
     },
     {
       "file": "products/ecovacs-goat-o1000-rtk/index.html",
@@ -1438,7 +1436,7 @@
           "Robot lawn mower for 1 acre"
         ]
       },
-      "html_bytes": 25045
+      "html_bytes": 25060
     },
     {
       "file": "products/ecovacs-winbot-w2-pro-omni/index.html",
@@ -1468,7 +1466,7 @@
           "WINBOT W2S station differences"
         ]
       },
-      "html_bytes": 22110
+      "html_bytes": 22125
     },
     {
       "file": "products/ecovacs-winbot-w2s-omni/index.html",
@@ -1499,7 +1497,7 @@
           "WINBOT W3 OMNI setup"
         ]
       },
-      "html_bytes": 23204
+      "html_bytes": 23219
     },
     {
       "file": "products/ecovacs-winbot-w3-omni/index.html",
@@ -1529,7 +1527,7 @@
           "WINBOT W2S station differences"
         ]
       },
-      "html_bytes": 22045
+      "html_bytes": 22060
     },
     {
       "file": "products/garveelife-5l-countertop-dishwasher/index.html",
@@ -1558,7 +1556,7 @@
           "Drawer dishwasher"
         ]
       },
-      "html_bytes": 19141
+      "html_bytes": 19156
     },
     {
       "file": "products/homelabs-18-inch-built-in-dishwasher/index.html",
@@ -1587,7 +1585,7 @@
           "Drawer dishwasher"
         ]
       },
-      "html_bytes": 21256
+      "html_bytes": 21271
     },
     {
       "file": "products/lefant-m5-pro/index.html",
@@ -1619,7 +1617,7 @@
           "Robot vacuum for pet hair"
         ]
       },
-      "html_bytes": 25190
+      "html_bytes": 25205
     },
     {
       "file": "products/midea-2-7-cu-ft-washer-dryer-combo/index.html",
@@ -1651,7 +1649,7 @@
           "Washer dryer combo buying guide"
         ]
       },
-      "html_bytes": 27211
+      "html_bytes": 27226
     },
     {
       "file": "products/midea-4-4-cu-ft-heat-pump-dryer/index.html",
@@ -1683,7 +1681,7 @@
           "Washer dryer combo buying guide"
         ]
       },
-      "html_bytes": 25142
+      "html_bytes": 25157
     },
     {
       "file": "products/midea-mlg45n1aww-gas-dryer/index.html",
@@ -1715,7 +1713,7 @@
           "Heat pump dryer"
         ]
       },
-      "html_bytes": 26721
+      "html_bytes": 26736
     },
     {
       "file": "products/midea-mlh25n7bww-washer/index.html",
@@ -1747,7 +1745,7 @@
           "Ventless washer dryer combo"
         ]
       },
-      "html_bytes": 26274
+      "html_bytes": 26289
     },
     {
       "file": "products/midea-mlte37n1bww-electric-dryer/index.html",
@@ -1779,7 +1777,7 @@
           "Ventless washer dryer combo"
         ]
       },
-      "html_bytes": 26839
+      "html_bytes": 26854
     },
     {
       "file": "products/midea-mltg37n1bww-gas-dryer/index.html",
@@ -1811,7 +1809,7 @@
           "Heat pump dryer"
         ]
       },
-      "html_bytes": 25893
+      "html_bytes": 25908
     },
     {
       "file": "products/midea-mltw37a1bww-washer/index.html",
@@ -1843,7 +1841,7 @@
           "Heat pump dryer"
         ]
       },
-      "html_bytes": 25773
+      "html_bytes": 25788
     },
     {
       "file": "products/roborock-f25-combo/index.html",
@@ -1875,7 +1873,7 @@
           "Steam vacuum cleaner"
         ]
       },
-      "html_bytes": 25463
+      "html_bytes": 25478
     },
     {
       "file": "products/roborock-f25-ultra/index.html",
@@ -1907,7 +1905,7 @@
           "Cordless wet dry vacuum"
         ]
       },
-      "html_bytes": 25307
+      "html_bytes": 25322
     },
     {
       "file": "products/roborock-f25-xt/index.html",
@@ -1939,7 +1937,7 @@
           "Steam vacuum cleaner"
         ]
       },
-      "html_bytes": 25600
+      "html_bytes": 25615
     },
     {
       "file": "products/roborock-qrevo-curv/index.html",
@@ -1971,7 +1969,7 @@
           "Robot vacuum for pet hair"
         ]
       },
-      "html_bytes": 25271
+      "html_bytes": 25286
     },
     {
       "file": "products/roborock-qrevo-maxv/index.html",
@@ -2002,7 +2000,7 @@
           "Robot vacuum for pet hair"
         ]
       },
-      "html_bytes": 23769
+      "html_bytes": 23784
     },
     {
       "file": "products/roborock-qrevo-pro/index.html",
@@ -2034,7 +2032,7 @@
           "Robot vacuum for pet hair"
         ]
       },
-      "html_bytes": 25406
+      "html_bytes": 25421
     },
     {
       "file": "products/roborock-qrevo-slim/index.html",
@@ -2066,7 +2064,7 @@
           "Robot vacuum for pet hair"
         ]
       },
-      "html_bytes": 24884
+      "html_bytes": 24899
     },
     {
       "file": "products/roborock-saros-10/index.html",
@@ -2097,7 +2095,7 @@
           "Robot vacuum for pet hair"
         ]
       },
-      "html_bytes": 23931
+      "html_bytes": 23946
     },
     {
       "file": "products/roborock-saros-10r/index.html",
@@ -2131,7 +2129,7 @@
           "Self emptying robot vacuum"
         ]
       },
-      "html_bytes": 26826
+      "html_bytes": 26841
     },
     {
       "file": "categories/dishes/index.html",
@@ -2154,7 +2152,7 @@
           "hOmeLabs 18-inch Built-in Dishwasher"
         ]
       },
-      "html_bytes": 15027
+      "html_bytes": 15042
     },
     {
       "file": "categories/floors/index.html",
@@ -2184,7 +2182,7 @@
           "Roborock F25 XT"
         ]
       },
-      "html_bytes": 25003
+      "html_bytes": 25018
     },
     {
       "file": "categories/laundry/index.html",
@@ -2216,7 +2214,7 @@
           "Midea 4.4 cu. ft. Heat Pump Dryer"
         ]
       },
-      "html_bytes": 29255
+      "html_bytes": 29270
     },
     {
       "file": "categories/lawns/index.html",
@@ -2249,7 +2247,7 @@
           "ECOVACS GOAT A2500 RTK"
         ]
       },
-      "html_bytes": 29941
+      "html_bytes": 29956
     },
     {
       "file": "categories/pools/index.html",
@@ -2282,7 +2280,7 @@
           "Aiper Scuba V3 Ultra"
         ]
       },
-      "html_bytes": 28114
+      "html_bytes": 28129
     },
     {
       "file": "categories/robots/index.html",
@@ -2327,7 +2325,7 @@
           "Lefant M5 Pro"
         ]
       },
-      "html_bytes": 47789
+      "html_bytes": 47804
     },
     {
       "file": "categories/windows/index.html",
@@ -2350,7 +2348,7 @@
           "ECOVACS WINBOT W2 PRO OMNI"
         ]
       },
-      "html_bytes": 15973
+      "html_bytes": 15988
     },
     {
       "file": "blog/beatbot-vs-aiper/index.html",
@@ -2376,7 +2374,7 @@
           "Beatbot vs Dolphin"
         ]
       },
-      "html_bytes": 19649
+      "html_bytes": 19664
     },
     {
       "file": "blog/beatbot-vs-dolphin/index.html",
@@ -2401,7 +2399,7 @@
           "Robotic pool cleaner vs suction cleaner"
         ]
       },
-      "html_bytes": 18337
+      "html_bytes": 18352
     },
     {
       "file": "blog/best-carpet-cleaner-for-pets/index.html",
@@ -2424,7 +2422,7 @@
           "Wet dry vacuum vs steam mop"
         ]
       },
-      "html_bytes": 16928
+      "html_bytes": 16943
     },
     {
       "file": "blog/best-carpet-cleaner-machine/index.html",
@@ -2447,7 +2445,7 @@
           "Cordless wet dry vacuum"
         ]
       },
-      "html_bytes": 17108
+      "html_bytes": 17123
     },
     {
       "file": "blog/best-robot-lawn-mower/index.html",
@@ -2470,7 +2468,7 @@
           "Robot lawn mower without perimeter wire"
         ]
       },
-      "html_bytes": 16367
+      "html_bytes": 16382
     },
     {
       "file": "blog/best-robot-lawn-mower-for-1-acre/index.html",
@@ -2493,7 +2491,7 @@
           "Dreame A3 AWD Pro capacity versions"
         ]
       },
-      "html_bytes": 16415
+      "html_bytes": 16430
     },
     {
       "file": "blog/best-robot-lawn-mower-for-hills/index.html",
@@ -2516,7 +2514,7 @@
           "Mammotion LUBA 3 AWD buying guide"
         ]
       },
-      "html_bytes": 16482
+      "html_bytes": 16497
     },
     {
       "file": "blog/best-robot-lawn-mower-without-perimeter-wire/index.html",
@@ -2539,7 +2537,7 @@
           "Mammotion LUBA 3 AWD buying guide"
         ]
       },
-      "html_bytes": 16700
+      "html_bytes": 16715
     },
     {
       "file": "blog/best-robot-vacuum/index.html",
@@ -2562,7 +2560,7 @@
           "Self emptying robot vacuum"
         ]
       },
-      "html_bytes": 15987
+      "html_bytes": 16002
     },
     {
       "file": "blog/best-robot-vacuum-and-mop/index.html",
@@ -2585,7 +2583,7 @@
           "Robot vacuum for hardwood floors"
         ]
       },
-      "html_bytes": 15845
+      "html_bytes": 15860
     },
     {
       "file": "blog/best-robot-vacuum-for-carpet/index.html",
@@ -2611,7 +2609,7 @@
           "Robot vacuum obstacle avoidance"
         ]
       },
-      "html_bytes": 20270
+      "html_bytes": 20285
     },
     {
       "file": "blog/best-robot-vacuum-for-hardwood-floors/index.html",
@@ -2634,7 +2632,7 @@
           "Vacuum mop combo"
         ]
       },
-      "html_bytes": 16078
+      "html_bytes": 16093
     },
     {
       "file": "blog/best-robot-vacuum-for-pet-hair/index.html",
@@ -2660,7 +2658,7 @@
           "Robot vacuum obstacle avoidance"
         ]
       },
-      "html_bytes": 20603
+      "html_bytes": 20618
     },
     {
       "file": "blog/best-robotic-pool-cleaner/index.html",
@@ -2685,7 +2683,7 @@
           "Robotic pool cleaner for above ground pools"
         ]
       },
-      "html_bytes": 18489
+      "html_bytes": 18504
     },
     {
       "file": "blog/best-washer-dryer-combo/index.html",
@@ -2709,7 +2707,7 @@
           "Midea washer dryer combo models"
         ]
       },
-      "html_bytes": 17402
+      "html_bytes": 17417
     },
     {
       "file": "blog/best-window-cleaning-robot/index.html",
@@ -2735,7 +2733,7 @@
           "WINBOT W2S station differences"
         ]
       },
-      "html_bytes": 20743
+      "html_bytes": 20758
     },
     {
       "file": "blog/built-in-dishwasher/index.html",
@@ -2758,7 +2756,7 @@
           "Countertop dishwasher"
         ]
       },
-      "html_bytes": 16223
+      "html_bytes": 16238
     },
     {
       "file": "blog/compact-washer-and-dryer/index.html",
@@ -2784,7 +2782,7 @@
           "Washer dryer combo vs separate"
         ]
       },
-      "html_bytes": 20630
+      "html_bytes": 20645
     },
     {
       "file": "blog/cordless-robotic-pool-cleaner/index.html",
@@ -2809,7 +2807,7 @@
           "Robotic pool cleaner vs suction cleaner"
         ]
       },
-      "html_bytes": 18244
+      "html_bytes": 18259
     },
     {
       "file": "blog/cordless-wet-dry-vacuum/index.html",
@@ -2832,7 +2830,7 @@
           "Carpet cleaner machine buying guide"
         ]
       },
-      "html_bytes": 16764
+      "html_bytes": 16779
     },
     {
       "file": "blog/countertop-dishwasher/index.html",
@@ -2855,7 +2853,7 @@
           "Built in dishwasher buying guide"
         ]
       },
-      "html_bytes": 16177
+      "html_bytes": 16192
     },
     {
       "file": "blog/drawer-dishwasher/index.html",
@@ -2878,7 +2876,7 @@
           "Countertop dishwasher"
         ]
       },
-      "html_bytes": 16197
+      "html_bytes": 16212
     },
     {
       "file": "blog/dreame-a3-awd-pro-robot-lawn-mower/index.html",
@@ -2904,7 +2902,7 @@
           "Mammotion LUBA 3 AWD buying guide"
         ]
       },
-      "html_bytes": 19359
+      "html_bytes": 19374
     },
     {
       "file": "blog/dreame-x50-ultra-robot-vacuum/index.html",
@@ -2929,7 +2927,7 @@
           "Self emptying robot vacuum"
         ]
       },
-      "html_bytes": 18283
+      "html_bytes": 18298
     },
     {
       "file": "blog/ecovacs-winbot-w2s-robot-window/index.html",
@@ -2954,7 +2952,7 @@
           "WINBOT W3 OMNI setup"
         ]
       },
-      "html_bytes": 18489
+      "html_bytes": 18504
     },
     {
       "file": "blog/ecovacs-winbot-w3-omni-robot-window/index.html",
@@ -2978,7 +2976,7 @@
           "WINBOT W2S station differences"
         ]
       },
-      "html_bytes": 17915
+      "html_bytes": 17930
     },
     {
       "file": "blog/goat-o1000-rtk-robot-lawn-mower-garage/index.html",
@@ -3004,7 +3002,7 @@
           "Dreame A3 AWD Pro capacity versions"
         ]
       },
-      "html_bytes": 19511
+      "html_bytes": 19526
     },
     {
       "file": "blog/heat-pump-dryer/index.html",
@@ -3027,7 +3025,7 @@
           "Heat pump dryer vs vented dryer"
         ]
       },
-      "html_bytes": 16418
+      "html_bytes": 16433
     },
     {
       "file": "blog/heat-pump-dryer-vs-vented-dryer/index.html",
@@ -3053,7 +3051,7 @@
           "Ventless washer dryer combo"
         ]
       },
-      "html_bytes": 20898
+      "html_bytes": 20913
     },
     {
       "file": "blog/mammotion-luba-3-awd-robotic-lawn-mower/index.html",
@@ -3076,7 +3074,7 @@
           "Dreame A3 AWD Pro capacity versions"
         ]
       },
-      "html_bytes": 17006
+      "html_bytes": 17021
     },
     {
       "file": "blog/midea-washer-dryer-combo/index.html",
@@ -3101,7 +3099,7 @@
           "Washer dryer combo for apartment"
         ]
       },
-      "html_bytes": 19250
+      "html_bytes": 19265
     },
     {
       "file": "blog/pool-robot-vs-suction-cleaner/index.html",
@@ -3124,7 +3122,7 @@
           "Beatbot vs Dolphin"
         ]
       },
-      "html_bytes": 16633
+      "html_bytes": 16648
     },
     {
       "file": "blog/portable-dishwasher/index.html",
@@ -3147,7 +3145,7 @@
           "Built in dishwasher buying guide"
         ]
       },
-      "html_bytes": 16172
+      "html_bytes": 16187
     },
     {
       "file": "blog/roborock-saros-10r-robot-vacuum/index.html",
@@ -3172,7 +3170,7 @@
           "Self emptying robot vacuum"
         ]
       },
-      "html_bytes": 18588
+      "html_bytes": 18603
     },
     {
       "file": "blog/roborock-vs-dreame/index.html",
@@ -3198,7 +3196,7 @@
           "Roborock vs ECOVACS"
         ]
       },
-      "html_bytes": 20111
+      "html_bytes": 20126
     },
     {
       "file": "blog/roborock-vs-ecovacs/index.html",
@@ -3225,7 +3223,7 @@
           "Robot vacuum obstacle avoidance"
         ]
       },
-      "html_bytes": 20401
+      "html_bytes": 20416
     },
     {
       "file": "blog/robot-vacuum-not-charging/index.html",
@@ -3248,7 +3246,7 @@
           "Robot vacuum obstacle avoidance"
         ]
       },
-      "html_bytes": 16695
+      "html_bytes": 16710
     },
     {
       "file": "blog/robot-vacuum-self-emptying/index.html",
@@ -3274,7 +3272,7 @@
           "Robot vacuum not charging"
         ]
       },
-      "html_bytes": 20374
+      "html_bytes": 20389
     },
     {
       "file": "blog/robot-vacuum-with-obstacle-avoidance/index.html",
@@ -3297,7 +3295,7 @@
           "Roborock vs ECOVACS"
         ]
       },
-      "html_bytes": 16066
+      "html_bytes": 16081
     },
     {
       "file": "blog/robotic-lawn-mower-for-small-yards/index.html",
@@ -3320,7 +3318,7 @@
           "GOAT O1000 RTK garage compatibility"
         ]
       },
-      "html_bytes": 16446
+      "html_bytes": 16461
     },
     {
       "file": "blog/robotic-pool-cleaners-for-above-ground-pools/index.html",
@@ -3343,7 +3341,7 @@
           "Robotic pool skimmer"
         ]
       },
-      "html_bytes": 16478
+      "html_bytes": 16493
     },
     {
       "file": "blog/robotic-pool-cleaners-for-inground-pools/index.html",
@@ -3368,7 +3366,7 @@
           "Robotic pool skimmer"
         ]
       },
-      "html_bytes": 18251
+      "html_bytes": 18266
     },
     {
       "file": "blog/robotic-pool-skimmer/index.html",
@@ -3395,7 +3393,7 @@
           "Beatbot vs Aiper"
         ]
       },
-      "html_bytes": 20428
+      "html_bytes": 20443
     },
     {
       "file": "blog/steam-vacuum-cleaner/index.html",
@@ -3419,7 +3417,7 @@
           "Wet dry vacuum vs steam mop"
         ]
       },
-      "html_bytes": 17675
+      "html_bytes": 17690
     },
     {
       "file": "blog/tineco-vacuum-mop-reviews/index.html",
@@ -3442,7 +3440,7 @@
           "Wet dry vacuum vs steam mop"
         ]
       },
-      "html_bytes": 17028
+      "html_bytes": 17043
     },
     {
       "file": "blog/vacuum-mop-combo/index.html",
@@ -3465,7 +3463,7 @@
           "Tineco vacuum mop models"
         ]
       },
-      "html_bytes": 16829
+      "html_bytes": 16844
     },
     {
       "file": "blog/ventless-washer-dryer-combo/index.html",
@@ -3488,7 +3486,7 @@
           "Washer dryer combo for apartment"
         ]
       },
-      "html_bytes": 16513
+      "html_bytes": 16528
     },
     {
       "file": "blog/washer-dryer-combo-for-apartment/index.html",
@@ -3513,7 +3511,7 @@
           "Compact washer and dryer"
         ]
       },
-      "html_bytes": 19201
+      "html_bytes": 19216
     },
     {
       "file": "blog/washer-dryer-combo-vs-separate/index.html",
@@ -3536,7 +3534,7 @@
           "Heat pump dryer vs vented dryer"
         ]
       },
-      "html_bytes": 16378
+      "html_bytes": 16393
     },
     {
       "file": "blog/wet-dry-vacuum-vs-steam-mop/index.html",
@@ -3559,7 +3557,7 @@
           "Steam vacuum cleaner"
         ]
       },
-      "html_bytes": 16901
+      "html_bytes": 16916
     }
   ],
   "human_approval": "Pending actual owner page acceptance",

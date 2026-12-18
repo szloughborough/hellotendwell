@@ -1,7 +1,7 @@
 {
   "status": "ready_with_disclosed_content_exceptions",
-  "artifact_sha256": "6c1aef4a80bd9454c90c0ee289edca53f8cdd0cb24e20591f997f4a738718cd3",
-  "source_review_artifact_sha256": "af44b5ff19cbadd283d2716e685ae029a7699d5c0cfdfc2ff1c17c52f7866bb6",
+  "artifact_sha256": "2154bbdfd5dbb78fb8d3db65341bbfee31e2435fa50e1cd9ba34c05b2b862b11",
+  "source_review_artifact_sha256": "8edada5cadd953183745215a66364acb2597c1ae81d11fb6eca5b79f8b4f25b1",
   "authorization": "User: 推送到 GitHub 并部署到 Cloudflare",
   "known_gap_asins": [
     "B0HF51H3FS",
@@ -255,9 +255,7 @@
           "passed": true
         },
         "mobile_menu": {
-          "passed": true,
-          "before": "false",
-          "after": "true"
+          "passed": true
         },
         "directory_search": {
           "passed": true
