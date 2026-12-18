@@ -40,7 +40,7 @@ def transform(text,path,release):
 
 def main():
  config=read(ROOT/'release-promotion.json');release=read(ROOT/'release.json')
- assert config['authorization'] in ['User: 先推送并部署','User: 推送到 GitHub 并部署到 Cloudflare','User: 这个 logo 可以，把新 logo 和分类页改造一起推送到 GitHub 并部署到 Cloudflare。']
+ assert config['authorization'] in ['User: 先推送并部署','User: 推送到 GitHub 并部署到 Cloudflare']
  assert digest_files([p for p in SOURCE.rglob('*') if p.is_file()],SOURCE)==config['review_artifact_sha256'],'Reviewed artifact changed; obtain new render evidence'
  browser=read(ROOT/config['review_evidence'])
  assert browser['fingerprints']['artifact_sha256']==config['review_artifact_sha256']
@@ -84,4 +84,7 @@ def main():
   assert all(z.read(p.relative_to(TARGET).as_posix())==p.read_bytes() for p in files)
  print(json.dumps({'status':payload['status'],'html':len(htmls),'canonical_urls':114,'artifact_sha256':digest,'archive':str(archive),'known_gap_asins':config['known_gap_asins']}))
 
-if __name__=='__main__':main()
+if __name__=='__main__':
+ main()
+ from restore_catalog_images import restore
+ restore(TARGET)

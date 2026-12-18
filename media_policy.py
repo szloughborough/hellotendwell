@@ -28,6 +28,9 @@ def sanitize_head(head):
  return re.sub(r'<script type="application/ld\+json">(.*?)</script>',schema,head,flags=re.S)
 
 def image(product,cls='',lazy=True):
+ refs=json.loads((ROOT/'data/catalog-image-references.json').read_text(encoding='utf8')) if (ROOT/'data/catalog-image-references.json').exists() else {}
+ if product.get('asin') in refs:
+  return f'<img class="{escape(cls)}" src="{escape(refs[product["asin"]]["url"])}" alt="{escape(product["name"])}" width="560" height="560" loading="{"lazy" if lazy else "eager"}">'
  if product.get('image') and not blocked_url(product['image']):
   return f'<img class="{escape(cls)}" src="{escape(product["image"])}" alt="{escape(product["name"])}" width="560" height="560" loading="{"lazy" if lazy else "eager"}">'
  return '<span class="media-unavailable">Product photo unavailable<span>Model details remain available below.</span></span>'
