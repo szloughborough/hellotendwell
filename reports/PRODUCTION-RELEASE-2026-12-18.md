@@ -31,6 +31,14 @@ Aiper Scuba S1 2026（B0HF51H3FS）和 GarveeLife（B0F83L872B）的卡片事实
 
 实体触屏、完整读屏和真实用户 CWV 仍未测试，不宣称无障碍认证、性能提升或 SEO 收录增长。品牌申请已发出但回复及图片权利尚未核验，发布不改变这一事实。
 
-实际生产部署 ID、Git 提交与线上检查结果在发布完成后追加。
+## 已完成部署
+
+代码提交：2742c53c7dff2433617c06ff1e12c181cc2531ad，已推送 GitHub main 及 codex/affiliate-v2-adoption。
+Cloudflare production：ad3ac25a-f5ad-4a6f-9b73-19cd11c3c1b8，状态 success。
+地址：https://hellotendwell.com ，不可变部署地址：https://ad3ac25a.hellotendwell.pages.dev 。旧生产部署保留用于回滚。
+
+正式域名 177 个文件校验通过（114 个正常 HTML 及静态资源），Metadata、Canonical、Schema、联盟链接和静态资源与上传产物一致。证据：reports/evidence/2026-12-18/production-release/live-check.json。robots 允许抓取，首页无 X-Robots-Tag，不存在路径返回 404。浏览器确认隐私页运营信息和标题正确；390px 目录无溢出，搜索 Saros 10R 返回一款，移动菜单可展开。
+
+默认 Python urllib 客户端被 Cloudflare 返回 403 / 1010；浏览器及明确 User-Agent 的站长校验客户端正常。未据此断言 Googlebot 可访问或已经收录，未修改安全规则。后续结合 GSC 实时 URL 测试和 Cloudflare 验证爬虫事件排查。
 
 发布前验证：npm run verify 通过，原保护回归零错误，21 项既有测试和 4 项发布测试通过。正式站首页、目录、隐私页在 1440/768/390 宽度共 9 个新浏览器状态均无溢出、单 H1、index,follow、无预览提示。随后修正隐私页标题并重跑 production:check，4 项通过。最终产物 SHA256：23431fe5ba15be145e512e0ef59d0f762efa24ac389ff38d7207d05792fdc8cc。
