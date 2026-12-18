@@ -3,6 +3,8 @@
 US household-upkeep research site. Python standard library, no paid APIs required to build.
 
 ## Build
+Current authorized release (2026-12-18): run `npm run verify`, then upload only `dist-release/` with `npx wrangler pages deploy dist-release --project-name hellotendwell --branch main --commit-hash <full-commit-sha>`. See [release record](reports/PRODUCTION-RELEASE-2026-12-18.md) and `release-promotion.json` for the two disclosed model-data exceptions. All unlicensed product photos remain withheld. The older instructions below describe the previous release and review paths; `dist/` is not this release's upload artifact.
+
 `python release_build.py` creates `dist/` according to the existing `release.json` sign-off. For local review, run `npm run preview:build` after building, then `npm run preview:start`: `dist-preview/` has noindex HTML, an empty sitemap and disabled optional analytics.
 
 The current Affiliate Site Builder adoption is local work on `codex/affiliate-v2-adoption`, not a new release approval. See `reports/editorial-implementation-review.md` for the latest article changes and remaining gates. Run `python scripts/editorial_test.py` after building to check the new reading routes. Research candidates and article outlines in `research/` are review material, not automatic content inputs; `editorial_briefs.py` uses existing article advice only.

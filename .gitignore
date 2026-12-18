@@ -12,6 +12,7 @@ reports/build/
 releases/
 research/raw/
 dist-research-preview/
+dist-release/
 
 # Scoped press-use originals stay local; not licensed for blanket repository distribution.
 research/media-cleared/dreame-x50-eu/*.jpg

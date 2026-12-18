@@ -6,8 +6,9 @@
     "wrangler": "4.172.1"
   },
   "scripts": {
-    "build": "python release_build.py",
-    "verify": "python release_build.py && python regression_check.py && python scripts/quality_audit.py",
+    "build": "python release_build.py && python scripts/research_preview.py && python scripts/promote_review.py",
+    "verify": "npm run build && python regression_check.py && npm run review:test && python scripts/production_candidate_test.py",
+    "production:check": "python scripts/promote_review.py && python scripts/production_candidate_test.py",
     "quality:audit": "python scripts/quality_audit.py",
     "quality:test": "python scripts/quality_test.py",
     "review:build": "python release_build.py && python scripts/research_preview.py",

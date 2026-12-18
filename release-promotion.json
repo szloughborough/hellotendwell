@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "authorization": "User: 先推送并部署",
+  "authorization_context": "Following explicit reports that two retained models have unresolved identity/specifications and all unlicensed catalog photos are withheld. Release the current evidence-limited edition; do not publish disputed fields or uncleared media.",
+  "interpretation": "Deployment instruction authorizes publishing the current disclosed-gap edition. It does not verify missing facts or grant image rights.",
+  "review_artifact_sha256": "3d76228a143e0f47bb072b76f2cddf865e77dc660dabe2085ff409ad3e59896b",
+  "review_evidence": "reports/evidence/2026-12-18/model-media-pass/browser.json",
+  "known_gap_asins": ["B0HF51H3FS", "B0F83L872B"],
+  "known_gap_rules": ["CARD-FACT-COVERAGE", "PRODUCT-SUMMARIES", "PRODUCT-HERO-FEATURES"],
+  "known_gap_policy": "Retain URL and identity entry with honest missing-data notice and no candidate specifications. This is an explicit release exception, not a passing content score.",
+  "media_policy": "All 50 uncleared legacy images remain withheld. Scoped press assets remain research-only.",
+  "target": {"account_id": "fa9dcb38c7edac15b083428568562624", "project": "hellotendwell", "production_branch": "main", "domain": "https://hellotendwell.com"},
+  "rollback": {"deployment_id": "b685fedb-a6bc-4623-af54-23ab2026fcac", "source_commit": "01c26c715bab3e207d006b5e532d77752b800d7d"}
+}
