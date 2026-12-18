@@ -1,35 +1,36 @@
 {
   "states": [
     {
-      "h1": 1,
+      "grid": "grid",
       "heroLoaded": 1536,
-      "notice": false,
       "overflow": false,
+      "photo": "url(\"https://hellotendwell.com/editorial/home-chore-scenes-v1.webp\")",
       "robots": "index,follow",
-      "sceneBackground": "none",
       "sceneCount": 8,
+      "stylesheet": "https://hellotendwell.com/assets/style.css?v=e7779c674290",
       "width": 1440
     },
     {
-      "h1": 1,
+      "grid": "grid",
       "heroLoaded": 1536,
-      "notice": false,
       "overflow": false,
+      "photo": "url(\"https://hellotendwell.com/editorial/home-chore-scenes-v1.webp\")",
       "robots": "index,follow",
-      "sceneBackground": "none",
       "sceneCount": 8,
+      "stylesheet": "https://hellotendwell.com/assets/style.css?v=e7779c674290",
       "width": 768
     },
     {
-      "h1": 1,
+      "grid": "grid",
       "heroLoaded": 1536,
-      "notice": false,
       "overflow": false,
+      "photo": "url(\"https://hellotendwell.com/editorial/home-chore-scenes-v1.webp\")",
       "robots": "index,follow",
-      "sceneBackground": "none",
       "sceneCount": 8,
+      "stylesheet": "https://hellotendwell.com/assets/style.css?v=e7779c674290",
       "width": 390
     }
   ],
-  "clicked": "https://hellotendwell.com/categories/pools/"
+  "clicked": "https://hellotendwell.com/categories/pools/",
+  "visual": "Final live image grid visually confirmed; cached previous stylesheet replaced by content-version URL."
 }

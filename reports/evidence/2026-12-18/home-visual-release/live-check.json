@@ -1,0 +1,914 @@
+{
+  "base": "https://hellotendwell.com",
+  "commit": "acfc1a61ef29495cae81f0ad0c716a7a5013efc2",
+  "checked_files": 181,
+  "html_files": 114,
+  "failures": [],
+  "results": [
+    {
+      "file": "index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "robots.txt",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "sitemap.xml",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/analytics.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/app.js",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/favicon.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p01.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p02.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p03.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p04.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p05.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p06.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p07.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p08.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p09.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p10.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p11.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p12.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p13.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p14.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p15.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p16.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p17.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p18.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p19.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p20.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p21.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p22.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p23.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p24.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p25.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p26.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p27.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p28.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p29.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p30.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p31.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p32.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p33.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p34.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p35.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p36.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p37.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p38.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p39.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p40.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p41.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p42.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p43.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p44.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p45.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p46.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p47.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p48.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p49.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/guide-p50.svg",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/products.json",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/style.css",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "compare/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "disclosure/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "editorial/home-chore-scenes-v1.png",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "editorial/home-chore-scenes-v1.webp",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "editorial/home-hero-living-v1.png",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "editorial/home-hero-living-v1.webp",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "guides/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "method/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "privacy/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/aiper-ecosurfer-s2/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/aiper-scuba-s1-2026/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/aiper-scuba-v3/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/aiper-scuba-v3-ultra/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/beatbot-aquasense-2/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/beatbot-iskim/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/beatbot-sora-10/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/beatbot-sora-30/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/dreame-a3-awd-1000/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/dreame-a3-awd-2000/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/dreame-a3-awd-pro-3500/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/dreame-aqua10-ultra-roller-complete/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/dreame-d20-pro-plus/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/dreame-h14-pro/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/dreame-h15-pro/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/dreame-h15-pro-carpetflex/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/dreame-l40s-ultra-ae/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/dreame-l50-ultra/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/dreame-x40-ultra/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/dreame-x50-ultra/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/ecovacs-deebot-t50-pro-omni/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/ecovacs-deebot-x8-pro-omni/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/ecovacs-deebot-x9-pro-omni/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/ecovacs-goat-a2000-lidar-pro/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/ecovacs-goat-a2500-rtk/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/ecovacs-goat-a3000-lidar-pro/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/ecovacs-goat-o1000-lidar-pro/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/ecovacs-goat-o1000-rtk/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/ecovacs-winbot-w2-pro-omni/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/ecovacs-winbot-w2s-omni/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/ecovacs-winbot-w3-omni/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/garveelife-5l-countertop-dishwasher/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/homelabs-18-inch-built-in-dishwasher/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/lefant-m5-pro/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/midea-2-7-cu-ft-washer-dryer-combo/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/midea-4-4-cu-ft-heat-pump-dryer/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/midea-mlg45n1aww-gas-dryer/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/midea-mlh25n7bww-washer/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/midea-mlte37n1bww-electric-dryer/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/midea-mltg37n1bww-gas-dryer/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/midea-mltw37a1bww-washer/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/roborock-f25-combo/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/roborock-f25-ultra/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/roborock-f25-xt/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/roborock-qrevo-curv/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/roborock-qrevo-maxv/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/roborock-qrevo-pro/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/roborock-qrevo-slim/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/roborock-saros-10/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "products/roborock-saros-10r/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "categories/dishes/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "categories/floors/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "categories/laundry/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "categories/lawns/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "categories/pools/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "categories/robots/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "categories/windows/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/beatbot-vs-aiper/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/beatbot-vs-dolphin/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/best-carpet-cleaner-for-pets/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/best-carpet-cleaner-machine/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/best-robot-lawn-mower/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/best-robot-lawn-mower-for-1-acre/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/best-robot-lawn-mower-for-hills/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/best-robot-lawn-mower-without-perimeter-wire/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/best-robot-vacuum/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/best-robot-vacuum-and-mop/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/best-robot-vacuum-for-carpet/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/best-robot-vacuum-for-hardwood-floors/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/best-robot-vacuum-for-pet-hair/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/best-robotic-pool-cleaner/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/best-washer-dryer-combo/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/best-window-cleaning-robot/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/built-in-dishwasher/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/compact-washer-and-dryer/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/cordless-robotic-pool-cleaner/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/cordless-wet-dry-vacuum/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/countertop-dishwasher/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/drawer-dishwasher/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/dreame-a3-awd-pro-robot-lawn-mower/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/dreame-x50-ultra-robot-vacuum/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/ecovacs-winbot-w2s-robot-window/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/ecovacs-winbot-w3-omni-robot-window/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/goat-o1000-rtk-robot-lawn-mower-garage/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/heat-pump-dryer/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/heat-pump-dryer-vs-vented-dryer/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/mammotion-luba-3-awd-robotic-lawn-mower/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/midea-washer-dryer-combo/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/pool-robot-vs-suction-cleaner/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/portable-dishwasher/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/roborock-saros-10r-robot-vacuum/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/roborock-vs-dreame/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/roborock-vs-ecovacs/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/robot-vacuum-not-charging/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/robot-vacuum-self-emptying/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/robot-vacuum-with-obstacle-avoidance/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/robotic-lawn-mower-for-small-yards/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/robotic-pool-cleaners-for-above-ground-pools/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/robotic-pool-cleaners-for-inground-pools/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/robotic-pool-skimmer/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/steam-vacuum-cleaner/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/tineco-vacuum-mop-reviews/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/vacuum-mop-combo/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/ventless-washer-dryer-combo/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/washer-dryer-combo-for-apartment/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/washer-dryer-combo-vs-separate/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "blog/wet-dry-vacuum-vs-steam-mop/index.html",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/fonts/source-sans-3-latin-ext.woff2",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/fonts/source-sans-3-latin.woff2",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/fonts/source-serif-4-latin-ext.woff2",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/fonts/source-serif-4-latin.woff2",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/fonts/sourcesans3-OFL.txt",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "file": "assets/fonts/sourceserif4-OFL.txt",
+      "status": 200,
+      "errors": []
+    }
+  ]
+}
